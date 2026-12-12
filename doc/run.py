@@ -38,7 +38,18 @@ LINK = re.compile(r'https?://|www\.|\b[\w-]+\.(com|vn|net)\b', re.IGNORECASE)
 
 def limit_cpu():
     """Giữ máy mát: tiến trình con thừa hưởng cả số luồng được dùng lẫn mức ưu tiên."""
+    total = os.cpu_count() or 1
+    use = max(1, total * 2 // 3)
     if os.name != 'nt':
+        # Linux: ghim vào 2/3 số luồng + hạ ưu tiên. macOS không có sched_setaffinity, chỉ hạ ưu tiên.
+        pin = hasattr(os, 'sched_setaffinity')
+        if pin:
+            os.sched_setaffinity(0, set(sorted(os.sched_getaffinity(0))[:use]))
+        try:
+            os.nice(5)
+        except OSError:
+            pass
+        print('CPU      : dùng %d/%d luồng, ưu tiên thấp' % (use if pin else total, total))
         return
     import ctypes
     from ctypes import wintypes
@@ -46,8 +57,6 @@ def limit_cpu():
     k.GetCurrentProcess.restype = wintypes.HANDLE
     k.SetProcessAffinityMask.argtypes = (wintypes.HANDLE, ctypes.c_size_t)
     k.SetPriorityClass.argtypes = (wintypes.HANDLE, wintypes.DWORD)
-    total = os.cpu_count() or 1
-    use = max(1, total * 2 // 3)
     me = k.GetCurrentProcess()
     ok = k.SetProcessAffinityMask(me, (1 << use) - 1)
     ok = k.SetPriorityClass(me, 0x4000) and ok      # BELOW_NORMAL_PRIORITY_CLASS

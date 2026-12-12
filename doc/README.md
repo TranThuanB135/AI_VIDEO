@@ -53,7 +53,13 @@ python make_srt.py <lam-viec> ../keyboard/out/keyboard.srt
 python check.py ../keyboard <lam-viec> [--vert]            # CỔNG KIỂM CHỨNG
 ```
 
-Cần: FFmpeg (`winget install Gyan.FFmpeg`), Chrome, `pip install edge-tts playwright pillow numpy`.
+Cần: FFmpeg, Chrome và `pip install edge-tts playwright pillow numpy`.
+
+- **Windows:** `winget install Gyan.FFmpeg`; Chrome hoặc Edge cài sẵn là được.
+- **Linux / macOS / máy chủ đám mây:** FFmpeg trong PATH (`apt install ffmpeg`). Không có Chrome thì
+  `python -m playwright install --with-deps chromium`, `render.py` tự dùng Chromium của Playwright.
+- Chọn tay trình duyệt: đặt biến `DOC_CHROME=<đường dẫn>`.
+- Giới hạn CPU (2/3 số luồng, ưu tiên thấp) chạy trên cả Windows và Linux; macOS chỉ hạ ưu tiên.
 
 ## Giọng đọc 11max (mặc định, TỐN CREDIT)
 

@@ -13,6 +13,7 @@ import asyncio
 import glob
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -28,9 +29,13 @@ SR = 44100
 
 
 def ff(name):
-    hits = glob.glob(os.path.expandvars(
-        r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
-    return hits[0] if hits else name
+    """FFmpeg cài qua winget trên Windows nằm ngoài PATH; Linux/macOS thì lấy trong PATH."""
+    if os.name == 'nt':
+        hits = glob.glob(os.path.expandvars(
+            r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
+        if hits:
+            return hits[0]
+    return shutil.which(name) or name
 
 
 FFMPEG, FFPROBE = ff('ffmpeg'), ff('ffprobe')

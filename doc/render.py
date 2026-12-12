@@ -22,15 +22,45 @@ from concurrent.futures import ProcessPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..'))
-CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
+
+
+def find_chrome():
+    """Đường dẫn Chrome/Chromium/Edge. Đặt DOC_CHROME để chọn tay.
+    Không thấy thì trả None: Playwright dùng Chromium của chính nó (`playwright install chromium`)."""
+    env = os.environ.get('DOC_CHROME')
+    if env:
+        return env
+    if os.name == 'nt':
+        for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+                  r'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe',
+                  r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'):
+            if os.path.exists(p):
+                return p
+        return None
+    if sys.platform == 'darwin':
+        p = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+        if os.path.exists(p):
+            return p
+    for name in ('google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser'):
+        p = shutil.which(name)
+        if p:
+            return p
+    return None
+
+
+CHROME = find_chrome()
 W, H = 1920, 1080
 NW = int(os.environ.get('DOC_WORKERS', '2'))   # số trình duyệt song song (2 để máy đỡ nóng)
 
 
 def ff(name):
-    hits = glob.glob(os.path.expandvars(
-        r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
-    return hits[0] if hits else name
+    """FFmpeg cài qua winget trên Windows nằm ngoài PATH; Linux/macOS thì lấy trong PATH."""
+    if os.name == 'nt':
+        hits = glob.glob(os.path.expandvars(
+            r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
+        if hits:
+            return hits[0]
+    return shutil.which(name) or name
 
 
 def prepare_site(topic, work):
@@ -81,7 +111,7 @@ def worker(args):
     qs = '?v=9' if vert else ''
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
-        br = pw.chromium.launch(executable_path=CHROME,
+        br = pw.chromium.launch(executable_path=CHROME,   # None = Chromium của Playwright
                                 args=['--disable-gpu', '--font-render-hinting=none', '--hide-scrollbars'])
         pg = br.new_page(viewport={'width': w, 'height': h}, device_scale_factor=1)
         for attempt in range(4):
