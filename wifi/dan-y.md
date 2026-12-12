@@ -1,4 +1,4 @@
-# Dàn ý phim Wi-Fi và Bluetooth — CHỜ DUYỆT
+# Dàn ý phim Wi-Fi và Bluetooth — đã chuyển thành kịch bản 13/12/2026 (xem kich-ban.md)
 
 **Tên đề xuất:** "VÌ SAO WI-FI LẠI DÙNG CHUNG SÓNG VỚI LÒ VI SÓNG?"
 
