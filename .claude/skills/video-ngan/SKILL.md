@@ -112,9 +112,11 @@ gần cuối mỗi beat, ghép thành `<chu-de>/out/_xem-thu.jpg`, đo sẵn đ�
 danh sách móc câu + kịch bản + `research.md` → bản nháp chuyển động cả lô → thời lượng thật + credit còn lại
 → bảng số đo + thư mục giao.
 
-**Không có khóa 11max** (ví dụ dựng thử trên máy chủ đám mây): đặt `conf(voice='vi-VN-NamMinhNeural')`
+**Không có khóa 11max**, hoặc muốn nghe thử không tốn credit: đặt `conf(voice='vi-VN-NamMinhNeural')`
 để dùng edge-tts miễn phí, và nói rõ đây là **bản thử giọng máy**, chưa phải giọng Cừu Ngộ Đạo.
 edge-tts chưa có giấy phép thương mại rõ ràng (xem VIDEOS.md), nên đăng thật thì dựng lại bằng 11max.
+Máy chủ đám mây của Claude hiện chặn cả máy chủ giọng edge-tts lẫn việc tải Chromium, nên chưa dựng được
+ở đó; dựng trên máy Windows của chủ.
 
 ### CPU
 

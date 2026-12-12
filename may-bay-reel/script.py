@@ -20,8 +20,8 @@ conf(kind='short',
      logo='',
      cta=[],
      follow='',
-     # Bản dựng thử trên máy chủ đám mây không có khóa 11max: giọng edge-tts miễn phí.
-     # Đăng thật thì bỏ dòng này để về giọng Cừu Ngộ Đạo (11max).
+     # Bản dựng thử: giọng edge-tts miễn phí, không tốn credit.
+     # Đăng thật thì xóa dòng voice này để về giọng Cừu Ngộ Đạo (11max, khoảng 760 credit).
      voice='vi-VN-NamMinhNeural',
      topic_why={
          'sai': 'Nhiều người lên máy bay vẫn quên bật chế độ máy bay.',
