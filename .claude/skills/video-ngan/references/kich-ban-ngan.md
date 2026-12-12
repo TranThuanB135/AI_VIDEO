@@ -1,0 +1,108 @@
+# Viết kịch bản video ngắn
+
+Khác hẳn phim tài liệu. Phim dài có 9 phút để dẫn dắt; video ngắn có **2 giây** trước khi
+người xem lướt qua.
+
+## Khuôn
+
+| Phần | Thời lượng | Nội dung |
+|---|---|---|
+| Móc câu | 0–3 giây | Hình chuyển động ngay từ khung đầu. Câu đầu nói về thứ người xem **đang cầm trên tay** |
+| Thân | 12–20 giây | 3–5 câu, **mỗi câu một dữ kiện**, mỗi câu khớp một đoạn hoạt hình |
+| Kết | 5–8 giây | Một ý mang về được, rồi một câu hỏi mở |
+
+Tổng 30–45 giây khi giải thích một cơ chế, 20–30 giây khi chỉ có một ý nhỏ. Dưới 10 giây Facebook
+không tính tiền; trên 90 giây thì không còn là video ngắn và `check.py` chặn.
+
+## Khung 8 câu (mẫu `photo-reel`)
+
+Nội dung nông là lỗi chủ đã chê: liệt kê mốc và con số mà người xem không được gì.
+
+| Câu | Việc của câu | Ví dụ |
+|---|---|---|
+| 1 | Đụng tới thứ của người xem, mở một nghi ngờ | Ảnh quý nhất của bạn đang bị nhốt trong những cái chuồng không kín hẳn |
+| 2 | Chỉ ra cái chuồng là gì | Chuồng là bẫy tí hon, thứ bị nhốt là electron |
+| 3–5 | Cơ chế, mỗi câu sâu thêm một nấc: yêu cầu → hỏng thế nào → vì sao tệ hơn | 16 mức → đọc nhầm → rò điện, nóng rò nhanh |
+| 6 | **Lật ý**: mối lo thật khác với cái vừa kể | Giữ được hơn mười năm, rơi vỡ chỉ một giây |
+| 7 | Việc làm được ngay, dễ nhớ | 3 bản, 2 loại thiết bị, 1 nơi khác |
+| 8 | Câu hỏi về chính người xem | Mất máy tối nay, bạn tiếc tấm nào nhất? |
+
+Thử trước khi gửi duyệt: người xem **được gì để làm hoặc để kể lại**? Không trả lời được thì viết lại.
+
+## Giữ người xem tới giây cuối
+
+- Câu đầu mở một câu hỏi bằng thứ người xem đang có (ảnh trong máy), **đáp án chỉ lộ ở đoạn kết**.
+- **Mỗi câu một cảnh mới** (3–5 giây một lần đổi hình).
+- Giữa bài **lật** một lần: cái hay vừa kể có một cái giá.
+- Đoạn kết **không dùng thẻ thương hiệu đứng yên**: `outro(..., title='', kicker='', sub='')`
+  với `cta=[]`, `follow=''`, `site=''`, `logo=''` thì hình động và phụ đề chạy tới giây cuối.
+- Không viết "xem đến cuối để biết": giữ bằng nội dung, không giữ bằng câu mời.
+
+## Một ý duy nhất
+
+Video ngắn **không** tóm tắt một phim dài. Nó nêu một ý và làm ý đó đáng nhớ.
+Nhồi hai ý vào 25 giây là mất cả hai.
+
+Video giới thiệu kênh (`intro/`) nêu một ý: *mỗi món đồ trong tay bạn là một câu
+chuyện dài mấy chục năm*. Bốn dữ kiện về bốn bộ phận chỉ để chứng minh ý đó, không phải bốn ý rời.
+
+## Câu phải khớp với hoạt hình
+
+Hoạt hình bám **mốc từng câu** của lời đọc. Nên khi viết:
+
+- Mỗi đoạn hoạt hình ứng với **đúng một câu**, kết thúc bằng dấu chấm.
+- Giữ thứ tự câu đúng thứ tự hoạt hình. Với `fx='teardown'`: câu 1 kính màn hình, câu 2 con chip,
+  câu 3 cụm camera, câu 4 viên pin. Câu 5 trở đi là nhịp kết.
+- Các câu nên **dài gần bằng nhau** (chênh dưới 20%) để nhịp hình đều.
+  Video giới thiệu dùng 14 / 12 / 14 / 13 từ.
+- Một từ đọc ≈ **0,296 giây**. Cả mục kể cả khoảng lặng ≈ **0,324 giây mỗi từ**.
+  25 từ ≈ 8 giây. Tính nhẩm thế là đủ để biết kịch bản dài hay ngắn.
+
+## `say` và `show`
+
+```python
+shot('Trong tay bạn có một tấm kính với hơn sáu triệu đèn màu phía sau. ...',   # say
+     show='Trong tay bạn có một tấm kính với hơn 6 triệu đèn màu phía sau. ...', # show
+     fx='teardown', year_pos=2026)
+```
+
+- `say` **không được có chữ số** — máy đọc sai. `check.py` chặn.
+- `show` là phụ đề, viết bằng chữ số cho dễ đọc.
+- `say` và `show` **được lệch số từ** ở các con số ("một nghìn chín trăm năm mươi sáu" → "1956"):
+  mốc phụ đề căn theo từng câu. Nhưng **số câu và dấu chấm phải giống nhau**, vì hoạt hình
+  tách cảnh theo dấu chấm của `show`.
+
+## Thẻ cuối
+
+```python
+outro('... Bạn muốn nghe về món đồ nào tiếp theo?',
+      title='Dealy', kicker='PHIM TÀI LIỆU CÔNG NGHỆ',
+      sub='Những câu chuyện phía sau món đồ bạn đang dùng')
+```
+
+Thẻ cuối cần **ít nhất 7 giây** mới kịp: dòng kêu gọi hiện ở giây 1,5; nút theo dõi ở 4,7;
+logo ở 5,8. Ngắn hơn thì logo vừa hiện đã tắt.
+
+Dòng `cta` trên màn hình **không nên trùng** với câu hỏi trong lời đọc — hai dòng chữ gần giống
+nhau cùng lúc trên màn hình trông cẩu thả. Để lời đọc hỏi, còn `cta` nói việc khác
+(ví dụ liệt kê các chủ đề kênh đã làm).
+
+**Không xin thích hay chia sẻ.** Meta coi là câu tương tác và nói sẽ giảm phân phối.
+`run.py` chặn trước khi tốn credit; `fbcheck.py` kiểm lại lần nữa.
+
+## `title.txt`
+
+```
+<Câu móc, chữ khóa nằm ngay đầu> #tag1 #tag2 #tag3
+
+<2–3 dòng mô tả, chỉ nêu điều có trong video và có trong research.md>
+
+<Câu hỏi mở> 👇
+
+#tag4 #tag5
+```
+
+- **10–400 ký tự** (emoji tính 2). `run.py` chặn trước khi tốn credit. Chừa khoảng 15 ký tự
+  dự phòng, đừng viết sát 400.
+- Tối đa **5 hashtag**, **không link**. Chú ý `dealy.com.vn` trong mô tả cũng bị tính là link.
+- Phải **có dấu hỏi** để người xem có cái mà trả lời (`fbcheck.py` kiểm).

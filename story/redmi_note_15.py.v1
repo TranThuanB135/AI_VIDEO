@@ -1,0 +1,252 @@
+# -*- coding: utf-8 -*-
+"""
+Kịch bản video "Năm triệu, một chiếc điện thoại cho người xem phim cả ngày" (Redmi Note 15), 9:16, 5 chương.
+Mọi con số lấy từ trang sản phẩm dealy ngày 01/12/2026. "Minh" là NHÂN VẬT MINH HỌA (nói rõ trong video).
+  say  = chuỗi đưa cho giọng đọc (số viết bằng chữ, từ tiếng Anh viết kiểu đọc được)
+  show = chuỗi hiện trên màn hình (nếu khác say); số từ trong say và show phải tương ứng để phụ đề chạy đúng
+"""
+
+TITLE = 'NĂM TRIỆU, MỘT CHIẾC ĐIỆN THOẠI'
+SUBTITLE = 'Câu chuyện của Minh và Xiaomi Redmi Note 15'
+PRICE_DATE = '01/12/2026'
+PRICES = [('FPT Shop', 4990000), ('CellphoneS', 5490000), ('VNSHOP', 5490000), ('Hoàng Hà Mobile', 5990000)]
+BUDGET = 5500000
+
+CHAPTERS = [
+    ('C1', 'CÂU HỎI', 'Câu hỏi năm triệu', 'Minh cần gì ở một chiếc điện thoại?'),
+    ('C2', 'ỨNG VIÊN', 'Ứng viên xuất hiện', 'Redmi Note 15 có gì đáng chú ý?'),
+    ('C3', 'ĐIỂM YẾU', 'Điều không ai nói trước', 'Những điều cần cân nhắc trước khi chọn'),
+    ('C4', 'CUỘC ĐUA GIÁ', 'Cuộc đua giá', 'Cùng một máy, bốn mức giá'),
+    ('C5', 'QUYẾT ĐỊNH', 'Quyết định của Minh', 'Chọn thế nào cho đúng nhu cầu?'),
+]
+
+# mỗi cảnh: ch (1-5), label, title, say, show, module (kiểu, tham số), points (3 ý), take (chốt lại)
+S = []
+
+
+def add(ch, label, title, say, module, points, take, show=None):
+    S.append(dict(type='scene', ch=ch, label=label, title=title, say=say, show=show or say, module=module, points=points, take=take))
+
+
+def chapter(ch, say):
+    S.append(dict(type='chapter', ch=ch, say=say, show=say))
+
+
+# ───────── Chương 1 ─────────
+chapter(1, 'Chương một. Câu hỏi năm triệu.')
+add(1, 'MỞ ĐẦU', 'NĂM TRIỆU ĐỒNG MUA ĐƯỢC GÌ?',
+    'Năm triệu đồng. Với Minh, một nhân vật minh họa của Dealy, đây là toàn bộ ngân sách để đổi chiếc điện thoại đã chai pin.',
+    ('hero', dict(value=5000000, unit='đ', tag='NHÂN VẬT MINH HỌA · MINH, 24 TUỔI')),
+    ['Minh là nhân vật minh họa, không phải người thật', 'Ngân sách khoảng 5 triệu đồng', 'Mục tiêu: đổi chiếc điện thoại đã chai pin'],
+    'Câu chuyện bắt đầu từ một con số: 5 triệu.')
+add(1, 'BỐI CẢNH', 'MỘT NGÀY CỦA MINH',
+    'Minh làm việc cả ngày, tối về lại xem phim. Sáng ra, chiếc điện thoại cũ đầy một trăm phần trăm, nhưng đến trưa đã gần cạn pin.',
+    ('batteryday', dict()),
+    ['Xem phim, lướt mạng mỗi ngày', 'Pin cũ không trụ nổi nửa ngày', 'Luôn phải mang theo sạc dự phòng'],
+    'Vấn đề lớn nhất của Minh là pin.',
+    show='Minh làm việc cả ngày, tối về lại xem phim. Sáng ra, chiếc điện thoại cũ đầy 100 phần trăm, nhưng đến trưa đã gần cạn pin.')
+add(1, 'NHU CẦU', 'MINH KHÔNG CẦN THỨ GÌ QUÁ CAO CẤP',
+    'Minh không chơi game nặng, cũng không cần chụp ảnh chuyên nghiệp. Anh chỉ muốn xem phim thoải mái mà không phải lo hết pin giữa chừng.',
+    ('cards', dict(items=[('Xem phim', 'mỗi tối'), ('Lướt mạng', 'cả ngày'), ('Nhắn tin', 'liên tục')], accent='cyan')),
+    ['Xem phim, lướt mạng, nhắn tin', 'Không cần cấu hình quá cao', 'Cần pin lâu và màn hình đẹp'],
+    'Nhu cầu đơn giản, nhưng phải đúng.')
+add(1, 'BA ĐIỀU KIỆN', 'BA ĐIỀU KIỆN CỦA MINH',
+    'Minh đặt ra ba điều kiện: pin lớn, màn hình xem phim đẹp, và giá không vượt quá năm triệu rưỡi.',
+    ('cards', dict(items=[('1', 'Pin lớn'), ('2', 'Màn hình đẹp'), ('3', 'Giá tối đa 5,5 triệu')], accent='orange', numbered=True)),
+    ['Điều kiện một: pin lớn', 'Điều kiện hai: màn hình xem phim đẹp', 'Điều kiện ba: giá không quá 5,5 triệu'],
+    'Ba điều kiện: pin, màn hình, giá.',
+    show='Minh đặt ra ba điều kiện: pin lớn, màn hình xem phim đẹp, và giá không vượt quá 5,5 triệu.')
+add(1, 'CÂU HỎI', 'CÓ MÁY NÀO ĐÁP ỨNG ĐỦ BA ĐIỀU KIỆN?',
+    'Câu hỏi là: có chiếc máy nào đáp ứng cả ba điều kiện đó không? Dealy cùng Minh đi tìm câu trả lời bằng số liệu giá thật.',
+    ('question', dict(chips=['PIN', 'MÀN HÌNH', 'GIÁ'])),
+    ['Cần máy đáp ứng đủ cả ba', 'Dùng số liệu giá thật của Dealy', 'Không đoán, không nghe quảng cáo'],
+    'Đi tìm câu trả lời bằng số liệu.')
+add(1, 'LỘ TRÌNH', 'NĂM CHƯƠNG CỦA CÂU CHUYỆN',
+    'Câu chuyện hôm nay có năm chương: câu hỏi, ứng viên, điểm yếu, cuộc đua giá và quyết định. Hãy cùng bắt đầu.',
+    ('roadmap', dict()),
+    ['Chương 1: câu hỏi năm triệu', 'Chương 2 và 3: ưu điểm và điểm yếu', 'Chương 4 và 5: giá và quyết định'],
+    'Biết trước lộ trình để theo dõi dễ hơn.')
+
+# ───────── Chương 2 ─────────
+chapter(2, 'Chương hai. Ứng viên xuất hiện.')
+add(2, 'ỨNG VIÊN', 'XIAOMI REDMI NOTE 15',
+    'Trong tầm giá này, một cái tên đáng chú ý là Xiaomi Redmi Note 15, bản sáu gi-ga-bai ram, một trăm hai mươi tám gi-ga-bai bộ nhớ.',
+    ('product', dict(chips=['6 GB RAM', '128 GB', 'HyperOS 2'])),
+    ['Xiaomi Redmi Note 15', 'Bản 6 GB RAM, 128 GB bộ nhớ', 'Chạy Xiaomi HyperOS 2'],
+    'Ứng viên của Minh: Redmi Note 15.',
+    show='Trong tầm giá này, một cái tên đáng chú ý là Xiaomi Redmi Note 15, bản 6 GB RAM, 128 GB bộ nhớ.')
+add(2, 'MÀN HÌNH', 'MÀN HÌNH AMOLED 6,77 INCH',
+    'Màn hình AMOLED sáu phẩy bảy bảy inch, độ phân giải một nghìn không trăm tám mươi nhân hai nghìn ba trăm chín mươi hai điểm ảnh, đủ rộng để xem phim.',
+    ('screen', dict(resolution='1080 × 2392')),
+    ['Tấm nền AMOLED', 'Kích thước 6,77 inch', 'Độ phân giải 1080 × 2392'],
+    'Màn lớn, hợp để xem phim.',
+    show='Màn hình AMOLED 6,77 inch, độ phân giải 1080 nhân 2392 điểm ảnh, đủ rộng để xem phim.')
+add(2, 'ĐỘ SÁNG', 'ĐỘ SÁNG TỐI ĐA 3.200 NITS',
+    'Độ sáng tối đa ba nghìn hai trăm nít, giúp màn hình dễ nhìn hơn khi đưa ra ngoài trời.',
+    ('nits', dict(value=3200)),
+    ['Độ sáng tối đa 3.200 nits', 'Dễ nhìn hơn khi ở ngoài trời', 'Phù hợp xem phim và lướt mạng'],
+    'Sáng tối đa 3.200 nits.',
+    show='Độ sáng tối đa 3.200 nit, giúp màn hình dễ nhìn hơn khi đưa ra ngoài trời.')
+add(2, 'PIN', 'PIN 6.000 MAH',
+    'Pin sáu nghìn mi-li-am-pe giờ. Đây là dung lượng lớn, đúng thứ mà một người xem phim như Minh đang cần.',
+    ('battery', dict(value=6000)),
+    ['Dung lượng pin 6.000 mAh', 'Đúng điều kiện số một của Minh', 'Giảm nỗi lo hết pin giữa chừng'],
+    'Pin 6.000 mAh: điều kiện số một.',
+    show='Pin 6.000 mAh. Đây là dung lượng lớn, đúng thứ mà một người xem phim như Minh đang cần.')
+add(2, 'CAMERA', 'CAMERA CHÍNH 108 MP',
+    'Camera chính một trăm linh tám mê-ga-pích-xen, kèm camera phụ hai mê-ga-pích-xen, và camera trước hai mươi mê-ga-pích-xen.',
+    ('camera', dict(main='108', sub='2', front='20')),
+    ['Camera chính 108 MP, f/1.7', 'Camera phụ 2 MP, f/2.4', 'Camera trước 20 MP, f/2.2'],
+    'Camera chính 108 MP.',
+    show='Camera chính 108 MP, kèm camera phụ 2 MP, và camera trước 20 MP.')
+add(2, 'CHIP', 'CHIP MEDIATEK HELIO G100-ULTRA',
+    'Máy dùng chip MediaTek Helio G100-Ultra, chạy Xiaomi HyperOS hai. Một cấu hình cơ bản cho nhu cầu phổ thông.',
+    ('chip', dict(name='MediaTek Helio G100-Ultra', rows=[('RAM', '6 GB'), ('Bộ nhớ', '128 GB'), ('Hệ điều hành', 'HyperOS 2')])),
+    ['Chip MediaTek Helio G100-Ultra', 'RAM 6 GB, bộ nhớ 128 GB', 'Hệ điều hành Xiaomi HyperOS 2'],
+    'Cấu hình cơ bản cho nhu cầu phổ thông.',
+    show='Máy dùng chip MediaTek Helio G100-Ultra, chạy Xiaomi HyperOS 2. Một cấu hình cơ bản cho nhu cầu phổ thông.')
+add(2, 'TỔNG KẾT', 'ĐIỂM MẠNH: PIN VÀ MÀN HÌNH',
+    'Tạm thời, Redmi Note 15 đáp ứng hai trong ba điều kiện của Minh: pin lớn và màn hình đẹp. Còn điều kiện thứ ba, giá, hãy chờ đến chương bốn.',
+    ('ticks', dict(items=[('Pin lớn', 'ok', '6.000 mAh'), ('Màn hình đẹp', 'ok', 'AMOLED 6,77 inch'), ('Giá tối đa 5,5 triệu', 'wait', 'xem chương 4')])),
+    ['Pin lớn: đạt', 'Màn hình đẹp: đạt', 'Giá: chờ chương 4'],
+    'Hai trên ba điều kiện đã đạt.')
+
+# ───────── Chương 3 ─────────
+chapter(3, 'Chương ba. Điều không ai nói trước.')
+add(3, 'LÀM RÕ', 'KHÔNG CÓ MÁY NÀO HOÀN HẢO',
+    'Nhưng chuyện nào cũng có điều chưa hoàn hảo. Trước khi quyết định, Minh cần biết điểm yếu của chiếc máy này.',
+    ('caution', dict(text='ĐIỂM CẦN CÂN NHẮC')),
+    ['Ưu điểm chưa phải là tất cả', 'Cần biết điểm yếu trước khi mua', 'Điểm yếu có chấp nhận được không?'],
+    'Biết điểm yếu để quyết định đúng.')
+add(3, 'HIỂU LẦM', 'MÁY NĂM TRIỆU THÌ GÌ CŨNG ĐỦ?',
+    'Nhiều người nghĩ máy năm triệu thì cái gì cũng có. Thực tế, mỗi chiếc máy chỉ mạnh ở vài điểm và yếu ở vài điểm khác.',
+    ('compare', dict(left=('SAI', 'Máy năm triệu thì cái gì cũng có'), right=('ĐÚNG', 'Mỗi máy mạnh ở vài điểm, yếu ở vài điểm'))),
+    ['Không có máy nào có tất cả', 'Mỗi máy có điểm mạnh riêng', 'Chọn theo nhu cầu của mình'],
+    'Chọn theo nhu cầu, không theo tin đồn.',
+    show='Nhiều người nghĩ máy 5 triệu thì cái gì cũng có. Thực tế, mỗi chiếc máy chỉ mạnh ở vài điểm và yếu ở vài điểm khác.')
+add(3, 'ĐIỂM YẾU 1', 'CHỈ HỖ TRỢ 4G',
+    'Điểm yếu đầu tiên: Redmi Note 15 chỉ hỗ trợ bốn G, không có năm G.',
+    ('signal', dict()),
+    ['Mạng: chỉ 4G', 'Không hỗ trợ 5G', 'Cần 5G thì nên xem máy khác'],
+    'Chỉ 4G, không có 5G.',
+    show='Điểm yếu đầu tiên: Redmi Note 15 chỉ hỗ trợ 4G, không có 5G.')
+add(3, 'ĐIỂM YẾU 2', 'RAM 6 GB · BỘ NHỚ 128 GB',
+    'Điểm yếu thứ hai: sáu gi-ga-bai ram và một trăm hai mươi tám gi-ga-bai bộ nhớ chỉ ở mức cơ bản.',
+    ('memory', dict()),
+    ['RAM 6 GB', 'Bộ nhớ trong 128 GB', 'Cả hai chỉ ở mức cơ bản'],
+    'RAM và bộ nhớ ở mức cơ bản.',
+    show='Điểm yếu thứ hai: 6 GB RAM và 128 GB bộ nhớ chỉ ở mức cơ bản.')
+add(3, 'TỰ HỎI', 'MINH CÓ CẦN 5G KHÔNG?',
+    'Hãy hỏi lại nhu cầu của Minh. Anh xem phim và lướt mạng, chưa cần năm G. Với nhu cầu đó, một trăm hai mươi tám gi-ga-bai bộ nhớ tạm đủ dùng.',
+    ('qa', dict(items=[('Minh có cần 5G?', 'Chưa cần'), ('Minh dùng nhiều bộ nhớ?', 'Chưa nhiều')])),
+    ['Hỏi lại nhu cầu của chính mình', 'Minh chưa cần 5G', 'Bộ nhớ tạm đủ cho nhu cầu của Minh'],
+    'Điểm yếu phụ thuộc vào nhu cầu.',
+    show='Hãy hỏi lại nhu cầu của Minh. Anh xem phim và lướt mạng, chưa cần 5G. Với nhu cầu đó, 128 GB bộ nhớ tạm đủ dùng.')
+add(3, 'AI NÊN CÂN NHẮC', 'AI NÊN XEM MÁY KHÁC?',
+    'Nếu bạn cần năm G, hoặc cần bộ nhớ lớn hơn, hãy xem những dòng máy khác. Đây cũng là lời khuyên ngay trên trang sản phẩm của Dealy.',
+    ('compare', dict(left=('PHÙ HỢP', 'Cần pin lớn, màn hình đẹp, dùng cơ bản'), right=('XEM MÁY KHÁC', 'Cần 5G hoặc bộ nhớ lớn hơn'))),
+    ['Phù hợp: nhu cầu cơ bản, pin lớn', 'Nên xem máy khác: cần 5G', 'Nên xem máy khác: cần bộ nhớ lớn'],
+    'Cần 5G hoặc bộ nhớ lớn: nên xem máy khác.',
+    show='Nếu bạn cần 5G, hoặc cần bộ nhớ lớn hơn, hãy xem những dòng máy khác. Đây cũng là lời khuyên ngay trên trang sản phẩm của Dealy.')
+add(3, 'TỔNG KẾT', 'HAI ĐIỂM YẾU, CHƯA PHẢI RÀO CẢN',
+    'Hai điểm yếu đã rõ. Với nhu cầu xem phim của Minh, chúng chưa phải rào cản. Nhưng còn một thứ có thể làm Minh đổi ý: giá.',
+    ('ticks', dict(items=[('Chỉ 4G', 'ok', 'Minh chưa cần 5G'), ('RAM 6 GB, bộ nhớ 128 GB', 'ok', 'tạm đủ với Minh'), ('Giá tối đa 5,5 triệu', 'wait', 'còn phải xem')])),
+    ['Chỉ 4G: chấp nhận được', 'Bộ nhớ cơ bản: tạm đủ', 'Còn lại: giá'],
+    'Điểm yếu chấp nhận được, còn lại là giá.')
+
+# ───────── Chương 4 ─────────
+chapter(4, 'Chương bốn. Cuộc đua giá.')
+add(4, 'GIÁ', 'CÙNG MỘT MÁY, MỖI NƠI MỘT GIÁ',
+    'Bây giờ đến phần bất ngờ nhất. Cùng một chiếc máy, nhưng mỗi nơi lại bán một giá khác nhau. Dealy ghi nhận giá vào ngày một tháng mười hai năm hai nghìn không trăm hai mươi sáu.',
+    ('race', dict(show=0, budget=False)),
+    ['Cùng một sản phẩm, bốn nơi bán', 'Mỗi nơi một giá khác nhau', 'Giá ghi nhận ngày 01/12/2026'],
+    'Giá ghi nhận ngày 01/12/2026.',
+    show='Bây giờ đến phần bất ngờ nhất. Cùng một chiếc máy, nhưng mỗi nơi lại bán một giá khác nhau. Dealy ghi nhận giá vào ngày 01/12/2026.')
+add(4, 'VẠCH NGÂN SÁCH', 'NGÂN SÁCH CỦA MINH: 5.500.000Đ',
+    'Hãy kẻ một vạch ngân sách của Minh ở mức năm triệu rưỡi. Mọi mức giá vượt qua vạch này đều nằm ngoài khả năng của anh.',
+    ('race', dict(show=0, budget=True)),
+    ['Vạch ngân sách: 5.500.000đ', 'Dưới vạch: đạt điều kiện', 'Vượt vạch: ngoài khả năng của Minh'],
+    'Vạch ngân sách: 5.500.000đ.',
+    show='Hãy kẻ một vạch ngân sách của Minh ở mức 5,5 triệu. Mọi mức giá vượt qua vạch này đều nằm ngoài khả năng của anh.')
+add(4, 'NƠI RẺ NHẤT', 'FPT SHOP: 4.990.000Đ',
+    'Đầu tiên là FPT Shop, bốn triệu chín trăm chín mươi nghìn đồng. Đây là mức thấp nhất trong bốn nơi Dealy theo dõi, và nằm gọn trong ngân sách.',
+    ('race', dict(show=1, budget=True, focus=0)),
+    ['FPT Shop: 4.990.000đ', 'Thấp nhất trong bốn nơi', 'Còn dư 510.000đ so với ngân sách'],
+    'Thấp nhất: 4.990.000đ.',
+    show='Đầu tiên là FPT Shop, 4.990.000 đồng. Đây là mức thấp nhất trong bốn nơi Dealy theo dõi, và nằm gọn trong ngân sách.')
+add(4, 'TẦM GIỮA', 'CELLPHONES · VNSHOP: 5.490.000Đ',
+    'Tiếp theo là CellphoneS và VNSHOP, cùng ở mức năm triệu bốn trăm chín mươi nghìn đồng. Vẫn trong ngân sách của Minh, nhưng chỉ còn dư mười nghìn đồng.',
+    ('race', dict(show=3, budget=True, focus=1)),
+    ['CellphoneS: 5.490.000đ', 'VNSHOP: 5.490.000đ', 'Còn dư 10.000đ so với ngân sách'],
+    'Hai nơi cùng 5.490.000đ.',
+    show='Tiếp theo là CellphoneS và VNSHOP, cùng ở mức 5.490.000 đồng. Vẫn trong ngân sách của Minh, nhưng chỉ còn dư 10.000 đồng.')
+add(4, 'NƠI CAO NHẤT', 'HOÀNG HÀ MOBILE: 5.990.000Đ',
+    'Cuối cùng là Hoàng Hà Mobile, năm triệu chín trăm chín mươi nghìn đồng. Mức này đã vượt vạch ngân sách của Minh bốn trăm chín mươi nghìn đồng.',
+    ('race', dict(show=4, budget=True, focus=3)),
+    ['Hoàng Hà Mobile: 5.990.000đ', 'Cao nhất trong bốn nơi', 'Vượt ngân sách 490.000đ'],
+    'Vượt ngân sách 490.000đ.',
+    show='Cuối cùng là Hoàng Hà Mobile, 5.990.000 đồng. Mức này đã vượt vạch ngân sách của Minh 490.000 đồng.')
+add(4, 'CHÊNH LỆCH', 'CHÊNH NHAU 1.000.000Đ',
+    'Giữa nơi rẻ nhất và nơi đắt nhất, chênh lệch đúng một triệu đồng, cao hơn khoảng hai mươi phần trăm so với giá thấp nhất.',
+    ('diff', dict()),
+    ['Rẻ nhất: 4.990.000đ', 'Đắt nhất: 5.990.000đ', 'Chênh: 1.000.000đ, khoảng 20%'],
+    'Chênh 1.000.000đ, khoảng 20%.',
+    show='Giữa nơi rẻ nhất và nơi đắt nhất, chênh lệch đúng 1.000.000 đồng, cao hơn khoảng 20 phần trăm so với giá thấp nhất.')
+add(4, 'QUY ĐỔI', 'MỘT TRIỆU ĐỒNG LÀ BAO NHIÊU?',
+    'Nói cách khác, chỉ vì chọn nhầm nơi mua, Minh có thể phải trả thêm khoảng một phần năm giá của chính chiếc máy.',
+    ('fifth', dict()),
+    ['1.000.000đ ≈ 1/5 giá chiếc máy', 'Chọn nhầm nơi mua: trả thêm', 'So giá giúp tiết kiệm số tiền đó'],
+    'Chênh lệch bằng khoảng 1/5 giá máy.')
+add(4, 'LƯU Ý', 'RẺ NHẤT CHƯA CHẮC TỐT NHẤT',
+    'Tuy vậy, giá rẻ nhất chưa chắc là lựa chọn tốt nhất. Minh nên xem thêm tình trạng còn hàng, chính sách bảo hành và phí giao hàng của từng nơi.',
+    ('checklist', dict(items=['Tình trạng còn hàng', 'Chính sách bảo hành', 'Phí giao hàng'])),
+    ['Xem tình trạng còn hàng', 'Đọc chính sách bảo hành', 'Tính cả phí giao hàng'],
+    'Giá rẻ chưa phải tất cả.')
+add(4, 'GIÁ ĐỔI', 'GIÁ THAY ĐỔI LIÊN TỤC',
+    'Và nhớ rằng giá có thể thay đổi bất cứ lúc nào. Con số hôm nay chỉ đúng tại thời điểm ghi nhận, nên hãy luôn kiểm tra lại trước khi mua.',
+    ('clock', dict()),
+    ['Giá có thể đổi bất cứ lúc nào', 'Con số hôm nay chỉ đúng lúc ghi nhận', 'Kiểm tra lại trên sàn trước khi mua'],
+    'Luôn kiểm tra lại giá trước khi mua.')
+
+# ───────── Chương 5 ─────────
+chapter(5, 'Chương năm. Quyết định của Minh.')
+add(5, 'ĐỐI CHIẾU', 'ĐỐI CHIẾU BA ĐIỀU KIỆN',
+    'Bây giờ Minh đối chiếu lại ba điều kiện. Pin lớn: đạt. Màn hình đẹp: đạt. Giá: đạt, nếu chọn FPT Shop, CellphoneS hoặc VNSHOP.',
+    ('ticks', dict(items=[('Pin lớn', 'ok', '6.000 mAh'), ('Màn hình đẹp', 'ok', 'AMOLED 6,77 inch'), ('Giá tối đa 5,5 triệu', 'ok', 'FPT Shop, CellphoneS, VNSHOP')])),
+    ['Pin lớn: đạt', 'Màn hình đẹp: đạt', 'Giá: đạt ở ba trong bốn nơi'],
+    'Cả ba điều kiện đều đạt.')
+add(5, 'QUYẾT ĐỊNH', 'QUYẾT ĐỊNH CỦA MINH',
+    'Vì chưa cần năm G và ưu tiên pin lớn, màn hình đẹp, Redmi Note 15 là một lựa chọn hợp lý cho Minh ở mức giá này.',
+    ('decision', dict(text='REDMI NOTE 15', sub='Lựa chọn hợp lý cho nhu cầu của Minh')),
+    ['Chưa cần 5G', 'Ưu tiên pin và màn hình', 'Giá trong ngân sách'],
+    'Hợp lý cho nhu cầu của Minh.',
+    show='Vì chưa cần 5G và ưu tiên pin lớn, màn hình đẹp, Redmi Note 15 là một lựa chọn hợp lý cho Minh ở mức giá này.')
+add(5, 'BẠN THÌ SAO', 'BẠN CÓ GIỐNG MINH KHÔNG?',
+    'Nhưng bạn có thể không giống Minh. Nếu bạn cần năm G hoặc cần nhiều bộ nhớ, hãy so sánh thêm các dòng máy khác trước khi quyết định.',
+    ('compare', dict(left=('GIỐNG MINH', 'Cần pin lớn, màn hình đẹp, ngân sách khoảng 5 triệu'), right=('KHÁC MINH', 'Cần 5G hoặc nhiều bộ nhớ: so sánh thêm'))),
+    ['Giống Minh: Redmi Note 15 hợp lý', 'Khác Minh: so sánh thêm máy khác', 'Quyết định theo nhu cầu của bạn'],
+    'Quyết định theo nhu cầu của bạn.',
+    show='Nhưng bạn có thể không giống Minh. Nếu bạn cần 5G hoặc cần nhiều bộ nhớ, hãy so sánh thêm các dòng máy khác trước khi quyết định.')
+add(5, 'TRƯỚC KHI MUA', 'BA VIỆC TRƯỚC KHI BẤM MUA',
+    'Trước khi bấm mua, hãy làm ba việc: kiểm tra lại giá hôm nay, đọc kỹ chính sách bảo hành, và xem phí giao hàng.',
+    ('checklist', dict(items=['Kiểm tra lại giá hôm nay', 'Đọc chính sách bảo hành', 'Xem phí giao hàng'])),
+    ['Kiểm tra lại giá hôm nay', 'Đọc chính sách bảo hành', 'Xem phí giao hàng'],
+    'Ba việc trước khi bấm mua.')
+add(5, 'XEM GIÁ', 'BẢNG GIÁ CẬP NHẬT',
+    'Bảng giá cập nhật của Redmi Note 15 và nhiều sản phẩm khác nằm trên dealy chấm com chấm vi en. Link ở bình luận đầu tiên.',
+    ('url', dict()),
+    ['Bảng giá nhiều sàn trong một trang', 'Cập nhật theo ngày', 'Link ở bình luận đầu tiên'],
+    'Xem giá tại dealy.com.vn.',
+    show='Bảng giá cập nhật của Redmi Note 15 và nhiều sản phẩm khác nằm trên dealy.com.vn. Link ở bình luận đầu tiên.')
+add(5, 'TÓM TẮT', 'TÓM TẮT CÂU CHUYỆN',
+    'Tóm lại: Minh cần pin lớn, màn hình đẹp, giá khoảng năm triệu. Redmi Note 15 đáp ứng pin và màn hình, chỉ có bốn G và bộ nhớ cơ bản, còn giá thì chênh tới một triệu đồng tùy nơi bán.',
+    ('recap', dict(lines=['Câu hỏi: pin, màn hình, giá', 'Ứng viên: Redmi Note 15', 'Điểm yếu: chỉ 4G, bộ nhớ cơ bản', 'Giá: chênh tới 1.000.000đ', 'Quyết định: hợp lý với nhu cầu của Minh'])),
+    ['Pin và màn hình: đạt', 'Điểm yếu: 4G, bộ nhớ cơ bản', 'Giá: chênh tới 1 triệu'],
+    'Một câu chuyện, năm chương.',
+    show='Tóm lại: Minh cần pin lớn, màn hình đẹp, giá khoảng 5 triệu. Redmi Note 15 đáp ứng pin và màn hình, chỉ có 4G và bộ nhớ cơ bản, còn giá thì chênh tới 1 triệu đồng tùy nơi bán.')
+add(5, 'KẾT', 'CẢM ƠN BẠN ĐÃ XEM',
+    'Video do AI tạo từ dữ liệu giá của Dealy, có chứa liên kết tiếp thị. Hẹn gặp bạn ở câu chuyện tiếp theo.',
+    ('end', dict()),
+    ['Nội dung do AI tạo từ dữ liệu của Dealy', 'Có chứa liên kết tiếp thị', 'Hẹn gặp ở câu chuyện tiếp theo'],
+    'Do AI tạo · có liên kết tiếp thị.',
+    show='Video do AI tạo từ dữ liệu giá của Dealy, có chứa liên kết tiếp thị. Hẹn gặp bạn ở câu chuyện tiếp theo.')

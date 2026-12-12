@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Phim tài liệu — dựng hình</title>
+<style>
+@font-face { font-family: 'InterX'; src: url('fonts/Inter-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'InterX'; src: url('fonts/Inter-SemiBold.ttf'); font-weight: 600; }
+@font-face { font-family: 'InterX'; src: url('fonts/Inter-ExtraBold.ttf'); font-weight: 800; }
+:root { --ink:#07080c; --paper:#f4efe6; --amber:#d9a441; --cyan:#4fd1e3; --dim:#9aa6b8; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000;
+  font-family: 'InterX', 'Segoe UI', sans-serif; color: #f2f5fa; }
+#cv { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--ink); }
+.abs { position: absolute; }
+.mono { font-family: Consolas, 'Courier New', monospace; letter-spacing: .08em; }
+
+/* ── lớp ảnh tư liệu (Ken Burns) ── */
+#media { position: absolute; inset: 0; overflow: hidden; }
+.ph { position: absolute; inset: 0; opacity: 0; }
+.ph img { position: absolute; left: 50%; top: 50%; transform-origin: center; will-change: transform; }
+#tone { position: absolute; inset: 0; mix-blend-mode: multiply; opacity: 0; }
+#vig { position: absolute; inset: 0;
+  background: radial-gradient(120% 86% at 50% 44%, transparent 38%, rgba(3,4,8,.90) 100%); }
+#btm { position: absolute; left: 0; right: 0; bottom: 0; height: 420px;
+  background: linear-gradient(180deg, transparent, rgba(4,5,9,.93) 72%); }
+#topg { position: absolute; left: 0; right: 0; top: 0; height: 230px;
+  background: linear-gradient(180deg, rgba(4,5,9,.85), transparent); }
+#grain { position: absolute; inset: -60px; opacity: .055; background-repeat: repeat; }
+
+/* ── HUD trên ── */
+#hud { position: absolute; left: 64px; right: 64px; top: 46px; }
+#brandrow { display: flex; align-items: center; gap: 20px; }
+#chlabel { font-size: 23px; color: var(--amber); }
+#chsep { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(217,164,65,.55), rgba(217,164,65,0)); }
+#clock { font-size: 21px; color: #7b8699; }
+
+/* ── thanh thời gian lịch sử ── */
+#tlbar { position: absolute; left: 64px; right: 64px; top: 104px; height: 44px; }
+#tltrack { position: absolute; left: 0; right: 0; top: 21px; height: 2px; background: rgba(255,255,255,.14); }
+#tlfill { position: absolute; left: 0; top: 21px; height: 2px; background: var(--amber); width: 0; }
+.tlm { position: absolute; top: 14px; width: 2px; height: 16px; background: rgba(255,255,255,.3); }
+.tlm b { position: absolute; left: -42px; top: 20px; width: 86px; text-align: center;
+  font-size: 15px; font-weight: 400; color: #6f7a8c; }
+#tlnow { position: absolute; top: 12px; width: 14px; height: 14px; border-radius: 8px;
+  background: var(--amber); box-shadow: 0 0 20px rgba(217,164,65,.85); margin-left: -7px; }
+
+/* ── nhãn hiện vật (lower third) ── */
+#lt { position: absolute; left: 56px; bottom: 258px; max-width: 1010px; opacity: 0;
+  padding: 16px 30px 18px 0; background: linear-gradient(90deg, rgba(5,7,12,.86), rgba(5,7,12,.5) 72%, rgba(5,7,12,0));
+  border-radius: 3px; }
+#ltbar { width: 6px; height: 100%; position: absolute; left: 0; top: 0; background: var(--amber); }
+#ltin { padding-left: 28px; }
+#ltyear { font-size: 24px; color: var(--amber); margin-bottom: 8px; }
+#ltname { font-size: 56px; font-weight: 800; line-height: 1.08; letter-spacing: -.01em; }
+#ltnote { font-size: 27px; color: #c3ccda; margin-top: 10px; line-height: 1.32; max-width: 880px; }
+
+/* ── khối dữ kiện bên phải ── */
+#fact { position: absolute; right: 56px; bottom: 258px; width: 556px;
+  border-left: 3px solid rgba(79,209,227,.85); padding: 18px 22px 20px 26px; opacity: 0;
+  background: linear-gradient(90deg, rgba(5,7,12,.58), rgba(5,7,12,.88) 30%); border-radius: 3px; }
+#facth { font-size: 19px; color: var(--cyan); margin-bottom: 12px; }
+.fl { font-size: 27px; line-height: 1.34; color: #dfe6f0; margin: 9px 0; opacity: 0; }
+
+/* ── phụ đề ── */
+#cap { position: absolute; left: 180px; right: 180px; bottom: 74px; text-align: center;
+  font-size: 40px; font-weight: 600; line-height: 1.3; color: rgba(255,255,255,.55);
+  text-shadow: 0 3px 18px rgba(0,0,0,.9); }
+#cap .w { display: inline-block; margin: 0 7px; }
+#cap .w.on { color: #fff; }
+#cap .w.past { color: rgba(255,255,255,.88); }
+
+/* ── nguồn ảnh ── */
+#src { position: absolute; right: 64px; bottom: 30px; font-size: 16px; color: #5d6775;
+  max-width: 760px; text-align: right; opacity: 0; }
+
+/* ── thẻ chương / mở đầu ── */
+#ov { position: absolute; inset: 0; display: none; background: var(--ink); }
+#ovbg { position: absolute; inset: 0; opacity: .30; overflow: hidden; }
+.ovph { position: absolute; inset: 0; overflow: hidden; opacity: 0; }
+.ovph img { position: absolute; left: 50%; top: 50%; transform-origin: center; will-change: transform; }
+#ovsh { position: absolute; inset: 0;
+  background: linear-gradient(100deg, rgba(5,6,10,.97) 32%, rgba(5,6,10,.55) 72%, rgba(5,6,10,.9)); }
+#ovnum { position: absolute; left: 110px; top: 190px; font-size: 300px; font-weight: 800;
+  color: rgba(217,164,65,.15); line-height: 1; }
+#ovkick { position: absolute; left: 118px; top: 470px; font-size: 26px; color: var(--amber); }
+#ovtitle { position: absolute; left: 112px; top: 520px; right: 620px; font-size: 92px;
+  font-weight: 800; line-height: 1.04; letter-spacing: -.015em; }
+#ovsub { position: absolute; left: 118px; top: 760px; right: 680px; font-size: 32px;
+  color: #aeb9c9; line-height: 1.35; }
+#overa { position: absolute; left: 118px; bottom: 120px; font-size: 24px; color: #6f7a8c; }
+#ovline { position: absolute; left: 118px; bottom: 190px; width: 0; height: 3px; background: var(--amber); }
+
+/* ── khối kêu gọi tương tác ở cuối phim ── */
+#ovcta { position: absolute; left: 1010px; top: 280px; width: 820px; display: none; }
+#ov.ot #ovcta { display: block; }
+#ov.ot #ovtitle { right: 1000px; font-size: 84px; }
+#ov.ot #ovsub { right: 1000px; }
+.cta { display: flex; align-items: flex-start; gap: 22px; margin-bottom: 30px; opacity: 0; }
+.cta b { flex: none; width: 48px; text-align: center; font-size: 40px; line-height: 1.1; color: var(--amber); }
+.cta span { font-size: 32px; line-height: 1.32; color: #dfe6f0; }
+#ctafollow { display: inline-block; margin-top: 10px; padding: 18px 38px; border: 2px solid var(--amber);
+  border-radius: 6px; font-size: 32px; font-weight: 600; color: var(--amber); opacity: 0; }
+#ctalogo { display: block; margin-top: 52px; width: 300px; opacity: 0; }
+
+/* ── chế độ VIDEO NGẮN: conf(kind='short') ──
+   Bỏ hết đồ trang trí của phim tài liệu (HUD, thanh thời gian lịch sử, nhãn hiện vật,
+   khối dữ kiện, dòng nguồn ảnh) vì video 20 giây không có chỗ cho chúng.
+   Hình động toàn khung do canvas của fx vẽ, nằm ở z-index 10, nên màn che đáy và
+   phụ đề phải được xếp lên trên nó. */
+html.short #hud, html.short #tlbar, html.short #lt, html.short #fact,
+html.short #src, html.short #vig, html.short #topg { display: none; }
+html.short #btm { z-index: 20; height: 430px;
+  background: linear-gradient(180deg, transparent, rgba(4,5,9,.35) 80%); }
+/* Màn che của thẻ cuối nhạt hơn bản phim dài: ở đây phía sau là hình động, không phải ảnh chụp.
+   Hai mép phải để sáng — Facebook dò viền ở ngưỡng độ sáng 24. Chỗ đậm nhất đặt ở dải 15–30%,
+   đúng chỗ chữ "Dealy" nằm, chứ không phủ kín từ mép trên. */
+html.short #ovsh { background: linear-gradient(185deg, rgba(5,6,10,.34) 0%,
+  rgba(5,6,10,.82) 15%, rgba(5,6,10,.46) 55%, rgba(5,6,10,.40) 100%); }
+html.short #grain { z-index: 22; opacity: .04; }
+html.short #cap { z-index: 55; }          /* trên cả thẻ cuối: lời kết phải đọc rõ */
+/* Thẻ cuối trong suốt để hình động vẫn hiện phía sau — nếu không, video ngắn kết bằng một khung đen. */
+html.short #ov { z-index: 50; background: transparent; }
+/* Thẻ cuối không có tiêu đề: bỏ màn che và đường kẻ, hình động chạy tới giây cuối. */
+html.short #ov.bare #ovsh, html.short #ov.bare #ovline, html.short #ov.bare #ovsweep { display: none !important; }
+
+/* ── khổ dọc 1080×1920 cho điện thoại ── */
+html.v9, html.v9 body, html.v9 #cv { width: 1080px; height: 1920px; }
+html.v9 #vig { background: radial-gradient(118% 60% at 50% 42%, transparent 34%, rgba(3,4,8,.92) 100%); }
+html.v9 .ph img.main { top: 44%; box-shadow: 0 30px 90px rgba(0,0,0,.65); }
+html.v9 .ph img.blurbg { top: 50%; filter: blur(46px) saturate(.6) brightness(.5); }
+html.v9 #btm { height: 780px; }
+html.v9 #topg { height: 300px; }
+html.v9 #hud { left: 44px; right: 44px; top: 54px; }
+html.v9 #chlabel { font-size: 26px; }
+html.v9 #clock { font-size: 24px; }
+html.v9 #tlbar { left: 44px; right: 44px; top: 118px; }
+html.v9 .tlm b { font-size: 14px; left: -36px; width: 74px; }
+html.v9 #lt { left: 38px; right: 38px; max-width: none; bottom: 476px; padding-right: 22px;
+  background: linear-gradient(180deg, rgba(5,7,12,.90), rgba(5,7,12,.72)); }
+html.v9 #ltyear { font-size: 27px; }
+html.v9 #ltname { font-size: 62px; }
+html.v9 #ltnote { font-size: 31px; max-width: none; }
+html.v9 #fact { left: 38px; right: 38px; width: auto; bottom: 806px;
+  background: linear-gradient(180deg, rgba(5,7,12,.88), rgba(5,7,12,.70)); }
+html.v9 #facth { font-size: 21px; }
+html.v9 .fl { font-size: 31px; }
+html.v9 #cap { left: 50px; right: 50px; bottom: 146px; font-size: 46px; }
+html.v9 #src { left: 38px; right: 38px; bottom: 50px; max-width: none; text-align: center; font-size: 17px; }
+html.v9 #ovsh { background: linear-gradient(188deg, rgba(5,6,10,.90) 16%, rgba(5,6,10,.52) 46%, rgba(5,6,10,.96)); }
+html.v9 #ovnum { left: 62px; top: 236px; font-size: 250px; }
+html.v9 #ovkick { left: 68px; top: 614px; font-size: 30px; }
+html.v9 #ovtitle { left: 62px; top: 666px; right: 68px; font-size: 90px; }
+html.v9 #ovsub { left: 68px; top: 1024px; right: 86px; font-size: 38px; }
+html.v9 #ovline { left: 68px; bottom: 362px; }
+html.v9 #overa { left: 68px; bottom: 292px; font-size: 28px; }
+html.v9 #ov.ot #ovkick { top: 338px; }
+html.v9 #ov.ot #ovtitle { top: 390px; right: 68px; font-size: 92px; }
+html.v9 #ov.ot #ovsub { top: 540px; right: 68px; font-size: 36px; }
+html.v9 #ovcta { left: 62px; top: 760px; width: 956px; }
+html.v9 .cta b { font-size: 46px; width: 56px; }
+html.v9 .cta span { font-size: 37px; }
+html.v9 .cta { margin-bottom: 38px; }
+html.v9 #ctafollow { font-size: 36px; padding: 20px 44px; }
+html.v9 #ctalogo { width: 340px; margin-top: 60px; }
+/* ── VIDEO NGẮN dạng beat (reel.js): ảnh thật + hoạt hình + chữ HTML ──
+   Vùng an toàn Reels: chữ nằm trong y = 270..1248, cách hai mép 65 px. */
+#reel { display: none; }
+html.reel #reel { display: block; position: absolute; inset: 0; z-index: 40; }
+html.reel #cap, html.reel #btm, html.reel #media, html.reel #ov { display: none !important; }
+html.reel #grain { z-index: 45; }
+#rlbg, #rlui, #rlflash { position: absolute; inset: 0; }
+#rlflash { background: #fff; opacity: 0; }
+#rlprog { position: absolute; left: 70px; right: 70px; top: 262px; height: 8px; border-radius: 4px;
+  background: rgba(255,255,255,.28); overflow: hidden; }
+#rlprog i { display: block; height: 100%; width: 0; background: #ffd21f; }
+#rlcredit { position: absolute; right: 70px; top: 280px; max-width: 700px; text-align: right;
+  font-size: 19px; color: rgba(255,255,255,.7); text-shadow: 0 2px 6px #000; }
+.rlkick { position: absolute; left: 70px; top: 308px; }
+.rlkick span { display: inline-block; padding: 10px 22px; border-radius: 40px; background: #ffd21f;
+  color: #0b1220; font-size: 30px; font-weight: 800; letter-spacing: .04em; }
+.rlhead { position: absolute; left: 70px; right: 70px; top: 376px; font-size: 76px; font-weight: 800;
+  line-height: 1.12; letter-spacing: -.02em; text-shadow: 0 6px 28px rgba(0,0,0,.85); }
+.rlhead .ln { display: block; transform-origin: left center; }
+.rlhead em { font-style: normal; color: #ffd21f; }
+.rllabel { position: absolute; left: 70px; right: 70px; top: 990px; text-align: center; }
+.rllabel span { display: inline-block; padding: 14px 30px; border-radius: 16px; background: #fff;
+  color: #0b1220; font-size: 36px; font-weight: 800; box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+.rlcards { position: absolute; left: 70px; right: 70px; top: 650px; }
+.rlcard { margin-bottom: 26px; padding: 24px 36px; border-radius: 28px; opacity: 0;
+  background: rgba(9,16,32,.88); border-left: 14px solid #7fe9ff; box-shadow: 0 18px 50px rgba(0,0,0,.5); }
+.rlcard b { display: block; font-size: 80px; font-weight: 800; line-height: 1.05; color: #7fe9ff; }
+.rlcard span { font-size: 36px; font-weight: 600; color: #e7eefc; }
+.rlcard.c1 { border-left-color: #ff6d4d; }
+.rlcard.c1 b { color: #ff8a66; }
+.rlrows { position: absolute; left: 70px; right: 70px; top: 520px; }
+.rlrow { display: flex; align-items: center; gap: 28px; height: 178px; margin-bottom: 18px; padding: 0 22px 0 30px;
+  border-radius: 28px; background: rgba(9,16,32,.9); box-shadow: 0 18px 50px rgba(0,0,0,.5); opacity: 0; }
+.rlrow b { width: 80px; font-size: 128px; font-weight: 800; color: #ffd21f; text-align: center; }
+.rlrow span { flex: 1; font-size: 46px; font-weight: 800; line-height: 1.15; }
+.rlrow canvas { width: 220px; height: 150px; }
+#rlcap { position: absolute; left: 70px; right: 70px; bottom: 684px; text-align: center;
+  font-size: 62px; font-weight: 800; line-height: 1.3; }
+#rlcap span { display: inline-block; padding: 0 12px; border-radius: 16px; color: #fff;
+  -webkit-text-stroke: 10px rgba(5,8,16,.92); paint-order: stroke fill; }
+#rlcap span.on { background: #ffd21f; color: #0b1220; -webkit-text-stroke: 0; }
+</style>
+</head>
+<body>
+<div id="cv">
+  <div id="media"></div>
+  <div id="tone"></div>
+  <div id="vig"></div>
+  <div id="topg"></div>
+  <div id="btm"></div>
+  <div id="grain"></div>
+
+  <div id="hud">
+    <div id="brandrow">
+      <div id="chlabel" class="mono"></div>
+      <div id="chsep"></div>
+      <div id="clock" class="mono"></div>
+    </div>
+  </div>
+  <div id="tlbar"><div id="tltrack"></div><div id="tlfill"></div><div id="tlnow"></div></div>
+
+  <div id="lt"><div id="ltbar"></div><div id="ltin">
+    <div id="ltyear" class="mono"></div><div id="ltname"></div><div id="ltnote"></div></div></div>
+
+  <div id="fact"><div id="facth" class="mono">DỮ KIỆN</div><div id="facts"></div></div>
+  <div id="cap"></div>
+  <div id="src" class="mono"></div>
+
+  <div id="ov">
+    <div id="ovbg"></div><div id="ovsh"></div>
+    <div id="ovnum" class="mono"></div>
+    <div id="ovkick" class="mono"></div>
+    <div id="ovtitle"></div>
+    <div id="ovsub"></div>
+    <div id="ovline"></div>
+    <div id="overa" class="mono"></div>
+    <div id="ovcta">
+      <div class="cta" id="cta1"><b>&#9998;</b><span></span></div>
+      <div class="cta" id="cta2"><b>&#9998;</b><span></span></div>
+      <div class="cta" id="cta3"><b>&#10146;</b><span></span></div>
+      <div id="ctafollow" class="mono"></div>
+      <img id="ctalogo" alt="">
+    </div>
+  </div>
+</div>
+<script src="player.js"></script>
+<script src="reel.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
