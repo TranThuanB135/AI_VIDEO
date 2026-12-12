@@ -17,8 +17,8 @@ Engine ở `doc/`. Mỗi phim là một thư mục chủ đề `<tên>/` chỉ g
 - **Không bật nhãn AI** khi đăng (chốt 10/12/2026), dù lời đọc là giọng máy.
 
 **Làm video ngắn hay reel thì dùng skill `video-ngan`, không dùng skill này.** Video ngắn chạy
-cùng engine nhưng ở chế độ `kind='short'`, hình là hoạt hình vẽ bằng mã chứ không phải ảnh tư liệu,
-và có bộ luật riêng về thời lượng, độ sáng, viền.
+cùng engine nhưng ở chế độ `kind='short'`, hình là ảnh thật + hoạt hình + hình tự làm,
+và có bộ luật riêng về đề tài, móc câu, thời lượng, độ sáng, viền.
 
 Chi tiết nằm ở `references/`:
 - `kich-ban.md` — cách viết kịch bản, nhịp, cách phân biệt sự thật / thử nghiệm / dự đoán

@@ -7,7 +7,20 @@ description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels
 
 Cùng engine với phim tài liệu (`doc/`) nhưng chạy ở **chế độ `kind='short'`**.
 Đọc `doc/README.md` mục "Video ngắn" trước khi gõ lệnh.
-Mẫu để chép: **`photo-reel/`** (8 beat, 5 ảnh thật).
+Mẫu để chép: **`may-bay-reel/`** (theo luật 12/12/2026: móc câu giữ đáp án, hình tự làm, khai đủ
+`topic_why`, `hook_q`, `answer_at`). Các reel cũ (`photo-reel/`, `charge-reel/`...) dựng trước luật này
+nên `check.py` báo HỎNG phần "LUẬT VIDEO NGẮN"; chỉ chép cách biên đạo, đừng chép kịch bản.
+
+## Trước hết: đề tài có đáng làm không
+
+Đề tài phải trả lời được **ít nhất một** trong ba câu, ghi vào `conf(topic_why={...})`:
+
+- `sai` — người xem **đang làm sai** gì với máy của họ?
+- `tin` — **tuần này** tin tức có nhắc tới chuyện này không? (ghi tin nào, ngày nào vào `research.md`)
+- `vn` — nó có **đang xảy ra ở Việt Nam** không?
+
+Không câu nào trả lời được thì **không làm**, kể cả khi dữ kiện đã có sẵn trong `research.md` của phim dài.
+Phim dài kể lịch sử; reel phải chạm vào thứ người đang lướt đang lo. `check.py` và `run.py` chặn khi thiếu.
 
 **Chuẩn hiện hành (chủ chốt 11/12/2026): ảnh thật + hoạt hình gắn lên ảnh + chữ HTML thiết kế rõ ràng.**
 Hai video đầu chỉ có hình khối vẽ bằng mã và phụ đề nhỏ sát đáy; chủ đánh giá quá kém cả hình lẫn nội dung.
@@ -28,32 +41,55 @@ hình ảnh" và "chắp ghép văn bản". Chi tiết ở `references/kiem-tien
 ## 1. Luật không được phá
 
 1. **Không bịa.** Mọi con số phải có nguồn công khai, ghi vào `research.md` kèm URL.
-   Video ngắn càng dễ bịa vì mỗi câu một dữ kiện, không có chỗ giải thích. Không chắc thì **bỏ**.
-   Dữ kiện có sẵn: lấy lại từ `research.md` của các phim dài (`chip/`, `screen/`, `camera/`,
-   `pin/`, `keyboard/`, `storage/`) và ghi rõ lấy từ đâu.
+   Video ngắn không có chỗ giải thích, nên dễ nói quá. Không chắc thì **bỏ**.
+   Dữ kiện có sẵn trong `research.md` của phim dài được dùng lại (ghi rõ lấy từ đâu), nhưng chỉ khi
+   đề tài đã qua phần "Trước hết" ở trên — đừng chọn đề tài vì dữ kiện có sẵn.
 2. **Kiểm lại cả dữ kiện cũ trước khi dùng.** Câu văn gọn lại thì dễ sai.
-3. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
+3. **Ít nhất một phần ba thời lượng là hình tự làm** (beat `own=True`, `check.py` đếm):
+   giao diện điện thoại vẽ lại theo cài đặt và thao tác thật, sơ đồ động vẽ đúng cơ chế, hoặc phim
+   tư liệu công cộng (NASA, cơ quan nhà nước). Ảnh kho chỉ làm **nền**, không làm cảnh chính.
+   Meta ưu tiên nội dung do chính trang làm ra; ảnh kho phủ chữ bị coi là thiếu độc đáo.
+   Vẽ lại giao diện không cần chủ cầm máy quay nên không trái luật "chủ không tự quay".
+4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
    Ưu tiên CC0 / phạm vi công cộng. Ảnh CC BY, BY-SA được `reel.js` tự ghi tên trên khung.
-4. **Ảnh và hình phải khớp câu đang đọc.** Hình trong kính phóng to là minh họa — ghi rõ trong
+5. **Ảnh và hình phải khớp câu đang đọc.** Hình trong kính phóng to là minh họa — ghi rõ trong
    `research.md`, đừng viết lời đọc như thể người xem đang nhìn thấy thật.
-5. **Không báo "xong"** khi mới có kịch bản hoặc mới có hình. Phải có MP4 chạy được,
+6. **Không báo "xong"** khi mới có kịch bản hoặc mới có hình. Phải có MP4 chạy được,
    `check.py` không còn mục HỎNG, và `fbcheck.py` không còn mục HỎNG.
-6. **Claude không nghe được âm thanh** và chỉ xem được vài khung hình. Luôn nói rõ chủ dự án
+7. **Claude không nghe được âm thanh** và chỉ xem được vài khung hình. Luôn nói rõ chủ dự án
    phải tự nghe và tự xem cả đoạn.
 
-## 2. Hỏi trước khi làm
+## 2. Làm theo lô 5–7 reel
 
-Câu hỏi hay lời bàn ý tưởng **chưa phải** lệnh làm. Hỏi một lần cho đủ:
+Đăng mỗi ngày một reel thì không thể chờ ba lượt duyệt cho từng video. Gộp lượt duyệt theo **lô**:
 
-- Chủ đề và **một ý duy nhất** của video.
-- Dài bao nhiêu giây (mặc định 30–45).
-- Layout: dùng các beat đã có hay phải vẽ hình mới trong kính? Vẽ mới là phần tốn công nhất, nói trước.
+1. **Danh sách đề tài + móc câu** của cả lô (5–7 dòng): đề tài, `topic_why`, câu 1, người xem thắc mắc gì,
+   câu số mấy trả lời. Chủ duyệt **một lần** cả danh sách và kịch bản.
+2. **Bảng xem thử của cả lô**: chạy `preview.py --video` cho từng reel (không tiếng, không tốn credit),
+   gửi chủ **một lần** cả lô. Duyệt bằng khung tĩnh đã trượt một lần, nên gửi bản nháp chuyển động.
+3. Rồi mới tạo giọng cả lô. Báo trước tổng credit ước tính.
 
-Rồi **chờ chủ duyệt kịch bản**, sau đó dựng bản nháp chuyển động `python preview.py ../<ten> --video`
-(không tiếng, không tốn credit) và **chờ chủ xem video** mới tạo giọng đọc. Duyệt bằng khung tĩnh đã trượt
-một lần. Báo trước số credit ước tính.
+Chủ vẫn duyệt đủ kịch bản, hình và credit, chỉ là duyệt một lần cho cả lô. Câu hỏi hay lời bàn ý tưởng
+**chưa phải** lệnh làm. Chủ bảo làm **một** reel thì vẫn đi đủ các bước, chỉ là lô có một video.
 
-Nội dung phải có: điều người xem **đang tưởng sai**, một câu **dễ nhớ**, và câu hỏi cuối **trả lời đúng tiêu đề**.
+Mỗi reel: **một ý duy nhất**, 30–45 giây, điều người xem **đang tưởng sai**, một lần **lật ý** giữa bài,
+một câu **dễ nhớ**, và câu hỏi cuối **trả lời đúng tiêu đề**.
+
+### Móc câu (`check.py` và `run.py` chặn)
+
+- **Câu 1 dưới 12 từ** (khoảng 3 giây), là một câu hỏi hoặc một điều trái với điều người xem đang tin,
+  và **không chứa đáp án**.
+- Trước khi gửi duyệt, khai `conf(hook_q='người xem thắc mắc gì sau câu 1', answer_at=<câu số mấy trả lời>)`.
+  Đáp án nằm ở câu 1 hoặc 2 thì **viết lại**. Máy chỉ kiểm được số từ và số câu; việc câu 1 có lỡ nói
+  đáp án hay không thì người viết phải tự đọc lại.
+- Ví dụ hỏng thật: "Bạn tưởng mạng quốc tế bay qua vệ tinh, nhưng khoảng 99% đang đi dưới đáy biển"
+  (nói luôn đáp án); "Quên bật chế độ máy bay thì máy bay gần như chắc chắn không rơi" (như trên).
+
+### Dữ kiện (`check.py` chặn)
+
+**Mỗi câu đẩy câu chuyện đi tiếp một bước** (vì sao, rồi sao nữa), không phải mỗi câu một dữ kiện.
+Cả video **tối đa 2 con số và 1 mốc năm**, và chỉ đưa năm vào khi chính năm đó là điều bất ngờ.
+Con số thứ ba thường nói được bằng lời ("gần như", "chỉ bằng một gang tay").
 
 ## 3. Dây chuyền
 
@@ -72,8 +108,13 @@ python run.py ../<ten> --only deliver      # giao hàng + tự chạy fbcheck.py
 **`preview.py` là bước tiết kiệm nhất.** Với video dạng beat nó chụp khung đầu (ảnh bìa) và một khung
 gần cuối mỗi beat, ghép thành `<chu-de>/out/_xem-thu.jpg`, đo sẵn độ sáng và viền đen.
 
-**Chạy từng bước bằng `--only`**, đừng chạy một mạch, để báo chủ dự án theo mốc:
-kịch bản + `research.md` → hình xem thử → thời lượng thật + credit còn lại → bảng số đo + thư mục giao.
+**Chạy từng bước bằng `--only`**, đừng chạy một mạch, để báo chủ dự án theo mốc của lô:
+danh sách móc câu + kịch bản + `research.md` → bản nháp chuyển động cả lô → thời lượng thật + credit còn lại
+→ bảng số đo + thư mục giao.
+
+**Không có khóa 11max** (ví dụ dựng thử trên máy chủ đám mây): đặt `conf(voice='vi-VN-NamMinhNeural')`
+để dùng edge-tts miễn phí, và nói rõ đây là **bản thử giọng máy**, chưa phải giọng Cừu Ngộ Đạo.
+edge-tts chưa có giấy phép thương mại rõ ràng (xem VIDEOS.md), nên đăng thật thì dựng lại bằng 11max.
 
 ### CPU
 
@@ -86,6 +127,8 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
 
 - [ ] **Khung 0 giây** đứng một mình làm ảnh bìa được: ảnh rõ, tiêu đề đọc được ở cỡ ngón tay cái.
 - [ ] **3 giây đầu** có thứ chuyển động mạnh, và câu đầu đụng tới cái người xem đang có.
+- [ ] Đọc riêng câu 1 và câu 2: **chưa lộ đáp án**. Đáp án tới đúng câu `answer_at`.
+- [ ] Ít nhất một phần ba thời lượng là hình tự làm; ảnh kho chỉ nằm làm nền.
 - [ ] Chữ không đè lên nhau, không tràn kính, không nằm ngoài vùng an toàn.
 - [ ] Mỗi beat nhìn khác beat trước; không quá hai beat liền một ảnh nền.
 - [ ] Thẻ số và dòng danh sách hiện **đúng lúc đọc tới**, còn đủ lâu để đọc (ít nhất 1 giây).
@@ -107,11 +150,24 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
 - `hoat-hinh.md` — viết `fx` vẽ toàn khung bằng canvas (cách cũ, chỉ khi beat không đáp ứng được)
 - `kiem-tien.md` — điều kiện kiếm tiền của Meta đã đọc trang gốc, và những chỗ còn chưa biết
 
-## 7. Còn hạn chế — phải nói thẳng mỗi lần
+## 7. Sau khi đăng: đo rồi mới làm lô sau
+
+**48 giờ sau khi đăng**, ghi vào bảng "Số liệu 48 giờ" trong `VIDEOS.md` (Meta Business Suite → Nội dung →
+mở từng bài; Claude không đọc được, xin chủ chụp màn hình):
+
+- tỉ lệ **lượt xem 3 giây / lượt tiếp cận** (móc câu giữ được người xem không),
+- **thời gian xem trung bình** và **% xem hết**,
+- **lượt lưu** và **lượt chia sẻ**,
+- kiểu móc câu đã dùng (câu hỏi / trái niềm tin / con số bất ngờ).
+
+Lô sau **giữ kiểu móc câu của 2 reel tốt nhất** lô trước. Chưa có số liệu thì nói thẳng là đang đoán.
+
+## 8. Còn hạn chế — phải nói thẳng mỗi lần
 
 - **Hình trong kính phóng to** mới có bốn kiểu (`cage`, `levels`, `error`, `leak`), đều về bộ nhớ.
   Chủ đề khác phải vẽ kiểu mới.
-- **Không có đoạn phim quay thật.**
+- **Không có đoạn phim quay thật.** Hình tự làm là giao diện vẽ lại và sơ đồ động; giao diện vẽ lại
+  là **minh họa**, ghi rõ trên hình và trong `research.md`, không giả làm ảnh chụp màn hình.
 - **Chưa biết Meta xếp video "ảnh thật + hoạt hình" vào đâu.** Cách biết chắc duy nhất là xem cột
   Trạng thái của từng bài trong Meta Business Suite.
 - **Chưa kiểm chứng quyền dùng thương mại** của 11max và của giọng cộng đồng "Cừu Ngộ Đạo".

@@ -33,6 +33,62 @@ def warn(cond, label, detail=''):
         print('  LƯU Ý %-46s %s' % (label, detail))
 
 
+# ── Luật video ngắn (12/12/2026): móc câu, dữ kiện, hình tự làm, đề tài ──
+# Mỗi luật đến từ lỗi có thật: reel cáp quang và reel máy bay nói đáp án ngay câu 1; reel máy bay
+# dồn ba mốc năm vào 55 giây; reel sạc pin toàn ảnh kho phủ chữ; đề tài chạy theo phim dài.
+HOOK_MAX_WORDS = 12      # câu 1 phải DƯỚI số này (khoảng 3 giây)
+MAX_NUMBERS = 2          # cả video tối đa 2 con số (một khoảng "3–5" tính là một)
+MAX_YEARS = 1            # và 1 mốc năm
+OWN_SHARE = 1 / 3        # ít nhất 1/3 thời lượng là hình tự làm (beat own=True)
+NUM = re.compile(r'(?<![\w.,])(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?(?!\w)')
+
+
+def sentences(S):
+    """Mọi câu của phụ đề theo thứ tự, kèm beat của câu đó (None nếu mục không dùng beat)."""
+    out = []
+    for x in S:
+        words = x['show'].split()
+        cur, beats = [], x.get('beats') or []
+        for k, w in enumerate(words):
+            cur.append(w)
+            if w[-1] in '.?!' or k == len(words) - 1:
+                n = sum(1 for _ in out if _[2] is x)
+                out.append((' '.join(cur), beats[n] if n < len(beats) else None, x))
+                cur = []
+    return [(a, b) for a, b, _ in out]
+
+
+def short_rules(S, CONF):
+    """Trả về danh sách (đạt?, nhãn, chi tiết). Dùng chung cho check.py và run.py (chặn trước khi tốn credit)."""
+    res = []
+    sens = sentences(S)
+    if not sens:
+        return res
+    why = {k: v for k, v in (CONF.get('topic_why') or {}).items() if k in ('sai', 'tin', 'vn') and str(v).strip()}
+    res.append((bool(why), 'đề tài qua luật chọn đề tài',
+                ', '.join(sorted(why)) if why else "thiếu conf(topic_why={'sai'|'tin'|'vn': '...'})"))
+    first = sens[0][0]
+    n1 = len(first.split())
+    res.append((n1 < HOOK_MAX_WORDS, 'câu 1 ngắn (dưới %d từ)' % HOOK_MAX_WORDS, '%d từ: "%s"' % (n1, first)))
+    q, at = (CONF.get('hook_q') or '').strip(), int(CONF.get('answer_at') or 0)
+    res.append((bool(q), 'đã ghi người xem thắc mắc gì sau câu 1', q or "thiếu conf(hook_q='...')"))
+    res.append((3 <= at <= len(sens), 'đáp án không lộ ở câu 1-2',
+                'câu %d / %d trả lời' % (at, len(sens)) if at else "thiếu conf(answer_at=<số câu>)"))
+    text = ' '.join(a for a, _ in sens)
+    toks = [m.group(0) for m in NUM.finditer(text)]
+    years = [t for t in toks if re.fullmatch(r'1\d{3}|20\d{2}', t)]
+    nums = [t for t in toks if t not in years]
+    res.append((len(nums) <= MAX_NUMBERS, 'tối đa %d con số' % MAX_NUMBERS, ', '.join(nums) or 'không có'))
+    res.append((len(years) <= MAX_YEARS, 'tối đa %d mốc năm' % MAX_YEARS, ', '.join(years) or 'không có'))
+    beat = [(a, b) for a, b in sens if b is not None]
+    if beat:
+        tot = sum(len(a.split()) for a, _ in beat)
+        own = sum(len(a.split()) for a, b in beat if b.get('own'))
+        res.append((own >= OWN_SHARE * tot, 'ít nhất 1/3 thời lượng là hình tự làm',
+                    '%.0f%% (beat own=True, tính theo số từ)' % (100.0 * own / max(1, tot))))
+    return res
+
+
 def check_script(topic):
     import docfilm
     S, MEDIA, CONF = docfilm.load(topic)
@@ -82,6 +138,11 @@ def check_script(topic):
                 wrong.append('mục %d: %d beat, %d câu' % (i, len(x['beats']), n))
     if any(x.get('beats') for x in S):
         ck(not wrong, 'mỗi câu đúng một beat', '; '.join(wrong))
+
+    if short:
+        print('\n== LUẬT VIDEO NGẮN ==')
+        for good, label, detail in short_rules(S, CONF):
+            ck(good, label, detail)
 
     has_outro = any(x['type'] == 'outro' for x in S)
     ck(has_outro, 'có thẻ kêu gọi tương tác ở cuối', '' if has_outro else 'thiếu outro()')

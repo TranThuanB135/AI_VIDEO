@@ -29,6 +29,18 @@ cấu trúc thư mục chung.
 **Cách giao video:** mỗi video một thư mục `story/out/<tên>_<yyyymmdd>/` gồm video dọc, `.srt` và
 `title.txt` (dán thẳng khi đăng). Bản cũ và bản không dùng nằm ở `story/out/_cu/`.
 
+## Số liệu 48 giờ sau khi đăng
+
+Ghi **48 giờ sau khi đăng** từ Meta Business Suite → Nội dung → mở từng bài. Lô sau giữ kiểu móc câu
+của **2 reel tốt nhất** lô trước (xem `.claude/skills/video-ngan/SKILL.md` mục 7).
+
+| Video | Ngày đăng | Kiểu móc câu | Xem 3 giây / tiếp cận | Xem TB (giây) | % xem hết | Lưu | Chia sẻ | Ghi chú |
+|---|---|---|---|---|---|---|---|---|
+| *(chưa có reel nào đăng)* | | | | | | | | |
+
+Kiểu móc câu: **hỏi** (câu hỏi về thứ người xem đang có) · **trái niềm tin** (điều ngược với điều họ tin) ·
+**con số** (một con số bất ngờ).
+
 ## Rào cản chung — phải giải quyết trước khi đăng công khai bất kỳ video nào
 
 - **Giọng đọc `edge-tts` (Microsoft) không có giấy phép thương mại rõ ràng.** Phim bàn phím và bản

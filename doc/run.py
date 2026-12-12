@@ -90,6 +90,9 @@ def preflight(topic, scenes, conf):
         hit = BAIT.search(text)
         if hit:
             errors.append('%s xin thích/chia sẻ: "%s"' % (where, hit.group(0)))
+    if conf['kind'] == 'short':
+        from check import short_rules
+        errors += ['%s: %s' % (label, detail) for good, label, detail in short_rules(scenes, conf) if not good]
     if errors:
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 

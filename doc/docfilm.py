@@ -50,6 +50,13 @@ CONF = dict(
     cta=['Viết câu trả lời của bạn ở phần bình luận'],
     follow='THEO DÕI KÊNH',        # chữ trên nút theo dõi
     min_width=900,                 # ảnh nhỏ hơn thế này thì loại khi tải
+    # ── Chỉ cho video ngắn (kind='short'), check.py và run.py chặn nếu thiếu ──
+    # Vì sao đề tài này đáng làm: ít nhất một khóa, mỗi khóa một câu.
+    #   sai = người xem đang làm sai gì với máy của họ; tin = tin tức tuần này nhắc tới;
+    #   vn  = chuyện đang xảy ra ở Việt Nam.
+    topic_why={},
+    hook_q='',                     # người xem thắc mắc gì ngay sau câu 1
+    answer_at=0,                   # câu số mấy (đếm từ 1, cả video) trả lời thắc mắc đó; phải >= 3
 )
 
 
@@ -93,6 +100,8 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None):
     Hình do `fx` vẽ toàn khung bằng canvas (xem player.js), nên không cần ảnh tư liệu.
 
     beats = dạng NÊN DÙNG: ảnh thật + hoạt hình + chữ HTML (reel.js), mỗi câu một beat.
+            Beat có `own=True` là HÌNH TỰ LÀM (sơ đồ động, giao diện điện thoại vẽ lại, phim tư liệu
+            công cộng), không phải ảnh kho phủ chữ. check.py đòi ít nhất 1/3 thời lượng là beat own.
     """
     if beats:
         fx, media = 'reel', _beat_media(beats)

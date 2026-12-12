@@ -24,7 +24,15 @@ phụ đề, thanh tiến độ. Chuẩn:
 - **Một vật đi xuyên suốt** (tấm ảnh bay từ chỗ cũ sang chỗ mới) và cảnh mới **đẩy** cảnh cũ. Không chớp trắng.
 - Hoạt hình **dính vào vật thật trong ảnh**: vẽ lên màn hình điện thoại, dán vào tấm ảnh in. Đo tọa độ
   bằng ảnh kẻ lưới, ghi theo tỉ lệ 0..1.
-- Tìm ảnh đẹp: thêm chữ `Unsplash` vào từ khóa Commons, phần lớn là CC0.
+- **Ít nhất 1/3 thời lượng là hình tự làm**, đánh dấu `own=True` trên beat (`check.py` đếm theo số từ):
+  - giao diện điện thoại **vẽ lại** theo cài đặt và thao tác thật (công tắc bật, menu kéo xuống, ngón tay chạm),
+    ghi nhãn "hình minh họa" nhỏ trên khung;
+  - **sơ đồ động** vẽ đúng cơ chế (sóng lan, khoảng cách, đồng hồ lệch kim);
+  - phim tư liệu công cộng (NASA, cơ quan nhà nước) nếu tải được.
+- **Ảnh kho chỉ làm nền.** Mẹo cũ "thêm chữ Unsplash vào từ khóa Commons" cho ra ảnh chung chung
+  (cái giường, cái gối, đồng hồ báo thức ở reel sạc pin). Ảnh kho phủ chữ là đúng thứ Meta gọi là
+  thiếu độc đáo và đề xuất ít đi. Cần ảnh thật thì ưu tiên ảnh **chụp đúng vật, đúng nơi** (máy bay
+  Vietnam Airlines, trạm sóng, buồng lái), không phải ảnh tâm trạng.
 
 ## Các layout dựng sẵn
 

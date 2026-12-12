@@ -7,9 +7,12 @@ người xem lướt qua.
 
 | Phần | Thời lượng | Nội dung |
 |---|---|---|
-| Móc câu | 0–3 giây | Hình chuyển động ngay từ khung đầu. Câu đầu nói về thứ người xem **đang cầm trên tay** |
-| Thân | 12–20 giây | 3–5 câu, **mỗi câu một dữ kiện**, mỗi câu khớp một đoạn hoạt hình |
+| Móc câu | 0–3 giây | Hình chuyển động ngay từ khung đầu. Câu 1 **dưới 12 từ**, về thứ người xem **đang cầm trên tay**, là câu hỏi hoặc điều trái với điều họ tin, **chưa có đáp án** |
+| Thân | 12–20 giây | 3–5 câu, **mỗi câu đẩy câu chuyện đi tiếp một bước** (vì sao, rồi sao nữa), mỗi câu khớp một đoạn hoạt hình |
 | Kết | 5–8 giây | Một ý mang về được, rồi một câu hỏi mở |
+
+Cả video **tối đa 2 con số và 1 mốc năm** (`check.py` đếm trong `show`). Năm chỉ vào khi chính năm đó
+là điều bất ngờ. Reel máy bay bản cũ dồn 1966, 2013, 2002 vào 55 giây: người xem không nhớ nổi mốc nào.
 
 Tổng 30–45 giây khi giải thích một cơ chế, 20–30 giây khi chỉ có một ý nhỏ. Dưới 10 giây Facebook
 không tính tiền; trên 90 giây thì không còn là video ngắn và `check.py` chặn.
@@ -20,8 +23,8 @@ Nội dung nông là lỗi chủ đã chê: liệt kê mốc và con số mà ng
 
 | Câu | Việc của câu | Ví dụ |
 |---|---|---|
-| 1 | Đụng tới thứ của người xem, mở một nghi ngờ | Ảnh quý nhất của bạn đang bị nhốt trong những cái chuồng không kín hẳn |
-| 2 | Chỉ ra cái chuồng là gì | Chuồng là bẫy tí hon, thứ bị nhốt là electron |
+| 1 | Đụng tới thứ của người xem, mở một nghi ngờ, **dưới 12 từ, chưa có đáp án** | Ảnh quý nhất của bạn đang bị nhốt? |
+| 2 | Đào sâu nghi ngờ, vẫn chưa trả lời | Nhốt ở đâu, và có ngày nó thoát ra không? |
 | 3–5 | Cơ chế, mỗi câu sâu thêm một nấc: yêu cầu → hỏng thế nào → vì sao tệ hơn | 16 mức → đọc nhầm → rò điện, nóng rò nhanh |
 | 6 | **Lật ý**: mối lo thật khác với cái vừa kể | Giữ được hơn mười năm, rơi vỡ chỉ một giây |
 | 7 | Việc làm được ngay, dễ nhớ | 3 bản, 2 loại thiết bị, 1 nơi khác |
@@ -29,9 +32,15 @@ Nội dung nông là lỗi chủ đã chê: liệt kê mốc và con số mà ng
 
 Thử trước khi gửi duyệt: người xem **được gì để làm hoặc để kể lại**? Không trả lời được thì viết lại.
 
+Rồi khai trong `conf()`: `hook_q` = người xem thắc mắc gì ngay sau câu 1, `answer_at` = câu số mấy
+(đếm cả video, từ 1) trả lời thắc mắc đó. `answer_at` nhỏ hơn 3 thì `check.py` chặn: viết lại móc câu.
+Câu đầu trong bảng trên (bản cũ "…đang bị nhốt trong những cái chuồng không kín hẳn", 16 từ) đã trượt luật này.
+
 ## Giữ người xem tới giây cuối
 
-- Câu đầu mở một câu hỏi bằng thứ người xem đang có (ảnh trong máy), **đáp án chỉ lộ ở đoạn kết**.
+- Câu đầu mở một câu hỏi bằng thứ người xem đang có (ảnh trong máy), **đáp án chỉ lộ từ câu `answer_at`**
+  (ít nhất câu 3). Đây là luật bị phá nhiều nhất: reel cáp quang và reel máy bay đều nói đáp án ngay
+  câu 1. Đọc riêng câu 1 và câu 2 thành tiếng: nghe xong mà đã biết đáp án thì viết lại.
 - **Mỗi câu một cảnh mới** (3–5 giây một lần đổi hình).
 - Giữa bài **lật** một lần: cái hay vừa kể có một cái giá.
 - Đoạn kết **không dùng thẻ thương hiệu đứng yên**: `outro(..., title='', kicker='', sub='')`

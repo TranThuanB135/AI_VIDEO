@@ -26,7 +26,10 @@ mục "Định dạng bị cấm" — nguyên văn:
 | Quảng cáo được nhúng | Video tự chèn quảng cáo |
 | Thăm dò ý kiến bằng ảnh tĩnh | Đăng chỉ để tăng tương tác |
 
-**Vì vậy video ngắn phải là hoạt hình vẽ bằng mã, ít chữ trên hình, không lặp đoạn.**
+**Vì vậy video ngắn phải có chuyển động thật trên hình** (ảnh là một lớp trong hoạt hình, không đứng yên
+thay nhau), **ít chữ trên hình, không lặp đoạn**, và ít nhất một phần ba thời lượng là hình tự làm.
+Chuẩn hiện hành là "ảnh thật + hoạt hình + hình tự làm" như `SKILL.md`. Câu cũ "video ngắn phải là
+hoạt hình vẽ bằng mã" đã bỏ (11/12/2026): hai video toàn hình khối bị chủ đánh giá quá kém.
 
 Phim tài liệu dài của kênh là ảnh tĩnh có chuyển động máy quay, nên **có nguy cơ** bị xếp vào
 "bản trình chiếu". Đây là suy luận, Meta không nói ảnh có chuyển động máy được tính thế nào.
