@@ -8,8 +8,8 @@ description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels
 Cùng engine với phim tài liệu (`doc/`) nhưng chạy ở **chế độ `kind='short'`**.
 Đọc `doc/README.md` mục "Video ngắn" trước khi gõ lệnh.
 Mẫu để chép: **`an-danh-reel/`** bản 2 (theo đủ luật 12/12, công thức viral và luật số hình 13/12/2026:
-20 hình khác nhau trong ~32 giây, mỗi câu tách 1–2 hình bằng `cuts=[...]`, không có cảnh người quay;
-mọi hình khai trong `tai-nguyen.json`). Các reel cũ (`may-bay-reel/` bản 4, `photo-reel/`, `charge-reel/`...)
+20 hình khác nhau trong ~32 giây, mỗi câu tách 1–2 hình bằng `cuts=[...]`, không có cảnh chủ quay;
+cảnh có người là 7 clip người thật từ Pixabay; mọi hình khai trong `tai-nguyen.json`). Các reel cũ (`may-bay-reel/` bản 4, `photo-reel/`, `charge-reel/`...)
 dựng trước luật số hình nên `check.py` báo HỎNG phần "LUẬT VIDEO NGẮN"; chỉ chép cách viết lời, đừng chép
 cách cắt hình.
 
@@ -54,6 +54,7 @@ hình ảnh" và "chắp ghép văn bản". Chi tiết ở `references/kiem-tien
    Vẽ lại giao diện không cần chủ cầm máy quay nên không trái luật "chủ không tự quay".
    **Không bao giờ nhờ chủ quay hay chụp gì**: mục tiêu là AI tự dựng trọn video (chốt 13/12/2026).
    Cảnh "quay màn hình" thì vẽ lại bằng `doc/mockup.py`; cảnh đời thật thì tải clip miễn phí.
+   **Cảnh có người phải là người thật quay**, không vẽ hoạt hình người (chủ chê, chốt 13/12/2026).
 4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
    Ưu tiên CC0 / phạm vi công cộng. Ảnh CC BY, BY-SA được `reel.js` tự ghi tên trên khung.
 5. **Ảnh và hình phải khớp câu đang đọc.** Hình trong kính phóng to là minh họa — ghi rõ trong
@@ -155,20 +156,50 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
   xem các cảnh có sẵn; đề tài mới thì viết thêm cảnh vào `mockup.py` (hàm `draw(t, dur)` + `@scene`).
   Chữ trên giao diện chỉ lấy câu đã kiểm trong `research.md`; chưa chắc nguyên văn thì để "…".
   Hoạt cảnh tự co giãn cho vừa `"giay"`, nên đặt `"giay"` ≈ thời lượng cut ước + 0,3.
-- **`"nguon": ["pexels", "pixabay", "commons"]`** + `"tim"`: clip/ảnh miễn phí tự tải, thử lần lượt.
-  Cần `Keys/pexels.txt`, `Keys/pixabay.txt` (khóa API miễn phí, không đưa vào git); Commons không cần khóa.
-  Giấy phép NC/ND bị loại khi tìm; nguồn + giấy phép tự ghi vào `assets/credits.json`.
+- **`"nguon": ["pixabay"]`** (hoặc thêm `"pexels"`, `"commons"`) + `"tim"`: clip/ảnh miễn phí tự tải,
+  thử lần lượt. Máy này có khóa `Keys/pixabay.txt`; Pexels đang ngừng cấp khóa mới; Commons không cần khóa.
+  Khóa không đưa vào git, **không mở, không in ra**. Giấy phép NC/ND bị loại khi tìm; nguồn + giấy phép
+  tự ghi vào `assets/credits.json`.
 - Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh.
 
 ```sh
 python tai_nguyen.py ../<ten>              # mục nào có, mục nào thiếu
 python tai_nguyen.py ../<ten> --tat-ca     # dựng mockup + tải clip/ảnh + ghép assets/_sheet.jpg
-python tai_nguyen.py ../<ten> --doi st_x   # hình st_x lệch ý câu: lấy ứng viên kế tiếp
+python tai_nguyen.py ../<ten> --xem st_x      # bảng ứng viên đánh số: build/_xem_st_x.jpg
+python tai_nguyen.py ../<ten> --chon st_x 3   # tải ứng viên số 3
+python tai_nguyen.py ../<ten> --doi st_x      # hình st_x lệch ý câu: lấy ứng viên kế tiếp
+python tai_nguyen.py ../<ten> --bang          # ghép lại assets/_sheet.jpg sau khi đổi clip
 ```
 
 **Luôn mở `assets/_sheet.jpg` ra xem** trước khi dựng: clip tải về theo từ khóa có thể lệch ý câu
 (có chữ nước ngoài, logo lạ, cảnh dàn dựng lố). Thấy lệch thì `--doi` hoặc sửa `"tim"`.
 `run.py` và `preview.py` tự gọi bước này, và **dừng trước khi tốn credit** nếu còn thiếu hình.
+
+### Cảnh có người: clip người thật (13/12/2026)
+
+- Khai `"nguon": ["pixabay"]`, `"tim"` là 2 cụm tiếng Anh tả **hành động nhìn thấy được**
+  ("woman smartphone bed", "man walking fog"), không tả ý trừu tượng.
+- **Chọn bằng mắt**: `--xem` rồi `--chon`, đừng nhận luôn ứng viên đầu. Sửa `"tim"` thì danh sách và
+  số thứ tự đổi, phải `--xem` lại trước khi `--chon`.
+- **Ưu tiên clip dọc** (được xếp lên đầu). Clip ngang bị cắt giữa, chỉ còn khoảng một phần ba bề ngang:
+  khung vàng trên bảng `--xem` cho thấy phần còn lại. Chủ thể lệch thì thêm `cx=0..1` vào cut
+  (0 = sát trái, 1 = sát phải); đoạn đầu không hay thì `ss=giây`.
+- Tải xong **xem vài khung ở đúng đoạn sẽ dùng**: ảnh đại diện có thể khác hẳn nội dung 1–2 giây đầu.
+- Pixabay không có cảnh đúng ý thì **đổi ẩn dụ** (không có máy hủy giấy thì dùng ngón tay bấm phím),
+  không quay lại vẽ người.
+- Clip kho **không** đặt `own=True`; luật một phần ba hình tự làm vẫn phải đạt nhờ `mk_*`.
+- Clip có mặt người, nhất là trẻ em: đừng gán cho họ chuyện xấu trong câu đang đọc.
+
+**Giới hạn Pixabay** (100 lượt / 60 giây, giữ kết quả tìm 24 giờ, không tải hàng loạt, tải clip về máy
+mà dùng). `tai_nguyen.py` tự lo: cách nhau ít nhất 2 giây, tối đa 40 lượt/phút tính qua các lần chạy,
+đệm 24 giờ trong `.cache/tai-nguyen/`, mỗi mục chỉ tải một clip. Làm ~5 reel mỗi ngày cứ chạy lần lượt,
+**đừng gọi API Pixabay bằng script riêng** và đừng viết vòng lặp tải nhiều ứng viên.
+
+### Chuyển cảnh mượt (13/12/2026)
+
+`reel.js` tự **mờ chồng 0,3 giây** (`RL_MO`) giữa mọi hình; hình cũ vẫn chuyển động trong lúc mờ đi.
+Không chớp trắng, không giật zoom. Không phải khai gì trong `script.py`, và **luật nhịp cắt giữ nguyên**:
+điểm cắt vẫn ở cụm `at`, mỗi hình 1,5–2 giây. Đừng tăng `RL_MO` quá 0,4 giây, hình ngắn sẽ thành nhòe.
 
 ## 3. Dây chuyền
 
@@ -218,7 +249,8 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
 - [ ] Đọc riêng câu 1 và câu 2: **chưa lộ đáp án**. Đáp án tới đúng câu `answer_at`.
 - [ ] Ít nhất một phần ba thời lượng là hình tự làm; ảnh kho chỉ nằm làm nền.
 - [ ] Đã mở `assets/_sheet.jpg`: **mỗi clip tải về khớp ý câu của nó**, không chữ nước ngoài to, không logo lạ.
-- [ ] Xem `nhap.mp4`: hình đổi khoảng 1,5–2 giây một lần, không hình nào lặp lại, đoạn video không đứng hình cuối quá lâu.
+- [ ] Cảnh có người đều là **người thật**, chủ thể không bị cắt mất (xem khung ở đoạn đang dùng).
+- [ ] Xem `nhap.mp4`: hình đổi khoảng 1,5–2 giây một lần, chuyển cảnh mờ chồng không chớp, không hình nào lặp lại, đoạn video không đứng hình cuối quá lâu.
 - [ ] Chữ không đè lên nhau, không tràn kính, không nằm ngoài vùng an toàn.
 - [ ] Mỗi hình nhìn khác hình trước; không dùng lại một ảnh hay một clip.
 - [ ] Thẻ số và dòng danh sách hiện **đúng lúc đọc tới**, còn đủ lâu để đọc (ít nhất 1 giây).
@@ -228,7 +260,8 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
 
 1. **Độ sáng trung bình phải trên 45.** Ảnh nền tối cộng lớp `dim` dễ trượt. `preview.py` đo sẵn.
 2. **`fbcheck.py` dò viền ở ngưỡng 24.** Mép trên và dưới tối hơn 24 ở **mọi** khung là bị báo có viền.
-   Màn che trong `rlScrim` để hai mép còn nhìn thấy ảnh.
+   Màn che trong `rlScrim` để hai mép còn nhìn thấy ảnh (mép trên chỉ che 22%: che 80% thì nền sơ đồ
+   tối bị báo có viền, gặp 13/12/2026). Nó lấy mẫu 5 giây một khung, nên chỉ `check.py` đạt là chưa đủ.
 3. **Nhãn phải bám mốc từng câu**, không chia đều theo tiến độ. Số beat phải bằng số câu (dấu chấm
    của `show`), `check.py` chặn. Thẻ số hiện theo `cue`: chọn cụm từ **đủ sớm** trong câu, cụm nằm
    cuối câu thì thẻ vừa hiện đã đổi cảnh.
@@ -259,6 +292,8 @@ Lô sau **giữ kiểu móc câu của 2 reel tốt nhất** lô trước. Chưa
 - **Không có đoạn phim quay thật của chủ kênh.** Hình tự làm là giao diện vẽ lại (`mockup.py`) và sơ đồ
   động; giao diện vẽ lại là **minh họa**, có nhãn trên hình và ghi trong `research.md`, không giả làm ảnh
   chụp màn hình. Clip kho tải theo từ khóa nên **phải xem bảng ảnh** mới biết có khớp không.
+- **Người trong clip kho là người lạ, không phải người Việt trong đúng tình huống**, và giấy phép
+  Pixabay không bảo đảm người trong hình đã ký đồng ý làm mẫu.
 - **Máy chủ đám mây của Claude không tải được clip, không mở được Chrome**: bước tải hình và bước dựng
   chạy trên máy Windows của chủ (`D:\AI_VIDEO`).
 - **Chưa biết Meta xếp video "ảnh thật + hoạt hình" vào đâu.** Cách biết chắc duy nhất là xem cột

@@ -218,7 +218,9 @@ def main():
                            '-framerate', str(fps), '-i', os.path.join(fr, 'f_%06d.jpg'),
                            '-i', os.path.join(work, 'audio_mix.wav'),
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '24', '-pix_fmt', 'yuv420p',
-                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out])
+                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart',
+                           # chỉ lấy n khung: khung sót của bản dựng cũ dài hơn không được lọt vào phim
+                           '-frames:v', str(n), out])
     print('xong', out, round(os.path.getsize(out) / 1e6, 1), 'MB')
 
 

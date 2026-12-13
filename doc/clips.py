@@ -30,13 +30,14 @@ def find_clip(topic, key):
 
 
 def wanted(S):
-    """{khóa: ss} cho mọi clip trong kịch bản. Một khóa chỉ được dùng một lần (luật không lặp hình)."""
+    """{khóa: (ss, cx)} cho mọi clip trong kịch bản. Một khóa chỉ được dùng một lần (luật không lặp hình).
+    cx 0..1 = chỗ đặt khung cắt theo chiều ngang (0 mép trái, 0.5 giữa) cho clip quay ngang."""
     out = {}
     for x in S:
         for b in x.get('beats') or []:
             for c in [b] + list(b.get('cuts') or []):
                 if c.get('clip'):
-                    out.setdefault(c['clip'], float(c.get('ss') or 0))
+                    out.setdefault(c['clip'], (float(c.get('ss') or 0), float(c.get('cx', 0.5))))
     return out
 
 
@@ -47,20 +48,21 @@ def extract(topic, site, S, fps):
     idx_path = os.path.join(dst, 'index.json')
     index = json.load(open(idx_path, encoding='utf-8')) if os.path.exists(idx_path) else {}
     missing = []
-    for key, ss in wanted(S).items():
+    for key, (ss, cx) in wanted(S).items():
         src = find_clip(topic, key)
         if not src:
             missing.append(key)
             continue
         out = os.path.join(dst, key)
-        stamp = '%s|%s|%s|%s' % (os.path.getsize(src), int(os.path.getmtime(src)), ss, fps)
+        stamp = '%s|%s|%s|%s|%s' % (os.path.getsize(src), int(os.path.getmtime(src)), ss, fps, cx)
         old = index.get(key) or {}
         if old.get('stamp') == stamp and len(glob.glob(os.path.join(out, '*.jpg'))) == old.get('n'):
             continue
         os.makedirs(out, exist_ok=True)
         for f in glob.glob(os.path.join(out, '*.jpg')):
             os.remove(f)
-        vf = ('fps=%s,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1' % fps)
+        vf = ('fps=%s,scale=1080:1920:force_original_aspect_ratio=increase,'
+              'crop=1080:1920:(iw-1080)*%s:(ih-1920)/2,setsar=1' % (fps, cx))
         cmd = [ff('ffmpeg'), '-v', 'error', '-y', '-ss', str(ss), '-t', str(MAX_SEC), '-i', src,
                '-an', '-vf', vf, '-q:v', '3', os.path.join(out, '%05d.jpg')]
         if subprocess.call(cmd) != 0:

@@ -43,5 +43,173 @@
   "desc": "Jordan McQueen 2015",
   "date": "2015-03-02",
   "page": "https://commons.wikimedia.org/wiki/File%3AHand_holding_iphone_with_a_setting_sun_%28Unsplash%29.jpg"
+ },
+ "mk_mo_an_danh": {
+  "title": "mockup.py: mo_an_danh",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_go_qua": {
+  "title": "mockup.py: go_qua",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_dong_tab": {
+  "title": "mockup.py: dong_tab",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_lich_su": {
+  "title": "mockup.py: lich_su",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_trang_an_danh": {
+  "title": "mockup.py: trang_an_danh",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_zoom_chu_nho": {
+  "title": "mockup.py: zoom_chu_nho",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_khong_luu": {
+  "title": "mockup.py: khong_luu",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_doc_chu": {
+  "title": "mockup.py: doc_chu",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_so_do_du_lieu": {
+  "title": "mockup.py: so_do_du_lieu",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_xoa_du_lieu": {
+  "title": "mockup.py: xoa_du_lieu",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_bieu_tuong": {
+  "title": "mockup.py: bieu_tuong",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "anh_toa_an": {
+  "title": "File:Phillip Burton Federal Building.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sam Wheeler",
+  "page": "https://commons.wikimedia.org/wiki/File:Phillip_Burton_Federal_Building.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Phillip_Burton_Federal_Building.jpg/1920px-Phillip_Burton_Federal_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Phillip_Burton_Federal_Building.jpg/1920px-Phillip_Burton_Federal_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "st_thu_gian": {
+  "title": "woman, smartphone, bed, bedroom, candle, phone-use, texting, scrolling, night, relaxation, rest, sleepwear, blanket, warm-light, cozy, long-hair, indoors, bedside-table, evening, side-view, candlelight, woman in bed",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Yasir1120",
+  "page": "https://pixabay.com/videos/id-233390/",
+  "url": "https://cdn.pixabay.com/video/2024/09/26/233390_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/09/26/233390_large.mp4"
+ },
+ "st_tang_hinh": {
+  "title": "man, tunnel, corridor, walking, silhouette, darkness, horror, eerie, concrete, underground, puddle, reflection, water, abandoned, fluorescent light, dim light, passageway, vanishing point, solitude, cinematic",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Matthias_Groeneveld",
+  "page": "https://pixabay.com/videos/id-212475/",
+  "url": "https://cdn.pixabay.com/video/2024/05/18/212475_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/18/212475_large.mp4"
+ },
+ "st_luot_nhanh": {
+  "title": "smartphone, mobile phone, cellphone, hand, finger, touchscreen, scrolling, tapping, photo gallery, photograph, screen, night, darkness, low-light, technology, digital device, browsing, close-up, blue light, internet",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "magicmore",
+  "page": "https://pixabay.com/videos/id-169445/",
+  "url": "https://cdn.pixabay.com/video/2023/06/30/169445-841382824_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/06/30/169445-841382824_large.mp4"
+ },
+ "st_gia_dinh": {
+  "title": "woman, mother, child, toddler, family, parenting, remote-work, home-office, laptop, computer, technology, multitasking, childcare, wooden-toy, play, living-room, sofa, indoors, daylight, work-life-balance",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Janboree",
+  "page": "https://pixabay.com/videos/id-217616/",
+  "url": "https://cdn.pixabay.com/video/2024/06/21/217616_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/06/21/217616_large.mp4"
+ },
+ "st_dau_chan": {
+  "title": "footprint, human footprint, beach, sand, ocean, sea, wave, shoreline, coast, water, wet sand, incoming tide, seascape, close-up, shallow focus, golden hour, sunlight, tranquil, nature, travel",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Inara_Khalid",
+  "page": "https://pixabay.com/videos/id-201386/",
+  "url": "https://cdn.pixabay.com/video/2024/02/21/201386-915375342_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/02/21/201386-915375342_large.mp4"
+ },
+ "st_bua_toa": {
+  "title": "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, firm, business",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Roque_dg",
+  "page": "https://pixabay.com/videos/id-198901/",
+  "url": "https://cdn.pixabay.com/video/2024/02/02/198901-909564558_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/02/02/198901-909564558_large.mp4"
+ },
+ "st_go_phim": {
+  "title": "computer, laptop, keyboard, to write, research, screen, keys, study, project, internet, technology, cafe, house, office, work, glasses, table, woman, girl, hands, fingers",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-47158/",
+  "url": "https://cdn.pixabay.com/video/2020/08/14/47158-450995605_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/08/14/47158-450995605_large.mp4"
  }
 }

@@ -46,6 +46,10 @@ API miễn phí trong `Keys\pexels.txt`, `Keys\pixabay.txt` (thiếu thì chỉ 
 `run.py` tự gọi bước này và dừng trước khi tốn credit nếu còn thiếu hình. Clip nằm ở
 `<chu-de>\assets\clips\` (không theo git); `render.py` tự tách khung bằng FFmpeg (`clips.py`).
 
+Cảnh có người dùng clip người thật: `tai_nguyen.py <chu-de> --xem <khoa>` ghép bảng ứng viên,
+`--chon <khoa> <so>` tải một clip. Bộ tìm chờ giữa các lần gọi và đệm kết quả 24 giờ (`.cache\`).
+Giữa hai hình, `reel.js` tự mờ chồng 0,3 giây.
+
 `run.py` làm hết: giọng đọc, nhạc nền, phụ đề, dựng 1080x1920, `check.py`, rồi giao vào `output\`
 và tự chạy `fbcheck.py`. Giọng mặc định là Cừu Ngộ Đạo qua 11max (tốn credit, cần `Keys\key.txt`).
 Muốn giọng máy edge-tts miễn phí thì phải đặt cả `voice='vi-VN-NamMinhNeural'` lẫn `giong_mien_phi=True`

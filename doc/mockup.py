@@ -74,8 +74,8 @@ def label(img):
     d = ImageDraw.Draw(img, 'RGBA')
     f = font(28, 'SemiBold')
     w = f.getlength('Hình minh họa') + 36
-    d.rounded_rectangle((60, 240, 60 + w, 284), 22, fill=(0, 0, 0, 120))
-    d.text((60 + w / 2, 262), 'Hình minh họa', font=f, fill=(255, 255, 255, 210), anchor='mm')
+    d.rounded_rectangle((60, 328, 60 + w, 372), 22, fill=(0, 0, 0, 120))
+    d.text((60 + w / 2, 350), 'Hình minh họa', font=f, fill=(255, 255, 255, 210), anchor='mm')
     return img
 
 
@@ -183,43 +183,62 @@ def ntp_page(k=1.0, top=330, height=H + 400):
     return img, small, items
 
 
-def page_view(t, dur, z0, z1, focus, top_scroll=0, hl=None, tick=None):
-    """Trang ẩn danh dưới thanh địa chỉ, phóng từ z0 tới z1 vào điểm focus (tọa độ trang thường).
+# reel.js phóng đoạn video neo ở đáy; chữ trong cảnh phải nằm giữa tiêu đề (y≈420) và phụ đề (y≈1195).
+BAND = (400, 1150)          # beat không có tiêu đề
+BAND_HEAD = (590, 1150)     # beat có tiêu đề
+
+
+def _veil(d, y0, y1, alpha):
+    """Phủ nền mọi thứ ngoài dải [y0, y1], mép mềm 24 px."""
+    if alpha <= 0:
+        return
+    for edge, step in ((y0, -1), (y1, 1)):
+        for n in range(6):
+            a, c = edge + step * n * 4, edge + step * (n + 1) * 4
+            d.rectangle((0, min(a, c), W, max(a, c) - 1), fill=(*DARK, int(alpha * (n + 1) / 7)))
+    d.rectangle((0, 0, W, y0 - 24), fill=(*DARK, int(alpha)))
+    d.rectangle((0, y1 + 24, W, H), fill=(*DARK, int(alpha)))
+
+
+def page_view(t, dur, z0, z1, f0, f1=None, band=BAND, keep=None, keep_k=(1, 1), hl=None, tick=None):
+    """Trang ẩn danh: phóng từ z0 tới z1, điểm f0 -> f1 (tọa độ trang) luôn nằm giữa dải `band`.
+    keep = (y0, y1) theo tọa độ trang: che phần còn lại, độ che đi từ keep_k[0] tới keep_k[1].
     hl = mức tô sáng dòng chữ nhỏ (0..1) hoặc None."""
-    K = max(z0, z1, 1.0) * 1.1
+    K = max(z0, z1, 1.0) * 1.05
     if K not in _PAGES:
         _PAGES[K] = ntp_page(K)
     big, small, items = _PAGES[K]
-    z = mix(z0, z1, easeio(t / dur))
-    cx, cy = focus
-    cy += top_scroll * (1 - ease(t / dur))
-    vw, vh = W / z, H / z
-    x0 = clamp(cx - vw / 2, 0, W - vw)
-    y0 = clamp(cy - vh / 2, 0, big.height / K - vh)
-    crop = big.crop((int(x0 * K), int(y0 * K), int((x0 + vw) * K), int((y0 + vh) * K)))
-    img = crop.resize((W, H), Image.BILINEAR)
+    u = easeio(t / dur)
+    z = mix(z0, z1, u)
+    f1 = f1 or f0
+    fx, fy = mix(f0[0], f1[0], u), mix(f0[1], f1[1], u)
+    mid = (band[0] + band[1]) / 2
+    ox, oy = W / 2 - fx * z, mid - fy * z
+    img = Image.new('RGB', (W, H), DARK)
+    img.paste(big.resize((round(W * z), round(big.height / K * z)), Image.BILINEAR), (round(ox), round(oy)))
+    d = ImageDraw.Draw(img, 'RGBA')
+    sx = lambda v: v / K * z + ox
+    sy = lambda v: v / K * z + oy
     if hl is not None:
-        d = ImageDraw.Draw(img, 'RGBA')
         for n, (a, b, c, e) in enumerate(small):
             k = clamp(hl * len(small) - n)
             if k <= 0:
                 continue
-            sx = lambda v: (v / K - x0) * z
-            sy = lambda v: (v / K - y0) * z
             d.rectangle((sx(a) - 6, sy(b) - 4, sx(a) + (sx(c) - sx(a)) * k + 6, sy(e) + 2),
                         fill=(255, 214, 0, 95))
     if tick is not None:                                  # dấu ✓ lần lượt cạnh "không lưu"
-        d = ImageDraw.Draw(img, 'RGBA')
         for n, (a, b, c, e) in enumerate(items[1:]):
             k = clamp(tick * len(items[1:]) - n)
             if k <= 0:
                 continue
-            sx = lambda v: (v / K - x0) * z
-            sy = lambda v: (v / K - y0) * z
             cx, cy, r = sx(c) + 70, (sy(b) + sy(e)) / 2, 34 * min(z, 1.6) * (0.6 + 0.4 * k)
             d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(52, 168, 83, int(255 * k)))
             d.line([(cx - r * 0.45, cy), (cx - r * 0.1, cy + r * 0.38), (cx + r * 0.5, cy - r * 0.38)],
                    fill=(255, 255, 255, int(255 * k)), width=max(4, int(r / 4)))
+    if keep:
+        ka = 255 * mix(keep_k[0], keep_k[1], clamp(u * 3))
+        _veil(d, int(clamp(oy + keep[0] * z, band[0], band[1])), int(clamp(oy + keep[1] * z, band[0], band[1])), ka)
+    _veil(d, band[0], band[1], 255)
     if z < 1.15:
         toolbar(img, True)
     return label(img)
@@ -259,7 +278,7 @@ def mo_an_danh(t, dur):
     k = seg(t, 1.5, 0.45)
     if k <= 0:
         return label(light)
-    dark = page_view(max(0, t - 1.5), dur - 1.5, 1.0, 1.0, (W / 2, H / 2))
+    dark = page_view(max(0, t - 1.5), dur - 1.5, 0.79, 0.79, (W / 2, 915))
     out = Image.composite(dark, light, _wipe(k))
     return out
 
@@ -277,9 +296,8 @@ def go_qua(t, dur):
     """Gõ "quà sinh nhật bí mật" vào ô địa chỉ ẩn danh, gợi ý hiện dần."""
     q = 'quà sinh nhật bí mật'
     n = int(clamp((t - 0.15) / 1.5) * len(q))
-    img = page_view(dur, dur, 1.0, 1.0, (W / 2, H / 2))
+    img = Image.new('RGB', (W, H), DARK)
     d = ImageDraw.Draw(img, 'RGBA')
-    d.rectangle((0, 250, W, H), fill=DARK)
     toolbar(img, True, q[:n], caret=int(t * 3) % 2 == 0 or n < len(q), focus=True)
     sug = ['quà sinh nhật bí mật cho người yêu', 'quà sinh nhật bí mật cho mẹ', 'quà sinh nhật bí mật giá rẻ',
            'quà sinh nhật bí mật tự làm']
@@ -287,7 +305,7 @@ def go_qua(t, dur):
         a = seg(t, 0.5 + k * 0.22, 0.3) if n > 3 else 0
         if a <= 0:
             continue
-        y = 400 + k * 150
+        y = 440 + k * 105
         d.ellipse((70, y - 26, 118, y + 22), outline=(*GREY, int(255 * a)), width=6)
         d.line((112, y + 16, 130, y + 34), fill=(*GREY, int(255 * a)), width=6)
         d.text((170, y), s, font=font(44, 'Regular'), fill=(*LIGHT, int(255 * a)), anchor='lm')
@@ -301,18 +319,18 @@ KEYS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 def keyboard(img, hot=''):
     """Bàn phím tối ở nửa dưới; phím vừa gõ sáng lên."""
     d = ImageDraw.Draw(img, 'RGBA')
-    d.rectangle((0, 1180, W, H), fill=(41, 42, 45))
+    d.rectangle((0, 830, W, H), fill=(41, 42, 45))
     base = {'à': 'a', 'á': 'a', 'ậ': 'a', 'ậ': 'a', 'í': 'i', 'ì': 'i', 'ê': 'e', 'ệ': 'e', 'ă': 'a', 'â': 'a'}
     hot = base.get(hot, hot)
     for r, row in enumerate(KEYS):
         kw = 96
         x0 = (W - len(row) * (kw + 8)) / 2
         for k, ch in enumerate(row):
-            x, y = x0 + k * (kw + 8), 1230 + r * 150
+            x, y = x0 + k * (kw + 8), 850 + r * 82
             on = ch == hot
-            d.rounded_rectangle((x, y, x + kw, y + 126), 14, fill=(120, 124, 130) if on else (66, 68, 72))
-            text(d, ch, x + kw / 2, y + 63, 50, (255, 255, 255), 'Regular')
-    d.rounded_rectangle((250, 1690, W - 250, 1816), 14, fill=(255, 255, 255, 90) if hot == ' ' else (66, 68, 72))
+            d.rounded_rectangle((x, y, x + kw, y + 72), 12, fill=(120, 124, 130) if on else (66, 68, 72))
+            text(d, ch, x + kw / 2, y + 36, 46, (255, 255, 255), 'Regular')
+    d.rounded_rectangle((250, 1096, W - 250, 1146), 12, fill=(255, 255, 255, 90) if hot == ' ' else (66, 68, 72))
 
 
 @scene('dong_tab', 2.4)
@@ -329,7 +347,8 @@ def dong_tab(t, dur):
     if a > 0:
         d.rounded_rectangle((x, 380, x + 780, 1160), 36, fill=(*PANEL, a))
         d.text((x + 40, 440), 'quà sinh nhật bí mật', font=font(42, 'SemiBold'), fill=(*LIGHT, a), anchor='lm')
-        d.text((x + 730, 440), '✕', font=font(42, 'SemiBold'), fill=(*LIGHT, a), anchor='mm')
+        for dy in (-16, 16):                     # dấu đóng thẻ (font không có ký tự ✕)
+            d.line((x + 714, 440 - dy, x + 746, 440 + dy), fill=(*LIGHT, a), width=5)
         d.rounded_rectangle((x + 24, 500, x + 756, 1136), 24, fill=(*DARK, a))
         for k in range(5):
             d.rounded_rectangle((x + 70, 570 + k * 110, x + 70 + (600 - k * 70), 612 + k * 110), 14,
@@ -350,10 +369,10 @@ def lich_su(t, dur):
     d = ImageDraw.Draw(img, 'RGBA')
     status(d, False)
     text(d, 'Lịch sử', 90, 170, 52, (32, 33, 36), 'ExtraBold', 'lm')
-    d.rounded_rectangle((60, 310, W - 60, 420), 55, fill=(241, 243, 244))
-    text(d, 'Tìm trong lịch sử', 130, 365, 40, (95, 99, 104), 'Regular', 'lm')
+    d.rounded_rectangle((60, 400, W - 60, 510), 55, fill=(241, 243, 244))
+    text(d, 'Tìm trong lịch sử', 130, 455, 40, (95, 99, 104), 'Regular', 'lm')
     a = seg(t, 0.25, 0.4)
-    y = 620 - 40 * a
+    y = 660 - 40 * a
     d.rounded_rectangle((W / 2 - 150, y, W / 2 + 150, y + 300), 30, outline=(*GREY, int(255 * a)), width=6)
     for k in range(3):
         d.rounded_rectangle((W / 2 - 100, y + 60 + k * 70, W / 2 + 100 - k * 40, y + 90 + k * 70), 12,
@@ -363,34 +382,43 @@ def lich_su(t, dur):
     return label(img)
 
 
+def _small_block():
+    """Tâm và hai mép trên/dưới của khối chữ nhỏ (tọa độ trang)."""
+    _, small, _ = ntp_page(1.0)
+    top, bot = small[0][1] - 14, small[-1][3] + 10
+    return (small[0][0] + SMALL_W / 2, (top + bot) / 2), (top, bot)
+
+
+PAGE_MID = (W / 2, 1036)     # giữa đoạn tiêu đề trang -> dòng chữ nhỏ
+
+
 @scene('trang_an_danh', 2.2)
 def trang_an_danh(t, dur):
-    """Trang mở đầu ẩn danh, cuộn nhẹ lên để lộ dòng chữ nhỏ."""
-    return page_view(t, dur, 1.0, 1.06, (W / 2, H / 2 + 260), top_scroll=-260)
+    """Trang mở đầu ẩn danh (từ dòng tiêu đề tới dòng chữ nhỏ), trượt nhẹ lên."""
+    return page_view(t, dur, 0.78, 0.80, (W / 2, 1000), PAGE_MID, band=BAND_HEAD)
 
 
 @scene('zoom_chu_nho', 2.4)
 def zoom_chu_nho(t, dur):
-    """Phóng to vào dòng chữ nhỏ cuối trang."""
-    _, small, _ = ntp_page(1.0)
-    cx, cy = (small[0][0] + SMALL_W / 2), (small[0][1] + small[-1][3]) / 2
-    return page_view(t, dur, 1.05, 1.85, (cx, cy - 60))
+    """Phóng to vào dòng chữ nhỏ cuối trang, phần còn lại mờ dần."""
+    c, keep = _small_block()
+    return page_view(t, dur, 0.80, 1.75, PAGE_MID, c, band=BAND_HEAD, keep=keep, keep_k=(0, 1))
 
 
 @scene('khong_luu', 2.2)
 def khong_luu(t, dur):
     """Phóng vào mục "Chrome sẽ không lưu": ba dấu ✓ hiện lần lượt (chỉ máy của bạn không lưu)."""
     _, _, items = ntp_page(1.0)
-    cy = (items[0][1] + items[-1][3]) / 2
-    return page_view(t, dur, 1.3, 1.5, (300, cy - 40), tick=clamp((t - 0.25) / (dur - 0.7)))
+    top, bot = items[0][1] - 14, items[-1][3] + 10
+    c = (455, (top + bot) / 2)
+    return page_view(t, dur, 1.22, 1.34, c, keep=(top, bot), tick=clamp((t - 0.25) / (dur - 0.7)))
 
 
 @scene('doc_chu', 2.6)
 def doc_chu(t, dur):
     """Đang phóng to: bút dạ quang quét qua dòng chữ nhỏ, chữ "kể cả Google" sáng lên cuối cùng."""
-    _, small, _ = ntp_page(1.0)
-    cx, cy = (small[0][0] + SMALL_W / 2), (small[0][1] + small[-1][3]) / 2
-    return page_view(t, dur, 1.85, 1.95, (cx, cy - 60), hl=clamp((t - 0.2) / (dur - 0.6)))
+    c, keep = _small_block()
+    return page_view(t, dur, 1.75, 1.83, c, band=BAND_HEAD, keep=keep, hl=clamp((t - 0.2) / (dur - 0.6)))
 
 
 @scene('so_do_du_lieu', 2.4)
@@ -398,10 +426,10 @@ def so_do_du_lieu(t, dur):
     """Sơ đồ: từ điện thoại ẩn danh, dữ liệu vẫn chạy tới trang web, Google và nhà mạng."""
     img = Image.new('RGB', (W, H), NAVY)
     d = ImageDraw.Draw(img, 'RGBA')
-    px, py = W / 2, 1020
+    px, py = W / 2, 960
     d.rounded_rectangle((px - 120, py - 190, px + 120, py + 190), 40, fill=DARK, outline=(90, 96, 110), width=6)
     incog(d, px, py - 10, 130, LIGHT)
-    boxes = [('Trang web', 210, 700), ('Google', W / 2, 620), ('Nhà mạng', W - 210, 700)]
+    boxes = [('Trang web', 210, 620), ('Google', W / 2, 560), ('Nhà mạng', W - 210, 620)]
     for k, (name, bx, by) in enumerate(boxes):
         a = seg(t, 0.15 + k * 0.2, 0.35)
         hot = k == 1
@@ -430,7 +458,7 @@ def xoa_du_lieu(t, dur):
     d = ImageDraw.Draw(img, 'RGBA')
     n = 6
     for k in range(n):
-        y = 600 + k * 100
+        y = 560 + k * 100
         s = clamp((t - 0.3 - k * 0.22) / 0.35)
         gone = clamp((t - 0.55 - k * 0.22) / 0.3)
         a = int(255 * (1 - gone))

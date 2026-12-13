@@ -72,7 +72,7 @@ Chủ không tự quay, nên không bắt buộc. Nếu sau này có bản quay 
 2. Gõ "quà sinh nhật bí mật" trong ô tìm kiếm (thay giao diện vẽ ở `hook`).
 3. Đóng thẻ ẩn danh, mở ⋮ → Lịch sử: không có mục vừa tìm (thay `close`).
 
-## Bản 2 (13/12/2026): 20 hình, không cảnh người quay
+## Bản 2 (13/12/2026): 20 hình, chủ không quay gì
 
 Chủ dự án chốt: AI tự dựng trọn video, chủ không quay gì. Luật số hình đo trên 5 video viral
 (15+ hình khác nhau mỗi 35 giây, 1,5–2 giây một hình, không lặp hình) nên mỗi câu tách 1–2 hình.
@@ -85,7 +85,9 @@ Danh sách hình và từ khóa tải: `tai-nguyen.json`.
   "…" vì chưa đối chiếu nguyên văn tiếng Việt trên máy thật. Menu "Thẻ ẩn danh mới", trang "Lịch sử",
   màn chuyển thẻ cũng là vẽ lại, tên mục có thể khác chút theo máy.
 - `so_do_du_lieu`: ba nơi vẫn thấy dữ liệu (trang web, Google, nhà mạng) theo CH-EN/CH-HOW.
-- `st_*` là clip kho miễn phí tải theo từ khóa: chỉ làm hình ẩn dụ (tàng hình, sóng xóa dấu chân,
-  búa tòa, máy hủy giấy, cả nhà ở phòng khách), không chứng minh dữ kiện nào.
-- `anh_toa_an`: ảnh tư liệu tòa liên bang Mỹ (câu 8, vụ kiện ở tòa khu Bắc California theo WIN).
-  Nếu Commons chỉ có tòa nhà khác thì ghi rõ trong credits là ảnh minh họa tòa liên bang.
+- Bảy cảnh đời thật là clip quay thật từ Pixabay (Pixabay Content License, tác giả ghi trong
+  `assets/credits.json`): `st_thu_gian`, `st_tang_hinh`, `st_luot_nhanh`, `st_dau_chan`, `st_bua_toa`,
+  `st_go_phim` (thay cảnh máy hủy giấy: Pixabay không có), `st_gia_dinh`. Chỉ là hình ẩn dụ, không chứng
+  minh dữ kiện nào; người trong clip không liên quan tới Google hay vụ kiện.
+- `anh_toa_an`: ảnh Tòa nhà Liên bang Phillip Burton, San Francisco, trên biển ghi "United States Court House"
+  (Sam Wheeler, CC BY-SA 3.0, Commons). Câu 8, vụ kiện ở tòa khu Bắc California theo WIN.

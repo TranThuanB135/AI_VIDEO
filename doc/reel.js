@@ -91,11 +91,16 @@ async function rlFetch(url) {
   return im;
 }
 
+/* chuyển cảnh: hình mới chồng mờ dần lên hình cũ (hình cũ vẫn chạy), không chớp trắng, không giật zoom */
+const RL_MO = 0.3;
+
 /* render.py gọi hàm này thay cho draw(t): nạp xong khung video cần dùng rồi mới vẽ */
 window.drawAsync = async t => {
   if (TL.items.some(i => i.beats)) {
-    const list = rlList(), url = list.length ? rlClipUrl(list[rlAt(list, t)], t) : '';
+    const list = rlList(), i = list.length ? rlAt(list, t) : -1, url = i >= 0 ? rlClipUrl(list[i], t) : '';
     if (url) RL.frame = await rlFetch(url);
+    const old = i > 0 && t - list[i].from < RL_MO ? rlClipUrl(list[i - 1], t) : '';
+    if (old) RL.prev = await rlFetch(old);
   }
   return window.draw(t);
 };
@@ -146,11 +151,12 @@ function rlPhoto(g, key, view, extra, scaleOut) {
 const rlMix = (a, b, p) => [0, 1, 2].map(i => (a[i] === undefined ? 1 : a[i]) +
   ((b[i] === undefined ? 1 : b[i]) - (a[i] === undefined ? 1 : a[i])) * p);
 
+/* mép trên che nhẹ: che đậm thì nền tối thành gần đen ở mọi khung, fbcheck.py báo video có viền */
 function rlScrim(g, dim) {
   g.fillStyle = 'rgba(6,9,16,' + dim + ')';
   g.fillRect(0, 0, VW, VH);
   const top = g.createLinearGradient(0, 0, 0, 720);
-  top.addColorStop(0, 'rgba(4,6,12,.80)'); top.addColorStop(0.55, 'rgba(4,6,12,.55)');
+  top.addColorStop(0, 'rgba(4,6,12,.22)'); top.addColorStop(0.42, 'rgba(4,6,12,.55)');
   top.addColorStop(1, 'rgba(4,6,12,0)');
   g.fillStyle = top; g.fillRect(0, 0, VW, 720);
   const mid = g.createLinearGradient(0, 920, 0, VH);
@@ -411,7 +417,8 @@ function drawReel(t) {
   const own = typeof SCENE !== 'undefined' && v === b && !v.clip;
   const prevLens = prev && prev.v.k === 'lens' && v.k === 'lens' && prev.v.img === v.img;
   const cut = i > 0 && !prevLens && !own;
-  const punch = cut ? 0.14 * (1 - ease(clamp(tau / 0.4))) : 0;
+  const mo = cut && tau < RL_MO ? easeIO(clamp(tau / RL_MO)) : 1;   // 0 = còn hình cũ, 1 = hình mới
+  const punch = 0;
   const view = rlMix(v.frm || [0.5, 0.5, 1], v.to || (v.clip ? [0.5, 0.5, 1.04] : [0.5, 0.5, 1.12]), p);
   const g = $('rlbg').getContext('2d');
   if (own) {
@@ -425,14 +432,27 @@ function drawReel(t) {
     if (url && !RL.cache.has(url)) rlFetch(url).catch(() => {});
     if (im) { photos.__clip = im; key = '__clip'; } else key = '';
   }
+  let dim = v.dim || 0;
+  if (mo < 1) {                       // vẽ hình cũ trước, tiếp tục đúng chuyển động của nó
+    const o = prev.v, q = clamp((t - prev.from) / (prev.to - prev.from));
+    let old = o.img;
+    if (o.clip) {
+      const url = rlClipUrl(prev, t), im = RL.cache.get(url) || RL.prev;
+      if (im) { photos.__prev = im; old = '__prev'; } else old = '';
+    }
+    rlPhoto(g, old, rlMix(o.frm || [0.5, 0.5, 1], o.to || (o.clip ? [0.5, 0.5, 1.04] : [0.5, 0.5, 1.12]), q), 0);
+    dim = (o.dim || 0) + (dim - (o.dim || 0)) * mo;
+    g.globalAlpha = mo;
+  }
   const map = rlPhoto(g, key, view, punch);
+  g.globalAlpha = 1;
 
   if (v.shatter !== undefined) {
     const c = rlCue(x, v.shatter, 0, 1);
     rlShatter(g, key, view, punch, 0.7 * easeIO(clamp((t - c) / 1.1)), t);
   }
   if (v.gather !== undefined) rlShatter(g, key, view, punch, 1 - easeIO(clamp((tau - 0.15) / 1.3)), t);
-  rlScrim(g, v.dim || 0);
+  rlScrim(g, dim);
   if (v.k === 'lens') rlLens(g, x, prevLens, map(v.point[0], v.point[1]), tau, t);
   }
 
@@ -457,6 +477,6 @@ function drawReel(t) {
   });
 
   rlCaption(x, t);
-  $('rlflash').style.opacity = cut ? 0.55 * (1 - clamp(tau / 0.2)) : 0;
+  $('rlflash').style.opacity = 0;
   $('rlprog').firstChild.style.width = (100 * clamp(t / TL.total)) + '%';
 }

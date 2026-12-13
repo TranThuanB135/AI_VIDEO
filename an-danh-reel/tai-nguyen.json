@@ -1,5 +1,5 @@
 {
- "ghi_chu": "Mọi hình của reel, không có cảnh người quay tay. Chạy: python tai_nguyen.py ../an-danh-reel --tat-ca (cần Keys/pexels.txt hoặc Keys/pixabay.txt cho clip st_*; Commons không cần khóa). Xong thì XEM assets/_sheet.jpg: hình nào lệch ý câu thì --doi <khoa> để lấy ứng viên kế. Ảnh google đã có sẵn trong assets (Commons, CC BY-SA 2.0).",
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. mk_* là giao diện vẽ lại (mockup.py); st_* là clip người/vật thật tải từ Pixabay (Keys/pixabay.txt). Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg.",
  "muc": [
   {
    "key": "mk_mo_an_danh",
@@ -37,34 +37,27 @@
    "key": "st_thu_gian",
    "loai": "clip",
    "nguon": [
-    "pexels",
-    "pixabay",
-    "commons"
+    "pixabay"
    ],
    "tim": [
-    "woman relaxing on couch using phone at night",
-    "person scrolling phone in bed dark room"
+    "woman smartphone bed",
+    "phone night"
    ],
    "giay_toi_thieu": 3,
-   "can": "Câu 3: một người thư thái lướt điện thoại buổi tối",
-   "tranh": "chữ hoặc logo trên màn hình điện thoại"
+   "can": "Câu 3: một người thật thư thái lướt điện thoại buổi tối"
   },
   {
    "key": "st_tang_hinh",
    "loai": "clip",
    "nguon": [
-    "pexels",
-    "pixabay",
-    "commons"
+    "pixabay"
    ],
    "tim": [
-    "man in hoodie walking into darkness",
-    "silhouette disappearing in fog",
-    "person fading into shadow"
+    "silhouette walking dark",
+    "man walking fog"
    ],
    "giay_toi_thieu": 3,
-   "can": "Câu 3: một bóng người biến vào bóng tối (ý \"tàng hình\")",
-   "tranh": "cảnh rùng rợn, vũ khí"
+   "can": "Câu 3: bóng người thật khuất dần vào tối/sương (ý \"tàng hình\")"
   },
   {
    "key": "mk_trang_an_danh",
@@ -86,17 +79,14 @@
    "key": "st_luot_nhanh",
    "loai": "clip",
    "nguon": [
-    "pexels",
-    "pixabay",
-    "commons"
+    "pixabay"
    ],
    "tim": [
-    "scrolling smartphone screen fast close up",
-    "thumb scrolling phone feed"
+    "scrolling smartphone",
+    "finger phone screen"
    ],
    "giay_toi_thieu": 3,
-   "can": "Câu 5: ngón tay lướt màn hình thật nhanh, không đọc",
-   "tranh": "chữ đọc được trên màn hình, logo mạng xã hội"
+   "can": "Câu 5: ngón tay thật lướt màn hình nhanh"
   },
   {
    "key": "mk_khong_luu",
@@ -110,17 +100,14 @@
    "key": "st_dau_chan",
    "loai": "clip",
    "nguon": [
-    "pexels",
-    "pixabay",
-    "commons"
+    "pixabay"
    ],
    "tim": [
-    "waves washing away footprints on sand",
-    "footprints on beach wave erase"
+    "footprints sand wave",
+    "beach waves sand"
    ],
    "giay_toi_thieu": 3,
-   "can": "Câu 6: sóng xóa dấu chân trên cát (ý \"không lưu dấu vết\")",
-   "tranh": "người trong khung"
+   "can": "Câu 6: sóng xóa dấu chân trên cát"
   },
   {
    "key": "mk_doc_chu",
@@ -156,33 +143,27 @@
    "key": "st_bua_toa",
    "loai": "clip",
    "nguon": [
-    "pexels",
-    "pixabay",
-    "commons"
+    "pixabay"
    ],
    "tim": [
-    "judge gavel strike close up",
-    "gavel courtroom"
+    "gavel",
+    "judge hammer"
    ],
    "giay_toi_thieu": 3,
-   "can": "Câu 8: búa phán quyết gõ xuống",
-   "tranh": "mặt người rõ"
+   "can": "Câu 8: búa phán quyết gõ xuống"
   },
   {
-   "key": "st_huy_giay",
+   "key": "st_go_phim",
    "loai": "clip",
    "nguon": [
-    "pexels",
-    "pixabay",
-    "commons"
+    "pixabay"
    ],
    "tim": [
-    "paper shredder shredding documents",
-    "shredding paper close up"
+    "finger keyboard",
+    "typing laptop"
    ],
    "giay_toi_thieu": 3,
-   "can": "Câu 9: máy hủy giấy đang hủy tài liệu",
-   "tranh": "chữ đọc được trên giấy"
+   "can": "Câu 9: ngón tay thật bấm phím (ý bấm xóa)"
   },
   {
    "key": "mk_xoa_du_lieu",
@@ -196,17 +177,14 @@
    "key": "st_gia_dinh",
    "loai": "clip",
    "nguon": [
-    "pexels",
-    "pixabay",
-    "commons"
+    "pixabay"
    ],
    "tim": [
-    "family sitting on sofa living room evening",
-    "parents and kids at home watching tv"
+    "family sofa",
+    "family living room"
    ],
    "giay_toi_thieu": 3,
-   "can": "Câu 10: cả nhà ở phòng khách buổi tối, không ai để ý điện thoại",
-   "tranh": "cảnh quảng cáo quá dàn dựng"
+   "can": "Câu 10: cả nhà thật ở phòng khách"
   },
   {
    "key": "mk_bieu_tuong",
