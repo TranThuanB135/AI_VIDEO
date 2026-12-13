@@ -1,0 +1,47 @@
+{
+ "giot_lcd": {
+  "title": "File:WaterdropletLCD.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/WaterdropletLCD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/58/WaterdropletLCD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1640,
+  "h": 1126,
+  "tw": 1920,
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jaaner",
+  "credit": "Own work",
+  "desc": "Photo of a LCD screen, where individual pixels can be seen. Also, through the water droplet, you can see the RGB subpixels that make up each individual pixel.",
+  "date": "2010-07-28",
+  "page": "https://commons.wikimedia.org/wiki/File%3AWaterdropletLCD.JPG"
+ },
+ "phone": {
+  "title": "File:Hand holding (Unsplash).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hand_holding_%28Unsplash%29.jpg/1920px-Hand_holding_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/26/Hand_holding_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 5041,
+  "h": 3356,
+  "tw": 1920,
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Samson Vowles [1]",
+  "credit": "https://unsplash.com/photos/dL18CiQUcxU\n\narchive copy at the Wayback Machine",
+  "desc": "Antigua Guatemala, Guatemala",
+  "date": "2017-01-16",
+  "page": "https://commons.wikimedia.org/wiki/File%3AHand_holding_%28Unsplash%29.jpg"
+ },
+ "sunflower": {
+  "title": "File:Sunflower from Silesia2.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sunflower_from_Silesia2.jpg/1920px-Sunflower_from_Silesia2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sunflower_from_Silesia2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 2434,
+  "h": 1697,
+  "tw": 1920,
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Pudelek (Edit by Yzmo)",
+  "credit": "Own work",
+  "desc": "Sunflower (Helianthus L). Słonecznik",
+  "date": "2007-09",
+  "page": "https://commons.wikimedia.org/wiki/File%3ASunflower_from_Silesia2.jpg"
+ }
+}
