@@ -197,11 +197,22 @@ def short_rules(S, CONF):
     return res + viral_rules(S, CONF)
 
 
+def voice_rule(CONF):
+    """Giọng mặc định là 11max (Cừu Ngộ Đạo). edge-tts chỉ khi chủ dự án yêu cầu rõ."""
+    voice = str(CONF.get('voice', ''))
+    from tts_11max import is_11max
+    good = is_11max(voice) or bool(CONF.get('giong_mien_phi'))
+    detail = voice if good else ('voice=%r không phải 11max; xóa dòng voice để về giọng '
+                                  'Cừu Ngộ Đạo, hoặc thêm giong_mien_phi=True nếu chủ đã yêu cầu edge-tts' % voice)
+    return good, 'giọng đọc là 11max (edge-tts chỉ khi được yêu cầu)', detail
+
+
 def check_script(topic):
     import docfilm
     S, MEDIA, CONF = docfilm.load(topic)
     short = CONF['kind'] == 'short'
     print('\n== KỊCH BẢN ==')
+    ck(*voice_rule(CONF))
     n_say = sum(len(x['say'].split()) for x in S)
     wpm = 165 * (1 + int(str(CONF['rate']).rstrip('%')) / 100.0)
     if short:

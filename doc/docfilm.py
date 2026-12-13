@@ -34,8 +34,10 @@ CONF = dict(
     era=(1900, 2030),              # khoảng năm của thanh thời gian
     marks=[],                      # các mốc năm in trên thanh thời gian
     # Giọng chủ dự án đã chọn: "Cừu Ngộ Đạo" qua 11max (TỐN CREDIT).
-    # edge-tts (miễn phí, chỉ khi được yêu cầu): 'vi-VN-NamMinhNeural' hoặc 'vi-VN-HoaiMyNeural'
+    # edge-tts (miễn phí) CHỈ khi chủ dự án yêu cầu rõ: đặt voice='vi-VN-NamMinhNeural'
+    # kèm giong_mien_phi=True, thiếu cờ này thì check.py và run.py chặn lại.
     voice='11max:minimax:4a8dd237-7f2d-4419-a48a-cfd6bfd1f914',
+    giong_mien_phi=False,          # True = chủ dự án đã yêu cầu dùng edge-tts thay 11max
     rate='+16%',                   # nhịp edge-tts; với 11max chỉ dùng để ước lượng thời lượng
     tts_model='speech-2.8-hd',     # chỉ dùng cho 11max
     tts_speed=1.0,                 # nhịp đọc 11max (1.0 = bình thường); `rate` không có tác dụng với 11max

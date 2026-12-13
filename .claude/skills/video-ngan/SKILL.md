@@ -32,7 +32,7 @@ hình ảnh" và "chắp ghép văn bản". Chi tiết ở `references/kiem-tien
 ## 0. Mặc định đã chốt với chủ dự án — không hỏi lại
 
 - **Chỉ một bản dọc 1080×1920.**
-- **Giọng "Cừu Ngộ Đạo" qua 11max.** Tốn credit: đúng **1,15 credit mỗi ký tự** lời đọc,
+- **Giọng "Cừu Ngộ Đạo" qua 11max, kể cả bản thử.** Không đặt `voice=` trong `script.py`; edge-tts chỉ khi chủ yêu cầu rõ. Tốn credit: đúng **1,15 credit mỗi ký tự** lời đọc,
   khoảng **15,5 credit mỗi giây** phim xong.
 - **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè. Không ra Desktop.
 - **Không xin thích, chia sẻ** — trong lời đọc, trên màn hình, trong `title.txt`.
@@ -146,11 +146,14 @@ gần cuối mỗi beat, ghép thành `output/_nhap/<chu-de>/xem-thu.jpg`, đo s
 danh sách móc câu + kịch bản + `research.md` → bản nháp chuyển động cả lô → thời lượng thật + credit còn lại
 → bảng số đo + thư mục giao.
 
-**Không có khóa 11max**, hoặc muốn nghe thử không tốn credit: đặt `conf(voice='vi-VN-NamMinhNeural')`
-để dùng edge-tts miễn phí, và nói rõ đây là **bản thử giọng máy**, chưa phải giọng Cừu Ngộ Đạo.
-edge-tts chưa có giấy phép thương mại rõ ràng (xem VIDEOS.md), nên đăng thật thì dựng lại bằng 11max.
-Máy chủ đám mây của Claude hiện chặn cả máy chủ giọng edge-tts lẫn việc tải Chromium, nên chưa dựng được
-ở đó; dựng trên máy Windows của chủ.
+**Giọng luôn là 11max, kể cả bản dựng thử.** Không tự chọn edge-tts vì thiếu khóa, vì muốn tiết kiệm
+hay vì đang ở máy chủ đám mây: bản xem thử miễn phí là `preview.py` (không tiếng, không gửi gì lên 11max).
+Thiếu `Keys\key.txt` thì dừng ở `preview.py` và báo chủ dự án, không đổi giọng.
+Chỉ khi **chủ dự án yêu cầu rõ** giọng máy miễn phí mới đặt `conf(voice='vi-VN-NamMinhNeural', giong_mien_phi=True)`,
+và nói rõ đó là bản thử giọng máy. Thiếu `giong_mien_phi=True` thì `check.py` và `run.py` chặn lại.
+edge-tts chưa có giấy phép thương mại rõ ràng (xem VIDEOS.md), nên bản đăng luôn dựng bằng 11max.
+Không viết dòng `voice=` vào `script.py` của reel mới: để trống là giọng Cừu Ngộ Đạo.
+Máy chủ đám mây của Claude chặn việc tải Chromium, nên dựng trên máy Windows của chủ.
 
 ### CPU
 

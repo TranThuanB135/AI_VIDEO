@@ -21,9 +21,7 @@ conf(kind='short',
      logo='',
      cta=[],
      follow='',
-     # Bản dựng thử: giọng edge-tts miễn phí, không tốn credit.
-     # Đăng thật thì xóa dòng voice này để về giọng Cừu Ngộ Đạo (11max, khoảng 550 credit).
-     voice='vi-VN-NamMinhNeural',
+     # Giọng: mặc định Cừu Ngộ Đạo qua 11max (khoảng 550 credit), không đặt voice ở đây.
      topic_why={
          'sai': 'Nhiều người tin tab ẩn danh giấu mình khỏi mọi người, kể cả Google; '
                 'chính trang trợ giúp Chrome nói việc thu dữ liệu của trang web và Google không đổi.',

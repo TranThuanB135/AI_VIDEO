@@ -92,6 +92,10 @@ def preflight(topic, scenes, conf):
         hit = BAIT.search(text)
         if hit:
             errors.append('%s xin thích/chia sẻ: "%s"' % (where, hit.group(0)))
+    from check import voice_rule
+    good, label, detail = voice_rule(conf)
+    if not good:
+        errors.append(detail)
     if conf['kind'] == 'short':
         from check import short_rules
         errors += ['%s: %s' % (label, detail) for good, label, detail in short_rules(scenes, conf) if not good]

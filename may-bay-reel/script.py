@@ -22,9 +22,7 @@ conf(kind='short',
      logo='',
      cta=[],
      follow='',
-     # Bản dựng thử: giọng edge-tts miễn phí, không tốn credit.
-     # Đăng thật thì xóa dòng voice này để về giọng Cừu Ngộ Đạo (11max, khoảng 640 credit).
-     voice='vi-VN-NamMinhNeural',
+     # Giọng: mặc định Cừu Ngộ Đạo qua 11max (khoảng 640 credit), không đặt voice ở đây.
      topic_why={
          'sai': 'Nhiều người lên máy bay vẫn quên bật chế độ máy bay.',
          'vn': 'Ở Việt Nam dùng thiết bị phát sóng trên tàu bay khi không được phép bị phạt 3–5 triệu đồng; '

@@ -40,8 +40,9 @@ python run.py ..\an-danh-reel               # giọng + phụ đề + dựng + k
 ```
 
 `run.py` làm hết: giọng đọc, nhạc nền, phụ đề, dựng 1080x1920, `check.py`, rồi giao vào `output\`
-và tự chạy `fbcheck.py`. Giọng lấy theo `voice=` trong `script.py`: `vi-VN-NamMinhNeural` là edge-tts
-miễn phí (cần mạng), bỏ dòng đó là giọng 11max (tốn credit, cần `Keys\key.txt`).
+và tự chạy `fbcheck.py`. Giọng mặc định là Cừu Ngộ Đạo qua 11max (tốn credit, cần `Keys\key.txt`).
+Muốn giọng máy edge-tts miễn phí thì phải đặt cả `voice='vi-VN-NamMinhNeural'` lẫn `giong_mien_phi=True`
+trong `conf()`; thiếu cờ đó `run.py` dừng trước khi dựng.
 Đăng xong thì đổi tên thư mục thêm `-done` để `fbcheck.py` chặn đăng lại.
 
 ## Chạy
