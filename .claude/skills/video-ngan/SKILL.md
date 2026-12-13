@@ -192,7 +192,9 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
 
 - **`"nguon": "mockup"`** + `"canh"`: giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
   `doc/mockup.py` (Pillow, không cần trình duyệt), có nhãn "Hình minh họa". `python mockup.py --list`
-  xem các cảnh có sẵn; đề tài mới thì viết thêm cảnh vào `mockup.py` (hàm `draw(t, dur)` + `@scene`).
+  xem các cảnh có sẵn; đề tài mới thì viết cảnh vào một file riêng `doc/canh/<ten_reel>.py` (hàm `draw(t, dur)` + `@scene`,
+  tiền tố tên cảnh riêng cho mỗi reel). `mockup.py` tự nạp mọi file trong `doc/canh/`; đồ dùng chung (trang Cài đặt
+  iOS/Android, màn hình chat, cuộc gọi, khiên, ổ khóa, `nav()` đi qua nhiều trang) nằm ở `doc/canh/_chung.py`.
   Chữ trên giao diện chỉ lấy câu đã kiểm trong `research.md`; chưa chắc nguyên văn thì để "…".
   Hoạt cảnh tự co giãn cho vừa `"giay"`, nên đặt `"giay"` ≈ thời lượng cut ước + 0,3.
 - **`"nguon": ["pixabay"]`** (hoặc thêm `"pexels"`, `"commons"`) + `"tim"`: clip/ảnh miễn phí tự tải,

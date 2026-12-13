@@ -789,6 +789,13 @@ def hoi_kiem_tien(t, dur):
     return label(img)
 
 
+# ── Cảnh của các reel sau (13/12/2026): mỗi reel một file trong doc/canh/, chạy trong không gian tên
+# của file này nên dùng thẳng được scene, text, label, _phone... File _chung.py (helper dùng chung) chạy trước.
+import glob as _glob
+for _f in sorted(_glob.glob(os.path.join(HERE, 'canh', '*.py'))):
+    exec(compile(open(_f, encoding='utf-8').read(), _f, 'exec'), globals())
+
+
 def frame(name, t, dur=None):
     """Khung ở giây t của cảnh dài `dur`. Hoạt cảnh được co/giãn để chạy trọn trong `dur`."""
     fn, d0 = SCENES[name]

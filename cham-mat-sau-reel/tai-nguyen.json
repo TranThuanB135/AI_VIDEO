@@ -1,0 +1,161 @@
+{
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. mk_* là mặt lưng điện thoại dáng chung và trang Cài đặt VẼ LẠI theo tên mục tiếng Việt (doc/canh/cham_mat_sau.py, không logo táo); st_* là clip người thật tải từ Pixabay (Keys/pixabay.txt). Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_cam_iphone là giây 0: phải thấy rõ tay người thật cầm điện thoại.",
+ "muc": [
+  {
+   "key": "st_cam_iphone",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand holding smartphone close up",
+    "woman holding phone in hand"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: tay người thật cầm điện thoại (cut nguoi=True), thấy rõ ngay khung đầu",
+   "tranh": "logo táo hoặc logo hãng to, rõ; chữ nước ngoài to; mặt người quay rõ đang khóc"
+  },
+  {
+   "key": "mk_go_lung",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_go_lung",
+   "giay": 0.9,
+   "can": "Câu 1: mặt lưng điện thoại, hai cú gõ tỏa vòng sóng"
+  },
+  {
+   "key": "mk_chup_man_hinh",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_chup_man_hinh",
+   "giay": 1.5,
+   "can": "Câu 1: màn hình nháy trắng, ảnh chụp thu về góc"
+  },
+  {
+   "key": "mk_hai_nut",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_hai_nut",
+   "giay": 2.4,
+   "can": "Câu 2: hai ngón bấm hai nút cạnh máy cùng lúc, dấu X"
+  },
+  {
+   "key": "st_vuot_man_hinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "finger swiping smartphone screen",
+    "scrolling on phone close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: ngón tay vuốt màn hình điện thoại",
+   "tranh": "logo táo hoặc logo hãng to, rõ; chữ nước ngoài to; mặt người quay rõ đang khóc"
+  },
+  {
+   "key": "mk_ios14",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_ios14",
+   "giay": 3.0,
+   "can": "Câu 3: hai thẻ \"iOS 14 trở lên\", \"iPhone 8 trở lên\" có dấu tích"
+  },
+  {
+   "key": "st_luot_dien_thoai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "person using smartphone cafe",
+    "young woman using phone outdoors"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: người thật dùng điện thoại",
+   "tranh": "logo táo hoặc logo hãng to, rõ; chữ nước ngoài to; mặt người quay rõ đang khóc"
+  },
+  {
+   "key": "st_tim_trong_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man looking at phone confused",
+    "person searching on smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: người thật nhìn điện thoại, vẻ đang tìm",
+   "tranh": "logo táo hoặc logo hãng to, rõ; chữ nước ngoài to; mặt người quay rõ đang khóc"
+  },
+  {
+   "key": "mk_khong_camera",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_khong_camera",
+   "giay": 2.4,
+   "can": "Câu 4: ô Camera bị gạch, mũi tên sang ô Trợ năng"
+  },
+  {
+   "key": "mk_duong_dan",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_duong_dan",
+   "giay": 4.4,
+   "can": "Câu 5: Cài đặt → Trợ năng → Cảm ứng → Chạm vào mặt sau"
+  },
+  {
+   "key": "mk_chon_chup",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_chon_chup",
+   "giay": 2.1,
+   "can": "Câu 6: Chạm hai lần → dấu ✓ ở Chụp ảnh màn hình"
+  },
+  {
+   "key": "st_cam_may_cuoi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman smiling looking at phone",
+    "happy man using smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: người thật cầm máy, vẻ hài lòng",
+   "tranh": "logo táo hoặc logo hãng to, rõ; chữ nước ngoài to; mặt người quay rõ đang khóc"
+  },
+  {
+   "key": "st_up_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone face down on table",
+    "putting smartphone on wooden table"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7: điện thoại úp trên bàn hoặc tay đặt máy xuống bàn",
+   "tranh": "logo táo hoặc logo hãng to, rõ; chữ nước ngoài to; mặt người quay rõ đang khóc"
+  },
+  {
+   "key": "mk_lung_la_nut",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_lung_la_nut",
+   "giay": 2.4,
+   "can": "Câu 7: điện thoại úp trên bàn, mặt lưng hiện viền nút bấm"
+  },
+  {
+   "key": "mk_hoi_ba_lan",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cm_hoi_ba_lan",
+   "giay": 2.7,
+   "can": "Thẻ cuối: ba vòng sóng trên mặt lưng, dấu hỏi"
+  }
+ ]
+}

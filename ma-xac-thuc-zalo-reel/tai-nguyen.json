@@ -1,0 +1,183 @@
+{
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. mk_* là màn hình chat, trang bình chọn, cài đặt VẼ LẠI kiểu chung (doc/canh/ma_xac_thuc_zalo.py), không logo Zalo, mã xác thực luôn che bằng chấm; st_* là clip người thật tải từ Pixabay (Keys/pixabay.txt). Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_doc_tin_nhan là giây 0: phải thấy rõ người thật cầm điện thoại.",
+ "muc": [
+  {
+   "key": "st_doc_tin_nhan",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman reading message smartphone",
+    "young man texting on phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: người thật cầm điện thoại đọc tin nhắn (cut nguoi=True), thấy rõ tay hoặc mặt ngay khung đầu",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_tin_binh_chon",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_tin_binh_chon",
+   "giay": 1.2,
+   "can": "Câu 1: tin nhắn bạn bè kèm đường dẫn \"Bình chọn ảnh đẹp\", ngón chạm đường dẫn"
+  },
+  {
+   "key": "st_bam_link",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "finger tapping smartphone screen",
+    "hand touching phone screen close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1: ngón tay thật chạm vào màn hình điện thoại"
+  },
+  {
+   "key": "mk_trang_binh_chon",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_trang_binh_chon",
+   "giay": 3.0,
+   "can": "Câu 2: trang bình chọn, chạm Bình chọn, ô \"Nhập mã xác thực\" bật lên"
+  },
+  {
+   "key": "mk_ma_den",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_ma_den",
+   "giay": 2.4,
+   "can": "Câu 2: thông báo mã xác thực đăng nhập trên màn hình khóa, số bị che"
+  },
+  {
+   "key": "st_go_ma",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "typing on smartphone close up",
+    "woman typing phone keyboard"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: tay gõ trên bàn phím điện thoại"
+  },
+  {
+   "key": "mk_nhap_ma",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_nhap_ma",
+   "giay": 1.2,
+   "can": "Câu 3: gõ chấm vào ô mã, chạm Xác nhận"
+  },
+  {
+   "key": "mk_khong_phai",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_khong_phai",
+   "giay": 3.9,
+   "can": "Câu 4: thẻ \"Mã bình chọn\" bị gạch, lật thành \"Mã đăng nhập\""
+  },
+  {
+   "key": "mk_bao_canh_bao",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_bao_canh_bao",
+   "giay": 2.1,
+   "can": "Câu 5: trang tin vẽ lại (không tên báo) với hai dấu hiệu cảnh báo"
+  },
+  {
+   "key": "st_doc_bao",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man reading news on phone",
+    "person reading smartphone serious"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: người thật đọc tin trên điện thoại, vẻ nghiêm",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_may_khac",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_may_khac",
+   "giay": 2.7,
+   "can": "Câu 6: mã bay từ điện thoại của bạn sang máy tính lạ, máy lạ báo đã đăng nhập"
+  },
+  {
+   "key": "st_may_tinh_la",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hands typing laptop dark room",
+    "typing on laptop keyboard night"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: tay gõ máy tính trong phòng tối (không thấy mặt)",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_chia_khoa",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_chia_khoa",
+   "giay": 2.1,
+   "can": "Câu 6: chìa khóa mang dãy mã mở ổ khóa tài khoản"
+  },
+  {
+   "key": "mk_thiet_bi",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_thiet_bi",
+   "giay": 3.9,
+   "can": "Câu 7: Cài đặt → Tài khoản và bảo mật → Thiết bị đăng nhập → Đăng xuất máy lạ"
+  },
+  {
+   "key": "mk_doi_mat_khau",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_doi_mat_khau",
+   "giay": 1.2,
+   "can": "Câu 7: đổi mật khẩu, dấu tích xanh"
+  },
+  {
+   "key": "st_lo_lang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "worried woman looking at phone",
+    "shocked man looking at smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: người thật nhìn điện thoại, vẻ lo",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_tin_tu_ban",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_tin_tu_ban",
+   "giay": 2.4,
+   "can": "Câu 8: tin nhờ bình chọn bay từ tài khoản của bạn tới mọi người trong danh bạ"
+  },
+  {
+   "key": "mk_hoi_binh_chon",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zl_hoi_binh_chon",
+   "giay": 3.0,
+   "can": "Thẻ cuối: phiếu bình chọn có dấu hỏi"
+  }
+ ]
+}
