@@ -60,6 +60,11 @@ CONF = dict(
     hook_q='',                     # người xem thắc mắc gì ngay sau câu 1
     answer_at=0,                   # câu số mấy (đếm từ 1, cả video) trả lời thắc mắc đó; phải >= 3
     hook_kind='',                  # kiểu câu mở (13/12/2026): 'cam' lời cấm rồi làm ngược, 'dau-tien', 'ban' đặt người xem vào tình huống
+    # 3 giây đầu (13/12/2026): vì sao người xem dừng lướt. 'dang-xay-ra' việc đang diễn ra chưa biết kết cục,
+    # 'chuyen-cua-ban' chuyện của chính người xem / sợ thiệt, 'canh-la' cảnh lạ trước mắt,
+    # 'doan' người xem được đoán hoặc tự xếp hạng, 'loi-ich' thấy lợi ích ngay trong 3 giây.
+    mo_dau='',
+    mo_dau_canh='',                # người xem THẤY gì ở giây 0, ~1,5 và tới giây 3 (tả bằng lời)
 )
 
 

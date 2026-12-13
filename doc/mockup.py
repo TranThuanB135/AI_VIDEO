@@ -493,6 +493,302 @@ def bieu_tuong(t, dur):
     return label(img)
 
 
+# ── Reel "ảnh chuyển khoản giả" (bill-gia-reel/, 13/12/2026) ──
+# Ứng dụng ngân hàng VẼ LẠI kiểu chung, không logo, không tên ngân hàng thật nào. Số tiền và mã giao dịch
+# trên hình là số minh họa, không đọc thành lời.
+GREEN, MINT, INK = (22, 163, 74), (220, 252, 231), (17, 24, 39)
+BILL_ROWS = [('Người nhận', 'NGUYEN THI LAN'), ('Số tiền', '2.450.000 VND'),
+             ('Mã giao dịch', 'FT2634 7781 9902'), ('Thời gian', '21:14  13/12/2026')]
+
+
+def _bank_logo(d, cx, cy, r, col=GREEN):
+    """Logo ngân hàng chung (hai vòng lồng nhau), không giống ngân hàng thật nào."""
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=col)
+    d.ellipse((cx - r * 0.55, cy - r * 0.55, cx + r * 0.55, cy + r * 0.55), outline=(255, 255, 255), width=max(3, int(r / 7)))
+
+
+def bill(k=1.0, ticks=0.0):
+    """Biên lai "Chuyển tiền thành công" (ảnh RGBA 800x1040 ở tỉ lệ k). ticks: dấu ✓ cạnh từng dòng, 0..1."""
+    w, h = int(800 * k), int(1040 * k)
+    img = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, 'RGBA')
+    d.rounded_rectangle((0, 0, w - 1, h - 1), int(46 * k), fill=(255, 255, 255, 255))
+    d.rounded_rectangle((0, 0, w - 1, int(150 * k)), int(46 * k), fill=GREEN)
+    d.rectangle((0, int(100 * k), w - 1, int(150 * k)), fill=GREEN)
+    _bank_logo(d, 90 * k, 75 * k, 38 * k, (255, 255, 255))
+    d.ellipse((90 * k - 12 * k, 75 * k - 12 * k, 90 * k + 12 * k, 75 * k + 12 * k), fill=GREEN)
+    d.text((150 * k, 75 * k), 'Ngân hàng', font=font(44 * k, 'ExtraBold'), fill=(255, 255, 255), anchor='lm')
+    cx, cy, r = w / 2, 290 * k, 78 * k
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=MINT)
+    d.ellipse((cx - r * 0.72, cy - r * 0.72, cx + r * 0.72, cy + r * 0.72), fill=GREEN)
+    d.line([(cx - 26 * k, cy + 2 * k), (cx - 6 * k, cy + 22 * k), (cx + 30 * k, cy - 20 * k)],
+           fill=(255, 255, 255), width=int(13 * k), joint='curve')
+    d.text((cx, 430 * k), 'Chuyển tiền thành công', font=font(50 * k, 'ExtraBold'), fill=INK, anchor='mm')
+    d.text((cx, 515 * k), '2.450.000 VND', font=font(68 * k, 'ExtraBold'), fill=GREEN, anchor='mm')
+    boxes = []
+    for n, (a, b) in enumerate(BILL_ROWS):
+        y = (640 + n * 95) * k
+        d.line((60 * k, y - 40 * k, w - 60 * k, y - 40 * k), fill=(229, 231, 235), width=max(1, int(2 * k)))
+        d.text((60 * k, y), a, font=font(32 * k, 'Regular'), fill=(107, 114, 128), anchor='lm')
+        d.text((w - 60 * k, y), b, font=font(34 * k, 'SemiBold'), fill=INK, anchor='rm')
+        boxes.append((60 * k, y - 30 * k, w - 60 * k, y + 30 * k))
+        q = clamp(ticks * len(BILL_ROWS) - n)
+        if q > 0:
+            tx, tr = w - 25 * k, 17 * k * (0.6 + 0.4 * q)
+            d.ellipse((tx - tr, y - tr, tx + tr, y + tr), fill=(*GREEN, int(255 * q)))
+    return img, boxes
+
+
+def _paste_card(img, card, cx, cy, scale=1.0, angle=0.0, shadow=True):
+    c = card.resize((max(1, int(card.width * scale)), max(1, int(card.height * scale))), Image.BICUBIC)
+    if angle:
+        c = c.rotate(angle, resample=Image.BICUBIC, expand=True)
+    x, y = int(cx - c.width / 2), int(cy - c.height / 2)
+    if shadow:
+        sh = Image.new('RGBA', c.size, (0, 0, 0, 0))
+        sh.putalpha(c.getchannel('A').point(lambda a: int(a * 0.45)))
+        sh = sh.filter(ImageFilter.GaussianBlur(18))
+        img.paste((0, 0, 0), (x + 10, y + 26), sh.getchannel('A'))
+    img.paste(c, (x, y), c)
+
+
+def _phone(img, cx, cy, wpx, screen=None, tilt=0.0):
+    """Khung điện thoại cầm tay (viền đen bo góc) chứa ảnh `screen`."""
+    hpx = int(wpx * 2.05)
+    ph = Image.new('RGBA', (wpx + 40, hpx + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ph)
+    d.rounded_rectangle((0, 0, wpx + 39, hpx + 39), 70, fill=(20, 20, 22, 255))
+    if screen is not None:
+        sc = screen.convert('RGBA').resize((wpx, hpx), Image.BICUBIC)
+        m = Image.new('L', (wpx, hpx), 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, wpx - 1, hpx - 1), 52, fill=255)
+        ph.paste(sc, (20, 20), m)
+    _paste_card(img, ph, cx, cy, 1.0, tilt)
+
+
+def _bill_screen(ticks=0.0):
+    sc = Image.new('RGB', (900, 1845), (240, 253, 244))
+    card, _ = bill(1.0, ticks)
+    _paste_card(sc, card, 450, 900, 1.02, shadow=False)
+    return sc
+
+
+@scene('bill_gia', 2.0)
+def bill_gia(t, dur):
+    """Màn hình "Chuyển tiền thành công" giơ lên sát mắt, rung nhẹ như đang cầm tay."""
+    img = Image.new('RGB', (W, H), (226, 232, 240))
+    u = ease(t / 0.6)
+    sx = 6 * math.sin(t * 7.0)
+    _phone(img, W / 2 + sx, mix(1700, 900, u), 740, _bill_screen(), tilt=mix(9, 2, u) + math.sin(t * 5) * 0.8)
+    return label(img)
+
+
+def _zoom_bill(t, dur, row0, row1, ticks=None):
+    """Phóng vào biên lai từ dòng row0 tới row1 (chỉ số BILL_ROWS; -1 = phần đầu có logo)."""
+    K = 1.28
+    card, boxes = bill(K, 1.0 if ticks is None else ticks)
+    img = Image.new('RGB', (W, H), (240, 253, 244))
+    ys = [75 * K] + [(b[1] + b[3]) / 2 for b in boxes]
+    u = easeio(t / dur)
+    fy = mix(ys[row0 + 1], ys[row1 + 1], u)
+    z = mix(1.0, 1.12, u)
+    c = card.resize((int(card.width * z), int(card.height * z)), Image.BICUBIC)
+    img.paste(c, (int(W / 2 - c.width / 2), int(775 - fy * z)), c)
+    d = ImageDraw.Draw(img, 'RGBA')
+    r = 230 + 10 * math.sin(t * 6)
+    d.ellipse((W / 2 - r, 775 - r, W / 2 + r, 775 + r), outline=(17, 24, 39, 200), width=14)
+    d.line((W / 2 + r * 0.7, 775 + r * 0.7, W / 2 + r * 1.25, 775 + r * 1.25), fill=(17, 24, 39, 220), width=34)
+    return label(img)
+
+
+@scene('soi_logo', 1.6)
+def soi_logo(t, dur):
+    """Kính lúp lướt từ logo xuống mã giao dịch: đủ cả."""
+    return _zoom_bill(t, dur, -1, 2, ticks=clamp(t / dur) * 0.75)
+
+
+@scene('soi_gio', 1.6)
+def soi_gio(t, dur):
+    """Kính lúp dừng ở dòng giờ chuyển, dấu ✓ cuối cùng hiện lên."""
+    return _zoom_bill(t, dur, 2, 3, ticks=0.75 + 0.25 * clamp(t / dur))
+
+
+def _app_home(balance='18.320.000 VND', refresh=0.0, rows=None):
+    img = Image.new('RGB', (W, H), (248, 250, 252))
+    d = ImageDraw.Draw(img, 'RGBA')
+    d.rectangle((0, 0, W, 640), fill=GREEN)
+    status(d, True)
+    _bank_logo(d, 110, 170, 44, (255, 255, 255))
+    d.ellipse((96, 156, 124, 184), fill=GREEN)
+    text(d, 'Ngân hàng', 180, 170, 46, (255, 255, 255), 'ExtraBold', 'lm')
+    text(d, 'Số dư tài khoản', 90, 440, 38, (220, 252, 231), 'Regular', 'lm')
+    text(d, balance, 90, 520, 78, (255, 255, 255), 'ExtraBold', 'lm')
+    if refresh > 0:
+        a = refresh * 720
+        d.arc((W - 190, 470, W - 110, 550), a, a + 270, fill=(255, 255, 255), width=9)
+    text(d, 'Lịch sử giao dịch', 90, 720, 44, INK, 'ExtraBold', 'lm')
+    rows = rows or [('Chuyển đến TIEN DIEN', '-640.000', 'Hôm qua 19:02'),
+                    ('Nhận từ TRAN VAN B', '+1.200.000', 'Hôm qua 11:40'),
+                    ('Thanh toán QR', '-85.000', '12/12 08:15')]
+    for n, (a, b, c) in enumerate(rows):
+        y = 800 + n * 150
+        d.rounded_rectangle((60, y, W - 60, y + 128), 28, fill=(255, 255, 255), outline=(226, 232, 240), width=2)
+        text(d, a, 100, y + 46, 36, INK, 'SemiBold', 'lm')
+        text(d, c, 100, y + 92, 30, (107, 114, 128), 'Regular', 'lm')
+        text(d, b, W - 100, y + 64, 40, GREEN if b.startswith('+') else (220, 38, 38), 'ExtraBold', 'rm')
+    return img
+
+
+@scene('mo_app', 1.8)
+def mo_app(t, dur):
+    """Màn hình khóa -> chạm biểu tượng ngân hàng -> ứng dụng mở ra."""
+    img = Image.new('RGB', (W, H), (30, 41, 59))
+    d = ImageDraw.Draw(img, 'RGBA')
+    status(d, True)
+    for k in range(8):
+        x, y = 175 + (k % 4) * 243, 560 + (k // 4) * 260
+        col = GREEN if k == 5 else (71, 85, 105)
+        d.rounded_rectangle((x - 80, y - 80, x + 80, y + 80), 40, fill=col)
+        if k == 5:
+            _bank_logo(d, x, y, 44, (255, 255, 255))
+            d.ellipse((x - 14, y - 14, x + 14, y + 14), fill=GREEN)
+    tap(img, 175 + 243, 820, clamp((t - 0.2) / 0.45))
+    k = seg(t, 0.55, 0.5)
+    if k > 0:
+        app = _app_home()
+        m = Image.new('L', (W, H), 0)
+        r = 2300 * k
+        ImageDraw.Draw(m).ellipse((418 - r, 820 - r, 418 + r, 820 + r), fill=255)
+        img = Image.composite(app, img, m)
+    return label(img)
+
+
+@scene('so_du_cu', 2.0)
+def so_du_cu(t, dur):
+    """Kéo làm mới: vòng xoay chạy, số dư và giao dịch trên cùng vẫn y như cũ."""
+    img = _app_home(refresh=clamp((t - 0.1) / 1.2) if t < 1.35 else 0.0)
+    d = ImageDraw.Draw(img, 'RGBA')
+    k = seg(t, 1.3, 0.4)
+    if k > 0:                                   # trong dải chữ an toàn của reel.js (y 400–1150)
+        d.rounded_rectangle((140, 640 - 60, W - 140, 640 + 10), 22, fill=(254, 226, 226, int(235 * k)))
+        text(d, 'Không có giao dịch mới', W / 2, 615, 36, (185, 28, 28), 'ExtraBold')
+    return label(img)
+
+
+@scene('sua_anh', 2.2)
+def sua_anh(t, dur):
+    """Trình sửa ảnh: biên lai là một tấm ảnh có khung cắt; con trỏ xóa tên người nhận và gõ tên khác."""
+    img = Image.new('RGB', (W, H), (23, 23, 23))
+    d = ImageDraw.Draw(img, 'RGBA')
+    status(d, True)
+    text(d, 'Sửa ảnh', W / 2, 160, 44, LIGHT, 'ExtraBold')
+    card, boxes = bill(1.0)
+    cd = ImageDraw.Draw(card, 'RGBA')
+    a0, b0, a1, b1 = boxes[0]
+    old, new = 'NGUYEN THI LAN', 'TEN CUA BAN'
+    u = clamp((t - 0.25) / 1.4)
+    cd.rectangle((a1 - 420, b0 + 4, a1 + 2, b1 - 4), fill=(255, 255, 255))
+    s = old[:int(len(old) * (1 - 2 * u))] if u < 0.5 else new[:int(len(new) * (2 * u - 1))]
+    f = font(34, 'SemiBold')
+    cd.text((a1, (b0 + b1) / 2), s, font=f, fill=INK, anchor='rm')
+    if int(t * 4) % 2 == 0:
+        cd.rectangle((a1 + 6, b0 + 8, a1 + 10, b1 - 8), fill=(37, 99, 235))
+    cd.rectangle((a1 - 430, b0 - 2, a1 + 14, b1 + 2), outline=(37, 99, 235), width=4)
+    _paste_card(img, card, W / 2, 800, 0.78, shadow=False)
+    x0, y0, x1, y1 = W / 2 - 312, 800 - 406, W / 2 + 312, 800 + 406
+    for (x, y) in ((x0, y0), (x1, y0), (x0, y1), (x1, y1)):           # khung cắt ảnh
+        d.line((x, y, x + (40 if x == x0 else -40), y), fill=(255, 255, 255), width=10)
+        d.line((x, y, x, y + (40 if y == y0 else -40)), fill=(255, 255, 255), width=10)
+    for n, s2 in enumerate(['Cắt', 'Chữ', 'Bút', 'Lọc']):
+        x = 180 + n * 240
+        d.rounded_rectangle((x - 90, 1330, x + 90, 1410), 40, fill=(55, 55, 55) if n != 1 else (37, 99, 235))
+        text(d, s2, x, 1370, 36, (255, 255, 255), 'SemiBold')
+    return label(img)
+
+
+@scene('bill_ra_lo', 1.8)
+def bill_ra_lo(t, dur):
+    """Biên lai bong ra như miếng dán: bên dưới chỉ là thư viện ảnh với tệp .jpg."""
+    img = Image.new('RGB', (W, H), (250, 250, 250))
+    d = ImageDraw.Draw(img, 'RGBA')
+    status(d, False)
+    text(d, 'Ảnh', 90, 170, 56, INK, 'ExtraBold', 'lm')
+    for k in range(9):
+        x, y = 70 + (k % 3) * 320, 470 + (k // 3) * 320
+        d.rounded_rectangle((x, y, x + 300, y + 300), 18, fill=[(203, 213, 225), (148, 163, 184), (226, 232, 240)][k % 3])
+    d.rounded_rectangle((70, 470, 370, 770), 18, outline=GREEN, width=8)
+    text(d, 'IMG_2114.jpg', 220, 820, 30, (71, 85, 105), 'SemiBold')
+    card, _ = bill(1.0)
+    u = ease(t / (dur * 0.85))
+    _paste_card(img, card, mix(W / 2, -260, u), mix(800, 520, u), mix(0.9, 0.55, u), angle=mix(0, 28, u))
+    return label(img)
+
+
+@scene('thong_bao_that', 2.0)
+def thong_bao_that(t, dur):
+    """Thông báo ngân hàng trượt xuống trên chính điện thoại của bạn: tiền đã vào."""
+    img = Image.new('RGB', (W, H), (15, 23, 42))
+    d = ImageDraw.Draw(img, 'RGBA')
+    status(d, True)
+    text(d, '21:16', W / 2, 330, 150, (255, 255, 255), 'SemiBold')
+    u = ease(t / 0.5)
+    y = mix(380, 560, u)
+    d.rounded_rectangle((50, y, W - 50, y + 250), 44, fill=(255, 255, 255, int(240 * u)))
+    _bank_logo(d, 130, y + 80, 34)
+    d.ellipse((118, y + 68, 142, y + 92), fill=(255, 255, 255))
+    text(d, 'Ngân hàng  •  vừa xong', 190, y + 80, 32, (71, 85, 105), 'SemiBold', 'lm')
+    text(d, '+2.450.000 VND', 90, y + 150, 58, GREEN, 'ExtraBold', 'lm')
+    text(d, 'Tài khoản của bạn vừa nhận tiền', 90, y + 210, 32, INK, 'Regular', 'lm')
+    k = seg(t, 0.9, 0.4)
+    if k > 0:
+        r = 70 * k
+        d.ellipse((W - 170 - r, y + 125 - r, W - 170 + r, y + 125 + r), fill=GREEN)
+        d.line([(W - 200, y + 125), (W - 178, y + 148), (W - 138, y + 102)], fill=(255, 255, 255), width=12)
+    return label(img)
+
+
+@scene('bill_cuoi', 2.0)
+def bill_cuoi(t, dur):
+    """Lại là tấm biên lai đầu video, nhưng giờ có nhãn "ẢNH": thứ duy nhất được gửi cho bạn."""
+    img = Image.new('RGB', (W, H), (226, 232, 240))
+    _phone(img, W / 2 + 4 * math.sin(t * 6), 900, 740, _bill_screen(), tilt=2 + math.sin(t * 4) * 0.8)
+    d = ImageDraw.Draw(img, 'RGBA')
+    k = seg(t, 0.5, 0.4)
+    if k > 0:
+        s = mix(1.4, 1.0, k)
+        w2, h2 = 260 * s, 110 * s
+        cx, cy = W / 2 + 250, 470
+        d.rounded_rectangle((cx - w2 / 2, cy - h2 / 2, cx + w2 / 2, cy + h2 / 2), 26, fill=(220, 38, 38, int(240 * k)))
+        d.text((cx, cy), 'ẢNH', font=font(64 * s, 'ExtraBold'), fill=(255, 255, 255, int(255 * k)), anchor='mm')
+    return label(img)
+
+
+@scene('hoi_kiem_tien', 2.6)
+def hoi_kiem_tien(t, dur):
+    """Thẻ cuối: điện thoại có chuông thông báo rung nhẹ, vòng sáng tỏa ra."""
+    img = Image.new('RGB', (W, H), (15, 23, 42))
+    glow = Image.new('L', (W, H), 0)
+    gd = ImageDraw.Draw(glow)
+    cx, cy = W / 2, 860
+    for j in range(3):
+        u = (t / 1.6 + j / 3.0) % 1.0
+        r = 220 + 400 * u
+        gd.ellipse((cx - r, cy - r, cx + r, cy + r), outline=int(120 * (1 - u)), width=10)
+    glow = glow.filter(ImageFilter.GaussianBlur(6))
+    img.paste(GREEN, (0, 0), glow)
+    d = ImageDraw.Draw(img, 'RGBA')
+    a = math.sin(t * 18) * 8 * (1 - clamp(t / dur))
+    bell = Image.new('RGBA', (360, 360), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(bell)
+    bd.pieslice((60, 40, 300, 280), 180, 360, fill=(255, 255, 255))
+    bd.rectangle((60, 160, 300, 250), fill=(255, 255, 255))
+    bd.rounded_rectangle((30, 240, 330, 280), 20, fill=(255, 255, 255))
+    bd.ellipse((145, 280, 215, 340), fill=(255, 255, 255))
+    bell = bell.rotate(a, resample=Image.BICUBIC)
+    img.paste(bell, (int(cx - 180), int(cy - 190)), bell)
+    return label(img)
+
+
 def frame(name, t, dur=None):
     """Khung ở giây t của cảnh dài `dur`. Hoạt cảnh được co/giãn để chạy trọn trong `dur`."""
     fn, d0 = SCENES[name]

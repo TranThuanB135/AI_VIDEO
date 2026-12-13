@@ -69,6 +69,23 @@ BIG = re.compile(r'(\d[\d.,]*)\s*(nghìn|ngàn|triệu|tỷ)?(\s+đồng)?', re.
 COMPARE = re.compile(r'\b(bằng|như|gấp|cỡ|tương đương|ngang|nặng hơn|dài hơn|to hơn)\b', re.I)
 
 
+# ── 3 giây đầu (13/12/2026): xem từng giây 0–3 của 15 short công nghệ mới (Mrwhosetheboss, Phone Repair
+# Guru, kênh Việt trên YouTube và Facebook) và 2 reel Dealy. Người xem dừng lướt vì trên hình ĐANG CÓ
+# CHUYỆN XẢY RA và chuyện đó dính tới họ, không phải vì chữ to. 12/13 video viral có mặt hoặc tay người
+# ngay giây đầu; hình ở giây 0,5 khác hẳn hình ở giây 3. Hai video ít view nhất trong mẫu và cả hai reel
+# Dealy cùng mở kiểu: câu hỏi sách giáo khoa trên hình gần như đứng yên, không người.
+OPEN_SEC = 3.0           # cửa sổ "3 giây đầu"
+OPEN_SWITCH_MAX = 2.0    # hình thứ hai phải bắt đầu trước giây này
+OPEN_KINDS = {           # conf(mo_dau=...): năm lý do người xem dừng lướt
+    'dang-xay-ra': 'việc đang diễn ra trên hình, chưa biết kết cục',
+    'chuyen-cua-ban': 'chuyện của chính người xem, sợ bị thiệt',
+    'canh-la': 'cảnh lạ ngay trước mắt',
+    'doan': 'người xem được đoán hoặc tự xếp hạng',
+    'loi-ich': 'thấy lợi ích ngay trong 3 giây',
+}
+YOU = re.compile(r'\bbạn\b', re.I)
+
+
 def sentences(S):
     """Mọi câu của phụ đề theo thứ tự, kèm beat của câu đó (None nếu mục không dùng beat)."""
     out = []
@@ -149,6 +166,44 @@ def visuals(S):
     return out
 
 
+def open_rules(S, CONF):
+    """Luật 3 giây đầu (13/12/2026). Trả về danh sách (đạt?, nhãn, chi tiết)."""
+    res = []
+    full, V = sentences_full(S), visuals(S)
+    if not full or not V:
+        return res
+    first = full[0][0]
+    kind = (CONF.get('mo_dau') or '').strip()
+    res.append((kind in OPEN_KINDS, '3 giây đầu theo một trong năm lý do dừng lướt',
+                ('mo_dau=%r: %s' % (kind, OPEN_KINDS[kind])) if kind in OPEN_KINDS
+                else "thiếu conf(mo_dau='%s')" % "'|'".join(OPEN_KINDS)))
+    canh = (CONF.get('mo_dau_canh') or '').strip()
+    res.append((len(canh.split()) >= 6, 'đã tả người xem THẤY gì ở giây 0–3',
+                canh or "thiếu conf(mo_dau_canh='giây 0: …; giây 1,5: …; tới giây 3: …')"))
+    if kind in ('chuyen-cua-ban', 'doan'):
+        res.append((bool(YOU.search(first)), 'câu 1 nói thẳng với người xem ("bạn")', '"%s"' % first))
+    v0 = V[0]
+    moving = v0['kind'] in ('clip', 'own') and not v0['static']
+    res.append((moving, 'giây 0 là hình đang chuyển động, không phải ảnh tĩnh',
+                '%s (%s)' % (v0['key'] or 'scene.js', 'đứng yên' if v0['static'] else v0['kind'])))
+    b0 = full[0][1] or {}
+    c0 = (b0.get('cuts') or [b0])[0]
+    person = bool(c0.get('nguoi')) and bool(c0.get('clip')) and not c0.get('own')
+    res.append((person, 'giây 0 có mặt hoặc tay người thật (clip quay, cut nguoi=True)',
+                c0.get('clip') or c0.get('img') or 'scene.js'))
+    starts, t = [], 0.0
+    for v in V:
+        starts.append(t)
+        t += v['sec']
+    n_open = len([x for x in starts if x < OPEN_SEC])
+    sw = starts[1] if len(starts) > 1 else None
+    res.append((n_open >= 2 and sw is not None and sw <= OPEN_SWITCH_MAX,
+                'hình đổi trước giây %.0f (giây 0,5 khác giây 3)' % OPEN_SWITCH_MAX,
+                '%d hình trong 3 giây đầu, hình 2 bắt đầu ở ~%s giây'
+                % (n_open, ('%.1f' % sw) if sw is not None else '?')))
+    return res
+
+
 def shot_rules(S):
     """Luật số hình, nhịp cắt, ảnh tĩnh, lặp hình (13/12/2026). Trả về danh sách (đạt?, nhãn, chi tiết)."""
     V = visuals(S)
@@ -188,7 +243,9 @@ def viral_rules(S, CONF):
     if not full:
         return res
     first, b0 = full[0][0], full[0][1]
-    res.append((not first.rstrip().endswith('?'), 'câu 1 là câu kể, không phải câu hỏi', '"%s"' % first))
+    ask = first.rstrip().endswith('?')
+    res.append((not ask or bool(YOU.search(first)), 'câu 1 không phải câu hỏi chung chung',
+                ('câu hỏi phải hỏi về "bạn" hoặc đổi thành câu kể: "%s"' % first) if ask else 'câu kể'))
     kind = (CONF.get('hook_kind') or '').strip()
     pat = HOOK_KINDS.get(kind)
     res.append((bool(pat and re.search(pat, first.lower())), 'câu 1 theo một trong ba kiểu mở',
@@ -206,6 +263,7 @@ def viral_rules(S, CONF):
                 longh.append('%s (%d tiếng)' % (b.get('k'), n))
     res.append((not longh, 'tiêu đề beat tối đa %d tiếng' % HEAD_MAX_WORDS, ', '.join(longh) or 'đạt'))
 
+    res += open_rules(S, CONF)
     res += shot_rules(S)
 
     at = int(CONF.get('answer_at') or 0)

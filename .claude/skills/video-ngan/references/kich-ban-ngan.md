@@ -7,7 +7,7 @@ người xem lướt qua.
 
 | Phần | Thời lượng | Nội dung |
 |---|---|---|
-| Móc câu | 0–3 giây | Khung đầu là hành động trên vật thật, **không chữ tiêu đề**. Câu 1 **dưới 12 từ**, là **câu kể** (lời cấm rồi làm ngược, lời hứa "đầu tiên", hoặc đặt người xem vào tình huống bằng "bạn"), **chưa có đáp án** |
+| Móc câu | 0–3 giây | Theo luật **3 giây đầu** trong SKILL.md: chọn một trong năm lý do dừng lướt (`mo_dau`), giây 0 là **tay hoặc mặt người thật** đang làm gì đó, hình đổi trước giây 2, **không chữ tiêu đề**. Câu 1 **dưới 12 từ**, là **câu kể** (lời cấm rồi làm ngược, lời hứa "đầu tiên", hoặc đặt người xem vào tình huống bằng "bạn") hoặc câu hỏi về chính người xem, **chưa có đáp án** |
 | Thân | tới khoảng 2/3 video | 6–9 câu ngắn, **2–3 giây một cảnh**, mỗi câu đẩy câu chuyện đi một bước. Chuyện cũ thì ảnh tư liệu kín khung; số lớn quy ra vật quen |
 | Đáp án | ở khoảng 2/3 | Câu `answer_at` bắt đầu ở 50–80% lời đọc |
 | Kết | phần còn lại | Một cảnh hậu quả hoặc việc làm ngay, rồi câu kết có **cú đảo nhỏ**; thẻ cuối hỏi một câu |

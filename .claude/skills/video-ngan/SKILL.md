@@ -7,9 +7,10 @@ description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels
 
 Cùng engine với phim tài liệu (`doc/`) nhưng chạy ở **chế độ `kind='short'`**.
 Đọc `doc/README.md` mục "Video ngắn" trước khi gõ lệnh.
-Mẫu để chép: **`an-danh-reel/`** bản 2 (theo đủ luật 12/12, công thức viral và luật số hình 13/12/2026:
-20 hình khác nhau trong ~32 giây, mỗi câu tách 1–2 hình bằng `cuts=[...]`, không có cảnh chủ quay;
-cảnh có người là 7 clip người thật từ Pixabay; mọi hình khai trong `tai-nguyen.json`). Các reel cũ (`may-bay-reel/` bản 4, `photo-reel/`, `charge-reel/`...)
+Mẫu để chép: **`bill-gia-reel/`** (reel đầu tiên theo luật **3 giây đầu** 13/12/2026: giây 0 là tay người thật,
+3 hình trong 3 giây đầu, 18 hình khác nhau, 0 ảnh tĩnh, mọi hình khai trong `tai-nguyen.json`).
+`an-danh-reel/` bản 2 vẫn đúng luật số hình nhưng **trượt luật 3 giây đầu** (giây 0 là giao diện vẽ, không có người):
+chép cách cắt hình, đừng chép cách mở đầu. Các reel cũ (`may-bay-reel/` bản 4, `photo-reel/`, `charge-reel/`...)
 dựng trước luật số hình nên `check.py` báo HỎNG phần "LUẬT VIDEO NGẮN"; chỉ chép cách viết lời, đừng chép
 cách cắt hình.
 
@@ -80,6 +81,44 @@ Chủ vẫn duyệt đủ kịch bản, hình và credit, chỉ là duyệt mộ
 Mỗi reel: **một ý duy nhất**, 30–45 giây, điều người xem **đang tưởng sai**, một lần **lật ý** giữa bài,
 một câu **dễ nhớ**, và câu hỏi cuối **trả lời đúng tiêu đề**.
 
+### 3 giây đầu: người xem cần gì để dừng lướt (13/12/2026, `check.py` và `run.py` chặn)
+
+Chủ dự án thấy hướng mở đầu cũ "sai sai" (9 reel đăng 10–13/12 chỉ 17–38% người xem ở lại quá 3 giây).
+Đã xem từng giây 0–3 của 15 short công nghệ mới (Mrwhosetheboss, Phone Repair Guru, kênh Việt trên YouTube và
+Facebook, cả vài video ít view để so) và 2 reel Dealy. Kết luận: **người xem dừng lướt vì trên hình đang có
+chuyện xảy ra và chuyện đó dính tới họ, không phải vì chữ to.** 12/13 video viral có mặt hoặc tay người ngay
+giây đầu; hình ở giây 0,5 khác hẳn hình ở giây 3. Hai video ít view nhất và **cả hai reel Dealy** cùng mở một
+kiểu: câu hỏi sách giáo khoa trên hình gần như đứng yên, không người, không hành động.
+
+Chọn **một trong năm lý do dừng lướt**, khai vào `conf(mo_dau=...)`:
+
+| `mo_dau` | Người xem dừng vì | Ví dụ thật (lượt xem khi xem, 13/12/2026) |
+|---|---|---|
+| `'dang-xay-ra'` | việc đang diễn ra, chưa biết kết cục | Mrwhosetheboss, điện thoại đang rơi ở giây 0 (7,7 triệu); Phone Repair Guru, dao đã kề vào pin (2,7 triệu) |
+| `'chuyen-cua-ban'` | chuyện của chính họ, sợ bị thiệt | Táo 247 "Lưu ý khi mua iP cũ" (108 nghìn); câu hỏi vẫn ổn nếu hỏi về "bạn" |
+| `'canh-la'` | cảnh lạ ngay trước mắt | Huawei: quả cam đặt cạnh nắm đấm (30 nghìn trong 2 ngày); nam châm hút vào điện thoại (8,5 triệu) |
+| `'doan'` | được đoán hoặc tự xếp hạng | "Từ Đồng lên Cao Thủ" (250 nghìn trong 6 ngày) |
+| `'loi-ich'` | thấy lợi ích ngay trong 3 giây | Táo 247 hình nền ẩn: ngón tay chạm ở giây 2,0, hình hiện ra ở giây 2,5 (253 nghìn) |
+
+Rồi **tả bằng lời** người xem thấy gì ở giây 0, khoảng giây 1,5 và tới giây 3: `conf(mo_dau_canh='giây 0: …; giây ~1: …; giây ~2: …')`.
+Viết câu đó trước khi chọn clip; nếu câu tả chỉ có "chữ hiện lên" hay "ảnh điện thoại" thì đổi cách mở.
+
+Máy kiểm (mục "LUẬT VIDEO NGẮN"; `run.py` dừng trước khi tốn credit nếu hỏng):
+
+| Luật | Cách khai / máy kiểm gì |
+|---|---|
+| Đã chọn lý do dừng lướt | `mo_dau` là một trong năm khóa trên |
+| Đã tả 3 giây đầu | `mo_dau_canh` ít nhất 6 tiếng |
+| `chuyen-cua-ban`, `doan` nói thẳng với người xem | câu 1 có "bạn" |
+| **Giây 0 là hình đang chuyển động** | hình đầu là đoạn video hoặc mockup, không phải ảnh tĩnh, không `static=True` |
+| **Giây 0 có tay hoặc mặt người thật** | cut đầu là `clip` quay thật (không `own=True`) và có `nguoi=True`. Người vẽ không tính (luật "người thật quay") |
+| **Hình đổi trước giây 2** | hình thứ hai bắt đầu trước giây 2 (ước theo số tiếng), và có ít nhất 2 hình trong 3 giây đầu |
+| Câu 1 không phải câu hỏi chung chung | câu kể, hoặc câu hỏi có "bạn" |
+
+Mẫu: `bill-gia-reel/` (giây 0 tay người thật giơ điện thoại, giây ~1,2 màn hình "Chuyển tiền thành công", giây ~2,5
+tay đưa túi hàng). Máy **không** kiểm được clip có thật sự thấy tay người không: mở `assets/_sheet.jpg` và
+`nhap.mp4` xem 3 giây đầu bằng mắt.
+
 ### Công thức video viral (13/12/2026, `check.py` và `run.py` chặn)
 
 Rút ra từ 5 short công nghệ 3,6–17 triệu lượt xem đã xem tận mắt từng khung (Phone Repair Guru,
@@ -88,7 +127,7 @@ Zack D. Films, FactTechz). Mỗi dòng dưới đây là một mục trong "LU�
 | Luật | Cách khai / máy kiểm gì |
 |---|---|
 | **Khung đầu là hành động thật**, không chữ tiêu đề, logo, lời chào | beat 1 không có `head`, `kick`, `label`; câu 1 không có "xin chào", "kênh", "hôm nay mình" |
-| **Câu 1 là câu kể**, không phải câu hỏi | câu 1 không kết bằng "?" |
+| **Câu 1 không phải câu hỏi chung chung** | câu 1 là câu kể; nếu kết bằng "?" thì phải hỏi về "bạn" (câu hỏi sách giáo khoa kiểu "Màn hình cảm ứng hoạt động thế nào?" bị chặn) |
 | Câu 1 theo **một trong ba kiểu** | `conf(hook_kind=...)`: `'cam'` lời cấm rồi làm ngược ("Apple khuyên đừng…", câu có đừng/khuyên/cấm/bảo), `'dau-tien'` lời hứa "đầu tiên", `'ban'` đặt người xem vào tình huống (câu có "bạn") |
 | **Đủ hình khác nhau** (đo 13/12: 5 video viral dùng 14–25 hình mỗi 35 giây) | số hình khác nhau ≥ thời lượng / 2,3 giây (reel 35 giây: **ít nhất 15, nên ~20**). Tách câu bằng beat `cuts=[...]` |
 | **Nhịp cắt 1,5–2 giây một hình** | ước 0,296 giây mỗi tiếng; trung bình mỗi hình 1,5–2,0 giây. Hình bắt đầu ở cụm từ `at='...'` trong câu |
@@ -108,8 +147,8 @@ phụ đề ở đáy vùng an toàn như `reel.js` đang làm (sát y=1248).
 
 ### Móc câu (`check.py` và `run.py` chặn)
 
-- **Câu 1 dưới 12 từ** (khoảng 3 giây), là **câu kể** theo một trong ba kiểu ở trên,
-  và **không chứa đáp án**.
+- **Câu 1 dưới 12 từ** (khoảng 3 giây), là **câu kể** theo một trong ba kiểu ở trên (hoặc câu hỏi về
+  chính người xem), và **không chứa đáp án**.
 - Trước khi gửi duyệt, khai `conf(hook_q='người xem thắc mắc gì sau câu 1', answer_at=<câu số mấy trả lời>)`.
   Đáp án nằm ở câu 1 hoặc 2 thì **viết lại**. Máy chỉ kiểm được số từ và số câu; việc câu 1 có lỡ nói
   đáp án hay không thì người viết phải tự đọc lại.
@@ -189,6 +228,8 @@ python tai_nguyen.py ../<ten> --bang          # ghép lại assets/_sheet.jpg sa
   không quay lại vẽ người.
 - Clip kho **không** đặt `own=True`; luật một phần ba hình tự làm vẫn phải đạt nhờ `mk_*`.
 - Clip có mặt người, nhất là trẻ em: đừng gán cho họ chuyện xấu trong câu đang đọc.
+- **Clip mở đầu** (giây 0) là clip người thật, đánh `nguoi=True` trên cut đầu (luật 3 giây đầu). Chọn ứng viên
+  thấy rõ tay hoặc mặt ngay khung đầu, không chọn clip mở bằng cảnh trống rồi người mới bước vào.
 
 **Giới hạn Pixabay** (100 lượt / 60 giây, giữ kết quả tìm 24 giờ, không tải hàng loạt, tải clip về máy
 mà dùng). `tai_nguyen.py` tự lo: cách nhau ít nhất 2 giây, tối đa 40 lượt/phút tính qua các lần chạy,
@@ -244,7 +285,9 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
 
 - [ ] **Khung 0 giây** là hành động trên vật thật, **không có chữ tiêu đề**. Ảnh bìa khi đăng thì chọn
       khung của beat 2 (có `head`), không dùng khung 0.
-- [ ] **3 giây đầu** có thứ chuyển động mạnh, và câu đầu là câu kể đụng tới cái người xem đang có.
+- [ ] **3 giây đầu** khớp đúng câu `mo_dau_canh`: giây 0 thấy tay/mặt người thật, trước giây 2 hình đã đổi,
+      giây 0,5 và giây 3 là hai hình khác hẳn nhau. Tự hỏi: người đang lướt có thấy **chuyện của mình** hoặc
+      **một việc đang xảy ra** chưa, hay chỉ thấy chữ?
 - [ ] Câu kết có **một cú đảo nhỏ**, hình cuối gần giống hình đầu.
 - [ ] Đọc riêng câu 1 và câu 2: **chưa lộ đáp án**. Đáp án tới đúng câu `answer_at`.
 - [ ] Ít nhất một phần ba thời lượng là hình tự làm; ảnh kho chỉ nằm làm nền.
