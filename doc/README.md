@@ -56,7 +56,8 @@ python run.py ../keyboard --ngang         # thêm khổ ngang, chỉ khi đượ
 - Chủ đề cần có `title.txt` (tiêu đề + mô tả + tối đa 5 hashtag, không link, không xin thích/chia sẻ).
 - Giao hàng: `output/<chu-de>-<yyyymmdd>/` gồm video, phụ đề, `title.txt`, `info.txt`.
   Dựng lại trong ngày thì ra `-2`, `-3`, không đè. Giao lại đúng bản cũ thì không tạo thư mục thừa.
-  Video giao trước 13/12/2026 vẫn ở `story/out/`.
+  Video giao trước 13/12/2026 nằm ở `story/out/`: `python chuyen_output.py` in ra sẽ chuyển gì,
+  `python chuyen_output.py --chuyen` chuyển thật sang `output/` (không đè, giữ đuôi `-done`, sửa link trong VIDEOS.md).
 - `run.py` giới hạn 2/3 số luồng CPU và ưu tiên thấp; số trình duyệt đổi bằng `DOC_WORKERS` (mặc định 2).
 
 Xem thử hình **trước khi tốn credit giọng đọc**:

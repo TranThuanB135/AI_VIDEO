@@ -45,4 +45,5 @@ output/
   may-bay-reel-20261212-done/  đổi tên thêm -done sau khi đăng
 ```
 
-Video giao trước 13/12/2026 vẫn ở `story/out/`. Chi tiết và cách chạy: [doc/README.md](doc/README.md).
+Video giao trước 13/12/2026 ở `story/out/` chuyển sang bằng `cd doc` rồi `python chuyen_output.py --chuyen`
+(chạy không có `--chuyen` trước để xem danh sách). Chi tiết và cách chạy: [doc/README.md](doc/README.md).
