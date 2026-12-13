@@ -1,6 +1,6 @@
 ---
 name: video-ngan
-description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels bằng ảnh thật có giấy phép kết hợp hoạt hình và chữ HTML (doc/reel.js), giọng 11max "Cừu Ngộ Đạo", phụ đề nung sẵn trong vùng an toàn, rồi giao vào story/out kèm title.txt. Dùng khi chủ dự án yêu cầu làm reel, video ngắn, video 20-45 giây, video giới thiệu kênh, hoặc khi sửa một video ngắn đã dựng bằng bộ doc ở chế độ kind='short'.
+description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels bằng ảnh thật có giấy phép kết hợp hoạt hình và chữ HTML (doc/reel.js), giọng 11max "Cừu Ngộ Đạo", phụ đề nung sẵn trong vùng an toàn, rồi giao vào output/<chu-de>-<yyyymmdd> kèm title.txt. Dùng khi chủ dự án yêu cầu làm reel, video ngắn, video 20-45 giây, video giới thiệu kênh, hoặc khi sửa một video ngắn đã dựng bằng bộ doc ở chế độ kind='short'.
 ---
 
 # Làm video ngắn cho Reels
@@ -34,7 +34,7 @@ hình ảnh" và "chắp ghép văn bản". Chi tiết ở `references/kiem-tien
 - **Chỉ một bản dọc 1080×1920.**
 - **Giọng "Cừu Ngộ Đạo" qua 11max.** Tốn credit: đúng **1,15 credit mỗi ký tự** lời đọc,
   khoảng **15,5 credit mỗi giây** phim xong.
-- **Giao vào `story/out/<slug>_<yyyymmdd>/`** kèm `title.txt`. Không ra Desktop.
+- **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè. Không ra Desktop.
 - **Không xin thích, chia sẻ** — trong lời đọc, trên màn hình, trong `title.txt`.
 - **Chủ dự án không tự quay.** Đừng đề xuất cảnh chủ cầm máy quay hay xuất hiện trong hình.
 - **Không bật nhãn AI** khi đăng (chốt 10/12/2026). Đã nói rủi ro một lần rồi, đừng nhắc lại.
@@ -139,7 +139,8 @@ python run.py ../<ten> --only deliver      # giao hàng + tự chạy fbcheck.py
 ```
 
 **`preview.py` là bước tiết kiệm nhất.** Với video dạng beat nó chụp khung đầu (ảnh bìa) và một khung
-gần cuối mỗi beat, ghép thành `<chu-de>/out/_xem-thu.jpg`, đo sẵn độ sáng và viền đen.
+gần cuối mỗi beat, ghép thành `output/_nhap/<chu-de>/xem-thu.jpg`, đo sẵn độ sáng và viền đen. `--video` ra
+`output/_nhap/<chu-de>/nhap.mp4`. Nháp mới đè nháp cũ; bản giao thì không bao giờ bị đè.
 
 **Chạy từng bước bằng `--only`**, đừng chạy một mạch, để báo chủ dự án theo mốc của lô:
 danh sách móc câu + kịch bản + `research.md` → bản nháp chuyển động cả lô → thời lượng thật + credit còn lại

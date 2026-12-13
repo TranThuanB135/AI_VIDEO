@@ -426,14 +426,15 @@ def main():
     short = CONF['kind'] == 'short'
     if work:
         check_audio(work, short)
-        # Soát đúng file của bản đang dựng: out/ có thể còn giữ phụ đề bản cũ (ví dụ <slug>-edge.srt)
-        named = os.path.join(topic, 'out', (CONF['slug'] or os.path.basename(topic)) + '.srt')
-        srt = [named] if os.path.exists(named) else glob.glob(os.path.join(topic, 'out', '*.srt'))
+        # Soát đúng file của bản đang dựng (<chu-de>/build/ban-dung/<slug>.srt, cách cũ: <chu-de>/out/),
+        # đừng vớ phụ đề bản cũ như <slug>-edge.srt
+        import paths
+        srt = paths.find_srt(topic, CONF['slug'] or os.path.basename(topic))
         if srt:
-            check_srt(srt[0])
+            check_srt(srt)
         else:
             print('\n== PHỤ ĐỀ ==')
-            ck(False, 'có file .srt trong <chu-de>/out', 'chạy make_srt.py')
+            ck(False, 'có file <slug>.srt trong <chu-de>/build/ban-dung', 'chạy run.py --only srt')
         check_frames(work, vert, short)
 
     print('\n' + '=' * 62)

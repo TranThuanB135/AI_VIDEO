@@ -1,17 +1,17 @@
 ---
 name: phim-tai-lieu
-description: Dựng phim tài liệu công nghệ tiếng Việt khổ dọc 9:16 cho điện thoại từ ảnh tư liệu thật có giấy phép, giọng 11max "Cừu Ngộ Đạo", nhạc nền, phụ đề, rồi giao vào story/out kèm title.txt để đăng. Dùng khi chủ dự án yêu cầu làm phim/video tài liệu về lịch sử một món đồ công nghệ (máy tính, chuột, điện thoại, màn hình...), hoặc khi sửa chữa, rút ngắn, thêm đoạn kết cho một phim đã dựng bằng bộ doc.
+description: Dựng phim tài liệu công nghệ tiếng Việt khổ dọc 9:16 cho điện thoại từ ảnh tư liệu thật có giấy phép, giọng 11max "Cừu Ngộ Đạo", nhạc nền, phụ đề, rồi giao vào output/<chu-de>-<yyyymmdd> kèm title.txt để đăng. Dùng khi chủ dự án yêu cầu làm phim/video tài liệu về lịch sử một món đồ công nghệ (máy tính, chuột, điện thoại, màn hình...), hoặc khi sửa chữa, rút ngắn, thêm đoạn kết cho một phim đã dựng bằng bộ doc.
 ---
 
 # Làm phim tài liệu công nghệ
 
 Engine ở `doc/`. Mỗi phim là một thư mục chủ đề `<tên>/` chỉ gồm
-`script.py` + `title.txt` + `assets/` + `out/` + `research.md`. Đọc `doc/README.md` trước khi gõ lệnh.
+`script.py` + `title.txt` + `assets/` + `research.md` (file tạm ở `build/`, không theo git). Đọc `doc/README.md` trước khi gõ lệnh.
 
 **Mặc định đã chốt với chủ dự án (07/12/2026), không hỏi lại:**
 - **Chỉ một bản dọc 1080×1920** cho điện thoại. Chỉ dựng ngang (`--ngang`) khi chủ yêu cầu.
 - **Giọng "Cừu Ngộ Đạo" qua 11max** (mặc định của `docfilm.py`, tốc độ 1.0). Tốn credit.
-- **Giao hàng vào `story/out/<slug>_<yyyymmdd>/`** kèm `title.txt`. Không chép ra Desktop.
+- **Giao hàng vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` (từ 13/12/2026; trước đó là `story/out/`). Không chép ra Desktop.
 - **Không xin thích, chia sẻ** trong lời đọc, trên màn hình hay trong `title.txt`.
 - **Chủ dự án không tự quay.** Đừng đề xuất cảnh chủ phải cầm máy quay hay xuất hiện trong hình.
 - **Không bật nhãn AI** khi đăng (chốt 10/12/2026), dù lời đọc là giọng máy.
@@ -107,12 +107,17 @@ hoặc cảnh tự quay.
 ### Giao hàng
 
 ```
-story/out/<slug>_<yyyymmdd>/    # ngày dựng
+output/<chu-de>-<yyyymmdd>/     # tên thư mục chủ đề + ngày dựng
   <slug>.mp4      bản dọc
   <slug>.srt
   title.txt
-story/out/_cu/                  # bản cũ bị thay, không xóa
+  info.txt        dựng lúc nào, giọng gì, dài bao nhiêu, commit nào
+output/<chu-de>-<yyyymmdd>-2/   # dựng lại trong ngày: thư mục mới, không đè bản trước
+output/_nhap/<chu-de>/          # bản nháp và bảng xem thử của preview.py
 ```
+
+Thư mục giao cũ `story/out/` vẫn được `fbcheck.py` đọc để chặn đăng lại. Đổi chỗ `output/` bằng biến
+môi trường `DOC_OUTPUT`. Mọi đường dẫn nằm trong `doc/paths.py`.
 
 Chỉ giao khi `check.py` không còn mục HỎNG. Sau đó cập nhật `VIDEOS.md`.
 

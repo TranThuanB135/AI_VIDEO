@@ -8,9 +8,41 @@ doc/          <- engine (chỗ này)
 keyboard/     <- chủ đề 1: Hành trình của bàn phím
   script.py                   kịch bản + cấu hình + danh sách ảnh
   assets/                     ảnh tải về + credits.json (nguồn, giấy phép)
-  out/                        phim và phụ đề xuất ra
   research.md                 kiểm chứng từng mốc lịch sử
+  build/                      file tạm, không cần mở (không theo git)
+    ban-dung/                 .srt và .mp4 vừa dựng, trước khi giao
+    tts11max/                 giọng 11max đã trả tiền, ĐỪNG XÓA
+output/       <- MỌI THỨ CẦN MỞ (không theo git)
+  _nhap/keyboard/             nhap.mp4 + xem-thu.jpg của preview.py
+  keyboard-20261213/          một lần dựng xong: <slug>.mp4, <slug>.srt, title.txt, info.txt
+  keyboard-20261213-2/        dựng lại trong cùng ngày, không đè bản trước
 ```
+
+Mọi đường dẫn nằm trong `paths.py`. Muốn `output/` ở ổ khác thì đặt biến môi trường
+`DOC_OUTPUT` (PowerShell: `$env:DOC_OUTPUT = "D:\Video\output"`).
+
+## Dựng một video hoàn chỉnh có tiếng trên máy Windows
+
+Cài một lần (PowerShell):
+
+```powershell
+winget install Gyan.FFmpeg            # mở lại cửa sổ PowerShell sau khi cài
+cd C:\Users\<ban>\source\repos\AI_VIDEO\doc
+pip install -r requirements.txt       # edge-tts, playwright, pillow, numpy
+```
+
+Chrome hoặc Edge cài sẵn là đủ, không cần `playwright install`. Rồi mỗi video:
+
+```powershell
+git pull
+python preview.py ..\an-danh-reel --video   # nháp không tiếng, không tốn credit -> output\_nhap\an-danh-reel\nhap.mp4
+python run.py ..\an-danh-reel               # giọng + phụ đề + dựng + kiểm + giao -> output\an-danh-reel-<ngày>\
+```
+
+`run.py` làm hết: giọng đọc, nhạc nền, phụ đề, dựng 1080x1920, `check.py`, rồi giao vào `output\`
+và tự chạy `fbcheck.py`. Giọng lấy theo `voice=` trong `script.py`: `vi-VN-NamMinhNeural` là edge-tts
+miễn phí (cần mạng), bỏ dòng đó là giọng 11max (tốn credit, cần `Keys\key.txt`).
+Đăng xong thì đổi tên thư mục thêm `-done` để `fbcheck.py` chặn đăng lại.
 
 ## Chạy
 
@@ -22,14 +54,16 @@ python run.py ../keyboard --ngang         # thêm khổ ngang, chỉ khi đượ
 ```
 
 - Chủ đề cần có `title.txt` (tiêu đề + mô tả + tối đa 5 hashtag, không link, không xin thích/chia sẻ).
-- Giao hàng: `story/out/<slug>_<yyyymmdd>/` gồm video, phụ đề, `title.txt`.
-  Bản đã giao mà bị thay thì chuyển sang `story/out/_cu/`.
+- Giao hàng: `output/<chu-de>-<yyyymmdd>/` gồm video, phụ đề, `title.txt`, `info.txt`.
+  Dựng lại trong ngày thì ra `-2`, `-3`, không đè. Giao lại đúng bản cũ thì không tạo thư mục thừa.
+  Video giao trước 13/12/2026 vẫn ở `story/out/`.
 - `run.py` giới hạn 2/3 số luồng CPU và ưu tiên thấp; số trình duyệt đổi bằng `DOC_WORKERS` (mặc định 2).
 
 Xem thử hình **trước khi tốn credit giọng đọc**:
 
 ```sh
-python preview.py ../intro                   # 9 khung rải đều -> <chu-de>/out/_xem-thu.jpg
+python preview.py ../intro                   # 9 khung rải đều -> output/_nhap/intro/xem-thu.jpg
+python preview.py ../intro --video           # nháp chuyển động không tiếng -> output/_nhap/intro/nhap.mp4
 python preview.py ../intro --at 2,7,12       # xem đúng mấy giây đang nghi
 python preview.py ../intro --n 16
 ```
@@ -49,11 +83,11 @@ python fetch_media.py ../keyboard --search "từ khóa"       # tìm thử trên
 python build_audio.py ../keyboard <lam-viec>
 python prefill.py ../keyboard <lam-viec> 0 3               # chạy 3 cửa sổ cho nhanh
 python render.py ../keyboard <lam-viec> [--vert] [--preview 10,60,120]
-python make_srt.py <lam-viec> ../keyboard/out/keyboard.srt
+python make_srt.py <lam-viec> ../keyboard/build/ban-dung/keyboard.srt
 python check.py ../keyboard <lam-viec> [--vert]            # CỔNG KIỂM CHỨNG
 ```
 
-Cần: FFmpeg, Chrome và `pip install edge-tts playwright pillow numpy`.
+Cần: FFmpeg, Chrome và `pip install -r requirements.txt` (edge-tts, playwright, pillow, numpy).
 
 - **Windows:** `winget install Gyan.FFmpeg`; Chrome hoặc Edge cài sẵn là được.
 - **Linux / macOS / máy chủ đám mây:** FFmpeg trong PATH (`apt install ffmpeg`). Không có Chrome thì

@@ -7,8 +7,10 @@ Chạy cả dây chuyền cho một chủ đề. Mặc định CHỈ dựng bả
   python run.py <chu-de> --ngang          # dựng THÊM khổ ngang (chỉ khi chủ dự án yêu cầu)
   python run.py <chu-de> --work D:\\tmp\\x  # chỉ định thư mục làm việc (mặc định %TEMP%\\doc_<tên>)
 
-Giao hàng: story/out/<slug>_<yyyymmdd>/ gồm <slug>.mp4, <slug>.srt, title.txt.
+Giao hàng: output/<chu-de>-<yyyymmdd>/ gồm <slug>.mp4, <slug>.srt, title.txt, info.txt.
+Dựng lại trong cùng ngày thì ra output/<chu-de>-<yyyymmdd>-2/, không đè bản trước.
 `title.txt` do người viết kịch bản soạn sẵn ở <chu-de>/title.txt.
+File tạm (.srt, .mp4 vừa dựng) nằm ở <chu-de>/build/ban-dung/. Xem doc/paths.py.
 
 CPU: tiến trình này và mọi tiến trình con chỉ dùng 2/3 số luồng, ở mức ưu tiên thấp.
 Vì vậy luôn dựng qua run.py, đừng gọi thẳng render.py.
@@ -16,7 +18,6 @@ Vì vậy luôn dựng qua run.py, đừng gọi thẳng render.py.
 Thư mục làm việc giữ giọng đọc đã tạo (vo_NN.mp3) nên chạy lại rất nhanh.
 Giọng 11max tự nhận ra thay đổi (xem tts_11max.py). Giọng edge-tts đổi `rate`/`voice` thì phải xóa vo_*.mp3.
 """
-import filecmp
 import os
 import re
 import shutil
@@ -27,7 +28,8 @@ import time
 import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DELIVERY = os.path.abspath(os.path.join(HERE, '..', 'story', 'out'))
+sys.path.insert(0, HERE)
+import paths  # noqa: E402
 STEPS = ('media', 'audio', 'srt', 'video', 'check', 'deliver')
 
 # Meta coi việc xin thích/chia sẻ là câu tương tác và giảm phân phối video.
@@ -97,27 +99,53 @@ def preflight(topic, scenes, conf):
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 
 
-def deliver(topic, name):
-    video = os.path.join(topic, 'out', name + '-DOC-1080x1920.mp4')
+def info_lines(topic, name, conf, video):
+    """Vài dòng để sau này biết bản này dựng từ đâu, lúc nào, giọng gì."""
+    lines = ['chủ đề   : ' + paths.topic_name(topic),
+             'tên file : ' + name,
+             'dựng lúc : ' + time.strftime('%Y-%m-%d %H:%M'),
+             'giọng    : ' + str(conf.get('voice') or 'mặc định')]
+    try:
+        r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video],
+                           capture_output=True, text=True, check=True)
+        lines.append('dài      : %.1f giây' % float(r.stdout.strip()))
+    except (OSError, ValueError, subprocess.CalledProcessError):
+        pass
+    try:
+        r = subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=HERE,
+                           capture_output=True, text=True, check=True)
+        b = subprocess.run(['git', 'rev-parse', '--abbrev-ref', 'HEAD'], cwd=HERE,
+                           capture_output=True, text=True, check=True)
+        lines.append('mã nguồn : %s (nhánh %s)' % (r.stdout.strip(), b.stdout.strip()))
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    lines.append('kiểm     : check.py đạt (không đạt thì đã không giao)')
+    lines.append('đăng xong: đổi tên thư mục thêm -done, fbcheck.py dựa vào đó để chặn đăng lại')
+    return lines
+
+
+def deliver(topic, name, conf):
+    build = paths.build_dir(topic)
+    old = os.path.join(topic, 'out')                 # bản dựng trước 13/12/2026 nằm ở đây
+    if not os.path.exists(os.path.join(build, name + '-DOC-1080x1920.mp4')) and \
+            os.path.exists(os.path.join(old, name + '-DOC-1080x1920.mp4')):
+        build = old
+    video = os.path.join(build, name + '-DOC-1080x1920.mp4')
     files = [(video, name + '.mp4'),
-             (os.path.join(topic, 'out', name + '.srt'), name + '.srt'),
+             (os.path.join(build, name + '.srt'), name + '.srt'),
              (os.path.join(topic, 'title.txt'), 'title.txt')]
     missing = [src for src, _ in files if not os.path.exists(src)]
     if missing:
         raise SystemExit('chưa giao được, thiếu: ' + ', '.join(missing))
-    target = os.path.join(DELIVERY, '%s_%s' % (name, time.strftime('%Y%m%d')))
-    os.makedirs(target, exist_ok=True)
+    target, same = paths.delivery_dir(topic, files)
+    if same:
+        print('\nBản này đã giao rồi, giống hệt từng byte, không tạo thư mục mới:', target)
+        return target
+    os.makedirs(target)
     for src, dst_name in files:
-        dst = os.path.join(target, dst_name)
-        if os.path.exists(dst):
-            if filecmp.cmp(src, dst, shallow=False):
-                continue
-            # không đè mất bản đã giao: cất sang _cu
-            old = os.path.join(DELIVERY, '_cu')
-            os.makedirs(old, exist_ok=True)
-            stem, ext = os.path.splitext(dst_name)
-            shutil.move(dst, os.path.join(old, '%s_%s_%s%s' % (name, stem, time.strftime('%Y%m%d-%H%M%S'), ext)))
-        shutil.copy2(src, dst)
+        shutil.copy2(src, os.path.join(target, dst_name))
+    with open(os.path.join(target, 'info.txt'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(info_lines(topic, name, conf, video)) + '\n')
     print('\nĐã giao vào:', target)
     for f in sorted(os.listdir(target)):
         print('  %-44s %8.1f MB' % (f, os.path.getsize(os.path.join(target, f)) / 1e6))
@@ -139,7 +167,6 @@ def main():
         return
     topic = os.path.abspath(sys.argv[1].rstrip('\\/'))
     flags = sys.argv[2:]
-    sys.path.insert(0, HERE)
     import docfilm
     scenes, _, conf = docfilm.load(topic)
     name = conf['slug'] or os.path.basename(topic)   # tên file xuất ra
@@ -152,10 +179,11 @@ def main():
     work = (os.path.abspath(flags[flags.index('--work') + 1]) if '--work' in flags
             else os.path.join(tempfile.gettempdir(), 'doc_' + name))
     os.makedirs(work, exist_ok=True)
-    out = os.path.join(topic, 'out')
+    out = paths.build_dir(topic)                     # file tạm: .srt, .mp4 vừa dựng
     os.makedirs(out, exist_ok=True)
     print('chủ đề   :', topic)
     print('làm việc :', work)
+    print('giao vào :', os.path.join(paths.output_root(), paths.topic_name(topic) + '-<ngày>'))
 
     def want(step):
         return only is None or only == step
@@ -182,7 +210,7 @@ def main():
         if wide:
             run(['check.py', topic, work], 'cổng kiểm chứng (khổ ngang)')
     if want('deliver'):
-        target = deliver(topic, name)
+        target = deliver(topic, name, conf)
         run(['fbcheck.py', target], 'kiểm trước khi đăng Facebook')
 
 

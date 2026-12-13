@@ -3,6 +3,9 @@
 Kiểm trước khi đăng Facebook Reels, theo "Danh sách kiểm tra chất lượng" 9 mục trong app (ảnh chụp 10/12/2026).
 
   python fbcheck.py <thu-muc-giao-hang>      # thư mục có 1 file .mp4 và title.txt (chú thích sẽ dán lên FB)
+  python fbcheck.py ../output/an-danh-reel-20261213
+
+Sau khi đăng, đổi tên thư mục thêm đuôi -done (an-danh-reel-20261213-done) để lần sau bị chặn đăng lại.
 
 HỎNG  = đừng đăng, sửa trước.   LƯU Ý = xem lại.   TỰ XEM = máy không kiểm được.
 Thoát mã 1 nếu có mục HỎNG. Đạt ở đây không bảo đảm Facebook chấm đạt, và không phải xét duyệt kiếm tiền.
@@ -17,9 +20,9 @@ import sys
 import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.abspath(os.path.join(HERE, '..', 'story', 'out'))
 sys.path.insert(0, HERE)
 from run import BAIT, LINK  # noqa: E402  (cùng một luật với cổng dựng phim)
+import paths  # noqa: E402
 
 CAPTION_MIN, CAPTION_MAX = 10, 400
 bad = []
@@ -65,7 +68,7 @@ def posted_copy(video, folder):
     if folder.rstrip('\\/').endswith('-done'):
         return os.path.basename(folder.rstrip('\\/'))
     size, mine = os.path.getsize(video), None
-    for other in glob.glob(os.path.join(OUT, '*-done', '*.mp4')):
+    for other in [m for d in paths.posted_folders() for m in glob.glob(os.path.join(d, '*.mp4'))]:
         if os.path.getsize(other) != size:
             continue
         mine = mine or digest(video)

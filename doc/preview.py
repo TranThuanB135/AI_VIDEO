@@ -5,9 +5,10 @@ Xem thử hình của một chủ đề **TRƯỚC KHI** tạo giọng đọc �
   python preview.py ../intro                 # 9 khung rải đều cả phim, ghép thành một bảng
   python preview.py ../intro --n 16          # nhiều khung hơn
   python preview.py ../intro --at 1,5,9.5    # khung tại đúng các giây này
-  python preview.py ../intro --video         # BẢN NHÁP CHUYỂN ĐỘNG không tiếng -> out/_nhap.mp4
+  python preview.py ../intro --video         # BẢN NHÁP CHUYỂN ĐỘNG không tiếng -> output/_nhap/intro/nhap.mp4
 
-Ra: <chu-de>/out/_xem-thu.jpg — MỞ RA XEM BẰNG MẮT, đừng tin mỗi con số.
+Ra: output/_nhap/<chu-de>/xem-thu.jpg — MỞ RA XEM BẰNG MẮT, đừng tin mỗi con số.
+Nháp mới đè nháp cũ (nháp không phải bản giao). Bản dựng xong có tiếng thì chạy run.py.
 
 Công cụ tự dựng `timeline.json` + `cfg.json` GIẢ từ `script.py` (ước thời lượng theo số từ),
 nên mốc phụ đề chỉ gần đúng. Bố cục, màu, hình động thì đúng y như bản thật.
@@ -25,6 +26,8 @@ import sys
 import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import paths  # noqa: E402
 SPW = 0.296      # giây mỗi từ của giọng 11max, đo trên các phim đã dựng
 PAD = 1.2        # khoảng lặng trước + sau mỗi mục
 MIN_LUM = 45     # ngưỡng của check.py
@@ -129,8 +132,8 @@ def draft(topic, work, total):
     if subprocess.call([sys.executable, 'render.py', topic, work, '--vert'], cwd=HERE) != 0:
         raise SystemExit('dựng bản nháp hỏng')
     mp4 = sorted(glob.glob(os.path.join(work, '*-doc.mp4')), key=os.path.getmtime)[-1]
-    os.makedirs(os.path.join(topic, 'out'), exist_ok=True)
-    path = os.path.join(topic, 'out', '_nhap.mp4')
+    os.makedirs(paths.draft_dir(topic), exist_ok=True)
+    path = os.path.join(paths.draft_dir(topic), 'nhap.mp4')
     shutil.copy(mp4, path)
     print('\nbản nháp không tiếng:', path)
 
@@ -169,8 +172,8 @@ def main():
     src = sorted(glob.glob(os.path.join(out, 'p_*.png')))
     if len(src) != len(times):
         raise SystemExit('chụp được %d / %d khung' % (len(src), len(times)))
-    os.makedirs(os.path.join(topic, 'out'), exist_ok=True)
-    path = os.path.join(topic, 'out', '_xem-thu.jpg')
+    os.makedirs(paths.draft_dir(topic), exist_ok=True)
+    path = os.path.join(paths.draft_dir(topic), 'xem-thu.jpg')
     sheet(src, path, times)
     good = measure(src, times)
     print('\nbảng khung hình:', path)

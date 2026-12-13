@@ -26,8 +26,10 @@ cấu trúc thư mục chung.
 | Redmi Note 15 — v2, 6 chương | [story/out/redmi-note-15-cau-chuyen-v2-6-chuong_20261201/](story/out/redmi-note-15-cau-chuyen-v2-6-chuong_20261201/) | `story/` *(cũ)* | — | Bản thử nghiệm, đã dựng | nt |
 | Redmi Note 15 — v3, 5 chương | [story/out/redmi-note-15-v3-5chuong_20261204/](story/out/redmi-note-15-v3-5chuong_20261204/) | `story/` *(cũ)* | — | Bản thử nghiệm, đã dựng | nt |
 
-**Cách giao video:** mỗi video một thư mục `story/out/<tên>_<yyyymmdd>/` gồm video dọc, `.srt` và
-`title.txt` (dán thẳng khi đăng). Bản cũ và bản không dùng nằm ở `story/out/_cu/`.
+**Cách giao video (từ 13/12/2026):** mỗi lần dựng xong một thư mục `output/<chu-de>-<yyyymmdd>/`
+(ví dụ `output/an-danh-reel-20261213/`) gồm video dọc, `.srt`, `title.txt` (dán thẳng khi đăng) và `info.txt`.
+Dựng lại trong ngày ra `-2`, `-3`. Đăng xong thì đổi tên thêm `-done`. Các video trong bảng trên giao trước
+ngày đó nên vẫn nằm ở `story/out/`; bản cũ và bản không dùng ở `story/out/_cu/`.
 
 ## Số liệu 48 giờ sau khi đăng
 
