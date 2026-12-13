@@ -92,7 +92,13 @@ def sc(ch, chlabel, year, name, note, say, facts, media, year_pos, show=None, fx
 
 def _beat_media(beats):
     keys = [k for b in beats for k in [b.get('img')] + b.get('imgs', []) +
-            [r.get('img') for r in b.get('rows', [])] if k]
+            [r.get('img') for r in b.get('rows', [])] + [c.get('img') for c in b.get('cuts', [])] if k]
+    return list(dict.fromkeys(keys))
+
+
+def _beat_clips(beats):
+    """Khóa đoạn video (assets/clips/<khóa>.mp4) dùng trong beat hoặc trong cuts của beat."""
+    keys = [k for b in beats for k in [b.get('clip')] + [c.get('clip') for c in b.get('cuts', [])] if k]
     return list(dict.fromkeys(keys))
 
 
@@ -107,6 +113,15 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None):
             công cộng), không phải ảnh kho phủ chữ. check.py đòi ít nhất 1/3 thời lượng là beat own.
             Beat có `archive=True` là ảnh tư liệu phủ kín khung, bắt buộc ở câu nhắc chuyện cũ.
             Beat có `shots=n` khi scene.js tự cắt n cảnh trong câu đó (check.py chia thời lượng cho n).
+            Beat có `cuts=[...]` để CẮT NHIỀU HÌNH TRONG MỘT CÂU (luật 13/12: 1,5–2 giây một hình).
+              Mỗi cut là dict có đúng một trong hai:
+                clip='khoa'  đoạn video assets/clips/khoa.mp4 (render.py tự tách khung bằng FFmpeg)
+                img='khoa'   ảnh tĩnh assets/khoa.jpg, luôn có zoom/lia (frm/to), tối đa 1,5 giây
+              và tùy chọn: at='cụm từ' (cut bắt đầu khi đọc tới cụm này; cut đầu luôn bắt đầu cùng câu),
+              ss=giây (bỏ qua đoạn đầu của clip), own=True (hình tự quay/tự làm), archive=True,
+              frm/to (khung nhìn), static=True (hình đứng yên hẳn, tối đa 3 giây).
+              Chữ của beat (head/kick/label) đứng suốt câu, không nhảy lại ở mỗi cut.
+            Beat cũng nhận clip='khoa' thay cho img khi cả câu chỉ một đoạn video.
             Beat đầu không có `head`/`kick`/`label`: khung đầu là hành động, không chữ tiêu đề.
     """
     if beats:
@@ -116,6 +131,7 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None):
                   year_pos=year_pos if year_pos is not None else CONF['era'][0]))
     if beats:
         S[-1]['beats'] = beats
+        S[-1]['clips'] = _beat_clips(beats)
 
 
 def outro(say, title='Bạn nghĩ sao?', kicker='CẢM ƠN BẠN ĐÃ XEM', sub='', media=None, show=None, beats=None):
@@ -123,7 +139,7 @@ def outro(say, title='Bạn nghĩ sao?', kicker='CẢM ƠN BẠN ĐÃ XEM', sub=
     card('outro', 0, say, title=title, kicker=kicker, sub=sub, era=CONF.get('site', ''),
          media=_beat_media(beats) if beats else media, year_pos=CONF['era'][1], show=show)
     if beats:
-        S[-1].update(beats=beats, fx='reel')
+        S[-1].update(beats=beats, fx='reel', clips=_beat_clips(beats))
 
 
 def load(topic):

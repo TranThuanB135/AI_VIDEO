@@ -1,7 +1,13 @@
 # -*- coding: utf-8 -*-
 """Video ngắn: "Tab ẩn danh không giấu bạn khỏi Google" (khoảng 35 giây, dọc 9:16).
 
-Viết theo công thức video viral 13/12/2026 (SKILL.md, mẫu may-bay-reel bản 4):
+Bản 2 (13/12/2026): theo luật số hình đo trên 5 video viral: 20 hình khác nhau trong ~32 giây,
+1,5–2 giây một hình, không lặp hình, ảnh tĩnh tối đa 1,5 giây. KHÔNG có cảnh người quay tay:
+  - mk_*  giao diện Chrome ẩn danh vẽ lại và sơ đồ động, tự dựng bằng doc/mockup.py;
+  - st_*  clip miễn phí tự tải (Pexels, Pixabay, Commons) theo tai-nguyen.json;
+  - ảnh tĩnh: anh_toa_an (Commons, tự tải) và google (đã có).
+Chuẩn bị hình: python tai_nguyen.py ../an-danh-reel --tat-ca (run.py và preview.py tự gọi).
+Công thức video viral 13/12/2026 (SKILL.md):
   - câu 1 là câu KỂ đặt người xem vào tình huống ("bạn" mở tab ẩn danh tìm quà), khung đầu không chữ tiêu đề;
   - câu ngắn 6–12 tiếng, mỗi câu một cảnh;
   - đáp án (Google và trang web vẫn thu dữ liệu như thường) tới ở câu 7, khoảng 53% lời đọc;
@@ -30,10 +36,11 @@ conf(kind='short',
      hook_q='Tab ẩn danh giấu chuyện tìm quà khỏi ai, và không giấu khỏi ai?',
      answer_at=7)
 
+# Ảnh tĩnh khai ở đây để fetch_media.py không cảnh báo; file do tai_nguyen.py tải (anh_toa_an)
+# hoặc đã có sẵn (google). Clip và mockup không cần khai: chúng nằm ở assets/clips/<khóa>.mp4.
 media({
-    'phone': ['File:Hand holding Smartphone.jpg'],
     'google': ['File:Google Logo on Pixel 3 XL Android Phone (46195395115).jpg'],
-    'sunset': ['File:Hand holding iphone with a setting sun (Unsplash).jpg'],
+    'anh_toa_an': [],
 })
 
 SAY = ('Bạn mở tab ẩn danh tìm một món quà bí mật. '
@@ -47,21 +54,34 @@ SAY = ('Bạn mở tab ẩn danh tìm một món quà bí mật. '
        'Họ đồng ý xóa hàng loạt dữ liệu duyệt web ẩn danh. '
        'Người nhà không biết, nhưng Google thì biết.')
 
+# Mỗi câu một beat; cuts = các hình cắt nhau trong câu, `at` = cụm từ mà hình đó bắt đầu.
 shot(SAY, show=SAY,
      year_pos=2026,
      beats=[
-         dict(k='hook', img='phone', own=True),                          # khung đầu: không chữ tiêu đề
-         dict(k='close', img='phone', own=True),                         # trang Lịch sử vẽ trên màn hình đã là chữ
-         dict(k='ghost', img='sunset'),
-         dict(k='page', img='phone', own=True, head='Dòng [[chữ nhỏ]]'),
-         dict(k='magnify', img='phone', own=True),
-         dict(k='local', img='phone', own=True),
-         dict(k='collect', img='google', head='Google [[vẫn thấy]]'),
-         dict(k='court', img='google'),
-         dict(k='wipe', img='google', own=True, head='Đồng ý [[xóa]]'),
-         dict(k='end', img='phone'),
+         dict(k='mo', cuts=[dict(clip='mk_mo_an_danh', own=True),          # khung đầu: hành động, không chữ
+                            dict(clip='mk_go_qua', own=True, at='tìm một')]),
+         dict(k='dong', cuts=[dict(clip='mk_dong_tab', own=True),
+                              dict(clip='mk_lich_su', own=True, at='lịch sử')]),
+         dict(k='nghi', cuts=[dict(clip='st_thu_gian'),
+                              dict(clip='st_tang_hinh', at='tàng hình')]),
+         dict(k='trang', head='Dòng [[chữ nhỏ]]',
+              cuts=[dict(clip='mk_trang_an_danh', own=True),
+                    dict(clip='mk_zoom_chu_nho', own=True, at='có một')]),
+         dict(k='luot', clip='st_luot_nhanh'),
+         dict(k='may', cuts=[dict(clip='mk_khong_luu', own=True),
+                             dict(clip='st_dau_chan', at='không lưu')]),
+         dict(k='thu', head='Google [[vẫn thấy]]',
+              cuts=[dict(clip='mk_doc_chu', own=True),
+                    dict(clip='mk_so_do_du_lieu', own=True, at='vẫn thu')]),
+         dict(k='kien', cuts=[dict(img='anh_toa_an', archive=True, frm=[0.5, 0.45, 1.0], to=[0.5, 0.4, 1.14]),
+                              dict(clip='st_bua_toa', at='ở mỹ')]),
+         dict(k='xoa', head='Đồng ý [[xóa]]',
+              cuts=[dict(clip='st_huy_giay'),
+                    dict(clip='mk_xoa_du_lieu', own=True, at='dữ liệu')]),
+         dict(k='biet', cuts=[dict(clip='st_gia_dinh'),
+                              dict(img='google', frm=[0.55, 0.6, 1.0], to=[0.58, 0.66, 1.18], at='nhưng')]),
      ])
 
 outro('Bạn từng mở ẩn danh để giấu chuyện gì?',
       title='', kicker='', sub='',
-      beats=[dict(k='ask', img='phone', head='Bạn giấu [[chuyện gì]]?')])
+      beats=[dict(k='ask', clip='mk_bieu_tuong', own=True, head='Bạn giấu [[chuyện gì]]?')])

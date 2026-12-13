@@ -6,7 +6,7 @@
    VÙNG AN TOÀN Reels (1080×1920): không đặt chữ ở 270 px trên, từ y=1248 trở xuống,
    và 65 px hai bên — giao diện Facebook đè lên đó. Ảnh thì tràn kín khung. */
 
-const RL = { list: null, built: -1 };
+const RL = { list: null, sents: null, built: -1, cred: -1, cache: new Map(), frame: null };
 const RL_LENS = { x: 540, y: 800, r: 236 };
 
 /* câu = các từ tới khi gặp . ? ! (giống tdSent) */
@@ -20,21 +20,85 @@ function rlSentences(it) {
   return out;
 }
 
+/* Danh sách hình theo thời gian. Mỗi câu là một beat (RL.sents, scene.js dùng danh sách này);
+   beat có `cuts` thì tách thành nhiều hình trong cùng câu. Mỗi phần tử:
+   b = beat (chữ của câu), v = hình đang chiếu (cut, hoặc chính beat), si = số thứ tự câu,
+   from/to = thời gian của hình, sfrom/sto = thời gian của cả câu. */
 function rlList() {
   if (RL.list) return RL.list;
-  const list = [];
+  const sents = [];
   TL.items.forEach(it => {
     if (!it.beats) return;
     const sent = rlSentences(it);
     it.beats.forEach((b, i) => {
       const words = sent[Math.min(i, sent.length - 1)] || [];
-      list.push({ b, words, from: list.length ? words[0].a - 0.12 : 0 });
+      sents.push({ b, words, from: sents.length ? words[0].a - 0.12 : 0 });
+    });
+  });
+  sents.forEach((x, i) => { x.to = sents[i + 1] ? sents[i + 1].from : TL.total; });
+  const list = [];
+  sents.forEach((s, si) => {
+    const cuts = s.b.cuts && s.b.cuts.length ? s.b.cuts : [s.b];
+    let last = s.from;
+    cuts.forEach((c, k) => {
+      let from = s.from;
+      if (k) {
+        from = c.at ? rlCue(s, c.at, -1, 0) - 0.06 : NaN;      // không thấy cụm từ: chia đều
+        if (!(from > last + 0.3 && from < s.to - 0.3)) from = s.from + (s.to - s.from) * k / cuts.length;
+        from = Math.max(from, last + 0.3);
+      }
+      last = from;
+      list.push({ b: s.b, v: c, words: s.words, from, sfrom: s.from, sto: s.to, si, ci: k });
     });
   });
   list.forEach((x, i) => { x.to = list[i + 1] ? list[i + 1].from : TL.total; });
+  RL.sents = sents;
   RL.list = list;
   return list;
 }
+
+function rlAt(list, t) {
+  for (let k = 0; k < list.length; k++) if (t < list[k].to) return k;
+  return list.length - 1;
+}
+
+/* ── đoạn video: khung JPG do clips.py tách sẵn (assets/clips/<khóa>/00001.jpg) ── */
+function rlClipUrl(x, t) {
+  const v = x.v, n = v && v.clip ? (CFG.clipn || {})[v.clip] || 0 : 0;
+  if (!n) return '';
+  const k = Math.min(n, 1 + Math.floor(Math.max(0, t - x.from) * (CFG.fps || 24) + 1e-6));
+  return 'assets/clips/' + v.clip + '/' + String(k).padStart(5, '0') + '.jpg';
+}
+
+function rlLoad(url) {
+  return new Promise(res => {
+    const im = new Image();
+    im.onload = () => res(im.naturalWidth > 0 ? im : null);
+    im.onerror = () => res(null);
+    im.src = url;
+  });
+}
+
+async function rlFetch(url) {
+  let im = RL.cache.get(url);
+  for (let a = 0; !im && a < 5; a++) {
+    im = await rlLoad(url + (a ? '?r=' + a : ''));
+    if (!im) await new Promise(r => setTimeout(r, 200 * (a + 1)));
+  }
+  if (!im) throw new Error('không nạp được khung ' + url);
+  RL.cache.set(url, im);
+  if (RL.cache.size > 48) RL.cache.delete(RL.cache.keys().next().value);
+  return im;
+}
+
+/* render.py gọi hàm này thay cho draw(t): nạp xong khung video cần dùng rồi mới vẽ */
+window.drawAsync = async t => {
+  if (TL.items.some(i => i.beats)) {
+    const list = rlList(), url = list.length ? rlClipUrl(list[rlAt(list, t)], t) : '';
+    if (url) RL.frame = await rlFetch(url);
+  }
+  return window.draw(t);
+};
 
 /* mốc đọc tới cụm `cue` trong câu; không thấy thì chia đều theo thứ tự `k` */
 function rlCue(x, cue, k, n) {
@@ -279,15 +343,20 @@ function rlBuild(x) {
       c.strokeStyle = '#fff'; c.lineWidth = 5; rrect(c, ox + 2, oy + 2, w - 4, h - 4, 16); c.stroke();
     }
   });
-  const keys = [...new Set([b.img].concat(b.imgs || [], (b.rows || []).map(r => r.img)).filter(Boolean))];
+}
+
+/* dòng ghi nguồn ảnh/đoạn video của hình đang chiếu */
+function rlCredit(x) {
+  const b = x.b, v = x.v;
+  const keys = [...new Set([v.img, v.clip].concat(v.imgs || [], (b.rows || []).map(r => r.img)).filter(Boolean))];
   $('rlcredit').textContent = keys.map(k => {
     const c = (CFG.credits || {})[k];
     if (!c) return '';
-    const lic = c.lic || '', free = /cc0|public domain|^pd/i.test(lic);
+    const lic = c.lic || '', free = /cc0|public domain|^pd|tự làm/i.test(lic);
     const who = (c.artist || '').split(/[,(]| from /)[0].trim().slice(0, 26);
     return free ? '' : (who ? who + ' · ' : '') + lic;
   }).filter(Boolean).join('  |  ');
-  if ($('rlcredit').textContent) $('rlcredit').textContent = 'Ảnh: ' + $('rlcredit').textContent;
+  if ($('rlcredit').textContent) $('rlcredit').textContent = (v.clip ? 'Video: ' : 'Ảnh: ') + $('rlcredit').textContent;
 }
 
 /* hiện: trồi lên + mờ dần vào */
@@ -316,7 +385,7 @@ function rlCaption(x, t) {
   let gi = -1;
   chunks.forEach((c, i) => { if (t >= c[0].a - 0.05) gi = i; });
   if (gi < 0) { cap.innerHTML = ''; cap.dataset.k = ''; return; }
-  const key = x.from.toFixed(2) + ':' + gi;
+  const key = x.sfrom.toFixed(2) + ':' + gi;
   if (cap.dataset.k !== key) {
     cap.dataset.k = key;
     cap.innerHTML = chunks[gi].map(w => '<span>' + w.w + '</span>').join(' ');
@@ -331,39 +400,48 @@ function drawReel(t) {
   const list = rlList();
   if (!list.length) return;
   rlHost();
-  let i = list.length - 1;
-  for (let k = 0; k < list.length; k++) if (t < list[k].to) { i = k; break; }
-  const x = list[i], b = x.b, prev = list[i - 1];
+  const i = rlAt(list, t);
+  const x = list[i], b = x.b, v = x.v, prev = list[i - 1];
   const tau = Math.max(0, t - x.from), dur = x.to - x.from, p = clamp(tau / dur);
-  if (RL.built !== i) { RL.built = i; rlBuild(x); $('rlcap').dataset.k = ''; }
+  const stau = Math.max(0, t - x.sfrom), first = x.si === 0;   // chữ tính theo cả câu, không nhảy ở mỗi cut
+  if (RL.built !== x.si) { RL.built = x.si; rlBuild(x); $('rlcap').dataset.k = ''; }
+  if (RL.cred !== i) { RL.cred = i; rlCredit(x); }
 
-  const own = typeof SCENE !== 'undefined';             // chủ đề có scene.js thì nó tự vẽ hình
-  const prevLens = prev && prev.b.k === 'lens' && b.k === 'lens' && prev.b.img === b.img;
+  // chủ đề có scene.js thì nó tự vẽ hình; cut có clip/img riêng thì vẫn vẽ bằng ảnh/video
+  const own = typeof SCENE !== 'undefined' && v === b && !v.clip;
+  const prevLens = prev && prev.v.k === 'lens' && v.k === 'lens' && prev.v.img === v.img;
   const cut = i > 0 && !prevLens && !own;
   const punch = cut ? 0.14 * (1 - ease(clamp(tau / 0.4))) : 0;
-  const view = rlMix(b.frm || [0.5, 0.5, 1], b.to || [0.5, 0.5, 1.12], p);
+  const view = rlMix(v.frm || [0.5, 0.5, 1], v.to || (v.clip ? [0.5, 0.5, 1.04] : [0.5, 0.5, 1.12]), p);
   const g = $('rlbg').getContext('2d');
   if (own) {
-    SCENE.draw(g, { i, list, tau, t });
+    const sents = RL.sents;
+    SCENE.draw(g, { i: x.si, list: sents, tau: stau, t });
   } else {
   g.fillStyle = '#0b1220'; g.fillRect(0, 0, VW, VH);
-  const map = rlPhoto(g, b.img, view, punch);
-
-  if (b.shatter !== undefined) {
-    const c = rlCue(x, b.shatter, 0, 1);
-    rlShatter(g, b.img, view, punch, 0.7 * easeIO(clamp((t - c) / 1.1)), t);
+  let key = v.img;
+  if (v.clip) {                       // khung video: drawAsync đã nạp; xem trực tiếp thì nạp dần
+    const url = rlClipUrl(x, t), im = RL.cache.get(url) || RL.frame;
+    if (url && !RL.cache.has(url)) rlFetch(url).catch(() => {});
+    if (im) { photos.__clip = im; key = '__clip'; } else key = '';
   }
-  if (b.gather !== undefined) rlShatter(g, b.img, view, punch, 1 - easeIO(clamp((tau - 0.15) / 1.3)), t);
-  rlScrim(g, b.dim || 0);
-  if (b.k === 'lens') rlLens(g, x, prevLens, map(b.point[0], b.point[1]), tau, t);
+  const map = rlPhoto(g, key, view, punch);
+
+  if (v.shatter !== undefined) {
+    const c = rlCue(x, v.shatter, 0, 1);
+    rlShatter(g, key, view, punch, 0.7 * easeIO(clamp((t - c) / 1.1)), t);
+  }
+  if (v.gather !== undefined) rlShatter(g, key, view, punch, 1 - easeIO(clamp((tau - 0.15) / 1.3)), t);
+  rlScrim(g, v.dim || 0);
+  if (v.k === 'lens') rlLens(g, x, prevLens, map(v.point[0], v.point[1]), tau, t);
   }
 
   /* chữ */
   const ui = $('rlui');
   const kick = ui.querySelector('.rlkick'), label = ui.querySelector('.rllabel');
-  if (kick) rlPop(kick, tau, i ? 0.05 : -1, 20);
-  ui.querySelectorAll('.rlhead .ln').forEach((e, k) => rlPop(e, tau, i ? 0.08 + k * 0.16 : -1 + k * 0.4, 46));
-  if (label) rlPop(label, tau, prevLens ? 0.35 : 0.8, 30);
+  if (kick) rlPop(kick, stau, first ? -1 : 0.05, 20);
+  ui.querySelectorAll('.rlhead .ln').forEach((e, k) => rlPop(e, stau, first ? -1 + k * 0.4 : 0.08 + k * 0.16, 46));
+  if (label) rlPop(label, stau, prevLens ? 0.35 : 0.8, 30);
   ui.querySelectorAll('.rlcard').forEach((e, k) => {
     const c = rlCue(x, b.cards[k].cue, k, b.cards.length);
     rlPop(e, t, c - 0.1, 60);
@@ -372,7 +450,7 @@ function drawReel(t) {
   });
   ui.querySelectorAll('.rlrow').forEach((e, k) => {          // hiện mờ sẵn, sáng lên đúng lúc đọc tới
     const c = rlCue(x, b.rows[k].cue, k, b.rows.length) - 0.1;
-    const inn = ease(clamp((tau - 0.2 - k * 0.12) / 0.3)), lit = ease(clamp((t - c) / 0.25));
+    const inn = ease(clamp((stau - 0.2 - k * 0.12) / 0.3)), lit = ease(clamp((t - c) / 0.25));
     e.style.opacity = inn * (0.38 + 0.62 * lit);
     e.style.transform = 'translateX(' + (1 - inn) * -60 + 'px) scale(' +
       (1 + 0.05 * Math.sin(Math.PI * clamp((t - c) / 0.4))) + ')';

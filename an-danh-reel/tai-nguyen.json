@@ -1,0 +1,220 @@
+{
+ "ghi_chu": "Mọi hình của reel, không có cảnh người quay tay. Chạy: python tai_nguyen.py ../an-danh-reel --tat-ca (cần Keys/pexels.txt hoặc Keys/pixabay.txt cho clip st_*; Commons không cần khóa). Xong thì XEM assets/_sheet.jpg: hình nào lệch ý câu thì --doi <khoa> để lấy ứng viên kế. Ảnh google đã có sẵn trong assets (Commons, CC BY-SA 2.0).",
+ "muc": [
+  {
+   "key": "mk_mo_an_danh",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "mo_an_danh",
+   "giay": 1.9,
+   "can": "Câu 1: thẻ thường, mở menu, chạm \"Thẻ ẩn danh mới\", trang ẩn danh hiện ra"
+  },
+  {
+   "key": "mk_go_qua",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "go_qua",
+   "giay": 2.2,
+   "can": "Câu 1: gõ \"quà sinh nhật bí mật\" trong thẻ ẩn danh"
+  },
+  {
+   "key": "mk_dong_tab",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dong_tab",
+   "giay": 1.4,
+   "can": "Câu 2: vuốt đóng thẻ ẩn danh"
+  },
+  {
+   "key": "mk_lich_su",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "lich_su",
+   "giay": 1.6,
+   "can": "Câu 2: trang Lịch sử không có mục nào"
+  },
+  {
+   "key": "st_thu_gian",
+   "loai": "clip",
+   "nguon": [
+    "pexels",
+    "pixabay",
+    "commons"
+   ],
+   "tim": [
+    "woman relaxing on couch using phone at night",
+    "person scrolling phone in bed dark room"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: một người thư thái lướt điện thoại buổi tối",
+   "tranh": "chữ hoặc logo trên màn hình điện thoại"
+  },
+  {
+   "key": "st_tang_hinh",
+   "loai": "clip",
+   "nguon": [
+    "pexels",
+    "pixabay",
+    "commons"
+   ],
+   "tim": [
+    "man in hoodie walking into darkness",
+    "silhouette disappearing in fog",
+    "person fading into shadow"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: một bóng người biến vào bóng tối (ý \"tàng hình\")",
+   "tranh": "cảnh rùng rợn, vũ khí"
+  },
+  {
+   "key": "mk_trang_an_danh",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "trang_an_danh",
+   "giay": 2.2,
+   "can": "Câu 4: trang mở đầu ẩn danh, cuộn nhẹ"
+  },
+  {
+   "key": "mk_zoom_chu_nho",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "zoom_chu_nho",
+   "giay": 1.9,
+   "can": "Câu 4: phóng vào dòng chữ nhỏ"
+  },
+  {
+   "key": "st_luot_nhanh",
+   "loai": "clip",
+   "nguon": [
+    "pexels",
+    "pixabay",
+    "commons"
+   ],
+   "tim": [
+    "scrolling smartphone screen fast close up",
+    "thumb scrolling phone feed"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: ngón tay lướt màn hình thật nhanh, không đọc",
+   "tranh": "chữ đọc được trên màn hình, logo mạng xã hội"
+  },
+  {
+   "key": "mk_khong_luu",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "khong_luu",
+   "giay": 2.5,
+   "can": "Câu 6: ba dấu ✓ cạnh \"Chrome sẽ không lưu\""
+  },
+  {
+   "key": "st_dau_chan",
+   "loai": "clip",
+   "nguon": [
+    "pexels",
+    "pixabay",
+    "commons"
+   ],
+   "tim": [
+    "waves washing away footprints on sand",
+    "footprints on beach wave erase"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: sóng xóa dấu chân trên cát (ý \"không lưu dấu vết\")",
+   "tranh": "người trong khung"
+  },
+  {
+   "key": "mk_doc_chu",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "doc_chu",
+   "giay": 2.2,
+   "can": "Câu 7: tô sáng dòng \"… thu thập dữ liệu, kể cả Google.\""
+  },
+  {
+   "key": "mk_so_do_du_lieu",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "so_do_du_lieu",
+   "giay": 2.2,
+   "can": "Câu 7: sơ đồ dữ liệu chạy tới trang web, Google, nhà mạng"
+  },
+  {
+   "key": "anh_toa_an",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "Phillip Burton Federal Building San Francisco",
+    "Ronald V. Dellums Federal Building Oakland",
+    "United States courthouse exterior"
+   ],
+   "can": "Câu 8 (ảnh tư liệu, archive): tòa án liên bang Mỹ, khu Bắc California nếu có",
+   "tranh": "ảnh tòa án nước khác; ảnh chỉ có chữ"
+  },
+  {
+   "key": "st_bua_toa",
+   "loai": "clip",
+   "nguon": [
+    "pexels",
+    "pixabay",
+    "commons"
+   ],
+   "tim": [
+    "judge gavel strike close up",
+    "gavel courtroom"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: búa phán quyết gõ xuống",
+   "tranh": "mặt người rõ"
+  },
+  {
+   "key": "st_huy_giay",
+   "loai": "clip",
+   "nguon": [
+    "pexels",
+    "pixabay",
+    "commons"
+   ],
+   "tim": [
+    "paper shredder shredding documents",
+    "shredding paper close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 9: máy hủy giấy đang hủy tài liệu",
+   "tranh": "chữ đọc được trên giấy"
+  },
+  {
+   "key": "mk_xoa_du_lieu",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "xoa_du_lieu",
+   "giay": 2.2,
+   "can": "Câu 9: hàng bản ghi duyệt web ẩn danh bị gạch và biến mất"
+  },
+  {
+   "key": "st_gia_dinh",
+   "loai": "clip",
+   "nguon": [
+    "pexels",
+    "pixabay",
+    "commons"
+   ],
+   "tim": [
+    "family sitting on sofa living room evening",
+    "parents and kids at home watching tv"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 10: cả nhà ở phòng khách buổi tối, không ai để ý điện thoại",
+   "tranh": "cảnh quảng cáo quá dàn dựng"
+  },
+  {
+   "key": "mk_bieu_tuong",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "bieu_tuong",
+   "giay": 3.0,
+   "can": "Thẻ cuối: biểu tượng ẩn danh cận cảnh"
+  }
+ ]
+}

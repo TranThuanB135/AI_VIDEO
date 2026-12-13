@@ -197,6 +197,11 @@ def main():
     limit_cpu()
 
     if want('media'):
+        import tai_nguyen                        # tai-nguyen.json: mockup tự dựng + clip/ảnh tự tải
+        left = tai_nguyen.ensure(topic)
+        if left:                                 # dừng TRƯỚC khi tốn credit giọng đọc
+            raise SystemExit('CHƯA CHẠY ĐƯỢC: thiếu hình %s (xem: python tai_nguyen.py %s)'
+                             % (', '.join(left), topic))
         run(['fetch_media.py', topic], 'tải ảnh tư liệu từ Wikimedia Commons')
     if want('audio'):
         run(['build_audio.py', topic, work], 'giọng đọc + nhạc nền + trộn')

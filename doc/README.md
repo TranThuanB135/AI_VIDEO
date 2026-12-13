@@ -35,9 +35,16 @@ Chrome hoặc Edge cài sẵn là đủ, không cần `playwright install`. Rồ
 
 ```powershell
 git pull
+python tai_nguyen.py ..\an-danh-reel --tat-ca   # tự dựng mockup + tự tải clip/ảnh miễn phí -> mở assets\_sheet.jpg xem
 python preview.py ..\an-danh-reel --video   # nháp không tiếng, không tốn credit -> output\_nhap\an-danh-reel\nhap.mp4
 python run.py ..\an-danh-reel               # giọng + phụ đề + dựng + kiểm + giao -> output\an-danh-reel-<ngày>\
 ```
+
+Hình của reel khai trong `<chu-de>\tai-nguyen.json`: mục `mockup` do `mockup.py` tự vẽ (giao diện điện
+thoại, sơ đồ động), mục còn lại tự tải từ Pexels, Pixabay, Wikimedia Commons. Clip Pexels/Pixabay cần khóa
+API miễn phí trong `Keys\pexels.txt`, `Keys\pixabay.txt` (thiếu thì chỉ tìm ở Commons). `preview.py` và
+`run.py` tự gọi bước này và dừng trước khi tốn credit nếu còn thiếu hình. Clip nằm ở
+`<chu-de>\assets\clips\` (không theo git); `render.py` tự tách khung bằng FFmpeg (`clips.py`).
 
 `run.py` làm hết: giọng đọc, nhạc nền, phụ đề, dựng 1080x1920, `check.py`, rồi giao vào `output\`
 và tự chạy `fbcheck.py`. Giọng mặc định là Cừu Ngộ Đạo qua 11max (tốn credit, cần `Keys\key.txt`).

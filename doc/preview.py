@@ -148,6 +148,10 @@ def main():
     flags = sys.argv[2:]
     work = os.path.join(tempfile.gettempdir(), 'prev_' + os.path.basename(topic))
     os.makedirs(work, exist_ok=True)
+    import tai_nguyen                            # mockup tự dựng + clip/ảnh tự tải (miễn phí)
+    left = tai_nguyen.ensure(topic)
+    if left:
+        raise SystemExit('thiếu hình %s (xem: python tai_nguyen.py %s)' % (', '.join(left), topic))
     total = fake_timeline(topic, work)
 
     if '--at' in flags:

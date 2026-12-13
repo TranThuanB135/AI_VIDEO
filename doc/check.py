@@ -52,8 +52,15 @@ HOOK_KINDS = {                         # conf(hook_kind=...): ba kiểu câu m�
 }
 GREETING = re.compile(r'\b(xin chào|chào các bạn|chào mừng|hôm nay mình|mình là|kênh)\b', re.I)
 SEC_PER_WORD = 0.296     # đo từ giọng 11max (references/kich-ban-ngan.md)
-SHOT_AVG_MAX = 3.5       # giây trung bình mỗi cảnh
-SHOT_MAX = 4.5           # cảnh dài nhất
+# Luật số hình 13/12/2026, đo trên 5 video viral (Phone Repair Guru, Zack, FactTechz):
+# 11–45 cảnh, 1,4–2,4 giây một cảnh, không hình nào đứng yên quá 3 giây, không lặp hình.
+SHOT_AVG = (1.5, 2.0)    # giây trung bình mỗi hình
+SEC_PER_VISUAL = 2.3     # số hình khác nhau >= thời lượng / 2,3 (reel 35 giây: 15 hình)
+SEC_PER_VISUAL_AIM = 1.75  # nên nhắm thời lượng / 1,75 (reel 35 giây: 20 hình)
+MOVE_MAX = 6.0           # cảnh có chuyển động (đoạn video, hình động tự vẽ) dài nhất
+STATIC_MAX = 3.0         # hình đứng yên hẳn (static=True) dài nhất
+STILL_MAX = 1.5          # ảnh tĩnh (img, không tự vẽ) dài nhất, luôn có zoom/lia
+STILL_SHARE = 0.25       # tổng thời gian ảnh tĩnh tối đa 1/4 phim
 ANSWER_SPAN = (0.5, 0.8) # đáp án bắt đầu trong khoảng này của lời đọc (tính theo số từ)
 AFTER_ANSWER_MAX = 3     # sau câu đáp án tối đa 3 câu (không tính thẻ cuối outro)
 HEAD_MAX_WORDS = 4       # tiêu đề beat tối đa 4 tiếng
@@ -97,6 +104,83 @@ def spoken_words(sent):
     return sum(2 if re.search(r'\d', w) else 1 for w in sent.split())
 
 
+def _cue_pos(sent, cue):
+    """Vị trí (0..1, theo số tiếng) của cụm `cue` trong câu, giống rlCue của reel.js."""
+    norm = lambda w: re.sub(r'[.,:;?!]', '', w.lower())
+    words, want = [norm(w) for w in sent.split()], [norm(w) for w in (cue or '').split() if norm(w)]
+    for i in range(len(words) - len(want) + 1):
+        if want and words[i:i + len(want)] == want:
+            return i / max(1, len(words))
+    return None
+
+
+def visuals(S):
+    """Danh sách hình theo thứ tự chiếu, ước thời lượng từ số tiếng.
+    Mỗi hình: key (None = hình scene.js tự cắt, không trùng), kind ('clip' | 'own' | 'still'),
+    sec, own, static, zoom, archive, sent (số câu, từ 1)."""
+    out = []
+    for i, (a, b, _) in enumerate(sentences_full(S)):
+        if b is None:
+            continue
+        sec = spoken_words(a) * SEC_PER_WORD
+        cuts = b.get('cuts') or []
+        if cuts:
+            starts = [0.0]
+            for k, c in enumerate(cuts[1:], 1):
+                pos = _cue_pos(a, c.get('at'))
+                if pos is None or pos <= starts[-1]:
+                    pos = max(starts[-1] + 0.05, k / len(cuts))
+                starts.append(pos)
+            starts.append(1.0)
+            items = [(c, sec * (starts[k + 1] - starts[k]), c.get('own')) for k, c in enumerate(cuts)]
+        else:
+            n = max(1, int(b.get('shots') or 1))
+            items = [(b, sec / n, b.get('own')) for _ in range(n)]
+            if n > 1:
+                items = [(dict(b, img=None, clip=None), d, o) for c, d, o in items]
+        for c, d, own in items:
+            # hình tự vẽ (scene.js) trên nền ảnh là hình riêng, không tính là dùng lại ảnh nền
+            key = c.get('clip') or (None if own else c.get('img'))
+            kind = 'clip' if c.get('clip') else ('own' if own or not key else 'still')
+            frm, to = c.get('frm'), c.get('to')
+            out.append(dict(key=key, kind=kind, sec=d, own=bool(own), static=bool(c.get('static')),
+                            zoom=not (frm and to and list(frm) == list(to)),
+                            archive=bool(c.get('archive') and (c.get('img') or c.get('clip'))), sent=i + 1))
+    return out
+
+
+def shot_rules(S):
+    """Luật số hình, nhịp cắt, ảnh tĩnh, lặp hình (13/12/2026). Trả về danh sách (đạt?, nhãn, chi tiết)."""
+    V = visuals(S)
+    if not V:
+        return []
+    res = []
+    total = sum(v['sec'] for v in V)
+    keys = [v['key'] for v in V if v['key']]
+    distinct = len(set(keys)) + len([v for v in V if not v['key']])
+    need = int(-(-total // SEC_PER_VISUAL))
+    res.append((distinct >= need, 'đủ hình khác nhau (≥ thời lượng / %.1f giây)' % SEC_PER_VISUAL,
+                '%d hình trong ~%.0f giây (cần ≥ %d, nên ~%d)'
+                % (distinct, total, need, round(total / SEC_PER_VISUAL_AIM))))
+    avg = total / len(V)
+    res.append((SHOT_AVG[0] <= avg <= SHOT_AVG[1], 'nhịp cắt %.1f–%.1f giây một hình' % SHOT_AVG,
+                'TB %.2f giây / %d hình (tách câu bằng beat cuts=[...])' % (avg, len(V))))
+    long_ = ['câu %d %s %.1fs' % (v['sent'], v['key'] or 'scene.js', v['sec']) for v in V
+             if v['sec'] > (STATIC_MAX if v['static'] else MOVE_MAX)]
+    res.append((not long_, 'cảnh động ≤ %.0f giây, hình đứng yên ≤ %.0f giây' % (MOVE_MAX, STATIC_MAX),
+                ', '.join(long_) or 'đạt'))
+    still = [v for v in V if v['kind'] == 'still']
+    bad = ['%s %.1fs' % (v['key'], v['sec']) for v in still if v['sec'] > STILL_MAX]
+    bad += ['%s không zoom/lia (frm = to)' % v['key'] for v in still if not v['zoom']]
+    st = sum(v['sec'] for v in still)
+    res.append((not bad and st <= STILL_SHARE * total,
+                'ảnh tĩnh ≤ %.1f giây mỗi ảnh, có zoom/lia, tổng ≤ 1/4' % STILL_MAX,
+                '; '.join(bad) or '%d ảnh, %.0f%% thời lượng' % (len(still), 100 * st / max(total, 1e-6))))
+    dup = sorted({k for k in keys if keys.count(k) > 1})
+    res.append((not dup, 'không dùng lại cùng một hình', ', '.join(dup) or 'đạt'))
+    return res
+
+
 def viral_rules(S, CONF):
     """Luật 13/12/2026. Trả về danh sách (đạt?, nhãn, chi tiết)."""
     res = []
@@ -122,13 +206,7 @@ def viral_rules(S, CONF):
                 longh.append('%s (%d tiếng)' % (b.get('k'), n))
     res.append((not longh, 'tiêu đề beat tối đa %d tiếng' % HEAD_MAX_WORDS, ', '.join(longh) or 'đạt'))
 
-    beat = [(a, b) for a, b, _ in full if b is not None]
-    if beat:
-        lens = [spoken_words(a) * SEC_PER_WORD / max(1, int(b.get('shots') or 1)) for a, b in beat]
-        avg, mx = sum(lens) / len(lens), max(lens)
-        res.append((avg <= SHOT_AVG_MAX and mx <= SHOT_MAX,
-                    'nhịp 2–3 giây một cảnh (TB ≤ %.1f, dài nhất ≤ %.1f)' % (SHOT_AVG_MAX, SHOT_MAX),
-                    'TB %.1f giây, dài nhất %.1f giây (beat shots=n nếu scene.js tự cắt cảnh trong câu)' % (avg, mx)))
+    res += shot_rules(S)
 
     at = int(CONF.get('answer_at') or 0)
     if 1 <= at <= len(full):
@@ -144,7 +222,10 @@ def viral_rules(S, CONF):
 
     noarch = []
     for i, (a, b, _) in enumerate(full):
-        if b is not None and PAST.search(a) and not (b.get('img') and b.get('archive')):
+        bb = b or {}
+        arch = (bb.get('img') and bb.get('archive')) or any(
+            (c.get('img') or c.get('clip')) and c.get('archive') for c in (b or {}).get('cuts') or [])
+        if b is not None and PAST.search(a) and not arch:
             noarch.append('câu %d' % (i + 1))
     res.append((not noarch, 'nhắc chuyện cũ thì ảnh tư liệu kín khung (archive=True)',
                 ', '.join(noarch) or 'đạt'))
@@ -188,12 +269,12 @@ def short_rules(S, CONF):
     nums = [t for t in toks if t not in years]
     res.append((len(nums) <= MAX_NUMBERS, 'tối đa %d con số' % MAX_NUMBERS, ', '.join(nums) or 'không có'))
     res.append((len(years) <= MAX_YEARS, 'tối đa %d mốc năm' % MAX_YEARS, ', '.join(years) or 'không có'))
-    beat = [(a, b) for a, b in sens if b is not None]
-    if beat:
-        tot = sum(len(a.split()) for a, _ in beat)
-        own = sum(len(a.split()) for a, b in beat if b.get('own'))
+    V = visuals(S)
+    if V:
+        tot = sum(v['sec'] for v in V)
+        own = sum(v['sec'] for v in V if v['own'])
         res.append((own >= OWN_SHARE * tot, 'ít nhất 1/3 thời lượng là hình tự làm',
-                    '%.0f%% (beat own=True, tính theo số từ)' % (100.0 * own / max(1, tot))))
+                    '%.0f%% (beat hoặc cut own=True, tính theo thời lượng ước)' % (100.0 * own / max(1e-6, tot))))
     return res + viral_rules(S, CONF)
 
 
@@ -272,14 +353,23 @@ def check_script(topic):
 
     print('\n== ẢNH TƯ LIỆU ==')
     used = sorted({k for it in S for k in (it.get('media') or [])})
+    vids = sorted({k for it in S for k in (it.get('clips') or [])})
     adir = docfilm.assets_dir(topic)
     cf = os.path.join(adir, 'credits.json')
     creds = json.load(open(cf, encoding='utf-8')) if os.path.exists(cf) else {}
+    hint = ' (chạy: python tai_nguyen.py %s --tat-ca)' % topic if os.path.exists(
+        os.path.join(topic, 'tai-nguyen.json')) else ''
     miss = [k for k in used if not os.path.exists(os.path.join(adir, k + '.jpg'))]
-    ck(not miss, 'ảnh nào cũng có file', '' if not miss else 'thiếu: ' + ', '.join(miss))
+    ck(not miss, 'ảnh nào cũng có file', '' if not miss else 'thiếu: ' + ', '.join(miss) + hint)
+    if vids:
+        import clips
+        vmiss = [k for k in vids if not clips.find_clip(topic, k)]
+        ck(not vmiss, 'đoạn video nào cũng có file (assets/clips/)',
+           '%d đoạn' % len(vids) if not vmiss else 'thiếu: ' + ', '.join(vmiss) + hint)
+    used = used + vids
     nolic = [k for k in used if k not in creds]
     ck(not nolic, 'ảnh nào cũng có nguồn + giấy phép',
-       '' if not nolic else 'không rõ nguồn: ' + ', '.join(nolic) + ' (phải ghi tay vào credits.json)')
+       '' if not nolic else 'không rõ nguồn: ' + ', '.join(nolic) + (hint or ' (phải ghi tay vào credits.json)'))
     bad = [k for k in used if k in creds and
            any(b in (creds[k].get('lic') or '').lower()
                for b in ('non-commercial', 'nc-', 'nd-', 'fair use', 'non-free'))]

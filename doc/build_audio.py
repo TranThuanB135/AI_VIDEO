@@ -211,7 +211,9 @@ def main(topic, work):
     cf = os.path.join(docfilm.assets_dir(topic), 'credits.json')
     if os.path.exists(cf):
         for k, v in json.load(open(cf, encoding='utf-8')).items():
-            creds[k] = dict(short='%s · %s · Wikimedia Commons' % (v['title'].replace('File:', ''), v['lic']), **v)
+            src = v.get('src') or 'Wikimedia Commons'          # Pexels, Pixabay, tự quay...
+            name = (v.get('title') or k).replace('File:', '')
+            creds[k] = dict(short='%s · %s · %s' % (name, v.get('lic', ''), src), **v)
 
     json.dump(dict(total=round(total, 3), items=items),
               open(os.path.join(work, 'timeline.json'), 'w', encoding='utf-8'), ensure_ascii=False)

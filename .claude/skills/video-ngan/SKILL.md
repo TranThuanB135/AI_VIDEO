@@ -7,10 +7,11 @@ description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels
 
 Cùng engine với phim tài liệu (`doc/`) nhưng chạy ở **chế độ `kind='short'`**.
 Đọc `doc/README.md` mục "Video ngắn" trước khi gõ lệnh.
-Mẫu để chép: **`may-bay-reel/`** bản 4 (theo luật 12/12 và công thức viral 13/12/2026: câu mở là câu kể,
-khung đầu không chữ, 2–3 giây một cảnh, đáp án ở khoảng hai phần ba; khai đủ `topic_why`, `hook_kind`,
-`hook_q`, `answer_at`). Các reel cũ (`photo-reel/`, `charge-reel/`...) dựng trước các luật này
-nên `check.py` báo HỎNG phần "LUẬT VIDEO NGẮN"; chỉ chép cách biên đạo, đừng chép kịch bản.
+Mẫu để chép: **`an-danh-reel/`** bản 2 (theo đủ luật 12/12, công thức viral và luật số hình 13/12/2026:
+20 hình khác nhau trong ~32 giây, mỗi câu tách 1–2 hình bằng `cuts=[...]`, không có cảnh người quay;
+mọi hình khai trong `tai-nguyen.json`). Các reel cũ (`may-bay-reel/` bản 4, `photo-reel/`, `charge-reel/`...)
+dựng trước luật số hình nên `check.py` báo HỎNG phần "LUẬT VIDEO NGẮN"; chỉ chép cách viết lời, đừng chép
+cách cắt hình.
 
 ## Trước hết: đề tài có đáng làm không
 
@@ -46,11 +47,13 @@ hình ảnh" và "chắp ghép văn bản". Chi tiết ở `references/kiem-tien
    Dữ kiện có sẵn trong `research.md` của phim dài được dùng lại (ghi rõ lấy từ đâu), nhưng chỉ khi
    đề tài đã qua phần "Trước hết" ở trên — đừng chọn đề tài vì dữ kiện có sẵn.
 2. **Kiểm lại cả dữ kiện cũ trước khi dùng.** Câu văn gọn lại thì dễ sai.
-3. **Ít nhất một phần ba thời lượng là hình tự làm** (beat `own=True`, `check.py` đếm):
+3. **Ít nhất một phần ba thời lượng là hình tự làm** (beat hoặc cut `own=True`, `check.py` đếm theo thời lượng):
    giao diện điện thoại vẽ lại theo cài đặt và thao tác thật, sơ đồ động vẽ đúng cơ chế, hoặc phim
    tư liệu công cộng (NASA, cơ quan nhà nước). Ảnh kho chỉ làm **nền**, không làm cảnh chính.
    Meta ưu tiên nội dung do chính trang làm ra; ảnh kho phủ chữ bị coi là thiếu độc đáo.
    Vẽ lại giao diện không cần chủ cầm máy quay nên không trái luật "chủ không tự quay".
+   **Không bao giờ nhờ chủ quay hay chụp gì**: mục tiêu là AI tự dựng trọn video (chốt 13/12/2026).
+   Cảnh "quay màn hình" thì vẽ lại bằng `doc/mockup.py`; cảnh đời thật thì tải clip miễn phí.
 4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
    Ưu tiên CC0 / phạm vi công cộng. Ảnh CC BY, BY-SA được `reel.js` tự ghi tên trên khung.
 5. **Ảnh và hình phải khớp câu đang đọc.** Hình trong kính phóng to là minh họa — ghi rõ trong
@@ -86,7 +89,11 @@ Zack D. Films, FactTechz). Mỗi dòng dưới đây là một mục trong "LU�
 | **Khung đầu là hành động thật**, không chữ tiêu đề, logo, lời chào | beat 1 không có `head`, `kick`, `label`; câu 1 không có "xin chào", "kênh", "hôm nay mình" |
 | **Câu 1 là câu kể**, không phải câu hỏi | câu 1 không kết bằng "?" |
 | Câu 1 theo **một trong ba kiểu** | `conf(hook_kind=...)`: `'cam'` lời cấm rồi làm ngược ("Apple khuyên đừng…", câu có đừng/khuyên/cấm/bảo), `'dau-tien'` lời hứa "đầu tiên", `'ban'` đặt người xem vào tình huống (câu có "bạn") |
-| **2–3 giây một cảnh**, mỗi cảnh đúng một bước | ước 0,296 giây mỗi tiếng: trung bình ≤ 3,5 giây, cảnh dài nhất ≤ 4,5 giây. Câu dài thì tách thành hai câu, hai beat. `scene.js` tự cắt cảnh trong câu thì khai `shots=n` |
+| **Đủ hình khác nhau** (đo 13/12: 5 video viral dùng 14–25 hình mỗi 35 giây) | số hình khác nhau ≥ thời lượng / 2,3 giây (reel 35 giây: **ít nhất 15, nên ~20**). Tách câu bằng beat `cuts=[...]` |
+| **Nhịp cắt 1,5–2 giây một hình** | ước 0,296 giây mỗi tiếng; trung bình mỗi hình 1,5–2,0 giây. Hình bắt đầu ở cụm từ `at='...'` trong câu |
+| **Không hình nào đứng yên lâu** | cảnh có chuyển động (đoạn video, mockup, sơ đồ động) ≤ 6 giây; hình đứng yên hẳn (`static=True`) ≤ 3 giây |
+| **Ít ảnh tĩnh** (3/5 video viral không dùng ảnh tĩnh nào) | mỗi ảnh `img` ≤ 1,5 giây và luôn zoom/lia (`frm` ≠ `to`); tổng ảnh tĩnh ≤ 1/4 thời lượng |
+| **Không dùng lại hình** | mỗi khóa `clip`/`img` chỉ xuất hiện một lần trong cả reel (hình `scene.js` vẽ trên nền ảnh thì không tính) |
 | **Đáp án ở khoảng hai phần ba** | câu `answer_at` bắt đầu ở 50–80% lời đọc |
 | Sau đáp án chỉ **một cảnh hậu quả rồi câu kết** có cú đảo nhỏ | 1–3 câu sau đáp án (không tính `outro`) |
 | **Chữ trên hình rất ít** | `head` tối đa 4 tiếng; phần lớn beat không cần `head`. Phụ đề `reel.js` đã đúng kiểu: chữ trắng đậm viền đen, tối đa 4 tiếng một lần |
@@ -124,11 +131,51 @@ Ví dụ: "Điện thoại không làm rơi máy bay. Nó làm bạn mất 3–5
 Cả video **tối đa 2 con số và 1 mốc năm**, và chỉ đưa năm vào khi chính năm đó là điều bất ngờ.
 Con số thứ ba thường nói được bằng lời ("gần như", "chỉ bằng một gang tay").
 
+### Cắt nhiều hình trong một câu
+
+Mỗi câu vẫn là **một beat**; beat có `cuts` thì chiếu lần lượt các hình trong câu đó:
+
+```python
+dict(k='may', head='Google [[vẫn thấy]]',          # chữ của beat đứng suốt câu, không nhảy ở mỗi cut
+     cuts=[dict(clip='mk_khong_luu', own=True),     # cut đầu bắt đầu cùng câu
+           dict(clip='st_dau_chan', at='không lưu')])  # bắt đầu khi đọc tới "không lưu"
+```
+
+Mỗi cut có đúng một trong hai: `clip='khoa'` (đoạn video `assets/clips/khoa.mp4`, `render.py` tự tách
+khung bằng FFmpeg; `ss=giây` để bỏ đoạn đầu) hoặc `img='khoa'` (ảnh tĩnh, tối đa 1,5 giây). Thêm
+`own=True` cho hình tự làm, `archive=True` cho ảnh tư liệu. Cả câu chỉ một đoạn video thì để `clip='khoa'`
+ngay trên beat. Không tìm thấy cụm `at` thì cut được chia đều trong câu.
+
+### Hình tự động: `tai-nguyen.json` (không ai phải quay)
+
+Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một khóa (xem `an-danh-reel/tai-nguyen.json`):
+
+- **`"nguon": "mockup"`** + `"canh"`: giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
+  `doc/mockup.py` (Pillow, không cần trình duyệt), có nhãn "Hình minh họa". `python mockup.py --list`
+  xem các cảnh có sẵn; đề tài mới thì viết thêm cảnh vào `mockup.py` (hàm `draw(t, dur)` + `@scene`).
+  Chữ trên giao diện chỉ lấy câu đã kiểm trong `research.md`; chưa chắc nguyên văn thì để "…".
+  Hoạt cảnh tự co giãn cho vừa `"giay"`, nên đặt `"giay"` ≈ thời lượng cut ước + 0,3.
+- **`"nguon": ["pexels", "pixabay", "commons"]`** + `"tim"`: clip/ảnh miễn phí tự tải, thử lần lượt.
+  Cần `Keys/pexels.txt`, `Keys/pixabay.txt` (khóa API miễn phí, không đưa vào git); Commons không cần khóa.
+  Giấy phép NC/ND bị loại khi tìm; nguồn + giấy phép tự ghi vào `assets/credits.json`.
+- Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh.
+
+```sh
+python tai_nguyen.py ../<ten>              # mục nào có, mục nào thiếu
+python tai_nguyen.py ../<ten> --tat-ca     # dựng mockup + tải clip/ảnh + ghép assets/_sheet.jpg
+python tai_nguyen.py ../<ten> --doi st_x   # hình st_x lệch ý câu: lấy ứng viên kế tiếp
+```
+
+**Luôn mở `assets/_sheet.jpg` ra xem** trước khi dựng: clip tải về theo từ khóa có thể lệch ý câu
+(có chữ nước ngoài, logo lạ, cảnh dàn dựng lố). Thấy lệch thì `--doi` hoặc sửa `"tim"`.
+`run.py` và `preview.py` tự gọi bước này, và **dừng trước khi tốn credit** nếu còn thiếu hình.
+
 ## 3. Dây chuyền
 
 ```sh
 cd doc
-python fetch_media.py ../<ten>             # tải ảnh còn thiếu, rồi MỞ assets/_sheet.jpg ra xem
+python tai_nguyen.py ../<ten> --tat-ca     # mockup + clip/ảnh tự tải, rồi MỞ assets/_sheet.jpg ra xem
+python fetch_media.py ../<ten>             # ảnh Commons khai bằng media() (nếu có)
 python preview.py ../<ten>                 # XEM THỬ HÌNH, chưa tốn credit  ← luôn làm bước này trước
 python check.py ../<ten>                   # kịch bản + ảnh, gồm "mỗi câu đúng một beat"
 python run.py ../<ten> --only audio        # giọng đọc (TỐN CREDIT)
@@ -170,8 +217,10 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
 - [ ] Câu kết có **một cú đảo nhỏ**, hình cuối gần giống hình đầu.
 - [ ] Đọc riêng câu 1 và câu 2: **chưa lộ đáp án**. Đáp án tới đúng câu `answer_at`.
 - [ ] Ít nhất một phần ba thời lượng là hình tự làm; ảnh kho chỉ nằm làm nền.
+- [ ] Đã mở `assets/_sheet.jpg`: **mỗi clip tải về khớp ý câu của nó**, không chữ nước ngoài to, không logo lạ.
+- [ ] Xem `nhap.mp4`: hình đổi khoảng 1,5–2 giây một lần, không hình nào lặp lại, đoạn video không đứng hình cuối quá lâu.
 - [ ] Chữ không đè lên nhau, không tràn kính, không nằm ngoài vùng an toàn.
-- [ ] Mỗi beat nhìn khác beat trước; không quá hai beat liền một ảnh nền.
+- [ ] Mỗi hình nhìn khác hình trước; không dùng lại một ảnh hay một clip.
 - [ ] Thẻ số và dòng danh sách hiện **đúng lúc đọc tới**, còn đủ lâu để đọc (ít nhất 1 giây).
 - [ ] Giữa bài có một lần **lật ý**; cuối bài có việc làm được ngay và một câu hỏi.
 
@@ -207,8 +256,11 @@ Lô sau **giữ kiểu móc câu của 2 reel tốt nhất** lô trước. Chưa
 
 - **Hình trong kính phóng to** mới có bốn kiểu (`cage`, `levels`, `error`, `leak`), đều về bộ nhớ.
   Chủ đề khác phải vẽ kiểu mới.
-- **Không có đoạn phim quay thật.** Hình tự làm là giao diện vẽ lại và sơ đồ động; giao diện vẽ lại
-  là **minh họa**, ghi rõ trên hình và trong `research.md`, không giả làm ảnh chụp màn hình.
+- **Không có đoạn phim quay thật của chủ kênh.** Hình tự làm là giao diện vẽ lại (`mockup.py`) và sơ đồ
+  động; giao diện vẽ lại là **minh họa**, có nhãn trên hình và ghi trong `research.md`, không giả làm ảnh
+  chụp màn hình. Clip kho tải theo từ khóa nên **phải xem bảng ảnh** mới biết có khớp không.
+- **Máy chủ đám mây của Claude không tải được clip, không mở được Chrome**: bước tải hình và bước dựng
+  chạy trên máy Windows của chủ (`D:\AI_VIDEO`).
 - **Chưa biết Meta xếp video "ảnh thật + hoạt hình" vào đâu.** Cách biết chắc duy nhất là xem cột
   Trạng thái của từng bài trong Meta Business Suite.
 - **Chưa kiểm chứng quyền dùng thương mại** của 11max và của giọng cộng đồng "Cừu Ngộ Đạo".

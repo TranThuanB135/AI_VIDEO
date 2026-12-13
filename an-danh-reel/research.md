@@ -71,3 +71,21 @@ Chủ không tự quay, nên không bắt buộc. Nếu sau này có bản quay 
 1. Chrome Android: mở menu ⋮ rồi chọn mục thẻ ẩn danh mới (tên mục có thể khác chút theo máy), quay trang mở đầu có dòng chữ nhỏ (thay cảnh `page`, `magnify`).
 2. Gõ "quà sinh nhật bí mật" trong ô tìm kiếm (thay giao diện vẽ ở `hook`).
 3. Đóng thẻ ẩn danh, mở ⋮ → Lịch sử: không có mục vừa tìm (thay `close`).
+
+## Bản 2 (13/12/2026): 20 hình, không cảnh người quay
+
+Chủ dự án chốt: AI tự dựng trọn video, chủ không quay gì. Luật số hình đo trên 5 video viral
+(15+ hình khác nhau mỗi 35 giây, 1,5–2 giây một hình, không lặp hình) nên mỗi câu tách 1–2 hình.
+Danh sách hình và từ khóa tải: `tai-nguyen.json`.
+
+- `mk_*` là giao diện Chrome ẩn danh VẼ LẠI bằng `doc/mockup.py`, có nhãn "Hình minh họa".
+  Chữ trên trang ẩn danh vẽ lại: "Chrome sẽ không lưu: Nhật ký duyệt web / Cookie và dữ liệu trang web /
+  Thông tin nhập vào biểu mẫu" và "Việc này sẽ không thay đổi cách các trang web mà bạn truy cập … thu thập
+  dữ liệu, kể cả Google." Đoạn sau theo CH-VI (mở đầu) và CH-EN/9TO5 ("including Google"); phần giữa để
+  "…" vì chưa đối chiếu nguyên văn tiếng Việt trên máy thật. Menu "Thẻ ẩn danh mới", trang "Lịch sử",
+  màn chuyển thẻ cũng là vẽ lại, tên mục có thể khác chút theo máy.
+- `so_do_du_lieu`: ba nơi vẫn thấy dữ liệu (trang web, Google, nhà mạng) theo CH-EN/CH-HOW.
+- `st_*` là clip kho miễn phí tải theo từ khóa: chỉ làm hình ẩn dụ (tàng hình, sóng xóa dấu chân,
+  búa tòa, máy hủy giấy, cả nhà ở phòng khách), không chứng minh dữ kiện nào.
+- `anh_toa_an`: ảnh tư liệu tòa liên bang Mỹ (câu 8, vụ kiện ở tòa khu Bắc California theo WIN).
+  Nếu Commons chỉ có tòa nhà khác thì ghi rõ trong credits là ảnh minh họa tòa liên bang.

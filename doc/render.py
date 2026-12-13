@@ -127,7 +127,8 @@ def worker(args):
         if bad:
             raise RuntimeError('không nạp được ảnh: ' + ', '.join(bad))
         for name, t in frames:
-            pg.evaluate('t => window.draw(t)', t)
+            # drawAsync nạp trước khung của đoạn video (nếu có) rồi mới vẽ
+            pg.evaluate('async t => { if (window.drawAsync) await window.drawAsync(t); else window.draw(t); }', t)
             path = os.path.join(outdir, name)
             if fmt == 'png':
                 pg.screenshot(path=path, type='png')
@@ -150,6 +151,9 @@ def main():
     tl = json.load(open(os.path.join(work, 'timeline.json'), encoding='utf-8'))
     cfg = json.load(open(os.path.join(work, 'cfg.json'), encoding='utf-8'))
     fps = cfg.get('fps', 24)
+    if any(it.get('clips') for it in tl['items']):
+        import clips                                   # đoạn video -> khung JPG cho reel.js
+        cfg['clipn'] = clips.extract(topic, site, tl['items'], fps)
     port = serve(site)
 
     if prev:
@@ -169,7 +173,7 @@ def main():
     # nên sửa ảnh rồi dựng lại vẫn ra phim y hệt — mà cổng kiểm tra không bắt được, vì nó đo
     # chính những khung cũ đó. Gặp thật 2026-12-07 khi hạ sáng 10 ảnh nền trắng.
     newest = 0.0
-    for pat in ('*.js', '*.html', '*.json', 'assets/*', 'fonts/*'):
+    for pat in ('*.js', '*.html', '*.json', 'assets/*', 'assets/clips/*', 'fonts/*'):
         for p in glob.glob(os.path.join(site, pat)):
             newest = max(newest, os.path.getmtime(p))
     for p in (os.path.join(work, 'cfg.json'), os.path.join(work, 'timeline.json')):
