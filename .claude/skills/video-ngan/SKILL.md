@@ -7,8 +7,9 @@ description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels
 
 Cùng engine với phim tài liệu (`doc/`) nhưng chạy ở **chế độ `kind='short'`**.
 Đọc `doc/README.md` mục "Video ngắn" trước khi gõ lệnh.
-Mẫu để chép: **`may-bay-reel/`** (theo luật 12/12/2026: móc câu giữ đáp án, hình tự làm, khai đủ
-`topic_why`, `hook_q`, `answer_at`). Các reel cũ (`photo-reel/`, `charge-reel/`...) dựng trước luật này
+Mẫu để chép: **`may-bay-reel/`** bản 4 (theo luật 12/12 và công thức viral 13/12/2026: câu mở là câu kể,
+khung đầu không chữ, 2–3 giây một cảnh, đáp án ở khoảng hai phần ba; khai đủ `topic_why`, `hook_kind`,
+`hook_q`, `answer_at`). Các reel cũ (`photo-reel/`, `charge-reel/`...) dựng trước các luật này
 nên `check.py` báo HỎNG phần "LUẬT VIDEO NGẮN"; chỉ chép cách biên đạo, đừng chép kịch bản.
 
 ## Trước hết: đề tài có đáng làm không
@@ -75,15 +76,47 @@ Chủ vẫn duyệt đủ kịch bản, hình và credit, chỉ là duyệt mộ
 Mỗi reel: **một ý duy nhất**, 30–45 giây, điều người xem **đang tưởng sai**, một lần **lật ý** giữa bài,
 một câu **dễ nhớ**, và câu hỏi cuối **trả lời đúng tiêu đề**.
 
+### Công thức video viral (13/12/2026, `check.py` và `run.py` chặn)
+
+Rút ra từ 5 short công nghệ 3,6–17 triệu lượt xem đã xem tận mắt từng khung (Phone Repair Guru,
+Zack D. Films, FactTechz). Mỗi dòng dưới đây là một mục trong "LUẬT VIDEO NGẮN" của `check.py`:
+
+| Luật | Cách khai / máy kiểm gì |
+|---|---|
+| **Khung đầu là hành động thật**, không chữ tiêu đề, logo, lời chào | beat 1 không có `head`, `kick`, `label`; câu 1 không có "xin chào", "kênh", "hôm nay mình" |
+| **Câu 1 là câu kể**, không phải câu hỏi | câu 1 không kết bằng "?" |
+| Câu 1 theo **một trong ba kiểu** | `conf(hook_kind=...)`: `'cam'` lời cấm rồi làm ngược ("Apple khuyên đừng…", câu có đừng/khuyên/cấm/bảo), `'dau-tien'` lời hứa "đầu tiên", `'ban'` đặt người xem vào tình huống (câu có "bạn") |
+| **2–3 giây một cảnh**, mỗi cảnh đúng một bước | ước 0,296 giây mỗi tiếng: trung bình ≤ 3,5 giây, cảnh dài nhất ≤ 4,5 giây. Câu dài thì tách thành hai câu, hai beat. `scene.js` tự cắt cảnh trong câu thì khai `shots=n` |
+| **Đáp án ở khoảng hai phần ba** | câu `answer_at` bắt đầu ở 50–80% lời đọc |
+| Sau đáp án chỉ **một cảnh hậu quả rồi câu kết** có cú đảo nhỏ | 1–3 câu sau đáp án (không tính `outro`) |
+| **Chữ trên hình rất ít** | `head` tối đa 4 tiếng; phần lớn beat không cần `head`. Phụ đề `reel.js` đã đúng kiểu: chữ trắng đậm viền đen, tối đa 4 tiếng một lần |
+| Nhắc **chuyện cũ** thì **ảnh tư liệu kín khung** | câu có mốc năm cũ hoặc "ngày xưa", "đời đầu", "thập niên"... thì beat có `img` và `archive=True` |
+| **Số lớn quy ra vật quen thuộc** | số từ 1.000 trở lên hoặc có "nghìn/triệu/tỷ" phải có "bằng/gấp/cỡ/như/tương đương" trong câu. Tiền "…đồng" được miễn vì người xem đã quen |
+
+Máy không kiểm được hết: **cú đảo ở câu kết** (ví dụ "Máy bay thì không sao, ví của bạn mới có sao")
+và **hình cuối gần giống hình đầu** để người xem lỡ xem lại. Hai việc này người viết tự đọc lại.
+Phụ đề của họ nằm ở khoảng 3/4 chiều cao; trên Reels phần đó bị giao diện Facebook che, nên giữ
+phụ đề ở đáy vùng an toàn như `reel.js` đang làm (sát y=1248).
+
 ### Móc câu (`check.py` và `run.py` chặn)
 
-- **Câu 1 dưới 12 từ** (khoảng 3 giây), là một câu hỏi hoặc một điều trái với điều người xem đang tin,
+- **Câu 1 dưới 12 từ** (khoảng 3 giây), là **câu kể** theo một trong ba kiểu ở trên,
   và **không chứa đáp án**.
 - Trước khi gửi duyệt, khai `conf(hook_q='người xem thắc mắc gì sau câu 1', answer_at=<câu số mấy trả lời>)`.
   Đáp án nằm ở câu 1 hoặc 2 thì **viết lại**. Máy chỉ kiểm được số từ và số câu; việc câu 1 có lỡ nói
   đáp án hay không thì người viết phải tự đọc lại.
 - Ví dụ hỏng thật: "Bạn tưởng mạng quốc tế bay qua vệ tinh, nhưng khoảng 99% đang đi dưới đáy biển"
-  (nói luôn đáp án); "Quên bật chế độ máy bay thì máy bay gần như chắc chắn không rơi" (như trên).
+  (nói luôn đáp án); "Quên bật chế độ máy bay thì máy bay gần như chắc chắn không rơi" (như trên);
+  "Quên chế độ máy bay, chuyến bay có gặp nguy không?" (bản 3: câu hỏi chung, không có tình huống).
+- Ví dụ đạt: "Bạn vừa ngồi xuống ghế, điện thoại vẫn còn sóng." (bản 4, kiểu `'ban'`);
+  "Điện thoại vừa rơi xuống nước, bạn vùi ngay nó vào bát gạo." (kiểu `'ban'`, tiếp theo là lời Apple khuyên đừng).
+
+### Tiêu đề (dòng đầu `title.txt`)
+
+Cùng công thức với câu mở: **câu kể, không hỏi**, có **tên riêng hoặc con số** người xem biết
+(Apple, iPhone, Zalo, 3–5 triệu), và một **sự thật ngược** hoặc **điều bị giấu**. Dạng "N mẹo…" là dạng
+yếu nhất trong bản phân tích khoảng 1.200 short: biến mẹo thành một chuyện có vật thật.
+Ví dụ: "Điện thoại không làm rơi máy bay. Nó làm bạn mất 3–5 triệu ✈️".
 
 ### Dữ kiện (`check.py` chặn)
 
@@ -127,8 +160,10 @@ không dựng hai video cùng lúc. (`preview.py` chỉ chụp vài khung nên n
 
 Mở bảng khung xem thử và trả lời từng câu. Máy không đọc được chữ bị đè.
 
-- [ ] **Khung 0 giây** đứng một mình làm ảnh bìa được: ảnh rõ, tiêu đề đọc được ở cỡ ngón tay cái.
-- [ ] **3 giây đầu** có thứ chuyển động mạnh, và câu đầu đụng tới cái người xem đang có.
+- [ ] **Khung 0 giây** là hành động trên vật thật, **không có chữ tiêu đề**. Ảnh bìa khi đăng thì chọn
+      khung của beat 2 (có `head`), không dùng khung 0.
+- [ ] **3 giây đầu** có thứ chuyển động mạnh, và câu đầu là câu kể đụng tới cái người xem đang có.
+- [ ] Câu kết có **một cú đảo nhỏ**, hình cuối gần giống hình đầu.
 - [ ] Đọc riêng câu 1 và câu 2: **chưa lộ đáp án**. Đáp án tới đúng câu `answer_at`.
 - [ ] Ít nhất một phần ba thời lượng là hình tự làm; ảnh kho chỉ nằm làm nền.
 - [ ] Chữ không đè lên nhau, không tràn kính, không nằm ngoài vùng an toàn.

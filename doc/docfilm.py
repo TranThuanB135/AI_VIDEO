@@ -57,6 +57,7 @@ CONF = dict(
     topic_why={},
     hook_q='',                     # người xem thắc mắc gì ngay sau câu 1
     answer_at=0,                   # câu số mấy (đếm từ 1, cả video) trả lời thắc mắc đó; phải >= 3
+    hook_kind='',                  # kiểu câu mở (13/12/2026): 'cam' lời cấm rồi làm ngược, 'dau-tien', 'ban' đặt người xem vào tình huống
 )
 
 
@@ -102,6 +103,9 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None):
     beats = dạng NÊN DÙNG: ảnh thật + hoạt hình + chữ HTML (reel.js), mỗi câu một beat.
             Beat có `own=True` là HÌNH TỰ LÀM (sơ đồ động, giao diện điện thoại vẽ lại, phim tư liệu
             công cộng), không phải ảnh kho phủ chữ. check.py đòi ít nhất 1/3 thời lượng là beat own.
+            Beat có `archive=True` là ảnh tư liệu phủ kín khung, bắt buộc ở câu nhắc chuyện cũ.
+            Beat có `shots=n` khi scene.js tự cắt n cảnh trong câu đó (check.py chia thời lượng cho n).
+            Beat đầu không có `head`/`kick`/`label`: khung đầu là hành động, không chữ tiêu đề.
     """
     if beats:
         fx, media = 'reel', _beat_media(beats)

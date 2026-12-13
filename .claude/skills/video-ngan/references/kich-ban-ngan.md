@@ -7,9 +7,10 @@ người xem lướt qua.
 
 | Phần | Thời lượng | Nội dung |
 |---|---|---|
-| Móc câu | 0–3 giây | Hình chuyển động ngay từ khung đầu. Câu 1 **dưới 12 từ**, về thứ người xem **đang cầm trên tay**, là câu hỏi hoặc điều trái với điều họ tin, **chưa có đáp án** |
-| Thân | 12–20 giây | 3–5 câu, **mỗi câu đẩy câu chuyện đi tiếp một bước** (vì sao, rồi sao nữa), mỗi câu khớp một đoạn hoạt hình |
-| Kết | 5–8 giây | Một ý mang về được, rồi một câu hỏi mở |
+| Móc câu | 0–3 giây | Khung đầu là hành động trên vật thật, **không chữ tiêu đề**. Câu 1 **dưới 12 từ**, là **câu kể** (lời cấm rồi làm ngược, lời hứa "đầu tiên", hoặc đặt người xem vào tình huống bằng "bạn"), **chưa có đáp án** |
+| Thân | tới khoảng 2/3 video | 6–9 câu ngắn, **2–3 giây một cảnh**, mỗi câu đẩy câu chuyện đi một bước. Chuyện cũ thì ảnh tư liệu kín khung; số lớn quy ra vật quen |
+| Đáp án | ở khoảng 2/3 | Câu `answer_at` bắt đầu ở 50–80% lời đọc |
+| Kết | phần còn lại | Một cảnh hậu quả hoặc việc làm ngay, rồi câu kết có **cú đảo nhỏ**; thẻ cuối hỏi một câu |
 
 Cả video **tối đa 2 con số và 1 mốc năm** (`check.py` đếm trong `show`). Năm chỉ vào khi chính năm đó
 là điều bất ngờ. Reel máy bay bản cũ dồn 1966, 2013, 2002 vào 55 giây: người xem không nhớ nổi mốc nào.
@@ -17,7 +18,9 @@ là điều bất ngờ. Reel máy bay bản cũ dồn 1966, 2013, 2002 vào 55 
 Tổng 30–45 giây khi giải thích một cơ chế, 20–30 giây khi chỉ có một ý nhỏ. Dưới 10 giây Facebook
 không tính tiền; trên 90 giây thì không còn là video ngắn và `check.py` chặn.
 
-## Khung 8 câu (mẫu `photo-reel`)
+## Khung 8 câu (mẫu cũ `photo-reel`, trước công thức 13/12/2026)
+
+Khung 12 câu ngắn của `may-bay-reel/` bản 4 thay cho khung này: câu 1 ở bảng dưới là câu hỏi, nay hỏng luật.
 
 Nội dung nông là lỗi chủ đã chê: liệt kê mốc và con số mà người xem không được gì.
 
@@ -41,7 +44,7 @@ Câu đầu trong bảng trên (bản cũ "…đang bị nhốt trong những c�
 - Câu đầu mở một câu hỏi bằng thứ người xem đang có (ảnh trong máy), **đáp án chỉ lộ từ câu `answer_at`**
   (ít nhất câu 3). Đây là luật bị phá nhiều nhất: reel cáp quang và reel máy bay đều nói đáp án ngay
   câu 1. Đọc riêng câu 1 và câu 2 thành tiếng: nghe xong mà đã biết đáp án thì viết lại.
-- **Mỗi câu một cảnh mới** (3–5 giây một lần đổi hình).
+- **Mỗi câu một cảnh mới**, 2–3 giây một lần đổi hình (`check.py` đo: trung bình ≤ 3,5 giây).
 - Giữa bài **lật** một lần: cái hay vừa kể có một cái giá.
 - Đoạn kết **không dùng thẻ thương hiệu đứng yên**: `outro(..., title='', kicker='', sub='')`
   với `cta=[]`, `follow=''`, `site=''`, `logo=''` thì hình động và phụ đề chạy tới giây cuối.
@@ -62,8 +65,8 @@ Hoạt hình bám **mốc từng câu** của lời đọc. Nên khi viết:
 - Mỗi đoạn hoạt hình ứng với **đúng một câu**, kết thúc bằng dấu chấm.
 - Giữ thứ tự câu đúng thứ tự hoạt hình. Với `fx='teardown'`: câu 1 kính màn hình, câu 2 con chip,
   câu 3 cụm camera, câu 4 viên pin. Câu 5 trở đi là nhịp kết.
-- Các câu nên **dài gần bằng nhau** (chênh dưới 20%) để nhịp hình đều.
-  Video giới thiệu dùng 14 / 12 / 14 / 13 từ.
+- Các câu nên **ngắn và gần bằng nhau**: 6–12 tiếng (2–3,5 giây). Câu hơn 15 tiếng thì tách đôi,
+  mỗi nửa một beat (hai beat được dùng chung một cảnh `k`).
 - Một từ đọc ≈ **0,296 giây**. Cả mục kể cả khoảng lặng ≈ **0,324 giây mỗi từ**.
   25 từ ≈ 8 giây. Tính nhẩm thế là đủ để biết kịch bản dài hay ngắn.
 
@@ -102,7 +105,7 @@ nhau cùng lúc trên màn hình trông cẩu thả. Để lời đọc hỏi, c
 ## `title.txt`
 
 ```
-<Câu móc, chữ khóa nằm ngay đầu> #tag1 #tag2 #tag3
+<Câu kể có tên riêng hoặc con số, sự thật ngược; không hỏi> #tag1 #tag2 #tag3
 
 <2–3 dòng mô tả, chỉ nêu điều có trong video và có trong research.md>
 

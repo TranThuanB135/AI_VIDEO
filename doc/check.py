@@ -42,6 +42,25 @@ MAX_YEARS = 1            # và 1 mốc năm
 OWN_SHARE = 1 / 3        # ít nhất 1/3 thời lượng là hình tự làm (beat own=True)
 NUM = re.compile(r'(?<![\w.,])(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?(?!\w)')
 
+# ── Công thức video viral (13/12/2026): xem tận mắt 5 short công nghệ 3,6–17 triệu lượt xem ──
+# Khung đầu là hành động, không chữ tiêu đề; câu đầu là câu KỂ; 2–3 giây một cảnh; đáp án ở khoảng
+# hai phần ba; sau đó chỉ một cảnh hậu quả và câu kết; chữ trên hình rất ít; số lớn quy ra vật quen.
+HOOK_KINDS = {                         # conf(hook_kind=...): ba kiểu câu mở đã thấy
+    'cam': r'\b(đừng|không nên|cấm|khuyên|không muốn|không cho|bảo)\b',   # lời cấm, rồi làm ngược
+    'dau-tien': r'\bđầu tiên\b',                                         # lời hứa "đầu tiên"
+    'ban': r'\bbạn\b',                                                    # đặt người xem vào tình huống
+}
+GREETING = re.compile(r'\b(xin chào|chào các bạn|chào mừng|hôm nay mình|mình là|kênh)\b', re.I)
+SEC_PER_WORD = 0.296     # đo từ giọng 11max (references/kich-ban-ngan.md)
+SHOT_AVG_MAX = 3.5       # giây trung bình mỗi cảnh
+SHOT_MAX = 4.5           # cảnh dài nhất
+ANSWER_SPAN = (0.5, 0.8) # đáp án bắt đầu trong khoảng này của lời đọc (tính theo số từ)
+AFTER_ANSWER_MAX = 3     # sau câu đáp án tối đa 3 câu (không tính thẻ cuối outro)
+HEAD_MAX_WORDS = 4       # tiêu đề beat tối đa 4 tiếng
+PAST = re.compile(r'\b(1\d{3}|20[01]\d|ngày xưa|năm xưa|đời đầu|đời cũ|thập niên|thế kỷ)\b', re.I)
+BIG = re.compile(r'(\d[\d.,]*)\s*(nghìn|ngàn|triệu|tỷ)?(\s+đồng)?', re.I)
+COMPARE = re.compile(r'\b(bằng|như|gấp|cỡ|tương đương|ngang|nặng hơn|dài hơn|to hơn)\b', re.I)
+
 
 def sentences(S):
     """Mọi câu của phụ đề theo thứ tự, kèm beat của câu đó (None nếu mục không dùng beat)."""
@@ -56,6 +75,95 @@ def sentences(S):
                 out.append((' '.join(cur), beats[n] if n < len(beats) else None, x))
                 cur = []
     return [(a, b) for a, b, _ in out]
+
+
+def sentences_full(S):
+    """Như sentences() nhưng thêm cờ: câu này thuộc thẻ cuối (outro) không."""
+    out = []
+    for x in S:
+        words = x['show'].split()
+        cur, beats, n = [], x.get('beats') or [], 0
+        for k, w in enumerate(words):
+            cur.append(w)
+            if w[-1] in '.?!' or k == len(words) - 1:
+                out.append((' '.join(cur), beats[n] if n < len(beats) else None, x.get('type') == 'outro'))
+                n += 1
+                cur = []
+    return out
+
+
+def spoken_words(sent):
+    """Số tiếng ước khi đọc: chữ số đọc thành khoảng hai tiếng."""
+    return sum(2 if re.search(r'\d', w) else 1 for w in sent.split())
+
+
+def viral_rules(S, CONF):
+    """Luật 13/12/2026. Trả về danh sách (đạt?, nhãn, chi tiết)."""
+    res = []
+    full = sentences_full(S)
+    if not full:
+        return res
+    first, b0 = full[0][0], full[0][1]
+    res.append((not first.rstrip().endswith('?'), 'câu 1 là câu kể, không phải câu hỏi', '"%s"' % first))
+    kind = (CONF.get('hook_kind') or '').strip()
+    pat = HOOK_KINDS.get(kind)
+    res.append((bool(pat and re.search(pat, first.lower())), 'câu 1 theo một trong ba kiểu mở',
+                ("hook_kind='%s'" % kind) if pat else "thiếu conf(hook_kind='cam'|'dau-tien'|'ban')"))
+    res.append((not GREETING.search(first), 'câu 1 không chào, không giới thiệu kênh', ''))
+    if b0 is not None:
+        txt = [k for k in ('head', 'kick', 'label') if b0.get(k)]
+        res.append((not txt, 'khung đầu không có chữ tiêu đề (beat 1 không head/kick/label)',
+                    ', '.join(txt) or 'đạt'))
+    longh = []
+    for a, b, _ in full:
+        if b and b.get('head'):
+            n = len([w for w in re.sub(r'\[\[|\]\]', ' ', b['head']).split() if re.search(r'\w', w)])
+            if n > HEAD_MAX_WORDS:
+                longh.append('%s (%d tiếng)' % (b.get('k'), n))
+    res.append((not longh, 'tiêu đề beat tối đa %d tiếng' % HEAD_MAX_WORDS, ', '.join(longh) or 'đạt'))
+
+    beat = [(a, b) for a, b, _ in full if b is not None]
+    if beat:
+        lens = [spoken_words(a) * SEC_PER_WORD / max(1, int(b.get('shots') or 1)) for a, b in beat]
+        avg, mx = sum(lens) / len(lens), max(lens)
+        res.append((avg <= SHOT_AVG_MAX and mx <= SHOT_MAX,
+                    'nhịp 2–3 giây một cảnh (TB ≤ %.1f, dài nhất ≤ %.1f)' % (SHOT_AVG_MAX, SHOT_MAX),
+                    'TB %.1f giây, dài nhất %.1f giây (beat shots=n nếu scene.js tự cắt cảnh trong câu)' % (avg, mx)))
+
+    at = int(CONF.get('answer_at') or 0)
+    if 1 <= at <= len(full):
+        tot = sum(spoken_words(a) for a, _, _ in full)
+        before = sum(spoken_words(a) for a, _, _ in full[:at - 1])
+        pos = before / max(1, tot)
+        res.append((ANSWER_SPAN[0] <= pos <= ANSWER_SPAN[1], 'đáp án tới ở khoảng hai phần ba',
+                    'câu %d bắt đầu ở %.0f%% lời đọc (cần %.0f–%.0f%%)'
+                    % (at, 100 * pos, 100 * ANSWER_SPAN[0], 100 * ANSWER_SPAN[1])))
+        after = [a for a, _, o in full[at:] if not o]
+        res.append((1 <= len(after) <= AFTER_ANSWER_MAX, 'sau đáp án: một cảnh hậu quả rồi kết (1–%d câu)'
+                    % AFTER_ANSWER_MAX, '%d câu (không tính thẻ cuối)' % len(after)))
+
+    noarch = []
+    for i, (a, b, _) in enumerate(full):
+        if b is not None and PAST.search(a) and not (b.get('img') and b.get('archive')):
+            noarch.append('câu %d' % (i + 1))
+    res.append((not noarch, 'nhắc chuyện cũ thì ảnh tư liệu kín khung (archive=True)',
+                ', '.join(noarch) or 'đạt'))
+
+    nocmp = []
+    for i, (a, _, _) in enumerate(full):
+        for m in BIG.finditer(a):
+            raw, unit, dong = m.group(1).rstrip('.,'), m.group(2), m.group(3)
+            try:
+                val = float(raw.replace('.', '').replace(',', '.'))
+            except ValueError:
+                continue
+            big = unit or val >= 1000
+            if re.fullmatch(r'1\d{3}|20\d{2}', raw):
+                big = False                       # mốc năm, không phải số lớn
+            if big and not dong and not COMPARE.search(a):
+                nocmp.append('câu %d: %s' % (i + 1, m.group(0).strip()))
+    res.append((not nocmp, 'số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...)', '; '.join(nocmp) or 'đạt'))
+    return res
 
 
 def short_rules(S, CONF):
@@ -86,7 +194,7 @@ def short_rules(S, CONF):
         own = sum(len(a.split()) for a, b in beat if b.get('own'))
         res.append((own >= OWN_SHARE * tot, 'ít nhất 1/3 thời lượng là hình tự làm',
                     '%.0f%% (beat own=True, tính theo số từ)' % (100.0 * own / max(1, tot))))
-    return res
+    return res + viral_rules(S, CONF)
 
 
 def check_script(topic):

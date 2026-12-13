@@ -55,3 +55,15 @@ Viết lại `plane-reel/` theo luật video ngắn 12/12/2026. Ngày đọc l�
 
 - Ba mốc năm 1966, 2013, 2002 và chuyện châu Âu cho dùng 5G: đúng nhưng làm reel thành chuỗi mốc.
 - Câu 1 cũ "…gần như chắc chắn không rơi" nói luôn đáp án.
+
+## Bản 4 (13/12/2026): viết lại theo công thức video viral
+
+Không thêm dữ kiện mới; mọi câu dùng lại nguồn ở trên. Đổi cách kể:
+- Câu 1 từ câu hỏi chung sang câu kể đặt người xem vào tình huống ("Bạn vừa ngồi xuống ghế…").
+- Câu dài tách đôi (trạm sóng, phòng thí nghiệm, tiền phạt) để mỗi cảnh khoảng 2–3,5 giây.
+- "Phát sóng trên tàu bay khi không được phép" giữ đúng chữ của văn bản (VBHN 02/VBHN-BXD, Điều 8);
+  không viết "không bật chế độ máy bay là bị phạt", vì văn bản phạt việc dùng thiết bị phát sóng khi không được phép.
+- Câu kết "Máy bay thì không sao, ví của bạn mới có sao" là cách nói tóm hai ý đã có nguồn
+  (chưa có bằng chứng gây nhiễu ngoài đời; mức phạt 3–5 triệu đồng).
+- scene.js chưa đổi: bốn cặp beat dùng chung một cảnh (hunt, lab, fine). Chưa dựng thử được bản 4
+  vì máy chủ đám mây không có Chromium; bản không tiếng ngày 12/12 là theo bản 3.
