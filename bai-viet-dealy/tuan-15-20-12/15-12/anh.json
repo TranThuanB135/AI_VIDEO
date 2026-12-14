@@ -1,0 +1,110 @@
+[
+ {
+  "file": "bai-1-0700.png",
+  "mau": "xanh",
+  "nhan_de": "Hạn chót",
+  "motif": "lich",
+  "tham_so": {
+   "ngay": "31",
+   "thang": "THÁNG 12"
+  },
+  "tieu_de": "Tài khoản tạo trước 28/9 phải liên kết [[VNeID]] trước [[31/12/2026]]",
+  "phu": "Gồm mạng xã hội, viễn thông, chứng khoán và 8 lĩnh vực khác. Ngân hàng: 30/6/2027.",
+  "nguon": "CafeF, 11/2026"
+ },
+ {
+  "file": "bai-2-0930.png",
+  "mau": "cam",
+  "nhan_de": "Bạn có biết",
+  "motif": "keo_lo_vi_song",
+  "tieu_de": "Lò vi sóng [[KHÔNG]] nấu chín từ trong ra ngoài",
+  "phu": "Và nó ra đời nhờ một thanh kẹo chảy trong túi kỹ sư Percy Spencer",
+  "nguon": "FDA; APS News"
+ },
+ {
+  "file": "bai-3-1200.png",
+  "mau": "do",
+  "nhan_de": "Cảnh báo lừa đảo",
+  "motif": "dien_thoai_tin_nhan",
+  "cao_hinh": 560,
+  "tham_so": {
+   "tin": "Thuê bao của bạn sẽ bị khóa sau 2 giờ. Xác thực ngay tại link..."
+  },
+  "tieu_de": "Hạn \"2 giờ\" là do [[kẻ lừa đảo]] đặt ra, không phải nhà mạng",
+  "phu": "Đừng đọc OTP cho ai. Tự gọi tổng đài nhà mạng để hỏi.",
+  "nguon": "CafeF, 14/11/2026",
+  "co_chu": 70
+ },
+ {
+  "file": "bai-4-1730.png",
+  "mau": "tim",
+  "nhan_de": "Đố vui",
+  "motif": "luoi_diem_anh",
+  "cao_hinh": 440,
+  "tieu_de": "Emoji đầu tiên chỉ có [[144 ô vuông]]. Cả bộ có bao nhiêu hình?",
+  "lua_chon": [
+   "A. 12",
+   "B. 176",
+   "C. 1.024"
+  ],
+  "nguon": "MoMA",
+  "co_chu": 60,
+  "so_dong": 3
+ },
+ {
+  "file": "bai-5-2130.png",
+  "mau": "xanhla",
+  "nhan_de": "Từ 1/1/2027",
+  "motif": "thung_va_dien_thoai",
+  "cao_hinh": 520,
+  "tieu_de": "Cấm [[nhập]] máy cũ, [[không cấm dùng]] máy cũ",
+  "phu": "Thông tư 63/2026/TT-BKHCN. Máy bạn đang cầm vẫn dùng bình thường.",
+  "nguon": "Báo Văn hóa; CafeF"
+ },
+ {
+  "file": "tin-1-0800.png",
+  "loai": "tin",
+  "mau": "den",
+  "nhan_de": "Sự thật 1 dòng",
+  "motif": "hop_cam",
+  "cao_hinh": 760,
+  "tieu_de": "Hộp đen máy bay [[không hề đen]]",
+  "phu": "Luật buộc sơn cam hoặc vàng sáng, dán băng phản quang để dễ tìm dưới nước.",
+  "nguon": "14 CFR § 25.1459",
+  "co_chu": 84
+ },
+ {
+  "file": "tin-2-1300.png",
+  "loai": "tin",
+  "mau": "xanhla",
+  "nhan_de": "Bạn biết chưa?",
+  "motif": "khien_dien_thoai",
+  "cao_hinh": 680,
+  "tieu_de": "Có app [[miễn phí]] tra số điện thoại, số tài khoản nghi lừa đảo: [[nTrust]]",
+  "nguon": "Báo Nhân Dân",
+  "co_chu": 76
+ },
+ {
+  "file": "tin-3-1930.png",
+  "loai": "tin",
+  "mau": "tim",
+  "nhan_de": "Đố nhanh",
+  "motif": "so_tay_buom",
+  "cao_hinh": 760,
+  "tieu_de": "1947, máy tính Mark II gặp \"bug\" đầu tiên. [[Đó là gì?]]",
+  "nguon": "Smithsonian",
+  "co_chu": 84
+ },
+ {
+  "file": "tin-3b-1930-dap-an.png",
+  "loai": "tin",
+  "mau": "tim",
+  "nhan_de": "Đáp án",
+  "motif": "so_tay_buom",
+  "cao_hinh": 680,
+  "tieu_de": "Một [[con bướm đêm thật]], được dán vào sổ nhật ký máy",
+  "phu": "Dòng ghi bên cạnh: \"first actual case of bug being found\"",
+  "nguon": "Smithsonian",
+  "co_chu": 76
+ }
+]
