@@ -1,0 +1,2 @@
+Chữ trên tin: Có thể bạn chưa biết: Android tự hiện phụ đề cho video và cuộc gọi mà không cần Internet. Đó là Phụ đề trực tiếp, có tiếng Việt trên Pixel 6 trở lên và một số máy Android 14 trở lên (lần đầu cần Wi-Fi để tải gói ngôn ngữ).
+Nguồn: Trợ giúp Hỗ trợ tiếp cận Android – Live Caption (truy cập 14/12/2026) – https://support.google.com/accessibility/android/answer/9350862?hl=en

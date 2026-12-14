@@ -1,0 +1,4 @@
+Chữ trên tin: Chạm điện thoại để thanh toán: sóng NFC với tới bao xa?
+Thăm dò trên Facebook (nhãn dán, không vẽ lên ảnh): [Dưới 4 cm] [Khoảng 1 mét]
+Khung sau (tin-2b): Dưới 4 cm. Nhiều thẻ NFC còn không cần pin: chúng lấy năng lượng từ chính máy đọc.
+Nguồn: NFC Forum (truy cập 14/12/2026) – https://nfc-forum.org/what-is-nfc

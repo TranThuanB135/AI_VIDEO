@@ -1,0 +1,28 @@
+Có thể bạn chưa biết: Microsoft từng thả 864 máy chủ xuống đáy biển suốt 2 năm, và tỉ lệ hỏng chỉ bằng khoảng 1/8 so với máy y hệt trên đất liền 🌊
+
+Đó là dự án Natick.
+Mùa xuân năm 2018, Microsoft đặt một ống thép cỡ container chở hàng xuống đáy biển ngoài khơi quần đảo Orkney, Scotland.
+Ống nằm ở độ sâu 117 feet, khoảng 36 m.
+Bên trong là 864 máy chủ cùng hệ thống làm mát.
+Không khí trong ống được thay bằng khí nitơ khô.
+Điện lấy từ lưới điện của Orkney, nơi dùng 100% điện gió và điện mặt trời.
+
+Vì sao lại đem máy chủ xuống biển?
+Hơn một nửa dân số thế giới sống cách bờ biển không quá 120 dặm, khoảng 190 km.
+Đặt máy chủ ngoài khơi thì dữ liệu đi quãng đường ngắn hơn để tới người dùng.
+Biển sâu lại mát, giúp làm mát máy chủ đỡ tốn năng lượng.
+
+Mùa hè năm 2020, ống được kéo lên.
+Lớp vỏ trắng tinh lúc thả xuống giờ phủ đầy tảo, hà và hải quỳ.
+Nhưng bên trong, chỉ một nhúm máy chủ bị hỏng.
+Đem so với một nhóm máy chủ y hệt chạy trên đất liền, tỉ lệ hỏng dưới biển chỉ bằng 1/8.
+
+Vì sao dưới biển lại hỏng ít hơn?
+Nhóm dự án đưa ra hai giả thuyết.
+Thứ nhất, khí nitơ ít gây ăn mòn hơn oxy.
+Thứ hai, dưới đáy biển không có ai ra vào, va chạm hay xê dịch linh kiện.
+
+Tức là trong một trung tâm dữ liệu, thứ làm máy chủ hay hỏng có khi lại chính là… con người.
+
+Nguồn: Microsoft Source (14/9/2020)
+#Dealy #BanCoBiet

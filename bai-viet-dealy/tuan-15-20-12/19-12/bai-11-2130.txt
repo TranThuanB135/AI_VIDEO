@@ -1,0 +1,7 @@
+Có thể bạn chưa biết: máy tính không hề hiểu "google.com" là gì. Chúng chỉ tìm nhau bằng những dãy số như 192.168.1.1.
+
+Mỗi lần bạn gõ tên một trang web, DNS, "danh bạ điện thoại của Internet", đổi cái tên ấy thành dãy số.
+Thường mất khoảng 8 bước, qua 4 loại máy chủ, trước khi trang kịp tải.
+
+Nguồn: Cloudflare – What is DNS? (truy cập 14/12/2026)
+#Dealy #Internet

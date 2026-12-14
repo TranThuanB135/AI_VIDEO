@@ -1,0 +1,8 @@
+Có thể bạn chưa biết: chiếc sạc dự phòng 20.000 mAh loại 3,7 V chỉ khoảng 74 Wh, vẫn dưới mức 100 Wh được mang lên máy bay.
+
+Từ 1/7/2026, mỗi người mang tối đa 2 sạc, để trong hành lý xách tay, không để ký gửi.
+
+Tự tính: Wh = mAh × V ÷ 1000.
+
+Nguồn: VietnamPlus (2/7/2026), theo Cục Hàng không Việt Nam
+#Dealy #BayTet

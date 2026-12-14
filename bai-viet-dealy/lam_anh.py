@@ -303,7 +303,7 @@ def load_plugins():
     for p in sorted(glob.glob(os.path.join(HERE, "hinh_*.py"))):
         spec = importlib.util.spec_from_file_location(os.path.basename(p)[:-3], p)
         mod = importlib.util.module_from_spec(spec)
-        mod.__dict__.update(motif=motif, font=font, wrap=wrap, fit_font=fit_font, MUTED=MUTED, WHITE=WHITE)
+        mod.__dict__.update(motif=motif, font=font, wrap=wrap, wtext=wtext, draw_text=draw_text, fit_font=fit_font, MUTED=MUTED, WHITE=WHITE)
         spec.loader.exec_module(mod)
 
 if __name__ == "__main__":

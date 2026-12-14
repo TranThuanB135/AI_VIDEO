@@ -1,12 +1,8 @@
-Cấm nhập điện thoại cũ từ 1/1/2027 không có nghĩa là chiếc máy cũ bạn đang cầm phải bỏ đi.
+Có thể bạn chưa biết: từ 1/1/2027 Việt Nam cấm nhập khẩu điện thoại, máy tính đã qua sử dụng, nhưng chiếc máy cũ bạn đang dùng vẫn dùng bình thường.
 
-Thông tư 63/2026/TT-BKHCN, hiệu lực từ 1/1/2027, cấm NHẬP KHẨU điện thoại, máy tính và nhiều thiết bị số đã qua sử dụng, kể cả hàng tân trang. Thông tư không yêu cầu người đang dùng máy cũ ngừng sử dụng. Bán lại máy cho người trong nước cũng không phải là nhập khẩu.
+Thông tư 63/2026/TT-BKHCN chỉ cấm nhập khẩu thiết bị số đã qua sử dụng, kể cả hàng tân trang. Thông tư không bắt người đang dùng máy cũ ngừng sử dụng. Bán lại máy cho người trong nước cũng không phải là nhập khẩu.
 
-Vì sao cấm? Theo Bộ Khoa học và Công nghệ, thiết bị cũ không rõ nguồn gốc có thể làm lộ dữ liệu, gây cháy nổ do linh kiện xuống cấp và làm tăng rác thải điện tử.
-
-Thăm dò nhanh: trước khi đọc bài này, bạn có tưởng là phải bỏ máy không?
-A. Có, tôi tưởng vậy
-B. Không, tôi biết rồi
+Lý do cấm, theo Bộ Khoa học và Công nghệ: máy cũ không rõ nguồn gốc có thể làm lộ dữ liệu, gây cháy nổ và làm tăng rác thải điện tử.
 
 Nguồn: Báo Văn hóa, 4/11/2026; CafeF, 6/11/2026
-#ThongTu63 #DienThoaiCu #Dealy
+#ThongTu63 #Dealy

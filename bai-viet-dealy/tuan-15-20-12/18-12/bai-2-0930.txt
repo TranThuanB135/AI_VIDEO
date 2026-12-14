@@ -1,0 +1,34 @@
+Có thể bạn chưa biết: đèn xanh dưới đáy Apple Watch nhấp nháy hàng trăm lần mỗi giây, chỉ để đếm nhịp tim bạn.
+
+Lật mặt sau đồng hồ lên, bạn sẽ thấy mấy đốm sáng xanh lá.
+Cạnh đó là những cảm biến rất nhạy với ánh sáng.
+Cặp đèn và cảm biến này chỉ làm một việc: nhìn dòng máu chảy qua cổ tay bạn.
+
+Vì sao lại là màu xanh lá?
+Máu có màu đỏ vì nó hắt ánh sáng đỏ ra ngoài.
+Còn ánh sáng xanh lá thì bị máu hút vào.
+Mỗi lần tim đập, máu dồn qua cổ tay nhiều hơn, lượng ánh sáng xanh bị hút đi cũng nhiều hơn.
+Giữa hai nhịp, máu vơi bớt, ánh sáng xanh bị hút ít đi.
+Đồng hồ đếm những lần lên xuống đó để ra nhịp tim.
+Apple gọi cách đo này là photoplethysmography, tạm hiểu là "đo mạch bằng ánh sáng".
+
+Vài con số ít ai để ý:
+Đèn nhấp nháy hàng trăm lần mỗi giây.
+Cảm biến đo được nhịp tim từ 30 đến 210 nhịp mỗi phút.
+Ban ngày, đèn xanh có thể đo dày tới mức 5 giây một lần, kể cả khi bạn đang đi lại.
+Khi tín hiệu yếu, đồng hồ tự tăng độ sáng của đèn và đo dày hơn nữa.
+
+Từ Series 4 trở đi và các bản Ultra, Apple Watch còn có điện cực ở núm xoay Digital Crown và ở mặt sau.
+Khi bạn đặt ngón tay lên núm xoay, một mạch kín được tạo ra giữa tim và hai cánh tay.
+Cách này đo nhanh hơn: mỗi giây một lần, thay vì 5 giây.
+
+Nếu không cần, bạn có thể tắt chế độ đo liên tục bằng đèn xanh.
+
+Còn đây là điều ít người biết nhất.
+Khi bạn ngủ theo lịch ngủ, hoặc bật chế độ tập trung cho giấc ngủ, đèn xanh được cho nghỉ.
+Đồng hồ chuyển sang đèn hồng ngoại.
+Đó là thứ ánh sáng mắt người không nhìn thấy.
+Nên có khi bạn tưởng đèn đã tắt, nhưng đồng hồ vẫn đang "nhìn" mạch máu của bạn.
+
+Nguồn: Apple Support – "Your heart rate. What it means, and where on Apple Watch you'll find it" (truy cập 14/12/2026)
+#Dealy #BanCoBiet

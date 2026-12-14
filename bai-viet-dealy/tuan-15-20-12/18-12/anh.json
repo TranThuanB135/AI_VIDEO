@@ -1,0 +1,112 @@
+[
+ {
+  "file": "bai-1-0700.png",
+  "mau": "xanh",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_bong_bong",
+  "cao_hinh": 480,
+  "tham_so": {
+   "chu": "Chào Siri!",
+   "phu": "iOS 27.3"
+  },
+  "tieu_de": "Siri đã có [[tiếng Việt]], nhưng [[iPhone 15 bản thường]] sẽ không có",
+  "phu": "Đang ở bản thử iOS 27.3. Cần iPhone 15 Pro trở lên, iPhone 16 trở lên hoặc iPhone Air.",
+  "nguon": "Báo Văn hóa; Apple Support",
+  "co_chu": 76
+ },
+ {
+  "file": "bai-2-0930.png",
+  "mau": "xanhla",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_dong_ho_mat_sau",
+  "cao_hinh": 500,
+  "tieu_de": "Đèn xanh này nhấp nháy [[hàng trăm lần mỗi giây]] để đếm nhịp tim bạn",
+  "phu": "Còn khi bạn ngủ, đồng hồ chuyển sang đèn hồng ngoại mà mắt không thấy.",
+  "nguon": "Apple Support",
+  "co_chu": 76
+ },
+ {
+  "file": "bai-3-1200.png",
+  "mau": "tim",
+  "nhan_de": "Đố vui",
+  "motif": "b_ba_cham_led",
+  "cao_hinh": 340,
+  "tieu_de": "Màu LED này làm khoa học [[bế tắc 30 năm]], rồi đoạt [[Nobel 2014]]. Màu gì?",
+  "lua_chon": [
+   "A. Vàng",
+   "B. Tím",
+   "C. Xanh dương",
+   "D. Cam"
+  ],
+  "nguon": "NobelPrize.org",
+  "co_chu": 64,
+  "so_dong": 3
+ },
+ {
+  "file": "bai-4-1730.png",
+  "mau": "xanh",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_sac_du_phong",
+  "cao_hinh": 540,
+  "tieu_de": "Sạc [[20.000 mAh]] chỉ khoảng [[74 Wh]], vẫn dưới mức 100 Wh được mang lên máy bay",
+  "phu": "Tối đa 2 sạc mỗi người, để trong hành lý xách tay.",
+  "nguon": "VietnamPlus, 2/7/2026",
+  "co_chu": 74
+ },
+ {
+  "file": "bai-5-2130.png",
+  "mau": "tim",
+  "nhan_de": "Số liệu",
+  "motif": "so_lon",
+  "cao_hinh": 460,
+  "tham_so": {
+   "so": "80%",
+   "nhan": "cuộc trò chuyện với AI bằng tiếng Việt"
+  },
+  "tieu_de": "Người Việt hỏi AI bằng [[tiếng Việt]] nhiều nhất Đông Nam Á",
+  "phu": "2/5 người dùng AI mỗi ngày",
+  "nguon": "VietTimes; e-Conomy SEA 2026",
+  "co_chu": 76
+ },
+ {
+  "file": "tin-1-0800.png",
+  "loai": "tin",
+  "mau": "den",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_man_hinh_khoa",
+  "cao_hinh": 700,
+  "tieu_de": "iPhone trong quảng cáo [[luôn chỉ 9:41]]",
+  "phu": "Apple canh để màn ra mắt rơi đúng khoảng phút thứ 40 của buổi sự kiện.",
+  "nguon": "Engadget, dẫn lời Scott Forstall",
+  "co_chu": 84
+ },
+ {
+  "file": "tin-2-1930.png",
+  "loai": "tin",
+  "mau": "xanh",
+  "nhan_de": "Đố nhanh",
+  "motif": "b_nfc",
+  "cao_hinh": 620,
+  "tham_so": {
+   "khoang": "? cm"
+  },
+  "tieu_de": "Chạm điện thoại thanh toán: sóng NFC với tới [[bao xa]]?",
+  "nguon": "NFC Forum",
+  "co_chu": 84
+ },
+ {
+  "file": "tin-2b-1930-dap-an.png",
+  "loai": "tin",
+  "mau": "xanh",
+  "nhan_de": "Đáp án",
+  "motif": "b_nfc",
+  "cao_hinh": 620,
+  "tham_so": {
+   "khoang": "< 4 cm"
+  },
+  "tieu_de": "[[Dưới 4 cm]]. Nhiều thẻ NFC còn [[không cần pin]]",
+  "phu": "Thẻ lấy năng lượng từ chính máy đọc khi bạn chạm vào.",
+  "nguon": "NFC Forum",
+  "co_chu": 80
+ }
+]

@@ -1,0 +1,3 @@
+Chữ trên tin: Có thể bạn chưa biết: mã QR rách hay bẩn một phần vẫn quét được. Ở mức sửa lỗi Q, mã khôi phục được tới 25% dữ liệu.
+Ghi chú: mã QR trong ảnh là hình vẽ ngẫu nhiên, không chứa nội dung và không quét được.
+Nguồn: QRcode.com (DENSO WAVE) – Error correction feature (truy cập 14/12/2026) – https://www.qrcode.com/en/about/error_correction.html

@@ -1,18 +1,20 @@
-Hạn "2 giờ" trong tin nhắn khóa thuê bao không đến từ nhà mạng. Nó do kẻ lừa đảo đặt ra để bạn không kịp gọi hỏi ai ⚠️
+Tin nhắn "thuê bao sẽ bị khóa sau 2 giờ" không đến từ nhà mạng. Hạn 2 giờ là để bạn không kịp gọi hỏi ai.
 
-Kẻ gian đang giả danh nhân viên nhà mạng hoặc cán bộ cơ quan chức năng, gọi điện hay nhắn tin qua SMS, Zalo, Messenger. Chúng báo thuê bao "chưa chuẩn hóa thông tin" và ép "phải xác thực sinh trắc học ngay hôm nay".
+Kẻ gian giả làm nhân viên nhà mạng hoặc cán bộ cơ quan chức năng.
+Chúng gọi điện, nhắn SMS, Zalo hay Messenger.
+Chúng báo thuê bao "chưa chuẩn hóa thông tin" và ép "xác thực sinh trắc học ngay hôm nay".
 
-Sau đó chúng đòi:
-- Mã OTP, mật khẩu, thông tin cá nhân
-- Thông tin tài khoản ngân hàng
-- Bấm link lạ hoặc cài ứng dụng theo hướng dẫn
+Rồi chúng đòi:
+❌ Mã OTP, mật khẩu, thông tin cá nhân
+❌ Thông tin tài khoản ngân hàng
+❌ Bấm link lạ hoặc cài ứng dụng theo hướng dẫn
 
-Cách xử lý đúng:
-- Giữ bình tĩnh, không làm theo cuộc gọi, tin nhắn lạ
-- Muốn xác thực thuê bao, tự gọi tổng đài hoặc ra điểm giao dịch chính thức của nhà mạng
-- Nhắc ông bà, cha mẹ về chiêu này
+Cách làm đúng:
+✅ Không làm theo cuộc gọi, tin nhắn lạ
+✅ Muốn xác thực thuê bao, tự gọi tổng đài hoặc ra điểm giao dịch chính thức của nhà mạng
+✅ Kể cho ông bà, cha mẹ nghe về chiêu này
 
-Nhà bạn đã ai nhận cuộc gọi kiểu này chưa?
+Càng bị hối, càng nên chậm lại.
 
 Nguồn: CafeF, 14/11/2026
-#CanhBaoLuaDao #AnToanSo #Dealy
+#CanhBaoLuaDao #Dealy

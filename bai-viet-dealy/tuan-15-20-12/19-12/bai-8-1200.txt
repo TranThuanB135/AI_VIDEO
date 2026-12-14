@@ -1,0 +1,13 @@
+Có thể bạn chưa biết: đồng hồ chạy pin không tự biết một giây dài bao lâu. Nó đếm số lần một mẩu thạch anh rung.
+
+Đố bạn, mỗi giây là bao nhiêu lần rung?
+A. 60
+B. 1.000
+C. 32.768
+D. 1.000.000
+
+Gợi ý: con số đó là một lũy thừa của 2.
+Đáp án ở bình luận ghim.
+
+Nguồn: NIST – Timekeeping and Clocks FAQs (truy cập 14/12/2026)
+#Dealy #DoVui
