@@ -34,6 +34,14 @@ STEPS = ('media', 'audio', 'srt', 'video', 'check', 'deliver')
 BAIT = re.compile(r'(thích (và|nếu|video|bộ phim)|(hãy|nhớ) (thích|like|chia sẻ|share)|'
                   r'like (và|nếu)|chia sẻ (cho|nếu|video|bộ phim)|tag (bạn|người))', re.IGNORECASE)
 LINK = re.compile(r'https?://|www\.|\b[\w-]+\.(com|vn|net)\b', re.IGNORECASE)
+# Facebook chấm "chú thích chất lượng cao" ở 10-400 ký tự nhưng chưa rõ cách đếm emoji:
+# một reel 15/12/2026 dưới 400 theo cách mình đếm vẫn trượt. Dealy giữ dưới 380.
+CAPTION_MIN, CAPTION_MAX = 10, 380
+
+
+def caption_length(text):
+    """Đếm theo đơn vị UTF-16 (emoji tính 2) để không bao giờ đếm thiếu so với app."""
+    return len(unicodedata.normalize('NFC', text.replace('\r\n', '\n')).encode('utf-16-le')) // 2
 
 
 def limit_cpu():
@@ -66,10 +74,10 @@ def preflight(topic, scenes, conf):
             title = f.read().strip()
     if not title:
         errors.append('thiếu title.txt trong thư mục chủ đề (tiêu đề + mô tả + hashtag để đăng)')
-    # Facebook chấm "chú thích chất lượng cao" khi dài 10-400 ký tự (emoji tính 2)
-    length = len(unicodedata.normalize('NFC', title.replace('\r\n', '\n')).encode('utf-16-le')) // 2
-    if title and not 10 <= length <= 400:
-        errors.append('title.txt dài %d ký tự, Facebook cần 10-400' % length)
+    length = caption_length(title)
+    if title and not CAPTION_MIN <= length <= CAPTION_MAX:
+        errors.append('title.txt dài %d ký tự, cần %d-%d (tính cả nguồn, hashtag, emoji)'
+                      % (length, CAPTION_MIN, CAPTION_MAX))
     tags = re.findall(r'#\w+', title)
     if len(tags) > 5:
         errors.append('title.txt có %d hashtag, tối đa 5' % len(tags))
