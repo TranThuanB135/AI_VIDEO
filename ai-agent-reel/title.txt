@@ -1,0 +1,8 @@
+Chatbot chỉ gửi số điện thoại. AI Agent thì tự gọi luôn 📞
+
+Google vừa cho Gemini tự gọi điện, so giá, và chờ bạn bấm đồng ý mới trả tiền. Ở Zalo AI Challenge, đội vô địch bảng agent làm đúng 72,4%. Chưa mở ở Việt Nam.
+
+Thử nhờ chatbot của bạn đặt bàn xem nó làm gì. Bạn sẽ giao việc gì cho AI đầu tiên? 👇
+
+Nguồn: Google 14/12, Znews 12/12
+#Dealy #AIAgent
