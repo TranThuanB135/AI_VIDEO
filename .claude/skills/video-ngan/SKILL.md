@@ -1,6 +1,6 @@
 ---
 name: video-ngan
-description: Dựng video ngắn 10-90 giây khổ dọc 9:16 cho Facebook Reels bằng ảnh thật có giấy phép kết hợp hoạt hình và chữ HTML (doc/reel.js), giọng 11max "Cừu Ngộ Đạo", phụ đề nung sẵn trong vùng an toàn, rồi giao vào output/<chu-de>-<yyyymmdd> kèm title.txt. Chỉ làm đề tài giải thích công nghệ và công nghệ tương lai. Dùng khi chủ dự án yêu cầu làm reel, video ngắn, video 20-45 giây, video giới thiệu kênh, hoặc khi sửa một video ngắn đã dựng bằng bộ doc ở chế độ kind='short'.
+description: Dựng video ngắn 10-140 giây khổ dọc 9:16 cho Facebook Reels bằng ảnh thật có giấy phép kết hợp hoạt hình và chữ HTML (doc/reel.js), giọng 11max "Cừu Ngộ Đạo", phụ đề nung sẵn trong vùng an toàn, rồi giao vào output/<chu-de>-<yyyymmdd> kèm title.txt. Chỉ làm đề tài giải thích công nghệ và công nghệ tương lai. Dùng khi chủ dự án yêu cầu làm reel, video ngắn, video 20-45 giây, video giới thiệu kênh, hoặc khi sửa một video ngắn đã dựng bằng bộ doc ở chế độ kind='short'.
 ---
 
 # Làm video ngắn cho Reels
@@ -374,7 +374,7 @@ Rồi chấm thêm bảng bắt buộc dưới đây. Mục nào trượt thì s
 - [ ] Mỗi số liệu có nguồn đọc được.
 
 Chất lượng video của Facebook:
-- [ ] 15–90 giây, 1080×1920, khung dọc, không viền.
+- [ ] 15–140 giây, 1080×1920, khung dọc, không viền.
 - [ ] **Có tiếng** (ffprobe thấy luồng âm thanh); không có watermark của app hay trang khác.
 - [ ] Không đăng lại nội dung đã đăng; MP4.
 - [ ] Nhịp 1,5–2 giây một cảnh, không cảnh tĩnh quá 3 giây.

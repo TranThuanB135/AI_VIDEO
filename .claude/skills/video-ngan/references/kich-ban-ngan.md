@@ -16,7 +16,7 @@ Cả video **tối đa 2 con số và 1 mốc năm** (`check.py` đếm trong `s
 là điều bất ngờ. Reel máy bay bản cũ dồn 1966, 2013, 2002 vào 55 giây: người xem không nhớ nổi mốc nào.
 
 Tổng 30–45 giây khi giải thích một cơ chế, 20–30 giây khi chỉ có một ý nhỏ. Dưới 10 giây Facebook
-không tính tiền; trên 90 giây thì không còn là video ngắn và `check.py` chặn.
+không tính tiền; trên 140 giây thì không còn là video ngắn và `check.py` chặn.
 
 ## Khung 8 câu (mẫu cũ `photo-reel`, trước công thức 13/12/2026)
 

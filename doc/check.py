@@ -399,11 +399,11 @@ def check_script(topic):
     wpm = 165 * (1 + int(str(CONF['rate']).rstrip('%')) / 100.0)
     if short:
         # Video ngắn không thể có 8 mục. Thay bằng cổng về thời lượng, vì đó mới là
-        # điều kiện thật: dưới 10 giây Facebook không tính tiền, quá 90 giây thì không còn là video ngắn.
+        # điều kiện thật: dưới 10 giây Facebook không tính tiền, quá 140 giây thì không còn là video ngắn.
         secs = n_say / wpm * 60
         ck(len(S) >= 2, 'số mục', '%d mục, %d từ đọc (~%.0f giây)' % (len(S), n_say, secs))
-        ck(10 <= secs <= 90, 'thời lượng video ngắn (ước từ số từ)',
-           '~%.0f giây (cần 10-90)' % secs)
+        ck(10 <= secs <= 140, 'thời lượng video ngắn (ước từ số từ)',
+           '~%.0f giây (cần 10-140)' % secs)
     else:
         ck(len(S) >= 8, 'số mục', '%d mục, %d từ đọc (~%.1f phút ở nhịp %s)'
            % (len(S), n_say, n_say / wpm, CONF['rate']))
@@ -570,8 +570,8 @@ def check_audio(work, short=False):
     print('    thời lượng %.1f giây = %d phút %02d' % (tl['total'], tl['total'] // 60, tl['total'] % 60))
     if short:
         # Đo trên bản đã dựng, không phải ước từ số từ. Dưới 10 giây Facebook không tính tiền.
-        ck(10 <= tl['total'] <= 90, 'thời lượng thật của video ngắn',
-           '%.1f giây (cần 10-90)' % tl['total'])
+        ck(10 <= tl['total'] <= 140, 'thời lượng thật của video ngắn',
+           '%.1f giây (cần 10-140)' % tl['total'])
 
 
 def check_srt(path):

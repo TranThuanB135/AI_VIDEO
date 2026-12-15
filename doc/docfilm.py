@@ -10,7 +10,7 @@ Khung chung cho phim tài liệu. Mỗi chủ đề chỉ cần một thư mục
        ['dữ kiện 1', 'dữ kiện 2'], ['khoa_anh'], year_pos=1874)
     outro('lời đọc kêu gọi...', title='Bạn nghĩ sao?', sub='...')
 
-Video ngắn (10-90 giây) thì khai conf(kind='short') rồi dùng shot() thay cho sc():
+Video ngắn (10-140 giây) thì khai conf(kind='short') rồi dùng shot() thay cho sc():
 
     conf(kind='short', title='...', era=(2026, 2026))
     shot('lời đọc...', fx='teardown')
@@ -43,7 +43,7 @@ CONF = dict(
     tts_speed=1.0,                 # nhịp đọc 11max (1.0 = bình thường); `rate` không có tác dụng với 11max
     fps=24,
     # 'film'  = phim tài liệu dài: có HUD, thanh thời gian, nhãn hiện vật, khối dữ kiện.
-    # 'short' = video ngắn (10-90 giây): ẩn hết những thứ trên, chỉ còn hình động toàn khung + phụ đề.
+    # 'short' = video ngắn (10-140 giây): ẩn hết những thứ trên, chỉ còn hình động toàn khung + phụ đề.
     kind='film',
     brand='',                      # tên hiển thị ở thẻ cuối
     site='',                       # địa chỉ web ở thẻ cuối
