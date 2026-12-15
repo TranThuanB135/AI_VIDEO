@@ -201,6 +201,17 @@ def chat_screen(name, msgs, sub='Vừa truy cập'):
     return img
 
 
+def handset(img, cx, cy, ang, col=(255, 255, 255)):
+    """Ống nghe điện thoại (nút gọi/tắt), vẽ trên lớp riêng rồi xoay ang độ."""
+    lay = Image.new('L', (140, 140), 0)
+    d = ImageDraw.Draw(lay)
+    d.arc((18, 48, 122, 128), 205, 335, fill=255, width=22)
+    for x0 in (16, 90):
+        d.rounded_rectangle((x0, 66, x0 + 34, 92), 9, fill=255)
+    lay = lay.rotate(ang, resample=Image.BICUBIC, center=(70, 72))
+    img.paste(col, (int(cx) - 70, int(cy) - 72), lay)
+
+
 # ── Màn hình cuộc gọi (vẽ lại, không có người: chỉ ô chữ cái thay ảnh đại diện) ──
 def call_screen(name, sub, t=0.0, letter=None, timer=None, ring=True, end_k=0.0, dark=(15, 23, 42)):
     img = grad(dark, (30, 64, 175))
@@ -219,9 +230,8 @@ def call_screen(name, sub, t=0.0, letter=None, timer=None, ring=True, end_k=0.0,
     by = 1520
     d.ellipse((W / 2 - 330 - 85, by - 85, W / 2 - 330 + 85, by + 85), fill=(239, 68, 68))
     d.ellipse((W / 2 + 330 - 85, by - 85, W / 2 + 330 + 85, by + 85), fill=(34, 197, 94))
-    for sx in (-330, 330):
-        x = W / 2 + sx
-        d.rounded_rectangle((x - 46, by - 22, x + 46, by + 22), 20, fill=(255, 255, 255))
+    handset(img, W / 2 - 330, by, 0)      # tắt: ống nghe nằm ngang
+    handset(img, W / 2 + 330, by, -135)   # nghe: ống nghe nghiêng
     if end_k > 0:
         d.rectangle((0, 0, W, H), fill=(0, 0, 0, int(170 * end_k)))
         pill(d, W / 2, 760, 'Cuộc gọi đã kết thúc', 46, fill=(255, 255, 255, int(235 * end_k)), col=SLATE)

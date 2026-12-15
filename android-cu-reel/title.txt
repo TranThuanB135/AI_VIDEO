@@ -1,6 +1,6 @@
 Máy bạn còn chạy Android 12 trở xuống? Vẫn ngon, nhưng đã ra khỏi bản tin bảo mật 🔓 #Android #BaoMat
 
-Từ bản tin tháng 4/2025, Google không còn đưa Android 12 và 12L vào bản tin bảo mật hằng tháng. Máy vẫn dùng được, một số bản vá qua Google Play và bản vá riêng của hãng có thể vẫn tới, nhưng lỗ hổng mới trong bản tin hằng tháng không còn vá cho bản này. Xem phiên bản trong Cài đặt, mục Thông tin điện thoại.
+Từ bản tin tháng 4/2025, Google không còn đưa Android 12 và 12L vào bản tin bảo mật hằng tháng. Google Play hoặc hãng máy vẫn có thể vá thêm, nhưng bản tin hằng tháng không còn vá cho bản này. Xem ở Cài đặt, mục Thông tin điện thoại.
 
 Máy bạn đang chạy Android mấy? 👇
 

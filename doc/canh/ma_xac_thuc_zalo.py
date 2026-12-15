@@ -44,7 +44,7 @@ def _vote_page(k_box=0.0, tap_k=0.0):
         tap(img, 70 + 480 + 230, 360 + 382, tap_k)
     if k_box > 0:
         d.rectangle((0, 0, W, H), fill=(0, 0, 0, int(140 * k_box)))
-        y = 1150 - 80 * (1 - ease(k_box))
+        y = 600 + 80 * (1 - ease(k_box))
         d.rounded_rectangle((60, y, W - 60, y + 520), 40, fill=(255, 255, 255, int(255 * k_box)))
         text(d, 'Nhập mã xác thực', W / 2, y + 90, 50, INK, 'ExtraBold')
         text(d, 'để hoàn tất bình chọn', W / 2, y + 160, 36, MUTED, 'Regular')
@@ -67,7 +67,7 @@ def zl_ma_den(t, dur):
     img = grad((30, 41, 59), (71, 85, 105))
     d = ImageDraw.Draw(img, 'RGBA')
     status(d, True)
-    text(d, '20:14', W / 2, 330, 150, (255, 255, 255), 'SemiBold')
+    text(d, '20:14', W / 2, 470, 130, (255, 255, 255), 'SemiBold')
     k = seg(t, 0.15, 0.4)
     y = 560 - (1 - ease(k)) * 160
     d.rounded_rectangle((50, y, W - 50, y + 300), 44, fill=(255, 255, 255, int(235 * k)))
@@ -87,7 +87,7 @@ def zl_ma_den(t, dur):
 def zl_nhap_ma(t, dur):
     """Gõ từng chấm vào ô mã trên trang bình chọn rồi chạm Xác nhận."""
     img, d = _vote_page(1.0)
-    y = 1150
+    y = 600
     _code_dots(d, W / 2, y + 300, int(6 * clamp(t / 1.0)), size=40)
     tap(img, W / 2, y + 445, clamp((t - 1.1) / 0.5))
     return label(img)
@@ -102,15 +102,15 @@ def zl_khong_phai(t, dur):
     face_back = flip > 0.5
     w = 380 * sx
     col = (239, 68, 68) if face_back else (251, 146, 60)
-    d.rounded_rectangle((W / 2 - w, 600, W / 2 + w, 1060), 44, fill=col)
+    d.rounded_rectangle((W / 2 - w, 500, W / 2 + w, 960), 44, fill=col)
     if sx > 0.25:
         title = 'Mã đăng nhập' if face_back else 'Mã bình chọn'
-        text(d, title, W / 2, 760, int(64 * sx) + 1, (255, 255, 255), 'ExtraBold')
-        _code_dots(d, W / 2, 900, 6, size=int(30 * sx) + 1, col=(255, 255, 255), box=False)
+        text(d, title, W / 2, 660, int(64 * sx) + 1, (255, 255, 255), 'ExtraBold')
+        _code_dots(d, W / 2, 800, 6, size=int(30 * sx) + 1, col=(255, 255, 255), box=False)
     if not face_back:
-        cross(d, W / 2, 830, 300, REDC, seg(t, 0.2, 0.4))
+        cross(d, W / 2, 730, 300, REDC, seg(t, 0.2, 0.4))
     else:
-        padlock(d, W / 2, 1250, 140, (255, 255, 255), open_=seg(t, 1.35, 0.35))
+        padlock(d, W / 2, 1080, 110, (255, 255, 255), open_=seg(t, 1.35, 0.35))
     return label(img)
 
 
@@ -135,7 +135,6 @@ def zl_bao_canh_bao(t, dur):
         d.ellipse((95, y + 45, 165, y + 115), fill=(*AMBER, int(255 * kk)))
         text(d, '!', 130, y + 80, 48, (255, 255, 255), 'ExtraBold')
         d.text((195, y + 80), s, font=font(38, 'SemiBold'), fill=(17, 24, 39, int(255 * kk)), anchor='lm')
-    d.rounded_rectangle((60, 1180, W - 60, 1500), 30, fill=(226, 232, 240))
     return label(img)
 
 
@@ -143,13 +142,13 @@ def zl_bao_canh_bao(t, dur):
 def zl_may_khac(t, dur):
     """Mã bay từ điện thoại của bạn sang một máy tính lạ; máy lạ báo đã đăng nhập tài khoản của bạn."""
     img, d = canvas((241, 245, 249))
-    d.rounded_rectangle((90, 520, 390, 1120), 46, fill=SLATE)
-    d.rounded_rectangle((110, 540, 370, 1100), 32, fill=(191, 219, 254))
-    text(d, 'Máy của bạn', 240, 1180, 38, SLATE, 'ExtraBold')
+    d.rounded_rectangle((90, 540, 390, 1020), 46, fill=SLATE)
+    d.rounded_rectangle((110, 560, 370, 1000), 32, fill=(191, 219, 254))
+    text(d, 'Máy của bạn', 240, 1060, 38, SLATE, 'ExtraBold')
     d.rounded_rectangle((560, 640, 1010, 940), 24, fill=SLATE)
     d.rounded_rectangle((580, 660, 990, 920), 16, fill=(254, 202, 202))
     d.polygon([(520, 960), (1050, 960), (1010, 1000), (560, 1000)], fill=(100, 116, 139))
-    text(d, 'Máy lạ', 785, 1080, 38, SLATE, 'ExtraBold')
+    text(d, 'Máy lạ', 785, 1060, 38, SLATE, 'ExtraBold')
     u = easeio(clamp((t - 0.15) / 0.9))
     x, y = mix(240, 785, u), 760 - math.sin(u * math.pi) * 200
     d.rounded_rectangle((x - 110, y - 50, x + 110, y + 50), 25, fill=(234, 88, 12))
@@ -158,7 +157,7 @@ def zl_may_khac(t, dur):
     if k > 0:
         d.ellipse((740, 745, 830, 835), fill=(*CBLUE, int(255 * k)))
         text(d, 'B', 785, 790, 46, (255, 255, 255), 'ExtraBold')
-        pill(d, W / 2, 1300, 'Đã đăng nhập tài khoản của bạn', 34, fill=(220, 38, 38, int(235 * k)))
+        pill(d, W / 2, 1125, 'Đã đăng nhập tài khoản của bạn', 34, fill=(220, 38, 38, int(235 * k)))
     return label(img)
 
 
@@ -173,7 +172,7 @@ def zl_chia_khoa(t, dur):
     for j in range(3):
         d.rectangle((kx + 150 + j * 40, 892, kx + 170 + j * 40, 930), fill=(251, 191, 36))
     padlock(d, 790, 880, 260, (226, 232, 240), open_=seg(t, 1.0, 0.4))
-    text(d, 'Tài khoản của bạn', 790, 1130, 40, (203, 213, 225), 'SemiBold')
+    text(d, 'Tài khoản của bạn', 790, 1095, 40, (203, 213, 225), 'SemiBold')
     _code_dots(d, 300, 700, 6, size=20, col=(251, 191, 36), box=False)
     return label(img)
 
@@ -227,10 +226,10 @@ def zl_doi_mat_khau(t, dur):
         n = 10 if i == 0 else int(10 * clamp(t / 0.9))
         for j in range(n):
             d.ellipse((95 + j * 44, y + 90, 121 + j * 44, y + 116), fill=INK)
-    d.rounded_rectangle((60, 940, W - 60, 1060), 60, fill=(0, 122, 255))
-    text(d, 'Cập nhật', W / 2, 1000, 44, (255, 255, 255), 'ExtraBold')
-    tap(img, W / 2, 1000, clamp((t - 0.95) / 0.4))
-    check(d, W / 2, 1250, 110, OKG, seg(t, 1.3, 0.35))
+    d.rounded_rectangle((60, 890, W - 60, 1000), 55, fill=(0, 122, 255))
+    text(d, 'Cập nhật', W / 2, 945, 44, (255, 255, 255), 'ExtraBold')
+    tap(img, W / 2, 945, clamp((t - 0.95) / 0.4))
+    check(d, W / 2, 1080, 65, OKG, seg(t, 1.3, 0.35))
     return label(img)
 
 
@@ -244,10 +243,10 @@ def zl_tin_tu_ban(t, dur):
     names = ['Mẹ', 'Anh Tú', 'Chị Hà', 'Nhóm lớp', 'Sếp', 'Minh']
     for i, nm in enumerate(names):
         x = 170 + (i % 3) * 370
-        y = 1050 + (i // 3) * 330
+        y = 800 + (i // 3) * 230
         d.ellipse((x - 70, y - 70, x + 70, y + 70), fill=(203, 213, 225))
         text(d, nm[:1], x, y, 56, SLATE, 'ExtraBold')
-        text(d, nm, x, y + 110, 32, SLATE, 'SemiBold')
+        text(d, nm, x, y + 100, 32, SLATE, 'SemiBold')
         u = easeio(clamp((t - 0.15 - i * 0.12) / 0.7))
         if 0 < u < 1:
             bx, by = mix(W / 2, x, u), mix(620, y - 120, u)

@@ -1,0 +1,174 @@
+{
+ "mk_may_gap": {
+  "title": "mockup.py: dg_may_gap",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_bay_tuan": {
+  "title": "mockup.py: dg_bay_tuan",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_nep_gap": {
+  "title": "mockup.py: dg_nep_gap",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_dem_trieu": {
+  "title": "mockup.py: dg_dem_trieu",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_man_van_sang": {
+  "title": "mockup.py: dg_man_van_sang",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_ban_le_400": {
+  "title": "mockup.py: dg_ban_le_400",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_khong_khit": {
+  "title": "mockup.py: dg_khong_khit",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_khop_nho": {
+  "title": "mockup.py: dg_khop_nho",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_may_gap": {
+  "title": "mockup.py: dg_hoi_may_gap",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_tay_gap_may": {
+  "title": "laptop, computer, keyboard, typing, hand, person, office, technology, work, internet, portable-computer, screen, desk, opening, closing, side-view, close-up, electronics, digital, workspace",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Daniel_Nebreda",
+  "page": "https://pixabay.com/videos/id-34727/",
+  "url": "https://cdn.pixabay.com/video/2020/04/01/34727-403432526_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/04/01/34727-403432526_large.mp4"
+ },
+ "st_ngay_dem": {
+  "title": "sunset, time-lapse, cloud, sky, sun, twilight, dusk, landscape, silhouette, tree, horizon, evening, orange, purple, blue, afterglow, nature, cloudscape, evening sky, fading light",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Felix-Mittermeier",
+  "page": "https://pixabay.com/videos/id-9783/",
+  "url": "https://cdn.pixabay.com/video/2017/06/11/9783-221163255_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2017/06/11/9783-221163255_large.mp4"
+ },
+ "st_canh_tay_may": {
+  "title": "robot, robotic arm, automation, industrial, manufacturing, factory, cleanroom, laboratory, machine, technology, precision, production line, packaging, conveyor, robotic gripper, worker, protective clothing, glass enclosure, motion, sterile, engineering",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Digital_Expert",
+  "page": "https://pixabay.com/videos/id-88223/",
+  "url": "https://cdn.pixabay.com/video/2021/09/11/88223-606079076_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/09/11/88223-606079076_large.mp4"
+ },
+ "st_mo_man_hinh": {
+  "title": "tablet, photo-editing, retouching, acne, pimple, blemish, skin, portrait, face, man, hand, touchscreen, digital, beauty, close-up, application, interface, tapping, finger, skin-retouching, digital-retouching",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "MaxMedyk",
+  "page": "https://pixabay.com/videos/id-42967/",
+  "url": "https://cdn.pixabay.com/video/2020/06/23/42967-434316750_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/06/23/42967-434316750_large.mp4"
+ },
+ "st_mo_may_sang": {
+  "title": "woman, smartphone, mobile phone, bed, bedroom, lying, browsing, texting, smiling, screen, touchscreen, online, social media, communication, relaxation, leisure, casual, home, pillow, technology",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "SYG_Anime",
+  "page": "https://pixabay.com/videos/id-130650/",
+  "url": "https://cdn.pixabay.com/video/2022/09/08/130650-747868382_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/09/08/130650-747868382_large.mp4"
+ },
+ "st_lat_lich": {
+  "title": "book, page, wind, beach, sand, sunset, sunlight, literature, reading, paper, page-turning, breeze, coast, outdoors, golden-hour, warm-light, tranquility, close-up, storytelling, knowledge",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "stefaniejockschat",
+  "page": "https://pixabay.com/videos/id-185092/",
+  "url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4"
+ },
+ "st_cham_man": {
+  "title": "smartphone, touchscreen, finger, hand, tapping, scrolling, mobile phone, device, technology, communication, browsing, reading, display, screen, white, desk, close-up, indoors, app, interface, electronics, navigation, internet, content scrolling",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-103/",
+  "url": "https://cdn.pixabay.com/video/2015/08/08/103-135735608_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2015/08/08/103-135735608_large.mp4"
+ },
+ "st_ban_le_cua": {
+  "title": "origami, fold, paper, boat, transport, marine",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "padrinan",
+  "page": "https://pixabay.com/videos/id-9082/",
+  "url": "https://cdn.pixabay.com/video/2017/05/10/9082-217264517_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2017/05/10/9082-217264517_large.mp4"
+ },
+ "st_dong_mo_may": {
+  "title": "smartphone, mobile-phone, touchscreen, typing, texting, hand, finger, communication, messaging, digital-device, technology, screen, close-up, wireless, internet, social-media, browsing, wooden-table, indoors, connection",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-202987/",
+  "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4"
+ },
+ "st_tay_gap_cuoi": {
+  "title": "woman, smartphone, mobile phone, texting, hand, fingernail, red nail polish, communication, technology, touchscreen, close-up, shallow depth of field, indoors, blonde hair, black shirt, messaging, wireless, cellphone, portrait, digital device",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "mephala1980",
+  "page": "https://pixabay.com/videos/id-38084/",
+  "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4"
+ }
+}

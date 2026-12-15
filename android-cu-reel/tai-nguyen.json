@@ -8,8 +8,9 @@
     "pixabay"
    ],
    "tim": [
-    "man holding smartphone hand close up",
-    "person holding android phone"
+    "android phone in hand",
+    "hand holding smartphone",
+    "smartphone in hands"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 1, GIÂY 0: tay người thật cầm điện thoại (cut nguoi=True), thấy rõ ngay khung đầu",
@@ -30,8 +31,8 @@
     "pixabay"
    ],
    "tim": [
-    "woman looking at phone screen",
-    "man staring at smartphone"
+    "man looking at smartphone",
+    "woman using phone"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 1: người thật nhìn màn hình điện thoại",
@@ -44,8 +45,8 @@
     "pixabay"
    ],
    "tim": [
-    "finger scrolling phone settings",
-    "hand scrolling smartphone close up"
+    "finger touching smartphone screen",
+    "hand using phone close up"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 2: ngón tay vuốt trên màn hình điện thoại",
@@ -74,8 +75,8 @@
     "pixabay"
    ],
    "tim": [
-    "elderly man talking on phone",
-    "woman talking on mobile phone"
+    "phone call",
+    "man talking on phone"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 3: người thật đang gọi điện thoại",
@@ -140,8 +141,9 @@
     "pixabay"
    ],
    "tim": [
-    "old smartphone on table",
-    "used mobile phone close up"
+    "old phone",
+    "phone on table",
+    "cracked smartphone"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 6: một chiếc điện thoại cũ trên bàn",
@@ -162,8 +164,9 @@
     "pixabay"
    ],
    "tim": [
-    "worried woman looking at phone",
-    "concerned man reading smartphone"
+    "worried man phone",
+    "sad woman smartphone",
+    "stressed man looking at phone"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 7: người thật nhìn điện thoại, vẻ lo",

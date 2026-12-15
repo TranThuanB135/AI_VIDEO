@@ -55,10 +55,10 @@ SHOW = ('Bạn đoán thử máy bạn đang chạy Android mấy. '
 shot(SAY, show=SHOW,
      year_pos=2025,
      beats=[
-         dict(k='mo', cuts=[dict(clip='st_cam_android', nguoi=True),      # giây 0: người thật, không chữ
+         dict(k='mo', cuts=[dict(clip='st_cam_android', cx=0.6, nguoi=True),      # giây 0: người thật, không chữ
                             dict(clip='mk_doan_so', own=True, at='máy bạn'),
-                            dict(clip='st_nhin_man_hinh', at='chạy Android')]),
-         dict(k='xem', cuts=[dict(clip='st_vuot_tim'),
+                            dict(clip='st_nhin_man_hinh', cx=0.5, at='chạy Android')]),
+         dict(k='xem', cuts=[dict(clip='st_vuot_tim', cx=0.75),
                              dict(clip='mk_mo_cai_dat', own=True, at='mục')]),
          dict(k='so', cuts=[dict(clip='mk_hien_12', own=True),
                             dict(clip='st_goi_dien', at='vẫn gọi')]),
@@ -68,9 +68,9 @@ shot(SAY, show=SHOW,
                              dict(clip='st_lap_trinh', at='vá các')]),
          dict(k='bo', head='Hết [[bản vá]]',
               cuts=[dict(clip='mk_bo_12', own=True),
-                    dict(clip='st_may_cu', at='không còn nằm')]),
+                    dict(clip='st_may_cu', cx=0.5, at='không còn nằm')]),
          dict(k='lo', cuts=[dict(clip='mk_lo_hong', own=True),
-                            dict(clip='st_lo_lang', at='không còn vá')]),
+                            dict(clip='st_lo_lang', cx=0.42, at='không còn vá')]),
          dict(k='ket', cuts=[dict(clip='st_khoa_cua'),
                              dict(clip='mk_khoa_cu', own=True, at='ổ khóa')]),
      ])

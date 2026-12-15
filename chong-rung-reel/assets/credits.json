@@ -1,0 +1,144 @@
+{
+ "mk_man_hinh_im": {
+  "title": "mockup.py: cr_man_hinh_im",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_con_quay": {
+  "title": "mockup.py: cr_con_quay",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_ong_kinh_dich": {
+  "title": "mockup.py: cr_ong_kinh_dich",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_xu_ly": {
+  "title": "mockup.py: cr_xu_ly",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_cam_bien_rong": {
+  "title": "mockup.py: cr_cam_bien_rong",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_cat_mep": {
+  "title": "mockup.py: cr_cat_mep",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_goc_hep": {
+  "title": "mockup.py: cr_goc_hep",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_phan_bi_cat": {
+  "title": "mockup.py: cr_phan_bi_cat",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_chong_rung": {
+  "title": "mockup.py: cr_hoi_chong_rung",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_chay_quay": {
+  "title": "woman, cardio, workout, jogging, high-knees, fitness, home, living-room, indoor, exercise, sportswear, pink, energy, training, stamina, active-lifestyle, movement, window, sofa, houseplant",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "RainMeditateHub",
+  "page": "https://pixabay.com/videos/id-293085/",
+  "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4"
+ },
+ "st_ong_kinh_macro": {
+  "title": "woman, smartphone, mobile phone, texting, hand, fingernail, red nail polish, communication, technology, touchscreen, close-up, shallow depth of field, indoors, blonde hair, black shirt, messaging, wireless, cellphone, portrait, digital device",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "mephala1980",
+  "page": "https://pixabay.com/videos/id-38084/",
+  "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4"
+ },
+ "st_tay_lia": {
+  "title": "smartphone, mobile phone, woman, hand, texting, message, communication, technology, touchscreen, typing, red, ring, jewelry, close-up, lifestyle, digital, mobile device, phone use, indoor, focus",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "conte_public",
+  "page": "https://pixabay.com/videos/id-204527/",
+  "url": "https://cdn.pixabay.com/video/2024/03/17/204527-924780715_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/03/17/204527-924780715_large.mp4"
+ },
+ "st_di_bo_quay": {
+  "title": "Monaco, street, pedestrian-street, tourist, crowd, shopping, travel, architecture, historic, alley, Europe, Mediterranean, storefront, walking, smartphone, photography, summer, colorful, urban, destination",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "caelan",
+  "page": "https://pixabay.com/videos/id-31661/",
+  "url": "https://cdn.pixabay.com/video/2020/01/28/31661-387972250_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/01/28/31661-387972250_large.mp4"
+ },
+ "st_xe_dap_quay": {
+  "title": "man, smartphone, photography, camera, touchscreen, mobile-phone, digital-device, screen, hand, seated, audience, event, indoor, chair, candid, technology, communication, photo-taking, close-up, photograph, focus",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Republica",
+  "page": "https://pixabay.com/videos/id-179/",
+  "url": "https://cdn.pixabay.com/video/2015/08/09/179-135788583_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2015/08/09/179-135788583_large.mp4"
+ },
+ "st_quay_nhom": {
+  "title": "woman, tourist, park, nature, sunlight, green-foliage, tree, stone-railing, stairway, smartphone, photography, camera, backpack, sunhat, outdoors, travel, sightseeing, greenery, standing, leaf, shade",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Life_Notes",
+  "page": "https://pixabay.com/videos/id-268510/",
+  "url": "https://cdn.pixabay.com/video/2025/03/29/268510_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2025/03/29/268510_large.mp4"
+ },
+ "st_chay_cuoi": {
+  "title": "runner, running, jogging, woman, fitness, exercise, sport, forest, pine, tree, forest-trail, trail, nature, outdoors, running-form, healthy-lifestyle, grass, sunlight, cardio, endurance",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Eaktas06",
+  "page": "https://pixabay.com/videos/id-160702/",
+  "url": "https://cdn.pixabay.com/video/2023/04/27/160702-821895633_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/04/27/160702-821895633_large.mp4"
+ }
+}

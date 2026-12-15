@@ -20,7 +20,7 @@
    "loai": "clip",
    "nguon": "mockup",
    "canh": "bill_gia",
-   "giay": 1.2,
+   "giay": 2.2,
    "can": "Câu 1: màn hình \"Chuyển tiền thành công\" (ngân hàng vẽ lại kiểu chung) giơ sát mắt"
   },
   {
@@ -30,8 +30,8 @@
     "pixabay"
    ],
    "tim": [
-    "handing shopping bag",
-    "shop counter customer bag"
+    "packing parcel hands",
+    "vendor selling hands market"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 1: tay người đưa túi hàng qua quầy"
@@ -59,8 +59,8 @@
     "pixabay"
    ],
    "tim": [
-    "man walking away street",
-    "customer leaving shop"
+    "woman walking shopping bags",
+    "people walking away market"
    ],
    "giay_toi_thieu": 3,
    "can": "Câu 3: người thật đi khuất khỏi cửa hàng/quầy"

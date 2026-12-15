@@ -72,7 +72,7 @@ def gv_canh_bao(t, dur):
     img = grad((15, 23, 42), (51, 65, 85))
     d = ImageDraw.Draw(img, 'RGBA')
     status(d, True)
-    text(d, '08:30', W / 2, 300, 140, (255, 255, 255), 'SemiBold')
+    text(d, '08:30', W / 2, 480, 120, (255, 255, 255), 'SemiBold')
     items = ['Cảnh giác cuộc gọi video nhờ chuyển tiền gấp',
              'Kẻ gian làm giả hình và giọng người thân',
              'Không chuyển tiền khi chưa gọi lại số quen']
@@ -80,8 +80,8 @@ def gv_canh_bao(t, dur):
         k = seg(t, 0.15 + i * 0.4, 0.35)
         if k <= 0:
             continue
-        y = 450 + i * 220 - (1 - k) * 60
-        d.rounded_rectangle((50, y, W - 50, y + 190), 40, fill=(255, 255, 255, int(235 * k)))
+        y = 590 + i * 175 - (1 - k) * 60
+        d.rounded_rectangle((50, y, W - 50, y + 160), 40, fill=(255, 255, 255, int(235 * k)))
         d.ellipse((90, y + 45, 160, y + 115), fill=(*AMBER, int(255 * k)))
         text(d, '!', 125, y + 80, 50, (255, 255, 255), 'ExtraBold')
         for j, line in enumerate(wrap(s, font(36, 'SemiBold'), 760)):
@@ -94,17 +94,17 @@ def gv_chiem_tk(t, dur):
     """Tài khoản chat bay từ điện thoại người thân sang một máy lạ; máy lạ báo đã đăng nhập."""
     img, d = canvas((241, 245, 249))
     for cx, name, col in ((260, 'Người thân', (191, 219, 254)), (820, 'Máy lạ', (254, 202, 202))):
-        d.rounded_rectangle((cx - 170, 470, cx + 170, 1110), 50, fill=SLATE)
-        d.rounded_rectangle((cx - 150, 490, cx + 150, 1090), 36, fill=col)
-        text(d, name, cx, 1170, 40, SLATE, 'ExtraBold')
+        d.rounded_rectangle((cx - 170, 560, cx + 170, 1060), 50, fill=SLATE)
+        d.rounded_rectangle((cx - 150, 580, cx + 150, 1040), 36, fill=col)
+        text(d, name, cx, 1105, 40, SLATE, 'ExtraBold')
     u = easeio(clamp((t - 0.2) / 1.0))
     x = mix(260, 820, u)
-    y = 760 - math.sin(u * math.pi) * 180
+    y = 800 - math.sin(u * math.pi) * 140
     d.ellipse((x - 85, y - 85, x + 85, y + 85), fill=CBLUE)
     text(d, 'Tài khoản', x, y, 30, (255, 255, 255), 'ExtraBold')
     k = seg(t, 1.25, 0.3)
     if k > 0:
-        pill(d, 820, 960, 'Đã đăng nhập', 32, fill=(220, 38, 38, int(235 * k)))
+        pill(d, 820, 950, 'Đã đăng nhập', 32, fill=(220, 38, 38, int(235 * k)))
     return label(img)
 
 
@@ -119,7 +119,7 @@ def gv_ghep_mat(t, dur):
     p = clamp((t - 0.6) / 1.4)
     d.rounded_rectangle((W / 2 - 220, 1040, W / 2 + 220, 1064), 10, fill=(51, 65, 85))
     d.rounded_rectangle((W / 2 - 220, 1040, W / 2 - 220 + 440 * p, 1064), 10, fill=(248, 113, 113))
-    srcs = [(150, 470, 'anh'), (420, 430, 'video'), (680, 470, 'anh'), (930, 430, 'mic'), (260, 640, 'video'), (820, 640, 'anh')]
+    srcs = [(150, 600, 'anh'), (420, 565, 'video'), (680, 600, 'anh'), (930, 565, 'mic'), (260, 720, 'video'), (820, 720, 'anh')]
     for i, (x0, y0, kind) in enumerate(srcs):
         u = easeio(clamp((t - 0.1 * i) / 1.1))
         x, y = mix(x0, W / 2, u), mix(y0, 950, u)

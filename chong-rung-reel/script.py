@@ -46,21 +46,21 @@ SAY = ('Bạn chạy rung cả người, video vẫn đứng im. '
 shot(SAY,
      year_pos=2026,
      beats=[
-         dict(k='mo', cuts=[dict(clip='st_chay_quay', nguoi=True),             # giây 0: người thật, không chữ
-                            dict(clip='mk_man_hinh_im', own=True, at='video')]),
-         dict(k='chip', cuts=[dict(clip='st_ong_kinh_macro'),
+         dict(k='mo', cuts=[dict(clip='st_chay_quay', nguoi=True, cx=0.44),             # giây 0: người thật, không chữ
+                            dict(clip='mk_man_hinh_im', own=True, at='cả người')]),
+         dict(k='chip', cuts=[dict(clip='st_ong_kinh_macro', cx=0.42),
                               dict(clip='mk_con_quay', own=True, at='con chip')]),
-         dict(k='ois', cuts=[dict(clip='st_tay_lia'),
+         dict(k='ois', cuts=[dict(clip='st_tay_lia', cx=0.66),
                              dict(clip='mk_ong_kinh_dich', own=True, at='ống kính')]),
          dict(k='eis', cuts=[dict(clip='mk_xu_ly', own=True),
-                             dict(clip='st_di_bo_quay', at='và lớp')]),
+                             dict(clip='st_di_bo_quay', at='và lớp', cx=0.15)]),
          dict(k='rong', clip='mk_cam_bien_rong', own=True),
          dict(k='cat', head='Cắt bớt [[mép]]',
               cuts=[dict(clip='mk_cat_mep', own=True),
-                    dict(clip='st_xe_dap_quay', at='ngược chiều')]),
+                    dict(clip='st_xe_dap_quay', at='ngược chiều', ss=1.5, cx=0.45)]),
          dict(k='hep', cuts=[dict(clip='mk_goc_hep', own=True),
-                             dict(clip='st_quay_nhom', at='góc quay')]),
-         dict(k='ket', cuts=[dict(clip='st_chay_cuoi'),
+                             dict(clip='st_quay_nhom', at='góc quay', cx=0.68)]),
+         dict(k='ket', cuts=[dict(clip='st_chay_cuoi', ss=4.0, cx=0.55),
                              dict(clip='mk_phan_bi_cat', own=True, at='không thấy')]),
      ])
 

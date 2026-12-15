@@ -173,6 +173,16 @@ def find_pexels(q, clip, need):
     return [dict(c, src=src, lic=lic, licurl=licurl) for c in out]
 
 
+# clip vẽ, phông xanh, ảnh AI: không phải cảnh người/vật thật
+KHONG_THAT = re.compile(r'\b(3d|cartoon|animation|animated|illustration|green ?screen|chroma|render|ai[ -]?generated|subscribe)\b', re.I)
+
+
+def _hop(q, c):
+    """Số tiếng của câu tìm có trong nhãn của clip (so 4 chữ đầu để 'hands' khớp 'hand')."""
+    tags = (c.get('title') or '').lower()
+    return sum(1 for w in q.lower().split() if len(w) > 2 and w[:4] in tags)
+
+
 def find_pixabay(q, clip, need):
     k = _key('pixabay')
     if not k:
@@ -180,8 +190,10 @@ def find_pixabay(q, clip, need):
     out = []
     if clip:
         url = 'https://pixabay.com/api/videos/?' + urllib.parse.urlencode(
-            dict(key=k, q=q, per_page=20, safesearch='true'))
+            dict(key=k, q=q, per_page=20, safesearch='true', video_type='film'))   # 'film': bỏ clip hoạt hình
         for v in _get(url).get('hits', []):
+            if v.get('isAiGenerated') or KHONG_THAT.search(v.get('tags', '')):
+                continue
             if v.get('duration', 0) < need:
                 continue
             f = v['videos'].get('large') or {}
@@ -240,8 +252,9 @@ def candidates(m, loi=None):
                 if loi is not None:
                     loi.append(src)
                 continue
-            # khung phim dọc: clip quay dọc lên trước, clip ngang bị cắt còn 1/3 bề rộng
-            found = sorted(found, key=lambda c: (c.get('w') or 0) >= (c.get('h') or 0))
+            # đúng đề tài trước; cùng mức đúng thì clip quay dọc lên trước (clip ngang bị cắt còn 1/3 bề rộng).
+            # Xếp dọc trước vô điều kiện từng đưa thánh giá, phông xanh lên đầu (13/12/2026).
+            found = sorted(found, key=lambda c: (-_hop(q, c), (c.get('w') or 0) >= (c.get('h') or 0)))
             for c in found:
                 if c['url'] in seen or any(b in (c.get('lic') or '').lower() for b in BAD_LIC):
                     continue

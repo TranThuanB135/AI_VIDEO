@@ -47,23 +47,23 @@ SAY = ('Bạn bè nhắn nhờ bình chọn, bạn bấm vào đường dẫn. '
 
 shot(SAY,
      beats=[
-         dict(k='mo', cuts=[dict(clip='st_doc_tin_nhan', nguoi=True),     # giây 0: người thật, không chữ
+         dict(k='mo', cuts=[dict(clip='st_doc_tin_nhan', nguoi=True, cx=0.56),     # giây 0: người thật, không chữ
                             dict(clip='mk_tin_binh_chon', own=True, at='bình chọn'),
-                            dict(clip='st_bam_link', at='bấm')]),
+                            dict(clip='st_bam_link', at='bấm', cx=0.66)]),
          dict(k='trang', cuts=[dict(clip='mk_trang_binh_chon', own=True),
                                dict(clip='mk_ma_den', own=True, at='đúng lúc')]),
-         dict(k='nhap', cuts=[dict(clip='st_go_ma'),
+         dict(k='nhap', cuts=[dict(clip='st_go_ma', cx=0.72),
                               dict(clip='mk_nhap_ma', own=True, at='cho xong')]),
          dict(k='khong', cuts=[dict(clip='mk_khong_phai', own=True)]),
          dict(k='bao', cuts=[dict(clip='mk_bao_canh_bao', own=True),
-                             dict(clip='st_doc_bao', at='cảnh báo')]),
+                             dict(clip='st_doc_bao', at='cảnh báo', cx=0.33)]),
          dict(k='khoa', head='Mã là [[chìa khóa]]',
               cuts=[dict(clip='mk_may_khac', own=True),
-                    dict(clip='st_may_tinh_la', at='trên máy'),
+                    dict(clip='st_may_tinh_la', at='trên máy', ss=4.5, cx=0.56),
                     dict(clip='mk_chia_khoa', own=True, at='và mã')]),
          dict(k='lam', cuts=[dict(clip='mk_thiet_bi', own=True),
                              dict(clip='mk_doi_mat_khau', own=True, at='đổi mật')]),
-         dict(k='ket', cuts=[dict(clip='st_lo_lang'),
+         dict(k='ket', cuts=[dict(clip='st_lo_lang', ss=1.0, cx=0.52),
                              dict(clip='mk_tin_tu_ban', own=True, at='gửi đi')]),
      ])
 

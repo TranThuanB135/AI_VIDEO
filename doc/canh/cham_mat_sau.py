@@ -13,13 +13,13 @@ def _ripple(d, cx, cy, u, col=(56, 189, 248)):
 def cm_go_lung(t, dur):
     """Mặt lưng điện thoại: hai cú gõ tỏa vòng sóng, mặt lưng sáng lên."""
     img, d = canvas((15, 23, 42), True)
-    phone_back(img, W / 2, 900, 520, glow=seg(t, 0.9, 0.3))
+    phone_back(img, W / 2, 740, 400, glow=seg(t, 0.9, 0.3))
     d = ImageDraw.Draw(img, 'RGBA')
     for j, t0 in enumerate((0.15, 0.55)):
-        _ripple(d, W / 2, 1050, clamp((t - t0) / 0.5))
+        _ripple(d, W / 2, 850, clamp((t - t0) / 0.5))
         k = seg(t, t0, 0.1)
         if k > 0:
-            pill(d, W / 2 - 90 + j * 180, 1500, 'Cộc', 40, fill=(56, 189, 248, int(230 * k)))
+            pill(d, W / 2 - 90 + j * 180, 1080, 'Cộc', 40, fill=(56, 189, 248, int(230 * k)))
     return label(img)
 
 
@@ -37,7 +37,7 @@ def cm_chup_man_hinh(t, dur):
     img = Image.new('RGB', (W, H), (40, 40, 40))
     s = mix(1.0, 0.3, u)
     sm = base.resize((int(W * s), int(H * s)))
-    x = int(mix(0, 70, u)); y = int(mix(0, H - H * 0.3 - 180, u))
+    x = int(mix(0, 70, u)); y = int(mix(0, 540, u))
     img.paste(sm, (x, y))
     d2 = ImageDraw.Draw(img, 'RGBA')
     if u > 0:
@@ -47,7 +47,7 @@ def cm_chup_man_hinh(t, dur):
         d2.rectangle((0, 0, W, H), fill=(255, 255, 255, int(255 * f)))
     k = seg(t, 1.05, 0.3)
     if k > 0:
-        pill(d2, W / 2 + 120, H - 400, 'Đã chụp màn hình', 44, fill=(22, 163, 74, int(235 * k)))
+        pill(d2, W / 2 + 120, 1080, 'Đã chụp màn hình', 44, fill=(22, 163, 74, int(235 * k)))
     return label(img)
 
 
@@ -55,13 +55,13 @@ def cm_chup_man_hinh(t, dur):
 def cm_hai_nut(t, dur):
     """Cạnh điện thoại: hai ngón bấm hai nút cùng lúc, rồi cả cảnh bị gạch chéo."""
     img, d = canvas((241, 245, 249))
-    d.rounded_rectangle((W / 2 - 70, 420, W / 2 + 70, 1420), 60, fill=SLATE)
+    d.rounded_rectangle((W / 2 - 70, 420, W / 2 + 70, 1040), 60, fill=SLATE)
     press = 14 * abs(math.sin(t * 6)) if t < 0.9 else 0
     d.rounded_rectangle((W / 2 - 92 + press, 620, W / 2 - 66, 760), 10, fill=(100, 116, 139))
     d.rounded_rectangle((W / 2 + 66, 700, W / 2 + 92 - press, 900), 10, fill=(100, 116, 139))
     for x, y in ((W / 2 - 190 + press, 690), (W / 2 + 190 - press, 800)):
         d.ellipse((x - 80, y - 60, x + 80, y + 60), fill=(253, 186, 116))
-    text(d, 'Bấm cùng lúc', W / 2, 1530, 46, SLATE, 'ExtraBold')
+    text(d, 'Bấm cùng lúc', W / 2, 1100, 46, SLATE, 'ExtraBold')
     cross(d, W / 2 + 280, 480, 110, REDC, seg(t, 1.0, 0.4))
     return label(img)
 
@@ -74,7 +74,7 @@ def cm_ios14(t, dur):
         k = seg(t, 0.1 + i * 0.5, 0.35)
         if k <= 0:
             continue
-        y = 560 + i * 380 + (1 - ease(k)) * 60
+        y = 480 + i * 330 + (1 - ease(k)) * 60
         d.rounded_rectangle((90, y, W - 90, y + 300), 50, fill=(241, 245, 249, int(255 * k)))
         d.text((170, y + 120), a, font=font(96, 'ExtraBold'), fill=(17, 24, 39, int(255 * k)), anchor='lm')
         d.text((170, y + 220), b, font=font(44, 'SemiBold'), fill=(100, 116, 139, int(255 * k)), anchor='lm')
@@ -115,13 +115,13 @@ def cm_khong_camera(t, dur):
 def cm_duong_dan(t, dur):
     """Cài đặt → Trợ năng → Cảm ứng → kéo xuống → Chạm vào mặt sau."""
     p1 = lambda hk: ios_page('Cài đặt', ['Cài đặt chung', 'Trợ năng', 'Màn hình & Độ sáng', 'Pin', 'Camera'],
-                             hl=1, hk=hk)
+                             hl=1, hk=hk, top=550)
     p2 = lambda hk: ios_page('Trợ năng', ['VoiceOver', 'Thu phóng', 'Màn hình & Cỡ chữ', 'Cảm ứng', 'Face ID & Chú ý'],
-                             hl=3, hk=hk, back='Cài đặt')
+                             hl=3, hk=hk, back='Cài đặt', top=550)
     p3 = lambda hk: ios_page('Cảm ứng', ['AssistiveTouch', 'Thời gian chạm', 'Rung', 'Lắc để hoàn tác',
-                                         'Chạm vào mặt sau'], hl=4, hk=hk, back='Trợ năng', note='Kéo xuống cuối trang')
-    img = nav(t, dur, [(p1, (W / 2, 480 + 112 + 56)), (p2, (W / 2, 480 + 3 * 112 + 56)),
-                       (p3, (W / 2, 480 + 4 * 112 + 56))])
+                                         'Chạm vào mặt sau'], hl=4, hk=hk, back='Trợ năng', top=550)
+    img = nav(t, dur, [(p1, (W / 2, 610 + 112 + 56)), (p2, (W / 2, 610 + 3 * 112 + 56)),
+                       (p3, (W / 2, 610 + 4 * 112 + 56))])
     return label(img)
 
 
@@ -145,13 +145,13 @@ def cm_lung_la_nut(t, dur):
     img, d = canvas((120, 83, 52))
     for y in range(0, H, 90):
         d.line((0, y, W, y + 30), fill=(101, 67, 33), width=6)
-    phone_back(img, W / 2, 960, 480, col=(226, 232, 240))
+    phone_back(img, W / 2, 750, 390, col=(226, 232, 240))
     d = ImageDraw.Draw(img, 'RGBA')
     k = seg(t, 0.4, 0.4)
     if k > 0:
         a = int(255 * k * (0.7 + 0.3 * math.sin(t * 8)))
-        d.rounded_rectangle((W / 2 - 160, 1000, W / 2 + 160, 1200), 60, outline=(56, 189, 248, a), width=14)
-        pill(d, W / 2, 1420, 'Cũng là một nút bấm', 44, fill=(14, 165, 233, int(235 * k)))
+        d.rounded_rectangle((W / 2 - 140, 790, W / 2 + 140, 960), 60, outline=(56, 189, 248, a), width=14)
+        pill(d, W / 2, 1100, 'Cũng là một nút bấm', 44, fill=(14, 165, 233, int(235 * k)))
     return label(img)
 
 
@@ -159,9 +159,9 @@ def cm_lung_la_nut(t, dur):
 def cm_hoi_ba_lan(t, dur):
     """Thẻ cuối: ba vòng sóng gõ trên mặt lưng, dấu hỏi."""
     img, d = canvas((15, 23, 42), True)
-    phone_back(img, W / 2, 900, 440)
+    phone_back(img, W / 2, 860, 300)
     d = ImageDraw.Draw(img, 'RGBA')
     for j in range(3):
-        _ripple(d, W / 2, 1020, ((t - j * 0.25) % 1.2) / 0.6)
-    text(d, '?', W / 2, 1040, 200, (15, 23, 42), 'ExtraBold')
+        _ripple(d, W / 2, 900, ((t - j * 0.25) % 1.2) / 0.6)
+    text(d, '?', W / 2, 920, 170, (15, 23, 42), 'ExtraBold')
     return label(img)

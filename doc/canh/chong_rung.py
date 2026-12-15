@@ -50,12 +50,12 @@ def cr_ong_kinh_dich(t, dur):
     img, d = canvas((241, 245, 249))
     u = math.sin(t * 4.0)
     bx = W / 2 - 120 * u
-    d.rounded_rectangle((bx - 300, 470, bx + 300, 1070), 60, fill=(30, 41, 59))
+    d.rounded_rectangle((bx - 300, 420, bx + 300, 1000), 60, fill=(30, 41, 59))
     lx = W / 2 + 0 * u                      # ống kính giữ gần như đứng yên so với cảnh: dịch ngược chiều khối
-    d.ellipse((lx - 190, 580, lx + 190, 960), fill=(15, 23, 42), outline=(148, 163, 184), width=12)
-    d.ellipse((lx - 110, 660, lx + 110, 880), fill=(30, 64, 175))
-    d.ellipse((lx - 50, 700, lx - 10, 740), fill=(191, 219, 254))
-    ay = 1130
+    d.ellipse((lx - 190, 520, lx + 190, 900), fill=(15, 23, 42), outline=(148, 163, 184), width=12)
+    d.ellipse((lx - 110, 600, lx + 110, 820), fill=(30, 64, 175))
+    d.ellipse((lx - 50, 640, lx - 10, 680), fill=(191, 219, 254))
+    ay = 1115
     col_a, col_b = (220, 38, 38), (22, 163, 74)
     sgn = -1 if u < 0 else 1
     d.line((W / 2 - 230, ay, W / 2 - 230 + sgn * -150, ay), fill=col_a, width=16)
@@ -94,7 +94,7 @@ def cr_xu_ly(t, dur):
 def _sensor(t, show_crop, shake_amp=0, dim=0.0, crop_follow=True, label_k=1.0):
     img, d = canvas((15, 23, 42), True)
     sx, sy = _shake(t, shake_amp) if shake_amp else (0, 0)
-    X0, Y0, SW, SH = 90, 430, 900, 680
+    X0, Y0, SW, SH = 90, 540, 900, 520      # chừa chỗ: head ở trên, phụ đề ở dưới
     land = scenery(SW, SH)
     img.paste(land, (int(X0 + sx), int(Y0 + sy)))
     d = ImageDraw.Draw(img, 'RGBA')
@@ -109,7 +109,7 @@ def _sensor(t, show_crop, shake_amp=0, dim=0.0, crop_follow=True, label_k=1.0):
                 d.rectangle(box, fill=(15, 23, 42, a))
         d.rectangle((cx0, cy0, cx1, cy1), outline=(250, 204, 21, int(255 * show_crop)), width=8)
         if label_k > 0:
-            pill(d, W / 2, Y0 + SH + 130, 'Khung bạn thấy', 42, fill=(15, 23, 42, int(230 * label_k)), col=(250, 204, 21))
+            pill(d, W / 2, Y0 + SH + 50, 'Khung bạn thấy', 42, fill=(15, 23, 42, int(230 * label_k)), col=(250, 204, 21))
     text(d, 'Cảm biến', X0 + 20 + sx, Y0 + SH + 50 + sy, 38, (203, 213, 225), 'SemiBold', 'lm')
     return img
 
@@ -154,7 +154,7 @@ def cr_phan_bi_cat(t, dur):
     k = 0.5 + 0.5 * math.sin(t * 3.2 - 1.5)
     img = _sensor(t, 1.0, shake_amp=14, dim=k, label_k=0)
     d = ImageDraw.Draw(img, 'RGBA')
-    pill(d, W / 2, 1180, 'Phần bạn không thấy', 42, fill=(15, 23, 42, int(220 * (1 - k * 0.4))), col=(250, 204, 21))
+    pill(d, W / 2, 1110, 'Phần bạn không thấy', 42, fill=(15, 23, 42, int(220 * (1 - k * 0.4))), col=(250, 204, 21))
     return label(img)
 
 

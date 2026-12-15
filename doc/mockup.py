@@ -188,16 +188,16 @@ BAND = (400, 1150)          # beat không có tiêu đề
 BAND_HEAD = (590, 1150)     # beat có tiêu đề
 
 
-def _veil(d, y0, y1, alpha):
+def _veil(d, y0, y1, alpha, col=DARK):
     """Phủ nền mọi thứ ngoài dải [y0, y1], mép mềm 24 px."""
     if alpha <= 0:
         return
     for edge, step in ((y0, -1), (y1, 1)):
         for n in range(6):
             a, c = edge + step * n * 4, edge + step * (n + 1) * 4
-            d.rectangle((0, min(a, c), W, max(a, c) - 1), fill=(*DARK, int(alpha * (n + 1) / 7)))
-    d.rectangle((0, 0, W, y0 - 24), fill=(*DARK, int(alpha)))
-    d.rectangle((0, y1 + 24, W, H), fill=(*DARK, int(alpha)))
+            d.rectangle((0, min(a, c), W, max(a, c) - 1), fill=(*col, int(alpha * (n + 1) / 7)))
+    d.rectangle((0, 0, W, y0 - 24), fill=(*col, int(alpha)))
+    d.rectangle((0, y1 + 24, W, H), fill=(*col, int(alpha)))
 
 
 def page_view(t, dur, z0, z1, f0, f1=None, band=BAND, keep=None, keep_k=(1, 1), hl=None, tick=None):
@@ -569,7 +569,7 @@ def _phone(img, cx, cy, wpx, screen=None, tilt=0.0):
 def _bill_screen(ticks=0.0):
     sc = Image.new('RGB', (900, 1845), (240, 253, 244))
     card, _ = bill(1.0, ticks)
-    _paste_card(sc, card, 450, 900, 1.02, shadow=False)
+    _paste_card(sc, card, 450, 764, 0.87, shadow=False)     # trên khung 1080x1920 nằm trong y 400–1140
     return sc
 
 
@@ -595,6 +595,7 @@ def _zoom_bill(t, dur, row0, row1, ticks=None):
     c = card.resize((int(card.width * z), int(card.height * z)), Image.BICUBIC)
     img.paste(c, (int(W / 2 - c.width / 2), int(775 - fy * z)), c)
     d = ImageDraw.Draw(img, 'RGBA')
+    _veil(d, BAND[0], BAND[1], 255, (240, 253, 244))
     r = 230 + 10 * math.sin(t * 6)
     d.ellipse((W / 2 - r, 775 - r, W / 2 + r, 775 + r), outline=(17, 24, 39, 200), width=14)
     d.line((W / 2 + r * 0.7, 775 + r * 0.7, W / 2 + r * 1.25, 775 + r * 1.25), fill=(17, 24, 39, 220), width=34)
@@ -626,16 +627,16 @@ def _app_home(balance='18.320.000 VND', refresh=0.0, rows=None):
     if refresh > 0:
         a = refresh * 720
         d.arc((W - 190, 470, W - 110, 550), a, a + 270, fill=(255, 255, 255), width=9)
-    text(d, 'Lịch sử giao dịch', 90, 720, 44, INK, 'ExtraBold', 'lm')
+    text(d, 'Lịch sử giao dịch', 90, 705, 44, INK, 'ExtraBold', 'lm')
     rows = rows or [('Chuyển đến TIEN DIEN', '-640.000', 'Hôm qua 19:02'),
                     ('Nhận từ TRAN VAN B', '+1.200.000', 'Hôm qua 11:40'),
                     ('Thanh toán QR', '-85.000', '12/12 08:15')]
     for n, (a, b, c) in enumerate(rows):
-        y = 800 + n * 150
-        d.rounded_rectangle((60, y, W - 60, y + 128), 28, fill=(255, 255, 255), outline=(226, 232, 240), width=2)
-        text(d, a, 100, y + 46, 36, INK, 'SemiBold', 'lm')
-        text(d, c, 100, y + 92, 30, (107, 114, 128), 'Regular', 'lm')
-        text(d, b, W - 100, y + 64, 40, GREEN if b.startswith('+') else (220, 38, 38), 'ExtraBold', 'rm')
+        y = 750 + n * 132
+        d.rounded_rectangle((60, y, W - 60, y + 116), 28, fill=(255, 255, 255), outline=(226, 232, 240), width=2)
+        text(d, a, 100, y + 40, 36, INK, 'SemiBold', 'lm')
+        text(d, c, 100, y + 84, 30, (107, 114, 128), 'Regular', 'lm')
+        text(d, b, W - 100, y + 58, 40, GREEN if b.startswith('+') else (220, 38, 38), 'ExtraBold', 'rm')
     return img
 
 
@@ -694,8 +695,8 @@ def sua_anh(t, dur):
     if int(t * 4) % 2 == 0:
         cd.rectangle((a1 + 6, b0 + 8, a1 + 10, b1 - 8), fill=(37, 99, 235))
     cd.rectangle((a1 - 430, b0 - 2, a1 + 14, b1 + 2), outline=(37, 99, 235), width=4)
-    _paste_card(img, card, W / 2, 800, 0.78, shadow=False)
-    x0, y0, x1, y1 = W / 2 - 312, 800 - 406, W / 2 + 312, 800 + 406
+    _paste_card(img, card.crop((0, 380, 800, 880)), W / 2, 870, 0.95, shadow=False)
+    x0, y0, x1, y1 = W / 2 - 380, 870 - 238, W / 2 + 380, 870 + 238
     for (x, y) in ((x0, y0), (x1, y0), (x0, y1), (x1, y1)):           # khung cắt ảnh
         d.line((x, y, x + (40 if x == x0 else -40), y), fill=(255, 255, 255), width=10)
         d.line((x, y, x, y + (40 if y == y0 else -40)), fill=(255, 255, 255), width=10)
@@ -713,14 +714,14 @@ def bill_ra_lo(t, dur):
     d = ImageDraw.Draw(img, 'RGBA')
     status(d, False)
     text(d, 'Ảnh', 90, 170, 56, INK, 'ExtraBold', 'lm')
-    for k in range(9):
-        x, y = 70 + (k % 3) * 320, 470 + (k // 3) * 320
-        d.rounded_rectangle((x, y, x + 300, y + 300), 18, fill=[(203, 213, 225), (148, 163, 184), (226, 232, 240)][k % 3])
-    d.rounded_rectangle((70, 470, 370, 770), 18, outline=GREEN, width=8)
-    text(d, 'IMG_2114.jpg', 220, 820, 30, (71, 85, 105), 'SemiBold')
+    for k in range(6):
+        x, y = 70 + (k % 3) * 320, 560 + (k // 3) * 300
+        d.rounded_rectangle((x, y, x + 300, y + 280), 18, fill=[(203, 213, 225), (148, 163, 184), (226, 232, 240)][k % 3])
+    d.rounded_rectangle((70, 560, 370, 840), 18, outline=GREEN, width=8)
+    text(d, 'IMG_2114.jpg', 220, 700, 30, (71, 85, 105), 'SemiBold')
     card, _ = bill(1.0)
     u = ease(t / (dur * 0.85))
-    _paste_card(img, card, mix(W / 2, -260, u), mix(800, 520, u), mix(0.9, 0.55, u), angle=mix(0, 28, u))
+    _paste_card(img, card, mix(W / 2, -260, u), mix(850, 920, u), mix(0.55, 0.4, u), angle=mix(0, 28, u))
     return label(img)
 
 
@@ -730,9 +731,9 @@ def thong_bao_that(t, dur):
     img = Image.new('RGB', (W, H), (15, 23, 42))
     d = ImageDraw.Draw(img, 'RGBA')
     status(d, True)
-    text(d, '21:16', W / 2, 330, 150, (255, 255, 255), 'SemiBold')
+    text(d, '21:16', W / 2, 530, 150, (255, 255, 255), 'SemiBold')
     u = ease(t / 0.5)
-    y = mix(380, 560, u)
+    y = mix(560, 720, u)
     d.rounded_rectangle((50, y, W - 50, y + 250), 44, fill=(255, 255, 255, int(240 * u)))
     _bank_logo(d, 130, y + 80, 34)
     d.ellipse((118, y + 68, 142, y + 92), fill=(255, 255, 255))

@@ -53,19 +53,19 @@ SHOW = ('Bạn gõ hai cái vào lưng iPhone là chụp màn hình. '
 
 shot(SAY, show=SHOW,
      beats=[
-         dict(k='mo', cuts=[dict(clip='st_cam_iphone', nguoi=True),       # giây 0: người thật, không chữ
-                            dict(clip='mk_go_lung', own=True, at='lưng'),
+         dict(k='mo', cuts=[dict(clip='st_cam_iphone', nguoi=True, cx=0.6),       # giây 0: người thật, không chữ
+                            dict(clip='mk_go_lung', own=True, at='cái vào'),
                             dict(clip='mk_chup_man_hinh', own=True, at='là chụp')]),
          dict(k='nut', cuts=[dict(clip='mk_hai_nut', own=True),
-                             dict(clip='st_vuot_man_hinh', at='không cần vuốt')]),
+                             dict(clip='st_vuot_man_hinh', at='không cần vuốt', cx=0.3)]),
          dict(k='ios', cuts=[dict(clip='mk_ios14', own=True),
-                             dict(clip='st_luot_dien_thoai', at='trên iPhone')]),
-         dict(k='tro', cuts=[dict(clip='st_tim_trong_may'),
+                             dict(clip='st_luot_dien_thoai', at='trên iPhone', cx=0.3)]),
+         dict(k='tro', cuts=[dict(clip='st_tim_trong_may', ss=3.0, cx=0.55),
                              dict(clip='mk_khong_camera', own=True, at='mục Camera')]),
          dict(k='vao', head='[[Chạm vào mặt sau]]', cuts=[dict(clip='mk_duong_dan', own=True)]),
          dict(k='chon', cuts=[dict(clip='mk_chon_chup', own=True),
-                              dict(clip='st_cam_may_cuoi', at='Chụp ảnh')]),
-         dict(k='ket', cuts=[dict(clip='st_up_may', ),
+                              dict(clip='st_cam_may_cuoi', at='Chụp ảnh', ss=3.0, cx=0.7)]),
+         dict(k='ket', cuts=[dict(clip='st_up_may', cx=0.45),
                              dict(clip='mk_lung_la_nut', own=True, at='hóa ra')]),
      ])
 

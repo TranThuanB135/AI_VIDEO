@@ -1,0 +1,180 @@
+{
+ "mk_cuoc_goi_den": {
+  "title": "mockup.py: gv_cuoc_goi_den",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_chuyen_nhanh": {
+  "title": "mockup.py: gv_chuyen_nhanh",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_khong_khop": {
+  "title": "mockup.py: gv_khong_khop",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_dong_ho": {
+  "title": "mockup.py: gv_dong_ho",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_canh_bao": {
+  "title": "mockup.py: gv_canh_bao",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_chiem_tk": {
+  "title": "mockup.py: gv_chiem_tk",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_ghep_mat": {
+  "title": "mockup.py: gv_ghep_mat",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_tat_may": {
+  "title": "mockup.py: gv_tat_may",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_goi_lai": {
+  "title": "mockup.py: gv_goi_lai",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_cau_rieng": {
+  "title": "mockup.py: gv_cau_rieng",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_cau_rieng": {
+  "title": "mockup.py: gv_hoi_cau_rieng",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_nghe_goi_video": {
+  "title": "woman, smartphone, mobile phone, texting, message, communication, technology, internet, smile, glasses, scarf, coat, touchscreen, typing, browsing, outdoor, courtyard, colonnade, lifestyle, connection",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_65itcnfqmz",
+  "page": "https://pixabay.com/videos/id-212637/",
+  "url": "https://cdn.pixabay.com/video/2024/05/19/212637_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/19/212637_large.mp4"
+ },
+ "st_lo_lang": {
+  "title": "woman, office, workplace, sitting, thoughtful, worried, stress, anxiety, tired, professional, work, concentration, contemplation, hands, chin, chair, curtain, blue, indoors, portrait, sadness",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "SYG_Anime",
+  "page": "https://pixabay.com/videos/id-83875/",
+  "url": "https://cdn.pixabay.com/video/2021/08/04/83875-584870588_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/08/04/83875-584870588_large.mp4"
+ },
+ "st_bam_chuyen": {
+  "title": "smartphone, mobile phone, touchscreen, tapping, typing, finger, hand, close-up, technology, communication, mobile device, user, screen, wireless, indoor, blurred background, bokeh, shallow depth of field, gesture, phone use",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214736/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4"
+ },
+ "st_goi_video_giat": {
+  "title": "man, home office, laptop, mobile phone, phone call, remote work, working from home, seated, armchair, relaxed, indoor, window, houseplant, coffee mug, casual clothing, beard, technology, communication, workspace, multitasking",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "atiqurrahman0047",
+  "page": "https://pixabay.com/videos/id-86866/",
+  "url": "https://cdn.pixabay.com/video/2021/08/30/86866-594991232_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/08/30/86866-594991232_large.mp4"
+ },
+ "st_dat_may_xuong": {
+  "title": "woman, smartphone, bed, bedroom, candle, phone-use, texting, scrolling, night, relaxation, rest, sleepwear, blanket, warm-light, cozy, long-hair, indoors, bedside-table, evening, side-view, candlelight, woman in bed",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Yasir1120",
+  "page": "https://pixabay.com/videos/id-233390/",
+  "url": "https://cdn.pixabay.com/video/2024/09/26/233390_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/09/26/233390_large.mp4"
+ },
+ "st_doc_tin": {
+  "title": "senior couple, elderly, couple, married couple, headphone, music, smartphone, listening, dance, smile, happiness, living room, sofa, leisure, entertainment, togetherness, gray hair, wireless headphone, senior lifestyle, home",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Eaktas06",
+  "page": "https://pixabay.com/videos/id-172681/",
+  "url": "https://cdn.pixabay.com/video/2023/07/21/172681-849651720_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/07/21/172681-849651720_large.mp4"
+ },
+ "st_luot_anh": {
+  "title": "smartphone, mobile phone, cellphone, hand, finger, touchscreen, scrolling, tapping, photo gallery, photograph, screen, night, darkness, low-light, technology, digital device, browsing, close-up, blue light, internet",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "magicmore",
+  "page": "https://pixabay.com/videos/id-169445/",
+  "url": "https://cdn.pixabay.com/video/2023/06/30/169445-841382824_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/06/30/169445-841382824_large.mp4"
+ },
+ "st_hai_me_con": {
+  "title": "father, daughter, family, high-five, play, bonding, affection, smile, child, parent, autumn, park, tree, leaf, outdoors, nature, interaction, crouching, happiness, childhood",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "iddea_photo",
+  "page": "https://pixabay.com/videos/id-237643/",
+  "url": "https://cdn.pixabay.com/video/2024/10/22/237643_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/10/22/237643_large.mp4"
+ },
+ "st_goi_video_cuoi": {
+  "title": "woman, curly-hair, smartphone, texting, smile, mobile-phone, communication, technology, social-media, internet, denim-jacket, yellow-background, portrait, studio, touchscreen, digital, happy, young-woman, close-up, phone-use, personal-communication",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_xhp5h45w73",
+  "page": "https://pixabay.com/videos/id-208770/",
+  "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4"
+ }
+}

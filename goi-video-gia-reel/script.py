@@ -59,26 +59,26 @@ SHOW = ('Mẹ bạn gọi video Zalo, giọng gấp, nhờ chuyển tiền ngay.
 shot(SAY, show=SHOW,
      year_pos=2026,
      beats=[
-         dict(k='mo', cuts=[dict(clip='st_nghe_goi_video', nguoi=True),      # giây 0: người thật, không chữ
+         dict(k='mo', cuts=[dict(clip='st_nghe_goi_video', nguoi=True, cx=0.44),      # giây 0: người thật, không chữ
                             dict(clip='mk_cuoc_goi_den', own=True, at='video'),
-                            dict(clip='st_lo_lang', at='nhờ')]),
+                            dict(clip='st_lo_lang', at='nhờ', cx=0.66)]),
          dict(k='chuyen', cuts=[dict(clip='mk_chuyen_nhanh', own=True),
-                                dict(clip='st_bam_chuyen', at='bạn chuyển')]),
-         dict(k='dau', cuts=[dict(clip='st_goi_video_giat'),
+                                dict(clip='st_bam_chuyen', at='bạn chuyển', cx=0.8)]),
+         dict(k='dau', cuts=[dict(clip='st_goi_video_giat', cx=0.74),
                              dict(clip='mk_khong_khop', own=True, at='miệng')]),
          dict(k='giay', cuts=[dict(clip='mk_dong_ho', own=True),
                               dict(clip='st_dat_may_xuong', at='chỉ dài')]),
          dict(k='ca', cuts=[dict(clip='mk_canh_bao', own=True),
-                            dict(clip='st_doc_tin', at='cảnh báo')]),
+                            dict(clip='st_doc_tin', at='cảnh báo', ss=1.5, cx=0.75)]),
          dict(k='gia', head='[[Mặt giả]]',
               cuts=[dict(clip='mk_chiem_tk', own=True),
                     dict(clip='mk_ghep_mat', own=True, at='dùng ảnh'),
-                    dict(clip='st_luot_anh', at='đăng công khai')]),
+                    dict(clip='st_luot_anh', at='đăng công khai', cx=0.45)]),
          dict(k='lam', cuts=[dict(clip='mk_tat_may', own=True),
                              dict(clip='mk_goi_lai', own=True, at='gọi lại'),
                              dict(clip='st_hai_me_con', at='hoặc hỏi')]),
          dict(k='ket', cuts=[dict(clip='mk_cau_rieng', own=True),
-                             dict(clip='st_goi_video_cuoi', at='chuyện nhà')]),
+                             dict(clip='st_goi_video_cuoi', at='chuyện nhà', cx=0.52)]),
      ])
 
 outro('Nhà bạn đã có câu hỏi riêng chưa?',

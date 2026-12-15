@@ -1,0 +1,164 @@
+{
+ "mk_doan_so": {
+  "title": "mockup.py: ad_doan_so",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_mo_cai_dat": {
+  "title": "mockup.py: ad_mo_cai_dat",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hien_12": {
+  "title": "mockup.py: ad_hien_12",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_tin_an_toan": {
+  "title": "mockup.py: ad_tin_an_toan",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_ban_tin": {
+  "title": "mockup.py: ad_ban_tin",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_bo_12": {
+  "title": "mockup.py: ad_bo_12",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_lo_hong": {
+  "title": "mockup.py: ad_lo_hong",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_khoa_cu": {
+  "title": "mockup.py: ad_khoa_cu",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_phien_ban": {
+  "title": "mockup.py: ad_hoi_phien_ban",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_cam_android": {
+  "title": "smartphone, mobile phone, hand, finger, typing, text message, message, messaging, communication, touchscreen, technology, close-up, person, blue shirt, mobile device, digital communication, phone use, typing a message, internet, portable device, screen, wireless technology",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "chayka1270",
+  "page": "https://pixabay.com/videos/id-9490/",
+  "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4"
+ },
+ "st_nhin_man_hinh": {
+  "title": "woman, face mask, smartphone, mobile phone, texting, glasses, sweater, park, outdoors, walkway, tree, healthcare, protection, virus, pandemic, coronavirus, communication, casual, public health, mask wearing, looking at phone",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "SYG_Anime",
+  "page": "https://pixabay.com/videos/id-63239/",
+  "url": "https://cdn.pixabay.com/video/2021/01/28/63239-505964147_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/01/28/63239-505964147_large.mp4"
+ },
+ "st_vuot_tim": {
+  "title": "smartphone, mobile phone, touchscreen, tapping, typing, finger, hand, close-up, technology, communication, mobile device, user, screen, wireless, indoor, blurred background, bokeh, shallow depth of field, gesture, phone use",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214736/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4"
+ },
+ "st_goi_dien": {
+  "title": "man, adult, smartphone, phone call, telephone, communication, conversation, talking, smiling, laptop, home, indoors, seated, casual clothing, white t-shirt, stubble, mobile phone, voice call, technology, relaxed, looking at phone",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "kurt_BID",
+  "page": "https://pixabay.com/videos/id-227112/",
+  "url": "https://cdn.pixabay.com/video/2024/08/18/227112_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/08/18/227112_large.mp4"
+ },
+ "st_luot_mang": {
+  "title": "smartphone, social-media, mobile-app, scrolling, touchscreen, hand, person, online, social-network, news-feed, photo, video, interface, internet, communication, browsing, technology, close-up, app-loading, table",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "dearkrishna",
+  "page": "https://pixabay.com/videos/id-145608/",
+  "url": "https://cdn.pixabay.com/video/2023/01/07/145608-787247968_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/01/07/145608-787247968_large.mp4"
+ },
+ "st_lap_trinh": {
+  "title": "laptop, programming, coding, programmer, developer, typing, keyboard, computer, software, source-code, technology, screen, workspace, remote-work, freelance, digital, internet, hands, indoors, work",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_e6gsmuqsb9",
+  "page": "https://pixabay.com/videos/id-241218/",
+  "url": "https://cdn.pixabay.com/video/2024/11/13/241218_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/11/13/241218_large.mp4"
+ },
+ "st_may_cu": {
+  "title": "living room, interior, homeland, house, apartment, man, person, masculine, face, smile, posing, old, make a phone call, smartphone, cellphone",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "GIUSEPPE-DE-BERGOLIS",
+  "page": "https://pixabay.com/videos/id-366324/",
+  "url": "https://cdn.pixabay.com/video/2026/07/25/366324_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2026/07/25/366324_large.mp4"
+ },
+ "st_lo_lang": {
+  "title": "businessman, smartphone, mobile phone, texting, typing, communication, technology, internet, cafe, coffee, croissant, breakfast, business, professional, suit, office, window, digital, workplace, messaging, man",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214734/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4"
+ },
+ "st_khoa_cua": {
+  "title": "door, padlock, wooden door, weathered wood, rustic, old, lock, latch, metal, handle, entrance, shed, forest, countryside, security, decay, texture, exterior, closed, close-up",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Matthias_Groeneveld",
+  "page": "https://pixabay.com/videos/id-20459/",
+  "url": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_large.mp4"
+ }
+}
