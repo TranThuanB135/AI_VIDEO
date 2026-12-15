@@ -21,10 +21,9 @@ import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from run import BAIT, LINK  # noqa: E402  (cùng một luật với cổng dựng phim)
+from run import BAIT, LINK, CAPTION_MIN, CAPTION_MAX, caption_length  # noqa: E402  (cùng một luật với cổng dựng phim)
 import paths  # noqa: E402
 
-CAPTION_MIN, CAPTION_MAX = 10, 400
 bad = []
 
 
@@ -36,11 +35,6 @@ def line(state, label, detail=''):
 
 def ck(ok, label, detail=''):
     line('ĐẠT' if ok else 'HỎNG', label, detail)
-
-
-def caption_length(text):
-    """Đếm theo đơn vị UTF-16 (emoji tính 2) để không bao giờ đếm thiếu so với app."""
-    return len(unicodedata.normalize('NFC', text).encode('utf-16-le')) // 2
 
 
 def probe(video):
@@ -103,7 +97,7 @@ def main():
     print('Kiểm trước khi đăng: ' + video)
     print('\n== 9 mục chất lượng của Facebook ==')
     n = caption_length(caption)
-    ck(CAPTION_MIN <= n <= CAPTION_MAX, 'chú thích dài 10-400 ký tự', '%d ký tự' % n)
+    ck(CAPTION_MIN <= n <= CAPTION_MAX, 'chú thích dài %d-%d ký tự' % (CAPTION_MIN, CAPTION_MAX), '%d ký tự' % n)
     ck(min(w, h) >= 720, 'độ phân giải từ 720p', '%dx%d' % (w, h))
     # cropdetect gộp vùng sáng của mọi khung lấy mẫu: chỉ báo viền khi viền đen ở TẤT CẢ các khung
     found = re.findall(r'crop=(\d+):(\d+):', ffmpeg_log(['-i', video, '-an', '-vf',

@@ -409,6 +409,19 @@ def check_script(topic):
     out_of_range = [i for i, x in enumerate(S) if not (era[0] <= x['year_pos'] <= era[1])]
     ck(not out_of_range, 'year_pos nằm trong khoảng era', '' if not out_of_range else 'mục %s' % out_of_range)
 
+    # Chú thích đăng Facebook: cùng ngưỡng với run.py và fbcheck.py (dưới 380, tính cả nguồn,
+    # hashtag, emoji). Soát ở đây để biết sớm, trước khi xem thử hay tốn credit giọng đọc.
+    from run import CAPTION_MIN, CAPTION_MAX, caption_length
+    tpath = os.path.join(topic, 'title.txt')
+    title = ''
+    if os.path.exists(tpath):
+        with io.open(tpath, encoding='utf-8-sig') as f:
+            title = f.read().strip()
+    n = caption_length(title)
+    ck(bool(title) and CAPTION_MIN <= n <= CAPTION_MAX,
+       'title.txt dài %d-%d ký tự' % (CAPTION_MIN, CAPTION_MAX),
+       ('%d ký tự' % n) if title else 'thiếu title.txt')
+
     print('\n== ẢNH TƯ LIỆU ==')
     used = sorted({k for it in S for k in (it.get('media') or [])})
     vids = sorted({k for it in S for k in (it.get('clips') or [])})
