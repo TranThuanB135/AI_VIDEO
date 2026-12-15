@@ -351,18 +351,10 @@ function rlBuild(x) {
   });
 }
 
-/* dòng ghi nguồn ảnh/đoạn video của hình đang chiếu */
+/* Không vẽ dòng ghi nguồn lên hình (chủ chốt 16/12/2026: nguồn đã được phép dùng, chỉ giữ ở
+   credits.json và research.md làm hồ sơ nội bộ). Giữ hàm để các chỗ gọi cũ không vỡ. */
 function rlCredit(x) {
-  const b = x.b, v = x.v;
-  const keys = [...new Set([v.img, v.clip].concat(v.imgs || [], (b.rows || []).map(r => r.img)).filter(Boolean))];
-  $('rlcredit').textContent = keys.map(k => {
-    const c = (CFG.credits || {})[k];
-    if (!c) return '';
-    const lic = c.lic || '', free = /cc0|public domain|^pd|tự làm/i.test(lic);
-    const who = (c.artist || '').split(/[,(]| from /)[0].trim().slice(0, 26);
-    return free ? '' : (who ? who + ' · ' : '') + lic;
-  }).filter(Boolean).join('  |  ');
-  if ($('rlcredit').textContent) $('rlcredit').textContent = (v.clip ? 'Video: ' : 'Ảnh: ') + $('rlcredit').textContent;
+  $('rlcredit').textContent = '';
 }
 
 /* hiện: trồi lên + mờ dần vào */

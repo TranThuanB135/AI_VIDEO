@@ -87,7 +87,7 @@ def preflight(topic, scenes, conf):
         errors.append('thiếu title.txt trong thư mục chủ đề (tiêu đề + mô tả + hashtag để đăng)')
     length = caption_length(title)
     if title and not CAPTION_MIN <= length <= CAPTION_MAX:
-        errors.append('title.txt dài %d ký tự, cần %d-%d (tính cả nguồn, hashtag, emoji)'
+        errors.append('title.txt dài %d ký tự, cần %d-%d (tính cả hashtag, emoji)'
                       % (length, CAPTION_MIN, CAPTION_MAX))
     tags = re.findall(r'#\w+', title)
     if len(tags) > 5:

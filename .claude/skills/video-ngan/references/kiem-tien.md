@@ -27,8 +27,8 @@ mục "Định dạng bị cấm" — nguyên văn:
 | Thăm dò ý kiến bằng ảnh tĩnh | Đăng chỉ để tăng tương tác |
 
 **Vì vậy video ngắn phải có chuyển động thật trên hình** (ảnh là một lớp trong hoạt hình, không đứng yên
-thay nhau), **ít chữ trên hình, không lặp đoạn**, và ít nhất một phần ba thời lượng là hình tự làm.
-Chuẩn hiện hành là "ảnh thật + hoạt hình + hình tự làm" như `SKILL.md`. Câu cũ "video ngắn phải là
+thay nhau), **ít chữ trên hình, không lặp đoạn**. Từ 16/12/2026 không còn luật hình tự làm.
+Chuẩn hiện hành là "ảnh/clip thật của đúng đề tài + chuyển động trên hình" như `SKILL.md`. Câu cũ "video ngắn phải là
 hoạt hình vẽ bằng mã" đã bỏ (11/12/2026): hai video toàn hình khối bị chủ đánh giá quá kém.
 
 Phim tài liệu dài của kênh là ảnh tĩnh có chuyển động máy quay, nên **có nguy cơ** bị xếp vào

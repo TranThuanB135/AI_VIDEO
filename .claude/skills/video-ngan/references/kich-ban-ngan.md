@@ -114,7 +114,7 @@ nhau cùng lúc trên màn hình trông cẩu thả. Để lời đọc hỏi, c
 #tag4 #tag5
 ```
 
-- **10–380 ký tự**, tính cả dấu cách, xuống dòng, nguồn, hashtag và emoji (emoji tính 2).
+- **10–380 ký tự**, tính cả dấu cách, xuống dòng, hashtag và emoji (emoji tính 2).
   Facebook chấm ở 400 nhưng một reel 15/12 dưới 400 vẫn trượt, nên giữ dưới 380.
   `check.py` báo sớm, `run.py` chặn trước khi tốn credit, `fbcheck.py` kiểm lại khi giao.
 - Tối đa **5 hashtag**, **không link**. Chú ý `dealy.com.vn` trong mô tả cũng bị tính là link.

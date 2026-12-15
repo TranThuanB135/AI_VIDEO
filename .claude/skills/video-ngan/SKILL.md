@@ -25,6 +25,25 @@ cách cắt hình.
 Không câu nào trả lời được thì **không làm**, kể cả khi dữ kiện đã có sẵn trong `research.md` của phim dài.
 Phim dài kể lịch sử; reel phải chạm vào thứ người đang lướt đang lo. `check.py` và `run.py` chặn khi thiếu.
 
+## Chủ chốt 16/12/2026: hình thật của chính đề tài, không vẽ, không ghi nguồn lên video
+
+Chủ xem reel iPhone gập và chê: không có chút chất lượng, hình toàn tự dựng, **không có chiếc màn hình gập
+nào trong đó**, còn chữ dẫn nguồn hiện trong video. Ba luật sau **thay** mọi câu cũ ở dưới nói ngược lại
+(luật một phần ba hình tự làm, cảnh `mk_*` vẽ lại, nhãn "hình minh họa"):
+
+1. **Hình chính là ảnh hoặc clip thật của ĐÚNG sản phẩm hoặc sự kiện đang nói tới** (ảnh báo chí chính thức
+   của hãng, ảnh Commons). Clip kho chung chung (Pixabay, Pexels) chỉ làm **phụ**, không thay hình của chính
+   đề tài. **Không dùng cảnh vẽ hoạt hình, màn hình vẽ lại, sơ đồ vẽ hay hình minh họa tự vẽ** (`own=True`):
+   `check.py` báo HỎNG. Không còn luật "ít nhất một phần ba hình tự làm".
+2. **Đề tài nào không tìm được hình thật của chính nó thì không làm.** Trước khi viết kịch bản, tìm ảnh/clip
+   của đúng thứ đó (ví dụ iPhone gập thì phải có hình chiếc máy gập, không thay bằng laptop hay tờ giấy).
+   Ghi vào `research.md` mục "Hình thật": đã tìm được những hình nào, ở đâu, giấy phép gì. Không tìm đủ thì bỏ đề tài.
+3. **Không ghi nguồn trên video và không ghi nguồn trong `title.txt`** (chủ xác nhận 16/12/2026: các nguồn đã
+   được phép dùng). `reel.js` không còn vẽ dòng ghi tên ảnh/clip. Vẫn giữ `assets/credits.json` và `research.md`
+   trong thư mục chủ đề làm hồ sơ nội bộ, không hiện ra ngoài. Vì video không ghi tên tác giả, **không dùng ảnh
+   có giấy phép bắt buộc ghi tên (CC BY, BY-SA)**: `check.py` báo HỎNG. Dùng CC0, phạm vi công cộng, giấy phép
+   Pixabay/Pexels, hoặc ảnh báo chí đã có phép (ghi rõ trong `credits.json`).
+
 **Chuẩn hiện hành (chủ chốt 11/12/2026): ảnh thật + hoạt hình gắn lên ảnh + chữ HTML thiết kế rõ ràng.**
 Hai video đầu chỉ có hình khối vẽ bằng mã và phụ đề nhỏ sát đáy; chủ đánh giá quá kém cả hình lẫn nội dung.
 Đừng quay lại kiểu đó. Ảnh phải là **một lớp trong chuyển động** (vỡ thành hạt, soi kính phóng to, thẻ số
@@ -79,16 +98,12 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    Dữ kiện có sẵn trong `research.md` của phim dài được dùng lại (ghi rõ lấy từ đâu), nhưng chỉ khi
    đề tài đã qua phần "Trước hết" ở trên — đừng chọn đề tài vì dữ kiện có sẵn.
 2. **Kiểm lại cả dữ kiện cũ trước khi dùng.** Câu văn gọn lại thì dễ sai.
-3. **Ít nhất một phần ba thời lượng là hình tự làm** (beat hoặc cut `own=True`, `check.py` đếm theo thời lượng):
-   giao diện điện thoại vẽ lại theo cài đặt và thao tác thật, sơ đồ động vẽ đúng cơ chế, hoặc phim
-   tư liệu công cộng (NASA, cơ quan nhà nước). Ảnh kho chỉ làm **nền**, không làm cảnh chính.
-   Meta ưu tiên nội dung do chính trang làm ra; ảnh kho phủ chữ bị coi là thiếu độc đáo.
-   Vẽ lại giao diện không cần chủ cầm máy quay nên không trái luật "chủ không tự quay".
+3. **Hình chính là ảnh/clip thật của đúng đề tài; không vẽ** (xem khối "Chủ chốt 16/12/2026" ở trên). Không còn
+   luật một phần ba hình tự làm, không `own=True`, không `mockup.py`, không sơ đồ vẽ.
    **Không bao giờ nhờ chủ quay hay chụp gì**: mục tiêu là AI tự dựng trọn video (chốt 13/12/2026).
-   Cảnh "quay màn hình" thì vẽ lại bằng `doc/mockup.py`; cảnh đời thật thì tải clip miễn phí.
    **Cảnh có người phải là người thật quay**, không vẽ hoạt hình người (chủ chê, chốt 13/12/2026).
 4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
-   Ưu tiên CC0 / phạm vi công cộng. Ảnh CC BY, BY-SA được `reel.js` tự ghi tên trên khung.
+   Ưu tiên CC0 / phạm vi công cộng. Không dùng ảnh CC BY, BY-SA (video không ghi tên tác giả).
 5. **Ảnh và hình phải khớp câu đang đọc.** Hình trong kính phóng to là minh họa — ghi rõ trong
    `research.md`, đừng viết lời đọc như thể người xem đang nhìn thấy thật.
 6. **Không báo "xong"** khi mới có kịch bản hoặc mới có hình. Phải có MP4 chạy được,
@@ -99,10 +114,10 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    Không tự viết script vẽ riêng ngoài engine (như `make_reel_*.py` ngày 15/12): bản đó bỏ qua
    `check.py`, `fbcheck.py`, ảnh thật, và ra file không có tiếng. Engine thiếu layout thì thêm layout
    vào engine theo `references/giao-dien.md`.
-9. **Chú thích (`title.txt`) dưới 380 ký tự**, tính cả dấu cách, xuống dòng, dòng nguồn, hashtag và emoji
+9. **Chú thích (`title.txt`) dưới 380 ký tự**, tính cả dấu cách, xuống dòng, hashtag và emoji
    (emoji tính 2). Facebook chỉ tích "chú thích chất lượng cao" ở 10–400 ký tự và chưa rõ cách đếm emoji;
    một reel 15/12 dưới 400 theo cách mình đếm vẫn trượt. Đếm bằng máy, không ước bằng mắt.
-   Quá dài thì bớt hashtag, rút dòng nguồn, rồi mới cắt câu giữa; giữ nguyên câu mở.
+   Quá dài thì bớt hashtag rồi mới cắt câu giữa; giữ nguyên câu mở. **Không có dòng nguồn trong `title.txt`.**
    `check.py`, `run.py` và `fbcheck.py` đều chặn trên 380.
 
 ## 3. Làm theo lô 5–7 reel
@@ -268,7 +283,7 @@ python tai_nguyen.py ../<ten> --bang          # ghép lại assets/_sheet.jpg sa
 - Tải xong **xem vài khung ở đúng đoạn sẽ dùng**: ảnh đại diện có thể khác hẳn nội dung 1–2 giây đầu.
 - Pixabay không có cảnh đúng ý thì **đổi ẩn dụ** (không có máy hủy giấy thì dùng ngón tay bấm phím),
   không quay lại vẽ người.
-- Clip kho **không** đặt `own=True`; luật một phần ba hình tự làm vẫn phải đạt nhờ `mk_*`.
+- Clip kho chỉ làm **phụ**, không đặt `own=True`, và không thay hình thật của chính đề tài.
 - Clip có mặt người, nhất là trẻ em: đừng gán cho họ chuyện xấu trong câu đang đọc.
 - **Clip mở đầu** (giây 0) là clip người thật, đánh `nguoi=True` trên cut đầu (luật 3 giây đầu). Chọn ứng viên
   thấy rõ tay hoặc mặt ngay khung đầu, không chọn clip mở bằng cảnh trống rồi người mới bước vào.
@@ -332,7 +347,8 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
       **một việc đang xảy ra** chưa, hay chỉ thấy chữ?
 - [ ] Câu kết có **một cú đảo nhỏ**, hình cuối gần giống hình đầu.
 - [ ] Đọc riêng câu 1 và câu 2: **chưa lộ đáp án**. Đáp án tới đúng câu `answer_at`.
-- [ ] Ít nhất một phần ba thời lượng là hình tự làm; ảnh kho chỉ nằm làm nền.
+- [ ] **Không có hình tự vẽ** (`own=True`); hình chính là ảnh/clip thật của đúng sản phẩm hoặc sự kiện, clip kho chỉ phụ.
+- [ ] **Không có chữ dẫn nguồn** trên hình và trong `title.txt`; không dùng ảnh CC BY/BY-SA.
 - [ ] Đã mở `assets/_sheet.jpg`: **mỗi clip tải về khớp ý câu của nó**, không chữ nước ngoài to, không logo lạ.
 - [ ] Cảnh có người đều là **người thật**, chủ thể không bị cắt mất (xem khung ở đoạn đang dùng).
 - [ ] Xem `nhap.mp4`: hình đổi khoảng 1,5–2 giây một lần, chuyển cảnh mờ chồng không chớp, không hình nào lặp lại, đoạn video không đứng hình cuối quá lâu.
@@ -346,6 +362,7 @@ Rồi chấm thêm bảng bắt buộc dưới đây. Mục nào trượt thì s
 Đề tài và chiều sâu:
 - [ ] Giải thích công nghệ hoặc công nghệ tương lai; không phải lừa đảo, hacker, tin luật, đồ gia dụng.
 - [ ] Có móc thời sự trong 14 ngày, hoặc là vật người xem đang cầm trên tay.
+- [ ] **Đã tìm được hình thật của chính đề tài** (mục "Hình thật" trong `research.md`); không có thì không làm.
 - [ ] Đã đọc ít nhất ba loại nguồn (video, mạng xã hội, báo), ghi trong `research.md`.
 - [ ] Đủ sáu điều ở mục 1: câu mở, người hoặc góc Việt Nam, vì sao và thế nào, cú lật, vật thật, đổi gì cho người xem.
 - [ ] Mỗi số liệu có nguồn đọc được.
@@ -390,9 +407,9 @@ Lô sau **giữ kiểu móc câu của 2 reel tốt nhất** lô trước. Chưa
 
 - **Hình trong kính phóng to** mới có bốn kiểu (`cage`, `levels`, `error`, `leak`), đều về bộ nhớ.
   Chủ đề khác phải vẽ kiểu mới.
-- **Không có đoạn phim quay thật của chủ kênh.** Hình tự làm là giao diện vẽ lại (`mockup.py`) và sơ đồ
-  động; giao diện vẽ lại là **minh họa**, có nhãn trên hình và ghi trong `research.md`, không giả làm ảnh
-  chụp màn hình. Clip kho tải theo từ khóa nên **phải xem bảng ảnh** mới biết có khớp không.
+- **Không có đoạn phim quay thật của chủ kênh.** Hình chính lấy từ ảnh báo chí chính thức và Commons của đúng đề
+  tài; clip kho tải theo từ khóa nên **phải xem bảng ảnh** mới biết có khớp không. Không có hình thật của đề
+  tài thì không làm (không thay bằng hình vẽ hay vật khác).
 - **Người trong clip kho là người lạ, không phải người Việt trong đúng tình huống**, và giấy phép
   Pixabay không bảo đảm người trong hình đã ký đồng ý làm mẫu.
 - **Máy chủ đám mây của Claude không tải được clip, không mở được Chrome**: bước tải hình và bước dựng

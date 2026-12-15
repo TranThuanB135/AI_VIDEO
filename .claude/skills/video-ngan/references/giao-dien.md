@@ -24,11 +24,9 @@ phụ đề, thanh tiến độ. Chuẩn:
 - **Một vật đi xuyên suốt** (tấm ảnh bay từ chỗ cũ sang chỗ mới) và cảnh mới **đẩy** cảnh cũ. Không chớp trắng.
 - Hoạt hình **dính vào vật thật trong ảnh**: vẽ lên màn hình điện thoại, dán vào tấm ảnh in. Đo tọa độ
   bằng ảnh kẻ lưới, ghi theo tỉ lệ 0..1.
-- **Ít nhất 1/3 thời lượng là hình tự làm**, đánh dấu `own=True` trên beat (`check.py` đếm theo số từ):
-  - giao diện điện thoại **vẽ lại** theo cài đặt và thao tác thật (công tắc bật, menu kéo xuống, ngón tay chạm),
-    ghi nhãn "hình minh họa" nhỏ trên khung;
-  - **sơ đồ động** vẽ đúng cơ chế (sóng lan, khoảng cách, đồng hồ lệch kim);
-  - phim tư liệu công cộng (NASA, cơ quan nhà nước) nếu tải được.
+- **Từ 16/12/2026 không có hình tự làm.** Không đánh `own=True`, không giao diện vẽ lại, không sơ đồ vẽ
+  (`check.py` báo HỎNG). Hình chính là ảnh/clip thật của đúng sản phẩm hoặc sự kiện; các layout dưới đây
+  chỉ dùng với ảnh thật.
 - **Ảnh kho chỉ làm nền.** Mẹo cũ "thêm chữ Unsplash vào từ khóa Commons" cho ra ảnh chung chung
   (cái giường, cái gối, đồng hồ báo thức ở reel sạc pin). Ảnh kho phủ chữ là đúng thứ Meta gọi là
   thiếu độc đáo và đề xuất ít đi. Cần ảnh thật thì ưu tiên ảnh **chụp đúng vật, đúng nơi** (máy bay
@@ -52,7 +50,7 @@ Các beat `lens` liền nhau cùng một ảnh thì kính đứng yên, chỉ đ
 Không đặt chữ ở **270 px trên**, **từ y=1248 trở xuống** và **65 px hai bên**; ảnh thì tràn kín.
 Các trang bên thứ ba đưa số khác nhau (có nơi chỉ chừa 210 px trên, 290 px dưới); đây là mức chặt nhất,
 chưa xác nhận trên trang của Meta. Đăng bài đầu thì xem trên điện thoại.
-Phụ đề kết thúc ở y=1236. Thanh tiến độ ở y=262, dòng ghi nguồn ảnh ở y=280.
+Phụ đề kết thúc ở y=1236. Thanh tiến độ ở y=262. Không có dòng ghi nguồn trên hình (16/12/2026).
 
 ## Chữ
 

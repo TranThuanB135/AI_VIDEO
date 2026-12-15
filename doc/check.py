@@ -39,7 +39,6 @@ def warn(cond, label, detail=''):
 HOOK_MAX_WORDS = 12      # câu 1 phải DƯỚI số này (khoảng 3 giây)
 MAX_NUMBERS = 2          # cả video tối đa 2 con số (một khoảng "3–5" tính là một)
 MAX_YEARS = 1            # và 1 mốc năm
-OWN_SHARE = 1 / 3        # ít nhất 1/3 thời lượng là hình tự làm (beat own=True)
 NUM = re.compile(r'(?<![\w.,])(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?(?!\w)')
 
 # ── Công thức video viral (13/12/2026): xem tận mắt 5 short công nghệ 3,6–17 triệu lượt xem ──
@@ -330,9 +329,11 @@ def short_rules(S, CONF):
     V = visuals(S)
     if V:
         tot = sum(v['sec'] for v in V)
-        own = sum(v['sec'] for v in V if v['own'])
-        res.append((own >= OWN_SHARE * tot, 'ít nhất 1/3 thời lượng là hình tự làm',
-                    '%.0f%% (beat hoặc cut own=True, tính theo thời lượng ước)' % (100.0 * own / max(1e-6, tot))))
+        # Chủ chốt 16/12/2026: không còn đòi hình tự làm; hình chính phải là ảnh/clip thật của đúng đề tài.
+        # Không có hình vẽ (own=True: sơ đồ, màn hình vẽ lại, hoạt hình minh họa).
+        own = sorted({v['key'] or '(cảnh tự cắt)' for v in V if v['own']})
+        res.append((not own, 'không có hình tự vẽ (own=True), hình chính là ảnh/clip thật',
+                    ', '.join(own) or 'không có'))
     return res + viral_rules(S, CONF)
 
 
@@ -409,7 +410,7 @@ def check_script(topic):
     out_of_range = [i for i, x in enumerate(S) if not (era[0] <= x['year_pos'] <= era[1])]
     ck(not out_of_range, 'year_pos nằm trong khoảng era', '' if not out_of_range else 'mục %s' % out_of_range)
 
-    # Chú thích đăng Facebook: cùng ngưỡng với run.py và fbcheck.py (dưới 380, tính cả nguồn,
+    # Chú thích đăng Facebook: cùng ngưỡng với run.py và fbcheck.py (dưới 380, tính cả
     # hashtag, emoji). Soát ở đây để biết sớm, trước khi xem thử hay tốn credit giọng đọc.
     from run import CAPTION_MIN, CAPTION_MAX, caption_length
     tpath = os.path.join(topic, 'title.txt')
@@ -445,6 +446,11 @@ def check_script(topic):
            any(b in (creds[k].get('lic') or '').lower()
                for b in ('non-commercial', 'nc-', 'nd-', 'fair use', 'non-free'))]
     ck(not bad, 'không dùng giấy phép cấm dùng lại', '' if not bad else ', '.join(bad))
+    # Video không hiện tên tác giả (chủ chốt 16/12/2026), nên không dùng ảnh mà giấy phép bắt buộc ghi tên.
+    needby = [k for k in used if k in creds and re.search(
+        r'(?<![a-z])cc(?![a-z0-9])[^a-z]*by(?![a-z])', (creds[k].get('lic') or '').lower())]
+    ck(not needby, 'không dùng ảnh bắt buộc ghi tên tác giả (CC BY, BY-SA)',
+       '' if not needby else ', '.join(needby) + ' (đổi ảnh khác: video không ghi nguồn)')
     # Bảng ảnh chỉ có nghĩa khi phim có dùng ảnh tư liệu; phim toàn hình động thì không có gì để xem.
     if used:
         sheet = os.path.join(adir, '_sheet.jpg')
