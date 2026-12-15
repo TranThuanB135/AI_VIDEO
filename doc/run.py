@@ -105,8 +105,9 @@ def preflight(topic, scenes, conf):
     if not good:
         errors.append(detail)
     if conf['kind'] == 'short':
-        from check import short_rules
+        from check import short_rules, bait_rules
         errors += ['%s: %s' % (label, detail) for good, label, detail in short_rules(scenes, conf) if not good]
+        errors += ['%s: %s' % (label, detail) for good, label, detail in bait_rules(scenes, conf, title) if not good]
     if errors:
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 

@@ -119,6 +119,12 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    một reel 15/12 dưới 400 theo cách mình đếm vẫn trượt. Đếm bằng máy, không ước bằng mắt.
    Quá dài thì bớt hashtag rồi mới cắt câu giữa; giữ nguyên câu mở. **Không có dòng nguồn trong `title.txt`.**
    `check.py`, `run.py` và `fbcheck.py` đều chặn trên 380.
+10. **Không câu mồi tương tác** (chủ chốt 16/12/2026; Facebook hạ phân phối, kể cả lời nói trong video).
+    Lời đọc, thẻ cuối và `title.txt` **không** hỏi có/không để người xem trả lời, không đòi bình luận, thả tim hay cảm xúc,
+    chia sẻ, gắn thẻ, bỏ phiếu; **kết bằng câu chốt**, không kết bằng dấu hỏi. Luật cũ "chú thích phải có dấu hỏi"
+    đã **bỏ**. Câu hỏi tu từ trong thân bài vẫn được, miễn không đòi người xem trả lời. `check.py`, `run.py` và
+    `fbcheck.py` chặn các mẫu rõ: câu cuối kết bằng "?", "bình luận", "comment", "thả tim", "thả cảm xúc",
+    "chia sẻ cho/với...", "share", "tag", "gắn thẻ", "bỏ phiếu", "bạn có dám/muốn...", "chọn A hay B".
 
 ## 3. Làm theo lô 5–7 reel
 
@@ -134,7 +140,7 @@ Chủ vẫn duyệt đủ kịch bản, hình và credit, chỉ là duyệt mộ
 **chưa phải** lệnh làm. Chủ bảo làm **một** reel thì vẫn đi đủ các bước, chỉ là lô có một video.
 
 Mỗi reel: **một ý duy nhất**, 30–45 giây, điều người xem **đang tưởng sai**, một lần **lật ý** giữa bài,
-một câu **dễ nhớ**, và câu hỏi cuối **trả lời đúng tiêu đề**.
+một câu **dễ nhớ**, và câu chốt cuối **trả lời đúng tiêu đề** (không hỏi người xem).
 
 ### 3 giây đầu: người xem cần gì để dừng lướt (13/12/2026, `check.py` và `run.py` chặn)
 
@@ -355,7 +361,7 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
 - [ ] Chữ không đè lên nhau, không tràn kính, không nằm ngoài vùng an toàn.
 - [ ] Mỗi hình nhìn khác hình trước; không dùng lại một ảnh hay một clip.
 - [ ] Thẻ số và dòng danh sách hiện **đúng lúc đọc tới**, còn đủ lâu để đọc (ít nhất 1 giây).
-- [ ] Giữa bài có một lần **lật ý**; cuối bài có việc làm được ngay và một câu hỏi.
+- [ ] Giữa bài có một lần **lật ý**; cuối bài có việc làm được ngay và một **câu chốt** (không hỏi người xem).
 
 Rồi chấm thêm bảng bắt buộc dưới đây. Mục nào trượt thì sửa rồi **tự rà lại cả bảng** trước khi giao.
 
@@ -373,6 +379,7 @@ Chất lượng video của Facebook:
 - [ ] Không đăng lại nội dung đã đăng; MP4.
 - [ ] Nhịp 1,5–2 giây một cảnh, không cảnh tĩnh quá 3 giây.
 - [ ] Chú thích dưới 380 ký tự, không link, không câu mồi (xin thích, lưu, gửi, theo dõi, bình luận theo mẫu).
+- [ ] **Lời đọc, thẻ cuối và chú thích kết bằng câu chốt**, không hỏi có/không, không đòi bình luận, thả tim, chia sẻ, tag.
 
 ## 6. Ba cái bẫy đã gặp thật
 

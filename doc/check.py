@@ -13,6 +13,7 @@ import io
 import json
 import os
 import re
+import unicodedata
 import sys
 
 OK, BAD, WARN = [], [], []
@@ -113,6 +114,47 @@ def sentences_full(S):
                 n += 1
                 cur = []
     return out
+
+
+# ── Chặn câu mồi tương tác (chủ chốt 16/12/2026) ──
+# Facebook hạ phân phối bài xin tương tác, kể cả lời nói trong video. Không hỏi có/không để người xem trả lời,
+# không đòi bình luận, thả tim, chia sẻ, gắn thẻ, bỏ phiếu. Kết bằng câu chốt. Câu hỏi tu từ trong thân bài vẫn được.
+ENGAGE = re.compile(
+    r'(bình luận|\bcomment\b|thả (?:tim|cảm xúc|like)|(?:bấm|nhấn) (?:like|tim)|'
+    r'chia sẻ (?:cho|với|video|bài|reel|nếu)|\bshare\b|\btag\b|gắn thẻ|bỏ phiếu|\bvote\b|'
+    r'bạn có (?:dám|muốn)[^.?!\n]*|chọn [^.?!\n]{1,40} hay [^.?!\n]{1,40})', re.IGNORECASE)
+
+
+def engage_hits(text):
+    """Các cụm xin tương tác tìm thấy trong text (rỗng nếu sạch)."""
+    return sorted({m.group(0).strip() for m in ENGAGE.finditer(unicodedata.normalize('NFC', text or ''))})
+
+
+def ends_with_question(text):
+    t = re.sub(r'[\s\U0001F300-\U0001FAFF\u2600-\u27BF\uFE0F]+$', '', (text or '').strip())
+    return t.endswith('?')
+
+
+def bait_rules(S, CONF, title=''):
+    """Trả về danh sách (đạt?, nhãn, chi tiết). Dùng chung cho check.py và run.py (chặn trước khi tốn credit)."""
+    res = []
+    sens = sentences_full(S)
+    if sens:
+        last = sens[-1][0]
+        res.append((not ends_with_question(last), 'lời đọc kết bằng câu chốt, không kết bằng câu hỏi',
+                    ('"%s"' % last) if ends_with_question(last) else 'câu cuối: "%s"' % last))
+    spoken = ' '.join(x['show'] for x in S) + ' ' + ' / '.join(CONF.get('cta') or [])
+    hits = engage_hits(spoken)
+    res.append((not hits, 'lời đọc và thẻ cuối không xin tương tác (bình luận, thả tim, chia sẻ, tag, hỏi có/không)',
+                ', '.join('"%s"' % h for h in hits)))
+    if title:
+        body = [ln for ln in title.replace('\r\n', '\n').split('\n') if ln.strip() and not re.fullmatch(r'(\s*#\w+)+\s*', ln)]
+        lastline = body[-1] if body else ''
+        res.append((not ends_with_question(lastline), 'title.txt kết bằng câu chốt, không kết bằng câu hỏi',
+                    ('"%s"' % lastline.strip()) if ends_with_question(lastline) else ''))
+        th = engage_hits(title)
+        res.append((not th, 'title.txt không xin tương tác', ', '.join('"%s"' % h for h in th)))
+    return res
 
 
 def spoken_words(sent):
@@ -404,7 +446,7 @@ def check_script(topic):
             ck(good, label, detail)
 
     has_outro = any(x['type'] == 'outro' for x in S)
-    ck(has_outro, 'có thẻ kêu gọi tương tác ở cuối', '' if has_outro else 'thiếu outro()')
+    ck(has_outro, 'có thẻ cuối (câu chốt)', '' if has_outro else 'thiếu outro()')
 
     era = CONF['era']
     out_of_range = [i for i, x in enumerate(S) if not (era[0] <= x['year_pos'] <= era[1])]
@@ -422,6 +464,9 @@ def check_script(topic):
     ck(bool(title) and CAPTION_MIN <= n <= CAPTION_MAX,
        'title.txt dài %d-%d ký tự' % (CAPTION_MIN, CAPTION_MAX),
        ('%d ký tự' % n) if title else 'thiếu title.txt')
+    if short:
+        for good, label, detail in bait_rules(S, CONF, title):
+            ck(good, label, detail)
 
     print('\n== ẢNH TƯ LIỆU ==')
     used = sorted({k for it in S for k in (it.get('media') or [])})

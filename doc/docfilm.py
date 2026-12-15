@@ -140,7 +140,8 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None):
 
 
 def outro(say, title='Bạn nghĩ sao?', kicker='CẢM ƠN BẠN ĐÃ XEM', sub='', media=None, show=None, beats=None):
-    """Thẻ cuối: mời trả lời câu hỏi. Nội dung nút và dòng chữ lấy từ conf(cta=..., follow=...)."""
+    """Thẻ cuối. Video ngắn: kết bằng câu chốt, KHÔNG hỏi người xem hay xin bình luận (check.py chặn).
+    Nội dung nút và dòng chữ lấy từ conf(cta=..., follow=...)."""
     card('outro', 0, say, title=title, kicker=kicker, sub=sub, era=CONF.get('site', ''),
          media=_beat_media(beats) if beats else media, year_pos=CONF['era'][1], show=show)
     if beats:

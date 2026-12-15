@@ -126,7 +126,11 @@ def main():
     ck(not hit, 'không xin thích/chia sẻ', hit.group(0) if hit else '')
     twice = re.search(r'\b(\w+) \1\b', unicodedata.normalize('NFC', caption), re.IGNORECASE)
     line('LƯU Ý' if twice else 'ĐẠT', 'không lặp chữ', '"%s" - lỗi gõ hay cố ý?' % twice.group(0) if twice else '')
-    ck('?' in caption, 'có câu hỏi để người xem trả lời', '')
+    from check import engage_hits, ends_with_question
+    eh = engage_hits(caption)
+    ck(not eh, 'không xin tương tác (bình luận, thả tim, chia sẻ, tag, hỏi có/không)', ', '.join(eh))
+    body = [ln for ln in caption.split('\n') if ln.strip() and not re.fullmatch(r'(\s*#\w+)+\s*', ln)]
+    ck(not (body and ends_with_question(body[-1])), 'chú thích kết bằng câu chốt, không kết bằng câu hỏi', '')
 
     print('\n== Làm trên điện thoại khi đăng ==')
     line('TỰ XEM', 'bật nhãn "Thông tin về AI"', 'nếu dùng giọng 11max / AI')

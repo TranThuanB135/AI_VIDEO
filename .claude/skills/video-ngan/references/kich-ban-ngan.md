@@ -87,7 +87,7 @@ shot('Trong tay bạn có một tấm kính với hơn sáu triệu đèn màu p
 ## Thẻ cuối
 
 ```python
-outro('... Bạn muốn nghe về món đồ nào tiếp theo?',
+outro('... Bản lề mòn trước màn hình, và đó là chỗ đáng để ý khi chọn máy gập.',
       title='Dealy', kicker='PHIM TÀI LIỆU CÔNG NGHỆ',
       sub='Những câu chuyện phía sau món đồ bạn đang dùng')
 ```
@@ -95,11 +95,13 @@ outro('... Bạn muốn nghe về món đồ nào tiếp theo?',
 Thẻ cuối cần **ít nhất 7 giây** mới kịp: dòng kêu gọi hiện ở giây 1,5; nút theo dõi ở 4,7;
 logo ở 5,8. Ngắn hơn thì logo vừa hiện đã tắt.
 
-Dòng `cta` trên màn hình **không nên trùng** với câu hỏi trong lời đọc — hai dòng chữ gần giống
-nhau cùng lúc trên màn hình trông cẩu thả. Để lời đọc hỏi, còn `cta` nói việc khác
+Dòng `cta` trên màn hình **không nên trùng** với câu chốt trong lời đọc — hai dòng chữ gần giống
+nhau cùng lúc trên màn hình trông cẩu thả. Lời đọc kết bằng câu chốt, còn `cta` nói việc khác
 (ví dụ liệt kê các chủ đề kênh đã làm).
 
-**Không xin thích hay chia sẻ.** Meta coi là câu tương tác và nói sẽ giảm phân phối.
+**Không xin thích hay chia sẻ, không hỏi để người xem trả lời** (16/12/2026): không "bạn có dám...", "bạn có muốn... không",
+"chọn A hay B", không đòi bình luận, thả tim, tag. Thẻ cuối là một **câu chốt**, không kết bằng dấu hỏi.
+Meta coi là câu tương tác và nói sẽ giảm phân phối, kể cả lời nói trong video.
 `run.py` chặn trước khi tốn credit; `fbcheck.py` kiểm lại lần nữa.
 
 ## `title.txt`
@@ -109,7 +111,7 @@ nhau cùng lúc trên màn hình trông cẩu thả. Để lời đọc hỏi, c
 
 <2–3 dòng mô tả, chỉ nêu điều có trong video và có trong research.md>
 
-<Câu hỏi mở> 👇
+<Câu chốt, không hỏi người xem> 👇
 
 #tag4 #tag5
 ```
@@ -118,4 +120,5 @@ nhau cùng lúc trên màn hình trông cẩu thả. Để lời đọc hỏi, c
   Facebook chấm ở 400 nhưng một reel 15/12 dưới 400 vẫn trượt, nên giữ dưới 380.
   `check.py` báo sớm, `run.py` chặn trước khi tốn credit, `fbcheck.py` kiểm lại khi giao.
 - Tối đa **5 hashtag**, **không link**. Chú ý `dealy.com.vn` trong mô tả cũng bị tính là link.
-- Phải **có dấu hỏi** để người xem có cái mà trả lời (`fbcheck.py` kiểm).
+- **Không** kết bằng câu hỏi và không xin tương tác (bình luận, thả tim, chia sẻ, tag, "bạn có dám/muốn...", "chọn A hay B");
+  luật cũ "phải có dấu hỏi" đã bỏ 16/12/2026. `check.py` và `fbcheck.py` kiểm.

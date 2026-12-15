@@ -40,7 +40,7 @@ phụ đề, thanh tiến độ. Chuẩn:
 | `lens` | Giải thích cơ chế bên trong một vật thật | `point=(u,v)` điểm trên ảnh để kính nở ra; `lens` = `cage` `levels` `error` `leak`; `label` |
 | `versus` | Lật ý, so hai con số | `cards=[dict(big, small, cue, shake)]`, thẻ thứ hai viền đỏ |
 | `rows` | Việc làm được, quy tắc mấy bước | `rows=[dict(n, text, img, copies, cue)]`, hiện mờ rồi sáng theo giọng |
-| `ask` | Câu hỏi cuối | `gather=True`: hạt ghép lại thành ảnh |
+| `ask` | Câu chốt cuối (không hỏi người xem) | `gather=True`: hạt ghép lại thành ảnh |
 
 Khóa chung: `img`, `head`, `kick`, `frm`/`to` = `(x, y, phóng)` cho chuyển động máy, `dim` làm tối 0–0.55.
 Các beat `lens` liền nhau cùng một ảnh thì kính đứng yên, chỉ đổi ruột — không chớp trắng.
