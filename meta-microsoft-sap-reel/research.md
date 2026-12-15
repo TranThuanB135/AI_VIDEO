@@ -140,3 +140,10 @@ nhận file CC0 / phạm vi công cộng, hoặc clip Pixabay (không bắt ghi 
 | Phòng máy chủ chung | File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg (NERSC là phòng thí nghiệm nhà nước Mỹ, có thể là phạm vi công cộng) | |
 
 Ảnh báo chí (AP, Reuters) của sự cố có bản quyền, không dùng.
+
+## Hình, chốt 16/12 (giờ Việt Nam)
+Chủ chọn "Không ghi tên": không dùng ảnh Commons CC BY/BY-SA (bắt in tên tác giả trên hình). Bỏ hết 10 cảnh màn hình
+điện thoại vẽ lại (mk_*) và file doc/canh/meta_microsoft_sap.py. Toàn bộ 25 hình là clip người/vật thật từ Pixabay.
+reel.js thôi in dòng "Video: tác giả · Pixabay/Pexels" lên khung, vì hai giấy phép này không bắt ghi tên
+(credits.json vẫn ghi đủ). Hệ quả: check.py báo HỎNG mục "ít nhất 1/3 thời lượng là hình tự làm" (0%), mục này
+trái với yêu cầu của chủ, chờ sửa luật trong skill; run.py sẽ dừng ở mục này trước bước tốn credit cho tới khi sửa.

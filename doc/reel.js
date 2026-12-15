@@ -358,7 +358,7 @@ function rlCredit(x) {
   $('rlcredit').textContent = keys.map(k => {
     const c = (CFG.credits || {})[k];
     if (!c) return '';
-    const lic = c.lic || '', free = /cc0|public domain|^pd|tự làm/i.test(lic);
+    const lic = c.lic || '', free = /cc0|public domain|^pd|tự làm|pixabay|pexels/i.test(lic);  // Pixabay, Pexels không bắt ghi tên: không in lên hình
     const who = (c.artist || '').split(/[,(]| from /)[0].trim().slice(0, 26);
     return free ? '' : (who ? who + ' · ' : '') + lic;
   }).filter(Boolean).join('  |  ');

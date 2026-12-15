@@ -3,12 +3,11 @@
 
 Bản 1 (15/12/2026), theo skill video-ngan bản 15/12 (đề tài công nghệ, nghiên cứu nhiều nguồn, sáu điều chiều sâu):
   - mo_dau='chuyen-cua-ban': chính người xem trưa thứ Hai 14/12 gửi ảnh qua Messenger mà ảnh cứ quay;
-  - giây 0 là TAY NGƯỜI THẬT cầm điện thoại gõ (clip Pixabay), giây ~1,8 màn hình chat vẽ lại có ảnh quay vòng
-    "Đang gửi…", giây ~3 người thật trên phố cầm điện thoại;
+  - giây 0 là TAY NGƯỜI THẬT cầm điện thoại gõ, giây ~1,8 người thật sốt ruột nhìn điện thoại, giây ~3 người
+    thật trên phố cầm điện thoại (đều clip Pixabay);
   - câu 1 là câu kể, có "bạn", không chữ tiêu đề trên khung đầu.
-Hình: chủ dự án chốt 15/12 "video tự vẽ thì vứt". Hình chính là clip người/vật thật (st_*, Pixabay). Hình tự làm
-(mk_*) CHỈ là màn hình điện thoại vẽ lại kiểu bill-gia-reel (khung chat, hộp báo lỗi, danh sách chuyến bay, bảng
-trạng thái, biểu đồ báo lỗi), không nhân vật, không robot, không đồ vật vẽ tay. Cảnh: doc/canh/meta_microsoft_sap.py.
+Hình: chủ dự án chốt 15/12 "video tự vẽ thì vứt", không màn hình vẽ lại, không chữ ghi nguồn trên hình. Mọi hình là
+clip người/vật thật từ Pixabay (giấy phép không bắt ghi tên). Không còn cảnh mk_*.
 Meta chưa công bố hệ thống nào hỏng: lời đọc chỉ nói "một hệ thống nội bộ". Không nói sự cố Microsoft gây ra sự cố
 Meta. Đáp án (thay đổi phần mềm chạy trên mọi máy, kể cả máy dự phòng) ở câu 8, khoảng 61% lời đọc.
 1 con số (250 chuyến bay), 0 mốc năm. Nguồn từng câu: research.md.
@@ -39,7 +38,7 @@ conf(kind='short',
      mo_dau='chuyen-cua-ban',
      mo_dau_canh='giây 0: bàn tay người thật cầm điện thoại gõ phím; '
                  'giây ~1: vẫn tay người gõ, ngón cái chạm màn hình; '
-                 'giây ~1,8: màn hình chat vẽ lại, tấm ảnh cứ quay vòng "Đang gửi…", tin chữ bên trên đã gửi.')
+                 'giây ~1,8: người thật nhìn điện thoại sốt ruột chờ.')
 
 SAY = ('Bạn gửi ảnh qua Messenger, nó cứ quay mãi. '
        'Trưa thứ Hai vừa rồi, Facebook, Instagram, WhatsApp cùng trục trặc ở nhiều nước. '
@@ -64,38 +63,38 @@ SHOW = ('Bạn gửi ảnh qua Messenger, nó cứ quay mãi. '
         'Internet to vậy, mà có lúc chỉ treo trên một chương trình nhỏ.')
 
 # Mỗi câu một beat; cuts = các hình cắt nhau trong câu, `at` = cụm từ mà hình đó bắt đầu.
-# st_* = clip người/vật thật (Pixabay); mk_* = màn hình điện thoại vẽ lại (own=True).
+# Toàn bộ là clip người/vật thật (Pixabay, không cần ghi tên trên hình). Không cảnh tự vẽ.
 shot(SAY, show=SHOW,
      year_pos=2026,
      beats=[
          dict(k='mo', cuts=[dict(clip='st_tay_go_dien_thoai', nguoi=True, cx=0.5),   # giây 0: tay người thật, không chữ
-                            dict(clip='mk_anh_quay', own=True, at='nó cứ')]),
+                            dict(clip='st_nguoi_cho_dien_thoai', cx=0.5, at='nó cứ')]),
          dict(k='khap', cuts=[dict(clip='st_pho_dien_thoai', cx=0.5),
-                              dict(clip='mk_khong_tai_anh', own=True, at='cùng trục trặc')]),
+                              dict(clip='st_nguoi_lac_dien_thoai', cx=0.5, at='cùng trục trặc')]),
          dict(k='meta', cuts=[dict(clip='st_trung_tam_du_lieu'),
-                              dict(clip='mk_loi_meta', own=True, at='một hệ thống')]),
+                              dict(clip='st_cap_mang', at='một hệ thống')]),
          dict(k='ms', cuts=[dict(clip='st_den_may_chu'),
                             dict(clip='st_dong_ho', at='gần nửa ngày'),
                             dict(clip='st_linh_kien_macro', at='một thứ')]),
          dict(k='tat', head='Tự [[tắt]]',
               cuts=[dict(clip='st_ky_su_may_chu', cx=0.5),
-                    dict(clip='mk_tac_tu_tat', own=True, at='bỗng tự tắt')]),
+                    dict(clip='st_tat_nguon', at='bỗng tự tắt')]),
          dict(k='bay', cuts=[dict(clip='st_o_cung'),
                              dict(clip='st_san_bay_dong', cx=0.5, at='hãng bay'),
-                             dict(clip='mk_chuyen_huy', own=True, at='phải hủy')]),
+                             dict(clip='st_bang_chuyen_bay', at='phải hủy')]),
          dict(k='phong', head='Dự phòng [[cũng hỏng]]',
               cuts=[dict(clip='st_toa_nha_du_lieu'),
-                    dict(clip='mk_du_phong', own=True, at='nhưng')]),
+                    dict(clip='st_phong_may_toi', at='nhưng')]),
          dict(k='vi', cuts=[dict(clip='st_ma_lenh'),
-                            dict(clip='mk_cap_nhat_lan', own=True, at='mà phần mềm'),
+                            dict(clip='st_cap_nhat_phan_mem', at='mà phần mềm'),
                             dict(clip='st_den_canh_bao', at='kể cả')]),
          dict(k='thu', cuts=[dict(clip='st_tay_luot_dien_thoai', cx=0.5),
-                             dict(clip='mk_bieu_do_vot', own=True, at='số báo lỗi'),
+                             dict(clip='st_bieu_do_tang', at='số báo lỗi'),
                              dict(clip='st_nguoi_cuoi_dien_thoai', cx=0.5, at='không ở')]),
          dict(k='ket', cuts=[dict(clip='st_thanh_pho_dem'),
-                             dict(clip='mk_anh_quay_cuoi', own=True, at='chỉ treo')]),
+                             dict(clip='st_trai_dat_dem', at='chỉ treo')]),
      ])
 
 outro('Trưa thứ Hai, bạn có bị kẹt ảnh không?',
       title='', kicker='', sub='',
-      beats=[dict(k='ask', clip='mk_hoi_ket', own=True, head='Bạn có [[bị kẹt]]?')])
+      beats=[dict(k='ask', clip='st_ban_be_xem_dien_thoai', cx=0.5, head='Bạn có [[bị kẹt]]?')])

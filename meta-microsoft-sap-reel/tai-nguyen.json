@@ -1,5 +1,5 @@
 {
- "ghi_chu": "Mọi hình của reel, không ai phải quay. st_* là clip người/vật thật tải từ Pixabay (Keys/pixabay.txt): chọn bằng --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. mk_* CHỈ là màn hình điện thoại vẽ lại (doc/canh/meta_microsoft_sap.py), không nhân vật, không đồ vật vẽ tay (chủ chốt 15/12/2026). st_tay_go_dien_thoai là giây 0: phải thấy rõ tay người thật.",
+ "ghi_chu": "Mọi hình của reel là clip người/vật thật tải từ Pixabay (Keys/pixabay.txt), không ai phải quay, không cảnh tự vẽ (chủ chốt 15/12/2026: không màn hình vẽ lại, không chữ ghi nguồn trên hình). Chọn bằng --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_tay_go_dien_thoai là giây 0: phải thấy rõ tay người thật.",
  "muc": [
   {
    "key": "st_tay_go_dien_thoai",
@@ -16,12 +16,18 @@
    "tranh": "màn hình có chữ nước ngoài to hoặc logo ứng dụng thật; clip mở bằng cảnh trống"
   },
   {
-   "key": "mk_anh_quay",
+   "key": "st_nguoi_cho_dien_thoai",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_anh_quay",
-   "giay": 1.6,
-   "can": "Câu 1: ảnh trong khung chat quay vòng \"Đang gửi…\", tin chữ bên trên đã gửi ✓"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "frustrated woman looking at phone waiting",
+    "annoyed man staring at smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, từ \"nó cứ\": người thật nhìn điện thoại, sốt ruột chờ (không cần thấy màn hình)",
+   "tranh": "màn hình có chữ nước ngoài to hoặc logo ứng dụng thật"
   },
   {
    "key": "st_pho_dien_thoai",
@@ -38,20 +44,32 @@
    "tranh": "biển hiệu chữ nước ngoài to; mặt người quá cận"
   },
   {
-   "key": "mk_khong_tai_anh",
+   "key": "st_nguoi_lac_dien_thoai",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_khong_tai_anh",
-   "giay": 2.1,
-   "can": "Câu 2: hộp \"Không thể tải ảnh lên\", chạm Thử lại, lại báo lỗi"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man shaking phone not working",
+    "woman upset smartphone problem"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2, từ \"cùng trục trặc\": người thật bực, lắc hoặc gõ điện thoại vì không chạy",
+   "tranh": "diễn quá lố; logo ứng dụng"
   },
   {
-   "key": "mk_loi_meta",
+   "key": "st_cap_mang",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_loi_meta",
-   "giay": 2.3,
-   "can": "Câu 3: thẻ trích lời người phát ngôn Meta (dịch sát), không logo"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "network cables server close up",
+    "ethernet cables switch data center"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3, từ \"một hệ thống\": dây mạng cắm dày đặc vào tủ máy chủ thật",
+   "tranh": "logo hãng to; hoạt hình 3D"
   },
   {
    "key": "st_trung_tam_du_lieu",
@@ -110,12 +128,18 @@
    "tranh": "ảnh 3D dựng; logo hãng"
   },
   {
-   "key": "mk_tac_tu_tat",
+   "key": "st_tat_nguon",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_tac_tu_tat",
-   "giay": 2.5,
-   "can": "Câu 5: bảng máy chủ, dòng \"Trình quản lý: Đã dừng\" đỏ dần, khởi động lại thất bại"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "server lights turning off",
+    "power switch turned off close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5, từ \"bỗng tự tắt\": đèn máy chủ tắt hoặc tay gạt công tắc nguồn, thấy rõ tắt",
+   "tranh": "hoạt hình; chữ to"
   },
   {
    "key": "st_ky_su_may_chu",
@@ -160,12 +184,18 @@
    "tranh": "logo hãng bay thật to; biển chữ nước ngoài to"
   },
   {
-   "key": "mk_chuyen_huy",
+   "key": "st_bang_chuyen_bay",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_chuyen_huy",
-   "giay": 2.0,
-   "can": "Câu 6: danh sách chuyến bay trên điện thoại, từng dòng chuyển \"Đã hủy\" đỏ"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "airport departure board",
+    "flight information display airport"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6, từ \"phải hủy\": bảng giờ bay thật ở sân bay",
+   "tranh": "logo hãng bay to ở giữa khung"
   },
   {
    "key": "st_toa_nha_du_lieu",
@@ -182,20 +212,32 @@
    "tranh": "logo hãng to"
   },
   {
-   "key": "mk_du_phong",
+   "key": "st_phong_may_toi",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_du_phong",
-   "giay": 1.8,
-   "can": "Câu 7: bảng hai vùng, vùng chính lỗi, vùng dự phòng từ \"Sẵn sàng\" chuyển \"Lỗi lưu trữ\""
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "server room power outage dark",
+    "data center emergency red light"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7, từ \"nhưng\": phòng máy chủ tối hoặc đèn đỏ, cảm giác hỏng nốt",
+   "tranh": "hoạt hình 3D"
   },
   {
-   "key": "mk_cap_nhat_lan",
+   "key": "st_cap_nhat_phan_mem",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_cap_nhat_lan",
-   "giay": 2.0,
-   "can": "Câu 8: bảng theo dõi máy chủ, ô đỏ lan dần cả khu chính lẫn khu dự phòng"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "laptop screen software update progress",
+    "computer installing update"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8, từ \"mà phần mềm\": màn hình máy tính thật đang chạy cài đặt, cập nhật",
+   "tranh": "chữ hệ điều hành to rõ logo"
   },
   {
    "key": "st_ma_lenh",
@@ -240,12 +282,18 @@
    "tranh": "màn hình có logo ứng dụng thật"
   },
   {
-   "key": "mk_bieu_do_vot",
+   "key": "st_bieu_do_tang",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_bieu_do_vot",
-   "giay": 2.0,
-   "can": "Câu 9: trang theo dõi sự cố, đường báo lỗi phẳng rồi vọt lên"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "graph rising on computer monitor",
+    "chart going up screen close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 9, từ \"số báo lỗi\": quay màn hình thật có biểu đồ vọt lên",
+   "tranh": "biểu đồ chứng khoán có tên mã cổ phiếu to"
   },
   {
    "key": "st_nguoi_cuoi_dien_thoai",
@@ -276,20 +324,32 @@
    "tranh": "chữ nước ngoài to; logo lạ; cảnh dàn dựng lố"
   },
   {
-   "key": "mk_anh_quay_cuoi",
+   "key": "st_trai_dat_dem",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_anh_quay_cuoi",
-   "giay": 1.8,
-   "can": "Câu 10: lại khung chat có ảnh quay vòng, gần giống hình đầu"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "earth at night city lights from space",
+    "global network night city aerial"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 10, từ \"chỉ treo\": thành phố, trái đất ban đêm nhìn từ trên cao",
+   "tranh": "hoạt hình đường nối mạng giả"
   },
   {
-   "key": "mk_hoi_ket",
+   "key": "st_ban_be_xem_dien_thoai",
    "loai": "clip",
-   "nguon": "mockup",
-   "canh": "ms_hoi_ket",
-   "giay": 2.6,
-   "can": "Thẻ cuối: khung chat, ảnh vẫn kẹt, tin nhắn hỏi \"Bạn có bị kẹt ảnh không?\""
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "friends looking at phone together",
+    "young people sharing smartphone cafe"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Kết: nhóm người thật cùng nhìn điện thoại, gợi hỏi \"bạn có bị kẹt không\"",
+   "tranh": "logo ứng dụng"
   }
  ]
 }
