@@ -1,0 +1,17 @@
+{
+  "phien_ban": 1,
+  "_ghi_chu": "Hàng đợi video ĐÃ DUYỆT để đăng lịch. duyet chỉ do CHỦ DỰ ÁN tự sửa thành true bằng tay; dang_lich.py không bao giờ tự đặt. trang_thai: cho-xep | da-xep | da-hen | da-dang | loi. gio_dang: rỗng hoặc ISO có múi giờ, ví dụ 2026-12-17T19:30:00+07:00.",
+  "muc": [
+    {
+      "id": "meta-microsoft-sap-v5-reel-20261216",
+      "thu_muc_giao": "output/meta-microsoft-sap-v5-reel-20261216",
+      "mp4": "output/meta-microsoft-sap-v5-reel-20261216/meta-microsoft-sap-v5.mp4",
+      "title_file": "output/meta-microsoft-sap-v5-reel-20261216/title.txt",
+      "bia": "",
+      "duyet": false,
+      "gio_dang": "",
+      "trang_thai": "cho-xep",
+      "ghi_chu": "Mẫu. Video dài 119 giây: API Reels chỉ nhận 3-90 giây, nên bài này phải hẹn tay bằng Meta Business Suite hoặc cắt ngắn."
+    }
+  ]
+}

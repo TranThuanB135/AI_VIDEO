@@ -1,0 +1,26 @@
+{
+  "_CANH_BAO": "TẤT CẢ GIÁ TRỊ TRONG TỆP NÀY LÀ GIỮ CHỖ, KHÔNG PHẢI SỐ LIỆU THẬT. Bảng giờ vàng thật của trang Dealy sẽ được chủ dự án gửi sau; khi có thì thay cả tệp này, không cần sửa dang_lich.py.",
+  "la_gia_tri_giu_cho": true,
+  "mui_gio": "Asia/Ho_Chi_Minh (UTC+7, cố định, không có giờ mùa hè)",
+  "trang": {
+    "ten": "Dealy",
+    "page_id": ""
+  },
+  "toi_da_moi_ngay": 3,
+  "khoang_cach_toi_thieu_phut": 180,
+  "khung_gio_theo_thu": {
+    "thu_2": ["12:15", "19:30", "21:15"],
+    "thu_3": ["12:15", "19:30", "21:15"],
+    "thu_4": ["12:15", "19:30", "21:15"],
+    "thu_5": ["12:15", "19:30", "21:15"],
+    "thu_6": ["12:15", "19:30", "21:15"],
+    "thu_7": ["10:30", "15:00", "20:00"],
+    "chu_nhat": ["10:30", "15:00", "20:00"]
+  },
+  "gioi_han_api": {
+    "_nguon": "developers.facebook.com/docs/video-api/guides/reels-publishing (đọc 16/12/2026): giờ hẹn phải lớn hơn 10 phút kể từ bây giờ và trong vòng 29 ngày; tối đa 30 Reels đăng qua API trong 24 giờ trượt",
+    "can_toi_thieu_phut_tu_bay_gio": 30,
+    "can_toi_da_ngay": 28,
+    "toi_da_reels_24h_qua_api": 30
+  }
+}
