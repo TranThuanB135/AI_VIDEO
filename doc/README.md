@@ -65,7 +65,7 @@ python run.py ../keyboard --only audio    # một bước: media|audio|srt|video
 python run.py ../keyboard --ngang         # thêm khổ ngang, chỉ khi được yêu cầu
 ```
 
-- Chủ đề cần có `title.txt` (tiêu đề + mô tả + tối đa 5 hashtag, không link, không xin thích/chia sẻ).
+- Chủ đề cần có `title.txt` (dòng 1 là tiêu đề ngắn, rồi mô tả, tối đa 5 hashtag, không link, không xin thích/chia sẻ). Ngưỡng độ dài, số hashtag và thời lượng reel nằm ở một file: `quydinh.py`.
 - Giao hàng: `output/<chu-de>-<yyyymmdd>/` gồm video, phụ đề, `title.txt`, `info.txt`.
   Dựng lại trong ngày thì ra `-2`, `-3`, không đè. Giao lại đúng bản cũ thì không tạo thư mục thừa.
   Video giao trước 13/12/2026 nằm ở `story/out/`: `python chuyen_output.py` in ra sẽ chuyển gì,
@@ -159,7 +159,7 @@ outro('lời kêu gọi...', title='Bạn nghĩ sao?', sub='câu hỏi mở củ
 
 Rồi copy logo vào `<ten>/assets/`, viết `<ten>/title.txt` và chạy `python run.py ../<ten>`.
 
-## Video ngắn (10–90 giây)
+## Video ngắn (10–140 giây)
 
 ```python
 from docfilm import conf, shot, outro
@@ -172,7 +172,7 @@ outro('lời đọc kết...', title='Dealy', kicker='...', sub='...')
 video 25 giây không có chỗ cho chúng. Thẻ cuối để trong suốt nên hình động vẫn chạy phía sau;
 đuôi mờ về đen rút từ 1,6 giây xuống 0,5 giây.
 
-Cổng kiểm chứng đổi theo: không đòi 8 mục mà đòi **thời lượng 10–90 giây** (dưới 10 giây
+Cổng kiểm chứng đổi theo: không đòi 8 mục mà đòi **thời lượng 10–140 giây** (ngưỡng ở `quydinh.py`; dưới 10 giây
 Facebook không tính tiền), không đòi khối dữ kiện mà đòi **cảnh nào cũng có hình**, và bỏ
 qua bảng ảnh khi phim không dùng ảnh tư liệu. Các cổng còn lại giữ nguyên, kể cả **độ sáng
 trung bình phải trên 45** — hình động nền tối sẽ trượt y như ảnh không nạp được.

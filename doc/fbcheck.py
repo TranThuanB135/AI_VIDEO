@@ -22,6 +22,7 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from run import BAIT, LINK, CAPTION_MIN, CAPTION_MAX, caption_length  # noqa: E402  (cùng một luật với cổng dựng phim)
+from quydinh import MAX_HASHTAGS, SHORT_MIN_SEC, SHORT_MAX_SEC, title_length_rules  # noqa: E402  (ngưỡng dùng chung)
 import paths  # noqa: E402
 
 bad = []
@@ -112,7 +113,7 @@ def main():
         if has_audio else None
     ck(bool(loud) and float(loud.group(1)) > -50, 'có âm thanh',
        'trung bình %s dB' % loud.group(1) if loud else 'không có tiếng')
-    ck(seconds > 10, 'dài hơn 10 giây', '%.1f giây' % seconds)
+    ck(seconds >= SHORT_MIN_SEC, 'dài từ %d giây trở lên' % SHORT_MIN_SEC, '%.1f giây' % seconds)
     dup = posted_copy(video, folder)
     ck(not dup, 'không phải bài đăng lại', ('trùng ' + dup) if dup else 'chỉ so với các thư mục -done')
     line('TỰ XEM', 'không có hình mờ', 'mở video trên điện thoại')
@@ -120,7 +121,13 @@ def main():
 
     print('\n== Chú thích (luật của dự án) ==')
     tags = re.findall(r'#\w+', caption)
-    ck(len(tags) <= 5, 'tối đa 5 hashtag', '%d' % len(tags))
+    ck(len(tags) <= MAX_HASHTAGS, 'tối đa %d hashtag' % MAX_HASHTAGS, '%d' % len(tags))
+    if seconds <= SHORT_MAX_SEC:        # reel: dòng đầu phải là tiêu đề ngắn (cùng ngưỡng với check.py, skill tieu-de)
+        t_hong, t_luu = title_length_rules(caption)
+        for label, detail in t_hong:
+            ck(False, label, detail)
+        for label, detail in t_luu:
+            line('LƯU Ý', label, detail)
     ck(not LINK.search(caption), 'không có link', '')
     hit = BAIT.search(caption)
     ck(not hit, 'không xin thích/chia sẻ', hit.group(0) if hit else '')
@@ -133,7 +140,7 @@ def main():
     ck(not (body and ends_with_question(body[-1])), 'chú thích kết bằng câu chốt, không kết bằng câu hỏi', '')
 
     print('\n== Làm trên điện thoại khi đăng ==')
-    line('TỰ XEM', 'bật nhãn "Thông tin về AI"', 'nếu dùng giọng 11max / AI')
+    line('TỰ XEM', 'nhãn "Thông tin về AI": KHÔNG bật', 'chủ chốt 10/12/2026 (SKILL.md mục 0); Meta vẫn có thể tự gắn')
     line('TỰ XEM', 'muốn kiếm tiền: không phải slideshow', 'ảnh tĩnh nối tiếp nhau không được tính')
 
     print('\n' + ('CHƯA NÊN ĐĂNG: %d mục HỎNG' % len(bad) if bad else 'Không có mục HỎNG.'))

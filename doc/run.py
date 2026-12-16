@@ -35,15 +35,10 @@ STEPS = ('media', 'audio', 'srt', 'video', 'check', 'deliver')
 # Meta coi việc xin thích/chia sẻ là câu tương tác và giảm phân phối video.
 BAIT = re.compile(r'(thích (và|nếu|video|bộ phim)|(hãy|nhớ) (thích|like|chia sẻ|share)|'
                   r'like (và|nếu)|chia sẻ (cho|nếu|video|bộ phim)|tag (bạn|người))', re.IGNORECASE)
-LINK = re.compile(r'https?://|www\.|\b[\w-]+\.(com|vn|net)\b', re.IGNORECASE)
-# Facebook chấm "chú thích chất lượng cao" ở 10-400 ký tự nhưng chưa rõ cách đếm emoji:
-# một reel 15/12/2026 dưới 400 theo cách mình đếm vẫn trượt. Dealy giữ dưới 380.
-CAPTION_MIN, CAPTION_MAX = 10, 380
-
-
-def caption_length(text):
-    """Đếm theo đơn vị UTF-16 (emoji tính 2) để không bao giờ đếm thiếu so với app."""
-    return len(unicodedata.normalize('NFC', text.replace('\r\n', '\n')).encode('utf-16-le')) // 2
+# Ngưỡng chú thích, tiêu đề, thời lượng và cách đếm UTF-16 nằm ở MỘT chỗ: doc/quydinh.py
+# (check.py, fbcheck.py và skill tieu-de cũng nhập từ đó; tên cũ vẫn dùng được qua run.py).
+from quydinh import (LINK, CAPTION_MIN, CAPTION_MAX, MAX_HASHTAGS, caption_length,  # noqa: E402,F401
+                     title_length_rules)
 
 
 def limit_cpu():
@@ -90,8 +85,8 @@ def preflight(topic, scenes, conf):
         errors.append('title.txt dài %d ký tự, cần %d-%d (tính cả hashtag, emoji)'
                       % (length, CAPTION_MIN, CAPTION_MAX))
     tags = re.findall(r'#\w+', title)
-    if len(tags) > 5:
-        errors.append('title.txt có %d hashtag, tối đa 5' % len(tags))
+    if len(tags) > MAX_HASHTAGS:
+        errors.append('title.txt có %d hashtag, tối đa %d' % (len(tags), MAX_HASHTAGS))
     if LINK.search(title):
         errors.append('title.txt có link — để link ở bình luận, không đặt trong mô tả')
     spoken = [x['say'] for x in scenes if x['type'] == 'outro']
@@ -106,6 +101,7 @@ def preflight(topic, scenes, conf):
         errors.append(detail)
     if conf['kind'] == 'short':
         from check import short_rules, bait_rules
+        errors += ['%s: %s' % (label, detail) for label, detail in title_length_rules(title)[0]]
         errors += ['%s: %s' % (label, detail) for good, label, detail in short_rules(scenes, conf) if not good]
         errors += ['%s: %s' % (label, detail) for good, label, detail in bait_rules(scenes, conf, title) if not good]
     if errors:

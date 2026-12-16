@@ -113,8 +113,8 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
 
 1. **Không bịa.** Mọi con số phải có nguồn công khai, ghi vào `research.md` kèm URL.
    Video ngắn không có chỗ giải thích, nên dễ nói quá. Không chắc thì **bỏ**.
-   Dữ kiện có sẵn trong `research.md` của phim dài được dùng lại (ghi rõ lấy từ đâu), nhưng chỉ khi
-   đề tài đã qua phần "Trước hết" ở trên — đừng chọn đề tài vì dữ kiện có sẵn.
+   Dữ kiện có sẵn trong `research.md` của phim dài được dùng lại (ghi rõ lấy từ đâu, và phải đạt mức **T** của luật 11),
+   nhưng chỉ khi đề tài đã qua phần "Trước hết" ở trên — đừng chọn đề tài vì dữ kiện có sẵn.
 2. **Kiểm lại cả dữ kiện cũ trước khi dùng.** Câu văn gọn lại thì dễ sai.
 3. **Hình chính là ảnh/clip thật của đúng đề tài; không vẽ** (xem khối "Chủ chốt 16/12/2026" ở trên). Không còn
    luật một phần ba hình tự làm, không `own=True`, không `mockup.py`, không sơ đồ vẽ, không hình AI sinh.
@@ -122,8 +122,9 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    **Cảnh có người phải là người thật quay**, không vẽ hoạt hình người (chủ chê, chốt 13/12/2026).
 4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
    Ưu tiên CC0 / phạm vi công cộng. Không dùng ảnh CC BY, BY-SA (video không ghi tên tác giả).
-5. **Ảnh và hình phải khớp câu đang đọc.** Hình trong kính phóng to là minh họa — ghi rõ trong
-   `research.md`, đừng viết lời đọc như thể người xem đang nhìn thấy thật.
+5. **Ảnh và hình phải khớp câu đang đọc.** Hình chung (tư liệu không phải của đúng sự kiện) chỉ làm phụ — ghi rõ "chung" trong
+   `research.md`, đừng viết lời đọc như thể người xem đang nhìn thấy sự kiện thật. (Kính phóng to vẽ `lens=` là cách cũ,
+   thuộc loại hình tự vẽ nên reel mới không dùng.)
 6. **Không báo "xong"** khi mới có kịch bản hoặc mới có hình. Phải có MP4 chạy được,
    `check.py` không còn mục HỎNG, và `fbcheck.py` không còn mục HỎNG.
 7. **Claude không nghe được âm thanh** và chỉ xem được vài khung hình. Luôn nói rõ chủ dự án
@@ -136,7 +137,11 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    (emoji tính 2). Facebook chỉ tích "chú thích chất lượng cao" ở 10–400 ký tự và chưa rõ cách đếm emoji;
    một reel 15/12 dưới 400 theo cách mình đếm vẫn trượt. Đếm bằng máy, không ước bằng mắt.
    Quá dài thì bớt hashtag rồi mới cắt câu giữa; giữ nguyên câu mở. **Không có dòng nguồn trong `title.txt`.**
-   `check.py`, `run.py` và `fbcheck.py` đều chặn trên 380.
+   `check.py`, `run.py` và `fbcheck.py` đều chặn trên 380. **Khuôn `title.txt`:** dòng 1 là **tiêu đề ngắn** (+ 0–1 emoji +
+   2–3 hashtag), dòng trắng, 2–3 câu mô tả, dòng trắng, một câu chốt, hashtag còn lại; tổng cả tệp tối đa 5 hashtag.
+   Dòng 1 chưa tính hashtag: **tối đa 100 ký tự, tối thiểu 25 (HỎNG nếu trượt), nên 45–90 (LƯU Ý)**; đã là một đoạn mô tả thì
+   cắt xuống dòng dưới. Mọi ngưỡng nằm ở MỘT chỗ, `doc/quydinh.py`; `check.py`, `run.py`, `fbcheck.py` và `kiem_tieu_de.py`
+   đều nhập từ đó, nên sửa một chỗ là đủ. Ngưỡng 90/100 là ước tính (chưa đo trên Reels thật).
 10. **Không câu mồi tương tác** (chủ chốt 16/12/2026; Facebook hạ phân phối, kể cả lời nói trong video).
     Lời đọc, thẻ cuối và `title.txt` **không** hỏi có/không để người xem trả lời, không đòi bình luận, thả tim hay cảm xúc,
     chia sẻ, gắn thẻ, bỏ phiếu; **kết bằng câu chốt**, không kết bằng dấu hỏi. Luật cũ "chú thích phải có dấu hỏi"
@@ -145,9 +150,16 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
     "chia sẻ cho/với...", "share", "tag", "gắn thẻ", "bỏ phiếu", "bạn có dám/muốn...", "chọn A hay B".
 11. **Mỗi câu lời đọc phải đối chiếu nguồn chính trước khi dựng** (chủ chốt 16/12/2026). Nguồn chính là trang chính thức
     (trang trạng thái, blog hãng, thông cáo) hoặc báo lớn; bài tổng hợp chỉ để tìm đường tới nguồn chính. `research.md`
-    có bảng từng câu với cột **Nguồn** (tên trang, URL, ngày đăng) và cột **Đã tự đọc lại?**. Câu chưa có nguồn chắc
-    thì **bỏ**, không giữ "cho đủ ý". Nguồn do người khác chuyển lại mà mình chưa tự mở đọc thì ghi rõ là chưa đọc lại
-    và không dùng cho con số hay giờ giấc cụ thể. Lệch múi giờ (UTC, GMT+7) thì quy đổi và ghi trong bảng.
+    có bảng từng câu với cột **Nguồn** (tên trang, URL, ngày đăng) và cột **Mức**. **Đây là MỘT cách phân loại duy nhất** cho
+    lời đọc, thẻ cuối, chú thích (`title.txt`) và tiêu đề; skill `tieu-de` đọc đúng bảng này:
+    - **T** = đã tự mở nguồn chính, thấy đúng chữ hoặc số, ghi URL và ngày. **Chỉ T mới được dùng** ở bất kỳ chỗ nào của reel.
+    - **D** = nguồn do người khác chuyển lại, hoặc bài tổng hợp chưa mở tới nguồn gốc. **Chưa được dùng ở đâu cả**:
+      muốn dùng thì mở nguồn gốc đọc rồi đổi thành T (ghi URL, ngày), không thì **bỏ câu**.
+    - **S** = kết luận suy ra, không nguồn nào nói (ví dụ "hai vụ riêng biệt", "cùng một nguyên nhân"). **Không viết như sự thật**
+      ở bất kỳ đâu. Chỉ được nói đúng độ chắc ("chưa nguồn nào nói hai việc này liên quan"); ghi S và lý do trong bảng.
+    Một dữ kiện đã chuyển D → T thì được dùng đồng thời trong kịch bản, chú thích và tiêu đề; chưa chuyển thì cả ba chỗ đều không
+    dùng, nên kịch bản và tiêu đề không bao giờ đánh giá khác nhau về cùng một dữ kiện. Lệch múi giờ (UTC, GMT+7) thì quy đổi
+    và ghi trong bảng. (Trước 16/12 luật còn cho dùng D khi không có con số hay giờ giấc; luật này siết lại cho một nghĩa.)
 12. **Mỗi lần tiêu credit phải có chủ duyệt, và con số phải chính xác** (chủ chốt 16/12/2026). Trước khi xin duyệt, chạy
     ước tính khô cho **toàn bộ** mục giọng gồm cả thẻ cuối (ký tự × 1,15, tính theo từng mục như engine), rồi nói
     con số đó. Duyệt cho một mức thì đặt `TTS11MAX_BUDGET` đúng mức đó, và dừng báo lại nếu engine tính vượt.
@@ -250,13 +262,19 @@ phụ đề ở đáy vùng an toàn như `reel.js` đang làm (sát y=1248).
 
 ### Tiêu đề (dòng đầu `title.txt`)
 
-**Tự nhiên, như người Việt nói với nhau** (chủ chốt 16/12/2026: có tiêu đề "đã thấy kì cục"). Câu kể, không hỏi,
-có **chủ thể cụ thể** (tên sản phẩm, sự kiện, con số có thật trong `research.md`), nói đúng điều video kể và không
-hơn. Không công thức ép ("sự thật ngược", "điều bị giấu"), không chữ giật ("sốc", "bí mật", "không ngờ"), không
-dấu hỏi, không câu mồi, không dẫn nguồn. Dạng "N mẹo…" yếu nhất: biến mẹo thành một chuyện có vật thật.
-Ví dụ tốt: "Tab ẩn danh không giấu bạn khỏi Google. Chính Chrome ghi điều đó trên màn hình". Tiêu đề chỉ được nói điều đã có nguồn chắc trong `research.md` (ví dụ "hai vụ khác nhau" của Microsoft và Meta chưa có nguồn nào xác lập nên không dùng làm khẳng định).
-Cách đề xuất 3 phương án và checklist đầy đủ nằm ở skill **`tieu-de`** (`.claude/skills/tieu-de/`); chạy nó sau khi
-`research.md` xong và trước khi dựng.
+Mọi thứ về tiêu đề nằm ở skill **`tieu-de`** (`.claude/skills/tieu-de/`); ở đây chỉ tóm tắt, không giữ ví dụ riêng.
+
+- **Đề xuất ba phương án** (sự việc, con số, điều người xem cần biết), mỗi phương án kèm **câu căn cứ trích nguyên văn
+  trong `research.md`**, một khuyến nghị; chủ dự án chọn một rồi mới ghi vào `title.txt`. Chạy sau khi `research.md` và
+  kịch bản xong, **trước `run.py`**.
+- **Tự nhiên** như người Việt nói (chủ chốt 16/12/2026: có tiêu đề "đã thấy kì cục"), câu kể có chủ thể cụ thể (tên riêng
+  hoặc con số có thật), không hỏi, không câu mồi, không chữ giật, không dẫn nguồn. Không ép công thức nào ("sự thật ngược",
+  "điều bị giấu"): chỉ nói điều video kể và `research.md` có, đúng độ chắc của nó.
+- **Chỉ dùng dữ kiện mức T** (luật 11). Dữ kiện D hay kết luận S không vào tiêu đề, kể cả "hai vụ khác nhau" của Microsoft và Meta
+  (chưa nguồn nào xác lập).
+- **Độ dài và khuôn** nằm ở luật 9 (`doc/quydinh.py`): dòng 1 là tiêu đề ngắn, phần mô tả xuống dòng.
+- **Ví dụ tốt và xấu: một bảng duy nhất** ở `tieu-de/SKILL.md` mục 8 (bản đầy đủ `tieu-de/references/vi-du.md`). Đừng chép thêm
+  ví dụ vào đây để hai nơi khỏi lệch nhau.
 
 ### Dữ kiện (`check.py` chặn)
 
@@ -406,14 +424,14 @@ Rồi chấm thêm bảng bắt buộc dưới đây. Mục nào trượt thì s
 - [ ] Đủ sáu điều ở mục 1: câu mở, người hoặc góc Việt Nam, vì sao và thế nào, cú lật, vật thật, đổi gì cho người xem.
 - [ ] Mỗi số liệu có nguồn đọc được.
 - [ ] **Mỗi câu lời đọc có dòng trong bảng `research.md` với nguồn chính** (trang chính thức hoặc báo lớn), ngày đăng và
-      "đã tự đọc lại?"; câu chưa có nguồn chắc đã bỏ (luật 11).
+      **Mức T**; không còn câu D (chưa đọc lại) hay S (suy luận viết như sự thật) (luật 11).
 - [ ] **Kể một mạch**: cái gì hỏng, vì sao lan, hậu quả bằng số; không chữ chung chung, không nhồi nhiều sự kiện.
 - [ ] **Không có hình của sự kiện khác** và không hình AI sinh; hình chung đã ghi "chung, không phải ảnh sự cố" trong `research.md`.
 - [ ] **Credit**: đã báo con số chính xác (cả thẻ cuối) và được duyệt trước khi chạy giọng; lời đọc đã chốt (luật 12).
-- [ ] Tiêu đề tự nhiên, đã chạy skill `tieu-de` và chủ chọn một trong ba.
+- [ ] Tiêu đề tự nhiên, đã chạy skill `tieu-de` và chủ chọn một trong ba; dòng 1 `title.txt` là tiêu đề ngắn (luật 9).
 
 Chất lượng video của Facebook:
-- [ ] 15–140 giây, 1080×1920, khung dọc, không viền.
+- [ ] 10–140 giây (`check.py`), 1080×1920, khung dọc, không viền. Đăng bằng API Graph chỉ nhận 3–90 giây: dài hơn thì hẹn tay (xem `dang-lich/HUONG-DAN.md`).
 - [ ] **Có tiếng** (ffprobe thấy luồng âm thanh); không có watermark của app hay trang khác.
 - [ ] Không đăng lại nội dung đã đăng; MP4.
 - [ ] Nhịp 1,5–2 giây một cảnh, không cảnh tĩnh quá 3 giây.
@@ -433,7 +451,7 @@ Chất lượng video của Facebook:
 ## 7. Chi tiết nằm ở `references/`
 
 - `giao-dien.md` — **đọc trước khi dựng hình**: các layout beat, vùng an toàn, chữ, ảnh, cách thêm layout
-- `kich-ban-ngan.md` — móc câu, một ý, khung 8 câu, `say`/`show`, `title.txt`
+- `kich-ban-ngan.md` — móc câu, một ý, khung 8 câu, `say`/`show`, khuôn `title.txt`
 - `hoat-hinh.md` — viết `fx` vẽ toàn khung bằng canvas (cách cũ, chỉ khi beat không đáp ứng được)
 - `kiem-tien.md` — điều kiện kiếm tiền của Meta đã đọc trang gốc, và những chỗ còn chưa biết
 - `de-xuat-tin-su-kien.md` — **đề xuất chưa áp dụng**: nới bốn luật (số con số, câu 1, số câu sau đáp án, quy số lớn) cho dạng tin sự kiện
@@ -452,8 +470,7 @@ Lô sau **giữ kiểu móc câu của 2 reel tốt nhất** lô trước. Chưa
 
 ## 9. Còn hạn chế — phải nói thẳng mỗi lần
 
-- **Hình trong kính phóng to** mới có bốn kiểu (`cage`, `levels`, `error`, `leak`), đều về bộ nhớ.
-  Chủ đề khác phải vẽ kiểu mới.
+- **Hình trong kính phóng to** (`lens=`) mới có bốn kiểu về bộ nhớ và là hình vẽ: reel mới không dùng (luật hình thật).
 - **Không có đoạn phim quay thật của chủ kênh.** Hình chính lấy từ ảnh báo chí chính thức và Commons của đúng đề
   tài; clip kho tải theo từ khóa nên **phải xem bảng ảnh** mới biết có khớp không. Không có hình thật của đề
   tài thì không làm (không thay bằng hình vẽ hay vật khác).

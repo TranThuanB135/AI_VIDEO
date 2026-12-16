@@ -12,6 +12,8 @@ Chủ dự án đã thấy có tiêu đề **kì cục**. Việc của skill nà
 Skill này **chỉ đề xuất**. Không chọn đề tài, không sửa lời đọc, không tự ghi `title.txt`, không đăng.
 Luật chú thích chung (dưới 380 ký tự UTF-16, tối đa 5 hashtag, không link, không câu mồi, không dòng nguồn) vẫn ở
 `.claude/skills/video-ngan/SKILL.md` mục 2, luật 9 và 10; skill này chỉ thêm cách nghĩ ra và kiểm riêng dòng đầu.
+**Mọi ngưỡng số** (380 ký tự, 5 hashtag, 25/45/90/100 ký tự của tiêu đề, 10–140 giây) nằm ở MỘT chỗ, `doc/quydinh.py`;
+`kiem_tieu_de.py`, `check.py`, `run.py` và `fbcheck.py` cùng nhập từ đó. Muốn đổi ngưỡng thì sửa đúng file đó.
 
 ## 1. Khi nào chạy, đầu vào, đầu ra
 
@@ -19,7 +21,7 @@ Luật chú thích chung (dưới 380 ký tự UTF-16, tối đa 5 hashtag, khô
 |---|---|
 | **Khi nào** | Sau khi `research.md` và `script.py` đã xong, **trước `run.py`**: `run.py` chặn nếu thiếu `title.txt`, và tiêu đề không được hứa điều video không có nên phải viết khi đã có lời đọc. Cũng chạy lại khi chủ chê tiêu đề của một reel chưa đăng |
 | **Đầu vào bắt buộc** | `<chu-de>/research.md` và `<chu-de>/script.py`. Thiếu một trong hai thì **dừng và báo**, không đoán |
-| **Từ `research.md`** | chỉ dữ kiện đã có nguồn và xếp "Chắc" (hoặc tự kiểm). Bỏ mọi thứ nằm ở mục "chưa chắc", "đã bỏ", "không dùng", hoặc đánh dấu chưa tự đọc lại |
+| **Từ `research.md`** | chỉ dữ kiện **mức T** theo luật 11 của `video-ngan/SKILL.md` (đã tự mở nguồn chính, thấy đúng chữ hoặc số). Bỏ mọi thứ mức **D** (nguồn người khác chuyển lại, chưa đọc lại), mức **S** (kết luận suy ra), và mục "chưa chắc", "đã bỏ", "không dùng". Đây cũng chính là điều kiện để một dữ kiện được vào lời đọc, nên tiêu đề và kịch bản không bao giờ đánh giá khác nhau về cùng một dữ kiện |
 | **Từ `script.py`** | `SAY`/`SHOW` (tiêu đề không hứa điều lời đọc không nói), `hook_kind`, `mo_dau`, `topic_why`, câu 1 (tiêu đề không chép nguyên câu 1) |
 | **Đầu ra** | `<chu-de>/tieu-de-de-xuat.md`: đúng 3 phương án A, B, C, mỗi phương án có tiêu đề, kiểu, **căn cứ** (câu trích nguyên văn từ `research.md`), lý do; một mục khuyến nghị; một mục "Chủ dự án chọn" để trống. Mẫu: `references/mau-tieu-de-de-xuat.md` |
 | **Sau đó** | Chủ dự án chọn A, B hoặc C (hoặc sửa). **Chỉ khi đó** mới ghi vào dòng đầu `title.txt` |
@@ -37,12 +39,12 @@ Luật chú thích chung (dưới 380 ký tự UTF-16, tối đa 5 hashtag, khô
 5. **Không chữ chung chung hay giật gân:** "bí mật", "sốc", "bạn không ngờ", "kinh hoàng", "sự thật về", "hóa ra", "ít ai biết"...
    Danh sách đầy đủ ở `kiem_tieu_de.py` (`CHUNG_CHUNG`). Không nói mạnh hơn nguồn: "nhất", "luôn", "không bao giờ", "chắc chắn", "hoàn toàn".
 6. **Không sai sự thật.** Con số và tên trong tiêu đề phải có trong `research.md`, đúng độ chắc của nó (nguồn nói "khoảng" thì viết "khoảng";
-   nguồn chưa xác lập hai việc có liên quan hay không thì **không** viết "hai vụ khác nhau" hay "vì"). Không dùng dữ kiện loại "chưa tự đọc lại".
+   nguồn chưa xác lập hai việc có liên quan hay không thì "hai vụ khác nhau" là mức S, **không** viết như sự thật, cũng không viết "vì"). Không dùng dữ kiện mức D hay S.
 7. **Không dẫn nguồn, không link, không hashtag** trong tiêu đề. Không "theo X", "(nguồn ...)". Hashtag thêm ở cuối dòng đầu `title.txt`.
 8. **Độ dài (chưa tính hashtag):** nhắm **45–90 ký tự**, tối đa **100**, dưới 25 là thiếu chủ thể.
    Đếm theo UTF-16 như `title.txt` (emoji tính 2). Lý do: mô tả Reels trên điện thoại chỉ hiện vài dòng đầu rồi nút "Xem thêm"; ước khoảng
-   hai dòng, tức khoảng 90–110 ký tự. **Đây là ước tính, repo chưa đo**: chủ dự án chụp một lần màn hình Reels thật rồi sửa `LEN_MAX_SOFT`
-   trong `kiem_tieu_de.py` cho đúng. Phần quan trọng nhất (chủ thể và việc chính) phải nằm trong **60 ký tự đầu**.
+   hai dòng, tức khoảng 90–110 ký tự. **Đây là ước tính, repo chưa đo**: chủ dự án chụp một lần màn hình Reels thật rồi sửa
+   `TITLE_LEN_SOFT_MAX` và `TITLE_LEN_HARD_MAX` trong `doc/quydinh.py` cho đúng (một chỗ, mọi công cụ theo). Phần quan trọng nhất (chủ thể và việc chính) phải nằm trong **60 ký tự đầu**.
 9. **Một câu, tối đa hai vế.** Hai dấu phẩy trở xuống; tối đa 2 con số; **0 hoặc 1 emoji**, đặt cuối, hợp nghĩa (không 🤯 😱 🔥).
 10. **Hợp video.** Tiêu đề không hứa điều video không có (hình, số, kết luận) và không lộ sẵn câu trả lời mà lời đọc giữ tới `answer_at`.
 
@@ -62,7 +64,7 @@ Ba bản không mở đầu bằng cùng ba từ, không cùng một câu chốt
 **Cách chọn khuyến nghị** (chấm từng phương án, chọn bản nhiều "có" nhất; hòa thì chọn bản ít rủi ro sai sự thật hơn):
 
 1. Chủ thể và việc chính nằm trong 60 ký tự đầu?
-2. Mọi vế đều là dữ kiện "Chắc", không phải điều suy ra?
+2. Mọi vế đều là dữ kiện mức T, không phải điều suy ra (S) hay chưa đọc lại (D)?
 3. Nghe tự nhiên khi đọc to?
 4. Khớp `mo_dau` và `hook_kind`: `dang-xay-ra` hoặc tin nóng nghiêng về A; `doan`, con số bất ngờ nghiêng về B; `loi-ich`, `chuyen-cua-ban` nghiêng về C.
 5. Không lộ đáp án mà reel giữ tới `answer_at`?
@@ -85,14 +87,15 @@ Chưa có số liệu thì nói thẳng là đang đoán (chưa reel nào có s�
 - Cả tệp **10–380 ký tự UTF-16**. Ngân sách gợi ý: tiêu đề ≤ 90, hashtag dòng 1 ≈ 30, mô tả ≤ 180, câu chốt ≤ 50, hashtag cuối ≈ 20.
   Tiêu đề dài thì mô tả phải ngắn lại; `kiem_tieu_de.py ... --title-txt` đếm giúp.
 - Dòng 1 **phải là một tiêu đề**, không phải cả đoạn mô tả nhét vào một dòng (đã xảy ra: dòng đầu 296 ký tự, xem bảng ví dụ).
+  `check.py`, `run.py` (trước khi tốn credit) và `fbcheck.py` **chặn** dòng 1 trên 100 hoặc dưới 25 ký tự (chưa tính hashtag) và nhắc ngoài khoảng 45–90.
 - Mô tả bổ sung điều tiêu đề chưa nói (cách làm, giới hạn, điều chưa chắc), không chép lại tiêu đề.
-- Câu chốt kết bằng câu khẳng định, **không** hỏi, **không** 👇 mời bình luận. (Mẫu cũ trong `video-ngan/references/kich-ban-ngan.md` còn 👇; theo luật 16/12 bỏ.)
+- Câu chốt kết bằng câu khẳng định, **không** hỏi, **không** 👇 mời bình luận (mẫu trong `video-ngan/references/kich-ban-ngan.md` đã bỏ 👇).
 - Không ghi nguồn, không link, kể cả `dealy.com.vn`.
 
 ## 5. Quy trình từng bước
 
 1. **Kiểm đầu vào.** Có `research.md` và `script.py`? Có mục dữ kiện kèm nguồn? Không đủ thì ghi rõ "chưa thể đề xuất" và dừng.
-2. **Lập kho dữ kiện được phép:** chép ra các dòng "Chắc" (có nguồn đọc được) của `research.md`; gạch các mục chưa chắc, mâu thuẫn, loại D, "đã bỏ".
+2. **Lập kho dữ kiện được phép:** chép ra các dòng mức **T** (đã tự đọc nguồn chính) của `research.md`; gạch các mục mức D, mức S, chưa chắc, mâu thuẫn, "đã bỏ".
 3. **Đọc `script.py`:** lời đọc, `hook_kind`, `mo_dau`, câu `answer_at`. Ghi lại điều lời đọc **chưa** nói.
 4. **Viết ≥ 6 nháp, đọc to, lọc còn 3** (A, B, C). Mỗi bản kèm **căn cứ**: câu nguyên văn trong `research.md`, đặt trong dấu “ ”.
 5. **Chạy máy:** `python -X utf8 .claude\skills\tieu-de\kiem_tieu_de.py <chu-de>` (mục 6). Sửa mọi HỎNG; đọc từng LƯU Ý và quyết.
@@ -116,14 +119,14 @@ câu mồi tương tác (`doc/check.py engage_hits`, `doc/run.py BAIT`), link, s
 dẫn nguồn, dấu hiệu nghe không tự nhiên (nhãn mở đầu, nhiều vế, lặp chữ), có chủ thể cụ thể không; và khi có `research.md`:
 **con số có trong research.md**, tên riêng có trong research.md, **câu căn cứ có nguyên văn trong research.md**. Cả tệp: đúng 3 phương án,
 ba kiểu khác nhau, có khuyến nghị. Với `--title-txt`: tổng độ dài, hashtag, câu chốt, dòng đầu có đúng tiêu đề đã chọn không.
-Luật nhập từ `doc/run.py` và `doc/check.py` (không sửa `doc/`); không nhập được thì dùng bản sao cùng luật.
+Ngưỡng nhập từ `doc/quydinh.py` (bắt buộc, không có bản sao); luật câu mồi nhập từ `doc/run.py` và `doc/check.py`, không nhập được thì dùng bản sao cùng luật.
 
 **Máy không kiểm được:** tự nhiên hay gượng (chỉ bắt dấu hiệu), tiêu đề có đúng ý `research.md` hay không (chỉ đối chiếu chữ, số, câu trích),
 tiêu đề có khiến người ta bấm xem không. Ba việc này người viết phải tự đọc.
 
 ## 7. Checklist tự kiểm (trước khi gửi chủ dự án)
 
-- [ ] Có `research.md` và `script.py`; mọi vế của tiêu đề lấy từ dữ kiện "Chắc", không từ mục "chưa chắc" hay loại chưa tự đọc lại.
+- [ ] Có `research.md` và `script.py`; mọi vế của tiêu đề lấy từ dữ kiện mức T, không từ mục "chưa chắc", mức D hay mức S.
 - [ ] Đúng **3** phương án, **ba kiểu** khác nhau (sự việc, con số, cần biết); không mở đầu cùng ba từ.
 - [ ] Mỗi phương án có **căn cứ nguyên văn** trong `research.md` (máy đối chiếu được).
 - [ ] Đọc to từng cái: nghe như người nói, không nhãn, không kịch, không nhân hóa; không ai nghe thấy "kì".
@@ -153,7 +156,7 @@ chủ nên đánh dấu tiêu đề nào mình thấy kì để sửa tiếp b�
 | "Chạy rung cả người mà video vẫn đứng im: điện thoại đã lén cắt bớt mép hình 🏃" | **Xấu nhẹ** | "lén" gán ý xấu cho máy, hai vế dài | Điện thoại chống rung điện tử bằng cách cắt bớt mép hình, nên góc quay thường hẹp lại |
 | "Robot lộn nhào, tự bật dậy khi bị đá. Cầm một cái cốc mới là việc khó nhất của nó 🤖" | **Khá, sai ở một chữ** | "việc khó nhất" nói mạnh hơn nguồn ("cực khó") | Robot ở Thâm Quyến lộn ngược, nhảy xa, nhưng cầm một cái cốc vẫn cực khó |
 | "Siri giờ hiểu tiếng Việt, cả giọng Bắc lẫn giọng Nam" | **Tự nhiên nhưng sai** | Siri thường đã nói tiếng Việt từ 2025; đây là Siri AI trên iOS 27.3 | iOS 27.3 vừa ra, Siri AI đã hiểu tiếng Việt, cả giọng Bắc lẫn giọng Nam |
-| "Tab ẩn danh không giấu bạn khỏi Google. Chính Chrome ghi điều đó trên màn hình 🕵️" | **Tốt** | câu kể, tên thật, sự thật ngược có thật | giữ nguyên |
+| "Tab ẩn danh không giấu bạn khỏi Google. Chính Chrome ghi điều đó trên màn hình 🕵️" | **Tốt** | câu kể, tên thật; vế sau là điều Chrome tự ghi, kiểm được trong `research.md` (không bắt buộc tiêu đề nào cũng phải có vế đối lập) | giữ nguyên |
 | "Con chip bé bằng móng tay mà có nhiều công tắc hơn cả số người trên Trái Đất" | **Tốt** (bỏ 🤯) | một so sánh người nghe hình dung được | giữ, bỏ emoji giật gân |
 
 ## 9. Còn hạn chế
@@ -161,5 +164,4 @@ chủ nên đánh dấu tiêu đề nào mình thấy kì để sửa tiếp b�
 - **Số ký tự Reels hiện trọn là ước tính**, chưa đo; ngưỡng 90/100 sửa được trong `kiem_tieu_de.py` sau khi chủ chụp màn hình.
 - **Chưa có số liệu** cho thấy kiểu A, B hay C kéo nhiều người xem hơn; khuyến nghị dựa vào lý lẽ, không dựa vào số đo.
 - Máy chỉ bắt **dấu hiệu** của tiêu đề gượng; phán đoán cuối là việc đọc to và chủ dự án.
-- Nếu `video-ngan/SKILL.md` mục "Tiêu đề" (đang có ví dụ "Điện thoại không làm rơi máy bay. Nó làm bạn mất 3–5 triệu") khác skill này,
-  skill này nói rõ hơn về dòng đầu; nên đồng bộ lại bản kia (không sửa từ đây).
+- `video-ngan/SKILL.md` mục "Tiêu đề" đã được đồng bộ (16/12/2026): nó chỉ tóm tắt và trỏ về đây, bảng ví dụ tốt/xấu chỉ có MỘT bản ở mục 8 này.

@@ -9,7 +9,7 @@ dạng beat"). Mẫu đầy đủ: `photo-reel/script.py`.
 shot('Câu một. Câu hai.', show='Câu một. Câu hai.',
      beats=[dict(k='photo', img='r_sunset', head='Dòng một\n[[chữ vàng]]'),
             dict(k='lens', img='c4_flash', point=(0.4, 0.56), lens='cage', head='...', label='...')])
-outro('Câu hỏi?', title='', kicker='', sub='', beats=[dict(k='ask', img='r_sunset', gather=True, head='...')])
+outro('Câu chốt.', title='', kicker='', sub='', beats=[dict(k='ask', img='r_sunset', gather=True, head='...')])
 ```
 
 **Mỗi câu một beat**, theo dấu chấm của `show`. Ảnh trong `img` khai ở `media({...})` như phim dài.

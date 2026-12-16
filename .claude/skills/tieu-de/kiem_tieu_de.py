@@ -24,24 +24,24 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 DOC = os.path.join(ROOT, 'doc')
 
+sys.path.insert(0, DOC)
+# Ngưỡng độ dài, link, hashtag và cách đếm UTF-16 nằm MỘT chỗ ở doc/quydinh.py (cùng nguồn với run.py, check.py, fbcheck.py).
+# Không có bản sao: nhập không được thì dừng, để khỏi lệch ngưỡng âm thầm.
+from quydinh import (CAPTION_MIN, CAPTION_MAX, MAX_HASHTAGS, LINK, HASHTAG, caption_length,      # noqa: E402
+                     title_core, TITLE_LEN_HARD_MIN as LEN_MIN_HARD, TITLE_LEN_SOFT_MIN as LEN_MIN_SOFT,
+                     TITLE_LEN_SOFT_MAX as LEN_MAX_SOFT, TITLE_LEN_HARD_MAX as LEN_MAX_HARD)
 try:
-    sys.path.insert(0, DOC)
-    from run import caption_length, LINK, BAIT, CAPTION_MIN, CAPTION_MAX      # noqa: E402
+    from run import BAIT                                                      # noqa: E402
     from check import engage_hits, ends_with_question, bait_rules             # noqa: E402
-    LUAT_TU = 'doc/run.py + doc/check.py'
-except Exception as e:                  # doc/ đổi chỗ hoặc lỗi nhập: dùng bản sao cùng luật
-    LUAT_TU = 'bản sao trong công cụ (không nhập được doc/: %s)' % e
-    CAPTION_MIN, CAPTION_MAX = 10, 380
-    LINK = re.compile(r'https?://|www\.|\b[\w-]+\.(com|vn|net)\b', re.IGNORECASE)
+    LUAT_TU = 'doc/quydinh.py (ngưỡng) + doc/run.py + doc/check.py (câu mồi)'
+except Exception as e:                  # doc/ đổi chỗ hoặc lỗi nhập: chỉ bản sao luật câu mồi, ngưỡng vẫn từ quydinh.py
+    LUAT_TU = 'doc/quydinh.py (ngưỡng) + bản sao luật câu mồi (không nhập được doc/run.py, doc/check.py: %s)' % e
     BAIT = re.compile(r'(thích (và|nếu|video|bộ phim)|(hãy|nhớ) (thích|like|chia sẻ|share)|'
                       r'like (và|nếu)|chia sẻ (cho|nếu|video|bộ phim)|tag (bạn|người))', re.IGNORECASE)
     _ENGAGE = re.compile(
         r'(bình luận|\bcomment\b|thả (?:tim|cảm xúc|like)|(?:bấm|nhấn) (?:like|tim)|'
         r'chia sẻ (?:cho|với|video|bài|reel|nếu)|\bshare\b|\btag\b|gắn thẻ|bỏ phiếu|\bvote\b|'
         r'bạn có (?:dám|muốn)[^.?!\n]*|chọn [^.?!\n]{1,40} hay [^.?!\n]{1,40})', re.IGNORECASE)
-
-    def caption_length(text):
-        return len(unicodedata.normalize('NFC', text.replace('\r\n', '\n')).encode('utf-16-le')) // 2
 
     def engage_hits(text):
         return sorted({m.group(0).strip() for m in _ENGAGE.finditer(unicodedata.normalize('NFC', text or ''))})
@@ -56,11 +56,6 @@ except Exception as e:                  # doc/ đổi chỗ hoặc lỗi nhập:
         th = engage_hits(title)
         return [(not ends_with_question(last), 'title.txt kết bằng câu chốt, không kết bằng câu hỏi', last),
                 (not th, 'title.txt không xin tương tác', ', '.join(th))]
-
-# ── Ngưỡng độ dài của TIÊU ĐỀ (chưa tính hashtag) ──
-# Mô tả Reels trên điện thoại chỉ hiện vài dòng đầu rồi "Xem thêm". Repo chưa đo số ký tự hiện trọn, nên
-# 90 là ước tính thận trọng (khoảng hai dòng); chủ dự án chụp màn hình một lần rồi sửa ngưỡng ở đây.
-LEN_MIN_HARD, LEN_MIN_SOFT, LEN_MAX_SOFT, LEN_MAX_HARD = 25, 45, 90, 100
 
 # Chữ chung chung / giật gân: HỎNG (chủ dự án đã chê tiêu đề kiểu này)
 CHUNG_CHUNG = [
@@ -78,7 +73,6 @@ HAY_KI = [
 SENSATIONAL_EMOJI = '🤯😱💥🚨🔥😳🤬⚠'
 POINTING_EMOJI = '👇👆☝👉'
 EMOJI = re.compile('[\U0001F300-\U0001FAFF☀-➿️]')
-HASHTAG = re.compile(r'#\w+')
 
 OK, WARN, BAD = 'ĐẠT', 'LƯU Ý', 'HỎNG'
 KIEU_TU_KHOA = {'su-viec': ('sự việc', 'su viec'), 'con-so': ('con số', 'hậu quả', 'con so'),
@@ -114,11 +108,6 @@ def strip_title(raw):
     if len(t) > 1 and t[0] in '“"«' and t[-1] in '”"»':
         t = t[1:-1].strip()
     return t
-
-
-def title_core(title):
-    """Phần chữ của tiêu đề, không hashtag (hashtag thuộc dòng đầu title.txt, không thuộc tiêu đề)."""
-    return re.sub(r'\s+', ' ', HASHTAG.sub('', title)).strip()
 
 
 def check_title(title, research_text=None):
@@ -171,8 +160,8 @@ def check_title(title, research_text=None):
     else:
         add(OK, 'không link', '')
     tags = HASHTAG.findall(title)
-    if len(tags) > 5:
-        add(BAD, 'hashtag', '%d hashtag, tối đa 5 cho cả title.txt' % len(tags))
+    if len(tags) > MAX_HASHTAGS:
+        add(BAD, 'hashtag', '%d hashtag, tối đa %d cho cả title.txt' % (len(tags), MAX_HASHTAGS))
     elif tags:
         add(WARN, 'hashtag', '%d hashtag trong tiêu đề: hashtag nằm cuối dòng đầu title.txt, không viết vào tiêu đề' % len(tags))
     else:
@@ -408,7 +397,7 @@ def check_title_txt(path, chosen=None, candidates=()):
     n = caption_length(cap)
     line(OK if CAPTION_MIN <= n <= CAPTION_MAX else BAD, 'chú thích %d-%d ký tự (UTF-16)' % (CAPTION_MIN, CAPTION_MAX), '%d ký tự' % n)
     tags = HASHTAG.findall(cap)
-    line(OK if len(tags) <= 5 else BAD, 'tối đa 5 hashtag', '%d' % len(tags))
+    line(OK if len(tags) <= MAX_HASHTAGS else BAD, 'tối đa %d hashtag' % MAX_HASHTAGS, '%d' % len(tags))
     line(OK if not LINK.search(cap) else BAD, 'không link', '')
     for good, label, detail in bait_rules([], {'cta': []}, cap):
         line(OK if good else BAD, label, detail)

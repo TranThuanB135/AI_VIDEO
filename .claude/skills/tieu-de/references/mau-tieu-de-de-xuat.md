@@ -9,7 +9,7 @@ Câu căn cứ đặt trong dấu “ ” và chép **nguyên văn** từ `resea
 # Đề xuất tiêu đề: <tên chủ đề>
 
 - Làm ngày <dd/mm/yyyy> theo skill `tieu-de`. Đầu vào: `research.md` (đọc <ngày>) và `script.py` (<số> câu, `hook_kind`, `mo_dau`).
-- Chỉ dùng dữ kiện xếp "Chắc"/tự kiểm. Không dùng: <các mục chưa chắc, mâu thuẫn, loại chưa tự đọc lại>.
+- Chỉ dùng dữ kiện mức **T** (luật 11 của `video-ngan/SKILL.md`). Không dùng: <các mục mức D (chưa đọc lại), mức S (suy luận), chưa chắc, mâu thuẫn>.
 - <Ghi chú nếu có: chủ đề đã có bản đăng, chủ đề chưa dựng được, chỗ tiêu đề cũ sai...>
 
 ## Phương án A

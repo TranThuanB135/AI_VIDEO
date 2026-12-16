@@ -385,7 +385,7 @@ def lenh_dang(a, data, gv):
         print('        video_id=<video_id ở bước 1>')
         print('        video_state=SCHEDULED')
         print('        scheduled_publish_time=%d' % unix)
-        print('        is_ai_generated=<CHỦ QUYẾT: skill ghi chốt 10/12 là không bật nhãn AI; chưa đặt giá trị>')
+        print('        (không gửi tham số nhãn AI: chủ chốt 10/12/2026 là KHÔNG bật, ghi trong SKILL.md video-ngan mục 0)')
         print('        description=%r  (%d ký tự)' % (caption if len(caption) <= 70 else caption[:67] + '...', len(caption)))
         print('  [4] GET  %s/%s/<video_id>?fields=status   (hỏi lại tới khi processing_phase xong; không đăng lại khi lỗi mạng)'
               % (GRAPH_HOST, ver))

@@ -12,7 +12,7 @@ LƯU Ý còn lại ghi ở cột cuối). Chưa phải bản chốt: muốn dùn
 
 | Reel | Dòng đầu đã dùng | Ký tự | Vì sao xấu | Viết lại |
 |---|---|---|---|---|
-| meta-microsoft-sap-v5 (`output\...-20261216`) | Rạng sáng 14/12, kho dữ liệu Azure của Microsoft lỗi hơn 11 tiếng, hãng bay IndiGo phải cấp thẻ lên máy bay bằng tay và hủy 287 chuyến ✈️ Gần trưa cùng ngày, Facebook, Instagram và WhatsApp cũng lỗi khoảng ba tiếng vì một hệ thống nội bộ của Meta. Hai vụ riêng biệt, đều không phải tấn công mạng. | 296 | Không phải tiêu đề: cả đoạn mô tả nằm ở dòng đầu, Facebook sẽ cắt giữa chừng. Nhồi hai sự việc. "287 chuyến", "cấp thẻ bằng tay", "hệ thống nội bộ", "đều không phải tấn công mạng" là dữ kiện mà `research.md` ghi chưa tự đọc lại (loại D) | Cùng ngày 14/12, Azure của Microsoft lỗi hơn 11 tiếng, Meta lỗi khoảng 3 tiếng |
+| meta-microsoft-sap-v5 (`output\...-20261216`) | Rạng sáng 14/12, kho dữ liệu Azure của Microsoft lỗi hơn 11 tiếng, hãng bay IndiGo phải cấp thẻ lên máy bay bằng tay và hủy 287 chuyến ✈️ Gần trưa cùng ngày, Facebook, Instagram và WhatsApp cũng lỗi khoảng ba tiếng vì một hệ thống nội bộ của Meta. Hai vụ riêng biệt, đều không phải tấn công mạng. | 296 | Không phải tiêu đề: cả đoạn mô tả nằm ở dòng đầu, Facebook sẽ cắt giữa chừng. Nhồi hai sự việc. "287 chuyến", "cấp thẻ bằng tay", "hệ thống nội bộ", "đều không phải tấn công mạng" là dữ kiện mà `research.md` ghi chưa tự đọc lại (mức D) | Cùng ngày 14/12, Azure của Microsoft lỗi hơn 11 tiếng, Meta lỗi khoảng 3 tiếng |
 | plane-reel | Quên bật chế độ máy bay thì chuyện gì xảy ra? | 45 | Câu hỏi; không tên riêng, không số; ai đọc cũng không biết reel nói gì mới | Quên bật chế độ máy bay gần như không làm máy bay rơi, nhưng nhiễu sóng là có thật (LƯU Ý: không có tên riêng, "máy" lặp) |
 | may-bay-reel | Điện thoại không làm rơi máy bay. Nó làm bạn mất 3–5 triệu ✈️ | 61 | Nhảy logic: điện thoại không lấy tiền, tiền phạt là vì dùng thiết bị phát sóng khi không được phép. Công thức "A không ... nó làm bạn mất ..." là kiểu giật vế sau, nghe kì. Skill `video-ngan` đang dùng đúng câu này làm ví dụ tốt, tôi không đồng ý | Dùng thiết bị thu phát sóng trên tàu bay khi không được phép bị phạt 3–5 triệu đồng |
 | sync-reel | Ảnh đã lên mây, sao vẫn mất? | 28 | Câu hỏi (luật mới cấm); ngắn đến mức không có chủ thể; hay nhưng chung chung | Đang bật đồng bộ mà xóa ảnh trên máy, bản trên mây cũng mất theo (LƯU Ý: không có tên riêng; thêm "Google Photos" hoặc "iCloud" nếu `research.md` cho phép) |
@@ -34,7 +34,7 @@ LƯU Ý còn lại ghi ở cột cuối). Chưa phải bản chốt: muốn dùn
 | ai-agent-reel | Chatbot trả lời rồi dừng. AI Agent làm tiếp, và Gemini vừa học cách gọi điện 🤖 | 79 | Hai câu ngắn, dễ hiểu, có tên | "học cách" nhân hóa; ghép định nghĩa với tin nên loãng | Gemini agent mới có thể soạn thư, tìm tiệm và gọi điện giùm bạn |
 | robot-tay-reel | Robot lộn nhào, tự bật dậy khi bị đá. Cầm một cái cốc mới là việc khó nhất của nó 🤖 | 84 | Hình ảnh rõ, có cú lật | "việc khó nhất" mạnh hơn nguồn (nguồn: "cực khó"); thiếu địa danh/tên | Robot ở Thâm Quyến lộn ngược, nhảy xa, nhưng cầm một cái cốc vẫn cực khó |
 | siri-tieng-viet-reel | Siri giờ hiểu tiếng Việt, cả giọng Bắc lẫn giọng Nam | 52 | Tự nhiên nhất trong cả bảng | **Sai**: Siri thường đã nói tiếng Việt từ iOS 18.4; chỉ Siri AI mới là tin mới (`research.md` mục 3) | iOS 27.3 vừa ra, Siri AI đã hiểu tiếng Việt, cả giọng Bắc lẫn giọng Nam |
-| iphone-duo-gap-reel | CNET gập iPhone Duo 1 triệu lần. Thứ yếu đi trước không phải màn hình 📱 | 72 | Tên + số + sự thật ngược; tên CNET ở đây là người làm thử nghiệm, không phải dẫn nguồn | "Thứ yếu đi trước" gượng, không ai nói thế | CNET gập iPhone Duo 1 triệu lần, màn hình vẫn chạy nhưng bản lề yếu đi trước |
+| iphone-duo-gap-reel | CNET gập iPhone Duo 1 triệu lần. Thứ yếu đi trước không phải màn hình 📱 | 72 | Tên + số + một vế đối lập có thật; tên CNET ở đây là người làm thử nghiệm, không phải dẫn nguồn | "Thứ yếu đi trước" gượng, không ai nói thế | CNET gập iPhone Duo 1 triệu lần, màn hình vẫn chạy nhưng bản lề yếu đi trước |
 | keyboard (phim dài) | Vì sao bàn phím xếp QWERTY? Đến giờ vẫn chưa ai dám chắc 🤔 | 59 | Rất tự nhiên, nói đúng độ chắc của nguồn | Mở bằng câu hỏi (luật mới cấm) | Đến giờ vẫn chưa ai chắc vì sao bàn phím xếp QWERTY |
 | cable-reel | Internet của bạn không ở trên mây | 33 | Hình ảnh gọn | Không con số, không biết nói chuyện gì | Khoảng 99% lưu lượng internet quốc tế đi trong cáp dưới đáy biển, không phải trên mây |
 | bill-gia-reel | Ảnh chuyển khoản thành công không phải là tiền. Một người bán ở Hưng Yên mất 100 triệu đồng vì tin nó 💸 | 104 | Câu kể, có người và số cụ thể | Quá 100 ký tự | Ảnh chuyển khoản không phải là tiền: một người bán ở Hưng Yên mất 100 triệu đồng vì tin nó |
@@ -43,11 +43,11 @@ LƯU Ý còn lại ghi ở cột cuối). Chưa phải bản chốt: muốn dùn
 
 | Reel | Dòng đầu đã dùng | Ký tự | Vì sao tốt |
 |---|---|---|---|
-| an-danh-reel | Tab ẩn danh không giấu bạn khỏi Google. Chính Chrome ghi điều đó trên màn hình 🕵️ | 82 | Câu kể, tên thật, sự thật ngược kiểm được (Chrome tự ghi); giọng nói tự nhiên |
+| an-danh-reel | Tab ẩn danh không giấu bạn khỏi Google. Chính Chrome ghi điều đó trên màn hình 🕵️ | 82 | Câu kể, tên thật, vế sau kiểm được trong research.md (Chrome tự ghi); giọng nói tự nhiên |
 | chip (phim dài) | Con chip bé bằng móng tay mà có nhiều công tắc hơn cả số người trên Trái Đất 🤯 | 79 | Một so sánh hình dung được, không hỏi; bỏ 🤯 |
 | camera (phim dài) | Camera điện thoại đang đoán hai phần ba màu trong ảnh của bạn 📸 | 64 | Việc cụ thể, con số có hình ảnh |
 | pin (phim dài) | Pin lithium rẻ đi hơn trăm lần, mà vẫn có thể cháy 🔋 | 53 | Hai vế đối nhau, con số thật, ngắn |
-| screen (phim dài) | Màn hình điện thoại bạn không có chấm nào màu vàng 🤯 | 53 | Sự thật ngược cụ thể, kiểm được; bỏ 🤯 |
+| screen (phim dài) | Màn hình điện thoại bạn không có chấm nào màu vàng 🤯 | 53 | Chi tiết cụ thể, kiểm được; bỏ 🤯 |
 | cham-mat-sau-reel | Gõ hai cái vào lưng iPhone là chụp màn hình 📱 | 46 | Việc làm được ngay, nói như người Việt nói (đề tài lệch kênh, nhưng tiêu đề tốt) |
 | goi-video-gia-reel | Thấy đúng mặt mẹ trong cuộc gọi video Zalo vẫn có thể là giả. Công an vừa cảnh báo chiêu này 📵 | 95 | Gần gũi ("mặt mẹ"), có tên và chủ thể; hơi dài, và "Công an vừa cảnh báo" gần với dẫn nguồn nên chỉ giữ khi chính công an là người làm ra sự việc (đề tài lệch kênh) |
 

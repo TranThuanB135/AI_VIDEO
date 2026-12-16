@@ -17,6 +17,8 @@ import unicodedata
 import sys
 
 OK, BAD, WARN = [], [], []
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from quydinh import SHORT_MIN_SEC, SHORT_MAX_SEC, title_length_rules  # noqa: E402  (ngưỡng dùng chung, xem quydinh.py)
 
 
 def ck(cond, label, detail=''):
@@ -402,8 +404,8 @@ def check_script(topic):
         # điều kiện thật: dưới 10 giây Facebook không tính tiền, quá 140 giây thì không còn là video ngắn.
         secs = n_say / wpm * 60
         ck(len(S) >= 2, 'số mục', '%d mục, %d từ đọc (~%.0f giây)' % (len(S), n_say, secs))
-        ck(10 <= secs <= 140, 'thời lượng video ngắn (ước từ số từ)',
-           '~%.0f giây (cần 10-140)' % secs)
+        ck(SHORT_MIN_SEC <= secs <= SHORT_MAX_SEC, 'thời lượng video ngắn (ước từ số từ)',
+           '~%.0f giây (cần %d-%d)' % (secs, SHORT_MIN_SEC, SHORT_MAX_SEC))
     else:
         ck(len(S) >= 8, 'số mục', '%d mục, %d từ đọc (~%.1f phút ở nhịp %s)'
            % (len(S), n_say, n_say / wpm, CONF['rate']))
@@ -467,6 +469,14 @@ def check_script(topic):
     if short:
         for good, label, detail in bait_rules(S, CONF, title):
             ck(good, label, detail)
+        # Dòng đầu title.txt phải là một tiêu đề ngắn (cùng ngưỡng với skill tieu-de, nguồn: quydinh.py)
+        t_hong, t_luu = title_length_rules(title)
+        for label, detail in t_hong:
+            ck(False, label, detail)
+        for label, detail in t_luu:
+            warn(False, label, detail)
+        if title and not (t_hong or t_luu):
+            ck(True, 'dòng đầu title.txt là tiêu đề ngắn', '')
 
     print('\n== ẢNH TƯ LIỆU ==')
     used = sorted({k for it in S for k in (it.get('media') or [])})
@@ -570,8 +580,8 @@ def check_audio(work, short=False):
     print('    thời lượng %.1f giây = %d phút %02d' % (tl['total'], tl['total'] // 60, tl['total'] % 60))
     if short:
         # Đo trên bản đã dựng, không phải ước từ số từ. Dưới 10 giây Facebook không tính tiền.
-        ck(10 <= tl['total'] <= 140, 'thời lượng thật của video ngắn',
-           '%.1f giây (cần 10-140)' % tl['total'])
+        ck(SHORT_MIN_SEC <= tl['total'] <= SHORT_MAX_SEC, 'thời lượng thật của video ngắn',
+           '%.1f giây (cần %d-%d)' % (tl['total'], SHORT_MIN_SEC, SHORT_MAX_SEC))
 
 
 def check_srt(path):

@@ -8,9 +8,9 @@ người xem lướt qua.
 | Phần | Thời lượng | Nội dung |
 |---|---|---|
 | Móc câu | 0–3 giây | Theo luật **3 giây đầu** trong SKILL.md: chọn một trong năm lý do dừng lướt (`mo_dau`), giây 0 là **tay hoặc mặt người thật** đang làm gì đó, hình đổi trước giây 2, **không chữ tiêu đề**. Câu 1 **dưới 12 từ**, là **câu kể** (lời cấm rồi làm ngược, lời hứa "đầu tiên", hoặc đặt người xem vào tình huống bằng "bạn") hoặc câu hỏi về chính người xem, **chưa có đáp án** |
-| Thân | tới khoảng 2/3 video | 6–9 câu ngắn, **2–3 giây một cảnh**, mỗi câu đẩy câu chuyện đi một bước. Chuyện cũ thì ảnh tư liệu kín khung; số lớn quy ra vật quen |
+| Thân | tới khoảng 2/3 video | 6–9 câu ngắn, mỗi câu một beat và **cắt hình 1,5–2 giây một lần** (xem SKILL.md), mỗi câu đẩy câu chuyện đi một bước. Chuyện cũ thì ảnh tư liệu kín khung; số lớn quy ra vật quen |
 | Đáp án | ở khoảng 2/3 | Câu `answer_at` bắt đầu ở 50–80% lời đọc |
-| Kết | phần còn lại | Một cảnh hậu quả hoặc việc làm ngay, rồi câu kết có **cú đảo nhỏ**; thẻ cuối hỏi một câu |
+| Kết | phần còn lại | Một cảnh hậu quả hoặc việc làm ngay, rồi câu kết có **cú đảo nhỏ**; thẻ cuối là **câu chốt, không hỏi** người xem |
 
 Cả video **tối đa 2 con số và 1 mốc năm** (`check.py` đếm trong `show`). Năm chỉ vào khi chính năm đó
 là điều bất ngờ. Reel máy bay bản cũ dồn 1966, 2013, 2002 vào 55 giây: người xem không nhớ nổi mốc nào.
@@ -20,31 +20,31 @@ không tính tiền; trên 140 giây thì không còn là video ngắn và `chec
 
 ## Khung 8 câu (mẫu cũ `photo-reel`, trước công thức 13/12/2026)
 
-Khung 12 câu ngắn của `may-bay-reel/` bản 4 thay cho khung này: câu 1 ở bảng dưới là câu hỏi, nay hỏng luật.
+Khung 12 câu ngắn của `may-bay-reel/` bản 4 thay cho khung này. Các ví dụ dưới đây đã viết lại theo luật 16/12/2026 (câu 1 là câu kể, câu 8 là câu chốt, không hỏi người xem).
 
 Nội dung nông là lỗi chủ đã chê: liệt kê mốc và con số mà người xem không được gì.
 
 | Câu | Việc của câu | Ví dụ |
 |---|---|---|
-| 1 | Đụng tới thứ của người xem, mở một nghi ngờ, **dưới 12 từ, chưa có đáp án** | Ảnh quý nhất của bạn đang bị nhốt? |
+| 1 | Đụng tới thứ của người xem, mở một nghi ngờ, **dưới 12 từ, chưa có đáp án** | Ảnh quý nhất của bạn đang nằm ở một nơi duy nhất. |
 | 2 | Đào sâu nghi ngờ, vẫn chưa trả lời | Nhốt ở đâu, và có ngày nó thoát ra không? |
 | 3–5 | Cơ chế, mỗi câu sâu thêm một nấc: yêu cầu → hỏng thế nào → vì sao tệ hơn | 16 mức → đọc nhầm → rò điện, nóng rò nhanh |
 | 6 | **Lật ý**: mối lo thật khác với cái vừa kể | Giữ được hơn mười năm, rơi vỡ chỉ một giây |
 | 7 | Việc làm được ngay, dễ nhớ | 3 bản, 2 loại thiết bị, 1 nơi khác |
-| 8 | Câu hỏi về chính người xem | Mất máy tối nay, bạn tiếc tấm nào nhất? |
+| 8 | **Câu chốt**, không hỏi người xem | Giữ ảnh an toàn không cần máy tốt hơn, chỉ cần một bản thứ hai ở nơi khác. |
 
 Thử trước khi gửi duyệt: người xem **được gì để làm hoặc để kể lại**? Không trả lời được thì viết lại.
 
 Rồi khai trong `conf()`: `hook_q` = người xem thắc mắc gì ngay sau câu 1, `answer_at` = câu số mấy
 (đếm cả video, từ 1) trả lời thắc mắc đó. `answer_at` nhỏ hơn 3 thì `check.py` chặn: viết lại móc câu.
-Câu đầu trong bảng trên (bản cũ "…đang bị nhốt trong những cái chuồng không kín hẳn", 16 từ) đã trượt luật này.
+Câu đầu của bản cũ ("…đang bị nhốt trong những cái chuồng không kín hẳn", 16 từ) đã trượt luật này.
 
 ## Giữ người xem tới giây cuối
 
 - Câu đầu mở một câu hỏi bằng thứ người xem đang có (ảnh trong máy), **đáp án chỉ lộ từ câu `answer_at`**
   (ít nhất câu 3). Đây là luật bị phá nhiều nhất: reel cáp quang và reel máy bay đều nói đáp án ngay
   câu 1. Đọc riêng câu 1 và câu 2 thành tiếng: nghe xong mà đã biết đáp án thì viết lại.
-- **Mỗi câu một cảnh mới**, 2–3 giây một lần đổi hình (`check.py` đo: trung bình ≤ 3,5 giây).
+- **Mỗi câu một beat mới**; trong câu, hình đổi 1,5–2 giây một lần (`check.py` đo nhịp cắt và số hình khác nhau).
 - Giữa bài **lật** một lần: cái hay vừa kể có một cái giá.
 - Đoạn kết **không dùng thẻ thương hiệu đứng yên**: `outro(..., title='', kicker='', sub='')`
   với `cta=[]`, `follow=''`, `site=''`, `logo=''` thì hình động và phụ đề chạy tới giây cuối.
@@ -107,16 +107,19 @@ Meta coi là câu tương tác và nói sẽ giảm phân phối, kể cả lờ
 ## `title.txt`
 
 ```
-<Câu kể tự nhiên, có chủ thể cụ thể (tên riêng hoặc con số có thật); không hỏi> #tag1 #tag2 #tag3
+<TIÊU ĐỀ ngắn: câu kể tự nhiên, có chủ thể cụ thể (tên riêng hoặc con số có thật); không hỏi> #tag1 #tag2
 
-<2–3 dòng mô tả, chỉ nêu điều có trong video và có trong research.md>
+<2–3 câu mô tả, chỉ nêu điều có trong video và có trong research.md (mức T, luật 11)>
 
-<Câu chốt, không hỏi người xem> 👇
+<Câu chốt, không hỏi người xem, không emoji chỉ tay>
 
-#tag4 #tag5
+#tag3 #tag4
 ```
 
-- **10–380 ký tự**, tính cả dấu cách, xuống dòng, hashtag và emoji (emoji tính 2).
+Dòng 1 là **tiêu đề ngắn** (chưa tính hashtag: tối đa 100, tối thiểu 25 ký tự; nên 45–90). Cách nghĩ ra ba phương án tiêu đề
+và ví dụ tốt/xấu: skill `tieu-de`. Mọi ngưỡng ở `doc/quydinh.py`.
+
+- **10–380 ký tự** cả tệp, tính cả dấu cách, xuống dòng, hashtag và emoji (emoji tính 2).
   Facebook chấm ở 400 nhưng một reel 15/12 dưới 400 vẫn trượt, nên giữ dưới 380.
   `check.py` báo sớm, `run.py` chặn trước khi tốn credit, `fbcheck.py` kiểm lại khi giao.
 - Tối đa **5 hashtag**, **không link**. Chú ý `dealy.com.vn` trong mô tả cũng bị tính là link.
