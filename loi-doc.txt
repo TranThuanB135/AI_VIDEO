@@ -3,13 +3,13 @@ Nó là hai chữ rune cổ, ghép chồng lên nhau.
 Một chữ tên là Hagall, chữ kia tên là Bjarkan.
 Intel, Ericsson và Nokia họp để chuẩn hóa công nghệ vô tuyến tầm ngắn này.
 Jim Kardach của Intel đề nghị gọi tạm nó là Bluetooth.
-Ông nhắc tới vua Harald, người nổi tiếng vì thống nhất Scandinavia.
+Ông nhắc tới vua Harald Gormsson, người đã thống nhất Đan Mạch và Na Uy năm chín trăm năm mươi tám.
 Họ cũng muốn thống nhất ngành máy tính và ngành điện thoại.
-Vua Harald Gormsson thống nhất Đan Mạch và Na Uy năm chín trăm năm mươi tám.
 Biệt danh Bluetooth đến từ chiếc răng chết màu xanh xám đậm của ông.
 Hai chữ rune kia chính là chữ cái đầu tên ông.
-Cái tên tạm lẽ ra bị thay bằng RadioWire hoặc PAN.
-Nhưng tên tạm ở lại, và logo vẫn mang chữ cái đầu của vị vua ấy.
+Tên chính thức dự kiến là PAN hoặc RadioWire, nhưng PAN đã có quá nhiều kết quả trên mạng, còn RadioWire chưa kiểm tra xong nhãn hiệu.
+Cuối cùng Bluetooth là lựa chọn duy nhất còn lại.
+Nên tên tạm ở lại, và logo vẫn mang chữ cái đầu của vị vua ấy.
 
 [Thẻ cuối]
 Mỗi lần bật Bluetooth, bạn bật cả chữ cái đầu tên một vị vua.
