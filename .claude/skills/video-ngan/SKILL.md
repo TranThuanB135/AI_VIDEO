@@ -254,7 +254,7 @@ phụ đề ở đáy vùng an toàn như `reel.js` đang làm (sát y=1248).
 có **chủ thể cụ thể** (tên sản phẩm, sự kiện, con số có thật trong `research.md`), nói đúng điều video kể và không
 hơn. Không công thức ép ("sự thật ngược", "điều bị giấu"), không chữ giật ("sốc", "bí mật", "không ngờ"), không
 dấu hỏi, không câu mồi, không dẫn nguồn. Dạng "N mẹo…" yếu nhất: biến mẹo thành một chuyện có vật thật.
-Ví dụ tốt: "Ngày 14/12, Microsoft và Facebook cùng gặp sự cố, nhưng là hai vụ khác nhau".
+Ví dụ tốt: "Tab ẩn danh không giấu bạn khỏi Google. Chính Chrome ghi điều đó trên màn hình". Tiêu đề chỉ được nói điều đã có nguồn chắc trong `research.md` (ví dụ "hai vụ khác nhau" của Microsoft và Meta chưa có nguồn nào xác lập nên không dùng làm khẳng định).
 Cách đề xuất 3 phương án và checklist đầy đủ nằm ở skill **`tieu-de`** (`.claude/skills/tieu-de/`); chạy nó sau khi
 `research.md` xong và trước khi dựng.
 
