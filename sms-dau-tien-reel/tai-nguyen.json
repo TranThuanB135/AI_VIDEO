@@ -1,0 +1,304 @@
+{
+ "ghi_chu": "SMS đầu tiên: HÌNH PHA (chủ chọn 16/12/2026): 1 ảnh Papworth Vodafone (dựng lại 2017), 5 ảnh chung CC0/phạm vi công cộng trên Commons, còn lại clip Pixabay làm PHỤ. Không có video thật của sự kiện.",
+ "muc": [
+  {
+   "key": "st_tay_nhan",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand typing text message smartphone"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 1, GIÂY 0: tay người thật bấm tin nhắn trên điện thoại (cut nguoi=True). Hình PHỤ",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_may_tinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "typing on computer keyboard",
+    "computer screen code typing"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 2: máy tính đang gõ (hình PHỤ, không phải máy của Vodafone)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_lap_trinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "programmer coding laptop",
+    "software developer working"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 3: người lập trình viên làm việc (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_test",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "office colleagues computer testing",
+    "man working office computer"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 4: người làm việc ở bàn thử phần mềm (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_dong_nghiep",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "colleagues talking office",
+    "two coworkers office"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 5: đồng nghiệp trò chuyện ở văn phòng (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_giang_sinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "christmas lights",
+    "christmas decoration"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 6: đèn Giáng sinh (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_bam_phim",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "typing message phone close up",
+    "texting thumbs"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 7: ngón tay gõ tin nhắn (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_dt_gap",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "vintage cell phone",
+    "retro mobile phone",
+    "flip phone"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 8: người cầm điện thoại (PHỤ; kho Pixabay không có clip điện thoại nắp gập, nên không nói đó là điện thoại Nokia)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_thong_bao",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone notification message",
+    "smartphone message received"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 8: điện thoại nhận tin (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_nhieu_nguoi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "people using smartphones",
+    "crowd texting phones"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 9: nhiều người nhắn tin (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_the_gioi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "earth globe network connections",
+    "world communication network"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 9: kết nối toàn cầu (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_qua_giang_sinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "christmas gift greeting",
+    "santa hat holiday"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Thẻ cuối: không khí Giáng sinh (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "anh_650e",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "Motorola MicroTAC",
+    "old mobile phone"
+   ],
+   "can": "Điện thoại nắp gập thập niên 1990 (hình chung của thời đó, KHÔNG phải máy của sự kiện)",
+   "tranh": "ảnh vẽ, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_mr30",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "Motorola MicroTAC",
+    "old mobile phone"
+   ],
+   "can": "Điện thoại Motorola thập niên 1990 (hình chung của thời đó)",
+   "tranh": "ảnh vẽ, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_cay_1992",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "1992 U.S. Capitol Christmas Tree"
+   ],
+   "can": "Giáng sinh 1992 (ảnh thật năm 1992, hình chung)",
+   "tranh": "ảnh vẽ, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_papworth",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 3: ảnh Neil Papworth cầm điện thoại soạn tin gửi Richard Jarvis (Vodafone chụp lại năm 2017, KHÔNG phải cảnh 1992)",
+   "tu_tai": "assets/_tam/vodafone_papworth.jpg: trang Vodafone 04/12/2017, không ghi giấy phép; dùng theo lời chủ 16/12/2026"
+  },
+  {
+   "key": "st_ban_phim",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone keyboard typing message",
+    "smartphone keyboard"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 1: bàn phím điện thoại đang gõ (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_man_hinh_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "computer screen typing",
+    "laptop screen typing text"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 2: màn hình máy tính đang gõ (PHỤ, không phải máy của Vodafone)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_nguoi_anh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "young man working laptop office",
+    "young programmer smiling laptop"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 3: người trẻ làm việc với máy tính (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_khach_hang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "people using mobile phones",
+    "customer smartphone store"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 4: khách hàng dùng điện thoại (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_thiep_chuc",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "christmas greeting card",
+    "merry christmas"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 6: thiệp chúc Giáng sinh (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_tin_nhan",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "text message phone screen",
+    "sending text message smartphone"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 1: màn hình điện thoại đang có tin nhắn (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  }
+ ]
+}
