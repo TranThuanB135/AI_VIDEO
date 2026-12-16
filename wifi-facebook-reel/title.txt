@@ -1,0 +1,7 @@
+Facebook báo mất mạng dù wifi đầy vạch, khi máy nối được wifi mà không ra được internet #Wifi #Facebook
+
+Android đo sóng wifi và kiểm tra riêng kết nối internet, Apple liệt kê lỗi DHCP, DNS hoặc sự cố mạng. Facebook từng mất kết nối vì mạng nối các trung tâm dữ liệu bị đứt.
+
+Muốn biết lỗi ở đâu, thử cùng wifi đó trên một thiết bị khác.
+
+#Dealy

@@ -1,0 +1,5 @@
+Siri giờ hiểu tiếng Việt, cả giọng Bắc lẫn giọng Nam
+
+iOS 27.3 vừa ra. Máy từ iPhone 15 Pro trở lên: cập nhật, đặt ngôn ngữ máy và ngôn ngữ Siri cùng là tiếng Việt, rồi vào Cài đặt > Siri để bật Siri AI. iPhone đời cũ vẫn lên được iOS 27.3 nhưng không có Siri AI.
+
+#Siri #iOS273 #iPhone #CongNghe

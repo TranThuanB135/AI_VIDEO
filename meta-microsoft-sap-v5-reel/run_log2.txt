@@ -1,0 +1,168 @@
+chủ đề   : D:\AI_VIDEO\meta-microsoft-sap-v5-reel
+làm việc : C:\Users\trant\AppData\Local\Temp\doc_meta-microsoft-sap-v5
+giao vào : D:\AI_VIDEO\output\meta-microsoft-sap-v5-reel-<ngày>
+MIỄN (ngoại lệ đã duyệt): tối đa 2 con số | 14, 12, 7, 28, 97,8, 287, 2.253, 11, 30, 11
+MIỄN (ngoại lệ đã duyệt): câu 1 theo một trong ba kiểu mở | hook_kind='ban'
+MIỄN (ngoại lệ đã duyệt): sau đáp án: một cảnh hậu quả rồi kết (1–3 câu) | 8 câu (không tính thẻ cuối)
+MIỄN (ngoại lệ đã duyệt): số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...) | câu 11: 2.253
+CPU      : dùng 8/12 luồng, ưu tiên thấp
+
+▶ tải ảnh tư liệu từ Wikimedia Commons
+CẢNH BÁO: các khóa ảnh dùng trong kịch bản nhưng chưa khai trong media(): mt_dc_clonee, mt_dc_ky_su_odense, mt_dc_ky_su_papillion, mt_dc_lam_mat, mt_dc_may_chu, mt_dc_odense, mt_dc_prineville, mt_dc_quat, mt_dc_tu_may, mt_status_ads, mt_status_wa_list, mt_status_wa_loi
+cần tải 0 / 12 ảnh
+
+có 12 / 12 ảnh
+bảng ảnh: D:\AI_VIDEO\meta-microsoft-sap-v5-reel\assets\_sheet.jpg - 12 ảnh. XEM LẠI BẰNG MẮT trước khi dựng.
+
+▶ giọng đọc + nhạc nền + trộn
+11max: mọi đoạn đã có sẵn, không tốn thêm credit
+1/2  112.6s  scene
+2/2    4.5s  outro
+xong âm thanh 119.3 giây = 1 phút 59
+
+▶ phụ đề .srt
+da ghi 54 dong phu de vao D:\AI_VIDEO\meta-microsoft-sap-v5-reel\build\ban-dung\meta-microsoft-sap-v5.srt
+
+▶ dựng khung hình khổ dọc 1080x1920
+clip     : st_ms_vali -> 168 khung
+clip     : st_ms_hall -> 168 khung
+clip     : st_ms_bang -> 168 khung
+clip     : st_ms_ghe -> 168 khung
+clip     : st_ms_vali_b -> 96 khung
+clip     : st_ms_may_chu -> 168 khung
+clip     : ms_az_card -> 59 khung
+clip     : st_ms_ky_su -> 168 khung
+clip     : st_ms_switch -> 168 khung
+clip     : ms_az_what -> 76 khung
+clip     : st_ms_phong_may -> 168 khung
+clip     : ms_az_host -> 76 khung
+clip     : st_ms_phong_may_b -> 96 khung
+clip     : ms_az_mem -> 76 khung
+clip     : st_ms_terminal -> 168 khung
+clip     : ms_az_khuvuc -> 67 khung
+clip     : st_ms_trung_tam -> 168 khung
+clip     : st_ms_ky_su_b -> 67 khung
+clip     : ms_az_nghi -> 57 khung
+clip     : ms_az_dung -> 72 khung
+clip     : ms_az_restart -> 76 khung
+clip     : st_ms_terminal_b -> 96 khung
+clip     : ms_az_978 -> 72 khung
+clip     : st_ms_ky_su_c -> 60 khung
+clip     : st_ms_ky_su_d -> 60 khung
+clip     : st_ms_phong_may_c -> 96 khung
+clip     : st_ms_phong_may_d -> 58 khung
+clip     : st_ms_bang_b -> 96 khung
+clip     : st_ms_hall_b -> 96 khung
+clip     : st_ms_vali_c -> 96 khung
+clip     : st_ms_hall_c -> 96 khung
+clip     : ms_az_0430 -> 72 khung
+clip     : ms_az_next -> 76 khung
+clip     : ms_az_cyber -> 62 khung
+clip     : ms_az_change -> 62 khung
+clip     : st_mt_mxh2 -> 168 khung
+clip     : st_mt_mxh2_b -> 84 khung
+clip     : st_mt_phone_ket -> 168 khung
+clip     : st_mt_mxh2_c -> 72 khung
+clip     : mt_cl_ads_scroll -> 84 khung
+clip     : st_mt_mxh2_d -> 84 khung
+clip     : st_mt_quay -> 168 khung
+clip     : st_mt_mxh -> 168 khung
+clip     : st_mt_chup -> 168 khung
+clip     : st_mt_mxh_b -> 96 khung
+clip     : st_mt_chup_b -> 96 khung
+clip     : st_mt_chat_b -> 96 khung
+clip     : st_mt_chat -> 168 khung
+clip     : st_mt_quang_cao -> 168 khung
+clip     : mt_cl_wa_scroll -> 84 khung
+clip     : st_mt_phong_may -> 168 khung
+clip     : st_mt_ky_su -> 168 khung
+clip     : st_mt_quang_cao_b -> 96 khung
+clip     : mt_cl_wa_expand -> 80 khung
+cần dựng 2864 / 2864 khung
+đã dựng 2864 / 2864 khung
+xong C:\Users\trant\AppData\Local\Temp\doc_meta-microsoft-sap-v5\meta-microsoft-sap-v5-doc.mp4 60.7 MB
+
+▶ cổng kiểm chứng (khổ dọc)
+
+== KỊCH BẢN ==
+  ĐẠT   giọng đọc là 11max (edge-tts chỉ khi được yêu cầu) 11max:minimax:4a8dd237-7f2d-4419-a48a-cfd6bfd1f914
+  ĐẠT   số mục                                         2 mục, 430 từ đọc (~135 giây)
+  ĐẠT   thời lượng video ngắn (ước từ số từ)           ~135 giây (cần 10-140)
+  ĐẠT   lời đọc không còn chữ số                       
+  ĐẠT   mỗi cảnh có ít nhất 2 ảnh                      
+  ĐẠT   cảnh nào cũng có hình (ảnh hoặc fx)            
+  ĐẠT   mỗi câu đúng một beat                          
+
+== LUẬT VIDEO NGẮN ==
+  ĐẠT   đề tài qua luật chọn đề tài                    tin, vn
+  ĐẠT   câu 1 ngắn (dưới 12 từ)                        11 từ: "Hãng bay lớn nhất Ấn Độ phải cấp thẻ bằng tay."
+  ĐẠT   đã ghi người xem thắc mắc gì sau câu 1         Vì sao một hãng bay phải cấp thẻ bằng tay, và lỗi nằm ở đâu?
+  ĐẠT   đáp án không lộ ở câu 1-2                      câu 14 / 23 trả lời
+  HỎNG  tối đa 2 con số                                14, 12, 7, 28, 97,8, 287, 2.253, 11, 30, 11
+  ĐẠT   tối đa 1 mốc năm                               không có
+  ĐẠT   không có hình tự vẽ (own=True), hình chính là ảnh/clip thật không có
+  ĐẠT   câu 1 không phải câu hỏi chung chung           câu kể
+  HỎNG  câu 1 theo một trong ba kiểu mở                hook_kind='ban'
+  ĐẠT   câu 1 không chào, không giới thiệu kênh        
+  ĐẠT   khung đầu không có chữ tiêu đề (beat 1 không head/kick/label) đạt
+  ĐẠT   tiêu đề beat tối đa 4 tiếng                    đạt
+  ĐẠT   3 giây đầu theo một trong năm lý do dừng lướt  mo_dau='dang-xay-ra': việc đang diễn ra trên hình, chưa biết kết cục
+  ĐẠT   đã tả người xem THẤY gì ở giây 0–3             giây 0: người thật (phi công, tiếp viên, hành khách) kéo vali trong hành lang sân bay; giây ~1,8: sảnh làm thủ tục đông người xếp hàng ở quầy; giây ~3,3: người đứng trước bảng chuyến bay điện tử màu cam.
+  ĐẠT   giây 0 là hình đang chuyển động, không phải ảnh tĩnh st_ms_vali (clip)
+  ĐẠT   giây 0 có mặt hoặc tay người thật (clip quay, cut nguoi=True) st_ms_vali
+  ĐẠT   hình đổi trước giây 2 (giây 0,5 khác giây 3)   3 hình trong 3 giây đầu, hình 2 bắt đầu ở ~1.2 giây
+  ĐẠT   đủ hình khác nhau (≥ thời lượng / 2.3 giây)    66 hình trong ~123 giây (cần ≥ 54, nên ~70)
+  ĐẠT   nhịp cắt 1.5–2.0 giây một hình                 TB 1.86 giây / 66 hình (tách câu bằng beat cuts=[...])
+  ĐẠT   cảnh động ≤ 6 giây, hình đứng yên ≤ 3 giây     đạt
+  ĐẠT   ảnh tĩnh ≤ 1.5 giây mỗi ảnh, có zoom/lia, tổng ≤ 1/4 12 ảnh, 12% thời lượng
+  ĐẠT   không dùng lại cùng một hình                   đạt
+  ĐẠT   đáp án tới ở khoảng hai phần ba                câu 14 bắt đầu ở 60% lời đọc (cần 50–80%)
+  HỎNG  sau đáp án: một cảnh hậu quả rồi kết (1–3 câu) 8 câu (không tính thẻ cuối)
+  ĐẠT   nhắc chuyện cũ thì ảnh tư liệu kín khung (archive=True) đạt
+  HỎNG  số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...) câu 11: 2.253
+  ĐẠT   có thẻ cuối (câu chốt)                         
+  ĐẠT   year_pos nằm trong khoảng era                  
+  ĐẠT   title.txt dài 10-380 ký tự                     331 ký tự
+  ĐẠT   lời đọc kết bằng câu chốt, không kết bằng câu hỏi câu cuối: "Hai sự cố riêng, nhưng cả hai nằm ở tầng bên trong mà người dùng không thấy."
+  ĐẠT   lời đọc và thẻ cuối không xin tương tác (bình luận, thả tim, chia sẻ, tag, hỏi có/không) 
+  ĐẠT   title.txt kết bằng câu chốt, không kết bằng câu hỏi 
+  ĐẠT   title.txt không xin tương tác                  
+
+== ẢNH TƯ LIỆU ==
+  ĐẠT   ảnh nào cũng có file                           
+  ĐẠT   đoạn video nào cũng có file (assets/clips/)    54 đoạn
+  ĐẠT   ảnh nào cũng có nguồn + giấy phép              
+  ĐẠT   không dùng giấy phép cấm dùng lại              
+  ĐẠT   không dùng ảnh bắt buộc ghi tên tác giả (CC BY, BY-SA) 
+  ĐẠT   đã ghép bảng ảnh để xem bằng mắt               D:\AI_VIDEO\meta-microsoft-sap-v5-reel\assets\_sheet.jpg
+
+== ÂM THANH ==
+  ĐẠT   lời đọc cao hơn nhạc nền                       35.2 dB (cần ≥ 8), đo trên 1 giây không lời
+  ĐẠT   nhạc nền không có bè trầm kéo dài              1.5% năng lượng dưới 100 Hz (cần < 3%) — cao là nghe thành tiếng "o o o o"
+  ĐẠT   nhạc nền có khoảng lặng giữa các nốt           68% thời lượng dưới 20% biên độ đỉnh (cần > 40%)
+  ĐẠT   đỉnh âm lượng không vỡ tiếng                   -1.1 dBFS (cần -6..-0,3)
+  ĐẠT   giọng đọc đủ to                                -14.4 dBFS (cần -24..-12)
+    thời lượng 119.3 giây = 1 phút 59
+  ĐẠT   thời lượng thật của video ngắn                 119.3 giây (cần 10-140)
+
+== PHỤ ĐỀ ==
+  ĐẠT   không có dòng phụ đề chồng nhau                54 dòng, 0 chỗ chồng
+  ĐẠT   không có dòng hiện dưới 0,3 giây               0 dòng quá ngắn
+
+== KHUNG HÌNH DỌC ==
+  ĐẠT   dựng đủ khung                                  2864 / 2864
+  ĐẠT   khung hình có hình                             độ sáng trung bình 113 (cần > 45)
+  ĐẠT   không có đoạn đứng hình                        chuyển động thấp nhất 5.51, trung bình 21.27 (cần > 0,8)
+  ĐẠT   đúng kích thước khung                          1080x1920
+
+==============================================================
+ĐẠT 54 mục, LƯU Ý 0 mục, HỎNG 4 mục
+
+Phải sửa trước khi báo xong:
+  - tối đa 2 con số                                14, 12, 7, 28, 97,8, 287, 2.253, 11, 30, 11
+  - câu 1 theo một trong ba kiểu mở                hook_kind='ban'
+  - sau đáp án: một cảnh hậu quả rồi kết (1–3 câu) 8 câu (không tính thẻ cuối)
+  - số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...) câu 11: 2.253
+
+run.main dừng: BƯỚC HỎNG: cổng kiểm chứng (khổ dọc) (mã 1)
+Cổng kiểm chứng dừng ở mục hỏng; xem bảng check phía trên. Giao hàng thủ công chỉ khi mọi mục hỏng đều thuộc 4 mục được miễn.

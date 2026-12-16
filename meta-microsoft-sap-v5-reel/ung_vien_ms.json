@@ -1,0 +1,426 @@
+[
+ {
+  "key": "ms_az_top",
+  "file": "assets/clips/ms_az_top.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Đầu trang Azure status history: thanh Microsoft Azure, tiêu đề \"Azure status history\", đoạn mô tả Post Incident Review, rồi cuộn qua bộ lọc tới \"December 2026\" và thẻ ngày 14 (thẻ DNS JR7S-M18, KHÔNG phải YG6T-SK8)",
+  "cau_phu_hop": [
+   2
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.0,
+  "ghi_chu": "Cảnh mở trang chính thức. Giây ~2,2 trở đi cuộn tới thẻ DNS Tây Âu (sự cố khác): nên cắt ss=0 và dùng tối đa ~2 giây đầu, hoặc chấp nhận vì nó chỉ là danh sách. Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_card",
+  "file": "assets/clips/ms_az_card.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Cuộn tới thẻ \"Mitigated - Azure Storage experiencing issues across multiple regions\", Tracking ID: YG6T-SK8, ngày 13 (khung đầu còn thấy rìa thẻ DNS JR7S-M18 của sự cố khác)",
+  "cau_phu_hop": [
+   2,
+   6
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.2,
+  "ghi_chu": "Thấy rõ tracking ID YG6T-SK8 và tiêu đề \"multiple regions\". Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_what",
+  "file": "assets/clips/ms_az_what.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mục \"What happened?\": 17:20 UTC 13/12 đến 04:30 UTC 14/12, một phần hạ tầng Azure Storage ở nhiều vùng lỗi; máy ảo và dịch vụ cơ sở dữ liệu phụ thuộc cũng bị ảnh hưởng",
+  "cau_phu_hop": [
+   3
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.2,
+  "ghi_chu": "Khớp ý \"nhiều công ty thuê kho này\" (khách hàng: VM, cơ sở dữ liệu). Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_host",
+  "file": "assets/clips/ms_az_host.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mục \"What we know so far?\": không có bằng chứng tấn công mạng; Host Agent (RDAgent) quản lý máy chủ Azure Storage, bị tự tắt hoặc không khởi động được",
+  "cau_phu_hop": [
+   4,
+   13
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.2,
+  "ghi_chu": "Một clip dùng được cho cả câu 4 (Host Agent) và câu 13 (không dấu hiệu tấn công); nếu cần hai hình thì ms_az_cyber cho câu 13. Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_mem",
+  "file": "assets/clips/ms_az_mem.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Cuộn qua đoạn \"indications of memory corruption within the agent...\" và đầu mục \"How did we respond?\"",
+  "cau_phu_hop": [
+   5
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.2,
+  "ghi_chu": "Khớp \"lỗi bộ nhớ\" (memory corruption). Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_khuvuc",
+  "file": "assets/clips/ms_az_khuvuc.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Dòng thời gian: \"17:20 UTC on 13 December 2026 - Customer impact began ... across multiple Azure regions\"; 19:15 xác định nghi phạm Host Agent",
+  "cau_phu_hop": [
+   6
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 2.8,
+  "ghi_chu": "Khớp \"nhiều khu vực\". Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_nghi",
+  "file": "assets/clips/ms_az_nghi.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mốc \"19:15 UTC ... We identified a suspected failure mechanism involving the Host Agent\" tới 19:20 UTC \"We paused deployment activity\"",
+  "cau_phu_hop": [
+   7
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 2.4,
+  "ghi_chu": "Khớp \"Microsoft tìm ra Host Agent là nghi phạm\". Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_dung",
+  "file": "assets/clips/ms_az_dung.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mốc \"19:20 UTC - We paused deployment activity across our standard deployment systems to prevent further expansion\"; rồi 20:11 UTC bắt đầu hiện",
+  "cau_phu_hop": [
+   7
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.0,
+  "ghi_chu": "Khớp \"dừng mọi đợt triển khai mới\". Trùng một phần với ms_az_nghi (cùng đoạn trang): chọn một hoặc dùng cả hai ở hai nửa câu 7. Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_restart",
+  "file": "assets/clips/ms_az_restart.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mốc \"20:11 UTC - We validated a recovery procedure ... cleared the agent's internal state, restarted the agent, and reset server health without requiring a full reboot\"",
+  "cau_phu_hop": [
+   8
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.2,
+  "ghi_chu": "Khớp \"dọn trạng thái và khởi động lại phần mềm\". Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_978",
+  "file": "assets/clips/ms_az_978.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mốc \"00:28 UTC on 14 December 2026 - We had restored approximately 97.8% of the affected storage nodes\" (00:28 UTC = 7:28 giờ VN), rồi 04:30 UTC",
+  "cau_phu_hop": [
+   9
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.0,
+  "ghi_chu": "Khớp 97,8% ở 7:28 sáng giờ VN. Chữ gốc là UTC, lời đọc nói giờ VN. Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_0430",
+  "file": "assets/clips/ms_az_0430.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mốc \"04:30 UTC on 14 December 2026 - The validated recovery procedure was deployed across the remaining affected infrastructure ... recovered\", rồi mục \"What happens next?\"",
+  "cau_phu_hop": [
+   12
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.0,
+  "ghi_chu": "04:30 UTC = 11:30 giờ VN: khớp \"11 giờ 30 trưa xử lý xong\". Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_next",
+  "file": "assets/clips/ms_az_next.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mục \"What happens next?\": giám sát; Post-Incident Review (PIR) sơ bộ trong 72 giờ; liên kết aka.ms",
+  "cau_phu_hop": [
+   12,
+   13
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 3.2,
+  "ghi_chu": "Dùng phụ cho câu 12/13 (Microsoft vẫn điều tra). Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_cyber",
+  "file": "assets/clips/ms_az_cyber.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Mục \"What we know so far?\" cận hơn: \"we found no evidence that this incident was caused by a cybersecurity event\"; Host Agent (RDAgent)",
+  "cau_phu_hop": [
+   13
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 2.6,
+  "ghi_chu": "Khớp \"không thấy dấu hiệu tấn công mạng\". Gần như cùng đoạn với ms_az_host. Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "ms_az_change",
+  "file": "assets/clips/ms_az_change.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (chụp trang công khai của chính sự cố YG6T-SK8)",
+  "mo_ta_hinh_thay_gi": "Cuộn qua \"...our investigation into the precise change and underlying mechanism responsible for the memory corruption remains ongoing\" rồi \"How did we respond?\"",
+  "cau_phu_hop": [
+   13
+  ],
+  "nguon_trang": "https://azure.status.microsoft/en-us/status/history/",
+  "url_tep": "https://azure.status.microsoft/en-us/status/history/ (không có tệp; Dealy chụp bằng Playwright + Edge 360x640 @3x = 1080x1920, cuộn trang thật, 24 khung/giây, ngày 16/12/2026)",
+  "giay_phep_dieu_khoan_that": "Trang công khai của Microsoft (Azure status history), không đăng nhập; chụp màn hình để đưa tin. Chưa có văn bản cấp phép riêng; chủ dự án xác nhận 16/12/2026 các nguồn đã được phép dùng. Không phải CC0/CC BY.",
+  "ngay_dang_nguon": "Sự cố 13-14/12/2026; chụp 16/12/2026 (trang chưa thấy ngày đăng PIR cuối)",
+  "do_phan_giai": "1080x1920 dọc",
+  "thoi_luong_neu_la_clip": 2.6,
+  "ghi_chu": "Khớp \"vẫn đang tìm thay đổi nào gây ra lỗi\". Chữ tiếng Anh, không có logo/hình vẽ thêm, không own=True."
+ },
+ {
+  "key": "st_ms_hall",
+  "file": "assets/clips/st_ms_hall.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Sảnh làm thủ tục sân bay đông người, hàng chờ ở quầy (quay ngang, cắt giữa)",
+  "cau_phu_hop": [
+   1,
+   11
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-204452/ (tác giả phlyingdoctor)",
+  "url_tep": "https://cdn.pixabay.com/video/2024/03/17/204452-924698029_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2024-03-17",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 35.0,
+  "ghi_chu": "Kho, KHÔNG phải IndiGo, không phải sân bay Ấn Độ (sảnh kiểu Mỹ/quốc tế). Copy từ meta-microsoft-sap-reel (st_hang_cho). Nền sáng ấm."
+ },
+ {
+  "key": "st_ms_vali",
+  "file": "assets/clips/st_ms_vali.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Hành khách và tiếp viên kéo vali trong hành lang sân bay Bangkok (quay ngang)",
+  "cau_phu_hop": [
+   1,
+   11
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-30872/ (tác giả Expatsiam)",
+  "url_tep": "https://cdn.pixabay.com/video/2020/01/04/30872-382770848_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2020-01-04",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 20.0,
+  "ghi_chu": "Kho, KHÔNG phải IndiGo/Ấn Độ (sân bay Don Mueang Bangkok; thấy áo tiếp viên hãng Thái). Có chữ Thái nhỏ trên biển, không to."
+ },
+ {
+  "key": "st_ms_bang",
+  "file": "assets/clips/st_ms_bang.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Người đeo ba lô đứng nhìn bảng chuyến bay điện tử màu cam tại sân bay (quay ngang, có chữ Cyrillic trên bảng nhỏ)",
+  "cau_phu_hop": [
+   11,
+   1
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-134789/ (tác giả ucuzucuyorum)",
+  "url_tep": "https://cdn.pixabay.com/video/2022/10/13/134789-760690952_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2022-10-13",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 12.6,
+  "ghi_chu": "Kho, KHÔNG phải IndiGo. Hình sát nhất cho \"chuyến bị hủy\". Mới tải 16/12 qua tai_nguyen.py (--chon st_ms_bang 2)."
+ },
+ {
+  "key": "st_ms_ghe",
+  "file": "assets/clips/st_ms_ghe.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Hàng ghế chờ ở sảnh sân bay Bangkok, hành khách ngồi chờ cầm điện thoại (quay ngang)",
+  "cau_phu_hop": [
+   11,
+   1
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-30869/ (tác giả Expatsiam)",
+  "url_tep": "https://cdn.pixabay.com/video/2020/01/04/30869-382770839_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2020-01-04",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 28.0,
+  "ghi_chu": "Kho, KHÔNG phải IndiGo. Cảnh chờ đợi, thấy rõ một phụ nữ ngồi bấm điện thoại. Có mặt người lạ, đừng gán chuyện xấu cho họ."
+ },
+ {
+  "key": "st_ms_terminal",
+  "file": "assets/clips/st_ms_terminal.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Màn hình dòng lệnh nhiều cửa sổ log chữ xanh trên nền đen (kiểu quản trị máy chủ)",
+  "cau_phu_hop": [
+   5,
+   8
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-171/ (tác giả Republica)",
+  "url_tep": "https://cdn.pixabay.com/video/2015/08/09/171-135788231_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2015-08-09",
+  "do_phan_giai": "1728x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 16.1,
+  "ghi_chu": "Kho, KHÔNG phải của Microsoft/Azure. Chữ log không đọc được. Tải về với khóa st_ms_dc rồi đổi tên thành st_ms_terminal. Hình 1728x1080 hơi vuông, cắt giữa ngang sẽ chỉ còn một phần nhỏ."
+ },
+ {
+  "key": "st_ms_ky_su",
+  "file": "assets/clips/st_ms_ky_su.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Nhóm kỹ sư đứng và ngồi quanh màn hình máy tính trong văn phòng, bàn bạc (quay 4K ngang)",
+  "cau_phu_hop": [
+   8,
+   9,
+   13
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-136264/ (tác giả blackmarketmusic)",
+  "url_tep": "https://cdn.pixabay.com/video/2022/10/24/136264-764387675_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2022-10-24",
+  "do_phan_giai": "3840x2160 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 11.0,
+  "ghi_chu": "Kho, KHÔNG phải kỹ sư Microsoft. Tải về với khóa st_ms_go rồi đổi tên st_ms_ky_su. Tệp 35 MB. Có mặt người lạ, đừng gán chuyện xấu cho họ."
+ },
+ {
+  "key": "st_ms_may_chu",
+  "file": "assets/clips/st_ms_may_chu.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Tủ máy chủ rất tối, đèn tín hiệu xanh, tím, cam nhấp nháy (quay ngang)",
+  "cau_phu_hop": [
+   3,
+   6
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-377880/ (tác giả mignic)",
+  "url_tep": "https://cdn.pixabay.com/video/2026/09/21/377880_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2026-09-21",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 31.1,
+  "ghi_chu": "Kho, KHÔNG phải trung tâm dữ liệu Azure. RẤT TỐI: dễ trượt độ sáng TB trên 45 của fbcheck nếu để lâu; chỉ dùng ngắn."
+ },
+ {
+  "key": "st_ms_trung_tam",
+  "file": "assets/clips/st_ms_trung_tam.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Dãy tủ rack máy chủ tối với đèn chấm nhỏ (quay ngang)",
+  "cau_phu_hop": [
+   3,
+   10
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-377885/ (tác giả mignic)",
+  "url_tep": "https://cdn.pixabay.com/video/2026/09/21/377885_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2026-09-21",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 43.0,
+  "ghi_chu": "Kho, KHÔNG phải Azure. Rất tối như st_ms_may_chu."
+ },
+ {
+  "key": "st_ms_phong_may",
+  "file": "assets/clips/st_ms_phong_may.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Cận cảnh bo mạch máy chủ có nhiều chip bộ nhớ và tản nhiệt (quay ngang)",
+  "cau_phu_hop": [
+   4,
+   5,
+   10
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-13462/ (tác giả onijake)",
+  "url_tep": "https://cdn.pixabay.com/video/2017/12/18/13462-248644883_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2017-12-18",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 14.0,
+  "ghi_chu": "Kho, KHÔNG phải máy Azure. Sáng, rõ, hợp câu \"lỗi bộ nhớ\" và \"kho dữ liệu\"."
+ },
+ {
+  "key": "st_ms_switch",
+  "file": "assets/clips/st_ms_switch.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ, không phải chủ thể của sự kiện)",
+  "mo_ta_hinh_thay_gi": "Cáp mạng xanh và đèn bộ chuyển mạch HP nhấp nháy, tông xanh dương (quay ngang)",
+  "cau_phu_hop": [
+   3,
+   6,
+   10
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-14907/ (tác giả cipnt)",
+  "url_tep": "https://cdn.pixabay.com/video/2018/03/09/14907-259623341_large.mp4",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/): dùng thương mại, không bắt buộc ghi tên",
+  "ngay_dang_nguon": "2018-03-09",
+  "do_phan_giai": "1920x1080 ngang (reel.js cắt giữa thành dọc)",
+  "thoi_luong_neu_la_clip": 14.8,
+  "ghi_chu": "Kho, KHÔNG phải Azure. Có logo HP nhỏ trên thiết bị (logo của hãng khác)."
+ }
+]

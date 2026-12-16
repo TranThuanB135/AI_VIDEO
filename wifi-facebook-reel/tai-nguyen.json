@@ -1,0 +1,324 @@
+{
+ "ghi_chu": "Hình chính: ảnh chụp cuộn các trang tài liệu/blog CÔNG KHAI (Apple, Android Developers, Engineering at Meta), câu đang đọc được tô vàng, chụp 16/12/2026 bằng build/cap.py (nguon tu-tai). st_* là clip kho Pixabay, chỉ PHỤ. Không hình vẽ.",
+ "muc": [
+  {
+   "key": "wf_ap_dns",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "cụm \"DHCP configuration issues, DNS problems, or network outages\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_hdr_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "tiêu đề mục \"Connected to Wi-Fi but no internet access\" (tô vàng) (nửa đầu)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_hdr_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "tiêu đề mục \"Connected to Wi-Fi but no internet access\" (tô vàng) (nửa sau)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_look_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "dòng \"No Internet Connection appears below the network name in Settings > Wi-Fi\" (tô vàng) (nửa đầu)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_look_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "dòng \"No Internet Connection appears below the network name in Settings > Wi-Fi\" (tô vàng) (nửa sau)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_other",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "bước \"Try connecting the device to a different Wi-Fi network\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_test_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "bước \"Test the same Wi-Fi network with another device\" (tô vàng) (nửa đầu)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_test_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "bước \"Test the same Wi-Fi network with another device\" (tô vàng) (nửa sau)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_ap_what",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "câu \"device successfully connects ... but can't reach internet services\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/guide/platform-support/supc4380e13e/web ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_cp_after",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "câu \"After you log in, you should be able to access the internet\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/en-us/102554 ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_cp_login",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "bước \"wait for a login screen to appear\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/en-us/102554 ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_cp_msg",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "câu \"a message says that the network isn't connected to the internet\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/en-us/102554 ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_cp_places",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "dòng \"coffee shops, internet cafes, hotels, airports\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/en-us/102554 ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_cp_what_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "đoạn \"Captive networks are public networks\" (tô vàng) (nửa đầu)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/en-us/102554 ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_cp_what_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "đoạn \"Captive networks are public networks\" (tô vàng) (nửa sau)",
+   "tu_tai": "chụp cuộn trang https://support.apple.com/en-us/102554 ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_mt_bgp",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "\"our DNS servers became unreachable even though they were still operational\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_mt_cmd",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "\"unintentionally took down all the connections in our backbone network\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_mt_disc",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "\"effectively disconnecting Facebook data centers globally\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_mt_dns_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "\"DNS is the address book of the internet\" (tô vàng) (nửa đầu)",
+   "tu_tai": "chụp cuộn trang https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_mt_dns_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "\"DNS is the address book of the internet\" (tô vàng) (nửa sau)",
+   "tu_tai": "chụp cuộn trang https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_mt_find",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "\"impossible for the rest of the internet to find our servers\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_mt_top",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "đầu bài \"More details about the October 4 outage\"",
+   "tu_tai": "chụp cuộn trang https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_nc_cap",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "NET_CAPABILITY_INTERNET \"may or may not actually provide connectivity\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://developer.android.com/reference/android/net/NetworkCapabilities ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_nc_capt",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "NET_CAPABILITY_CAPTIVE_PORTAL \"captive portal\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://developer.android.com/reference/android/net/NetworkCapabilities ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_nc_val2",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "NET_CAPABILITY_VALIDATED \"successfully validated\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://developer.android.com/reference/android/net/NetworkCapabilities ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_wi_conv",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "getRssi: \"convert this number into an absolute signal level which can be displayed to a user\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://developer.android.com/reference/android/net/wifi/WifiInfo ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_wi_rssi",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "getRssi: \"received signal strength indicator of the current 802.11 network, in dBm\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://developer.android.com/reference/android/net/wifi/WifiInfo ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_wm_level",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "calculateSignalLevel: \"RSSI signal quality rating\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://developer.android.com/reference/android/net/wifi/WifiManager ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "wf_wm_range",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "calculateSignalLevel: \"should be used any time a signal is being shown\" (tô vàng)",
+   "tu_tai": "chụp cuộn trang https://developer.android.com/reference/android/net/wifi/WifiManager ngày 16/12/2026 (build/cap.py), tô vàng câu đang đọc"
+  },
+  {
+   "key": "st_tay_wifi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand smartphone wifi",
+    "woman using smartphone close up",
+    "man holding smartphone hand"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: tay người thật cầm điện thoại, màn hình có biểu tượng wifi nếu có (hình PHỤ, mở đầu)",
+   "tranh": "logo hãng lạ, chữ nước ngoài to, mặt cận"
+  },
+  {
+   "key": "st_quan",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "coffee shop smartphone",
+    "cafe laptop wifi",
+    "hotel lobby smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: người dùng điện thoại/laptop ở quán cà phê (PHỤ, chung, không phải trang đăng nhập)",
+   "tranh": "logo hãng lạ, chữ nước ngoài to"
+  },
+  {
+   "key": "st_may_chu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "data center server room",
+    "server rack corridor"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: phòng máy chủ/trung tâm dữ liệu (PHỤ, chung, không phải trung tâm của Facebook)",
+   "tranh": "logo hãng lạ"
+  },
+  {
+   "key": "st_tay_hai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "finger tapping smartphone screen",
+    "hand phone settings"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu thẻ cuối: tay người cầm điện thoại bấm (PHỤ)",
+   "tranh": "logo hãng lạ, chữ nước ngoài to"
+  }
+ ]
+}

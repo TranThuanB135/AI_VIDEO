@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 """Video ngắn: "Gập iPhone Duo 1 triệu lần: hỏng trước là bản lề, không phải màn hình" (khoảng 36 giây, dọc 9:16).
 
+Bản 2 (15/12/2026): đổi câu 1 cho rõ máy gập chạy suốt bảy tuần (bản 1 "iPhone bạn đang mong suốt bảy tuần" dễ hiểu nhầm),
+  thay clip câu 3 và câu 8 bằng tay gập giấy (Pixabay không có điện thoại gập; ẩn dụ nếp gấp).
 Bản 1 (13/12/2026), lô 6 reel theo luật 3 giây đầu (SKILL.md):
   - mo_dau='dang-xay-ra': một cỗ máy đang gập điện thoại liên tục, chưa biết cái gì hỏng trước;
   - giây 0 là tay người thật mở gập một chiếc điện thoại gập (clip Pixabay), giây ~0,9 sơ đồ cỗ máy gập
@@ -38,8 +40,8 @@ conf(kind='short',
                  'giây ~0,9: sơ đồ cỗ máy kẹp chiếc máy gập, nửa trên mở ra gập vào liên tục, bộ đếm số lần gập chạy; '
                  'tới giây 3 bộ đếm vẫn đang tăng, chưa biết cái gì hỏng trước.')
 
-SAY = ('Cỗ máy gập chiếc iPhone bạn đang mong suốt bảy tuần. '
-       'Ngày đêm không nghỉ, nó mở ra rồi gập vào chiếc iPhone Duo. '
+SAY = ('Bạn thấy cỗ máy này gập iPhone Duo suốt bảy tuần. '
+       'Ngày đêm không nghỉ, nó mở ra rồi gập vào, hết lần này đến lần khác. '
        'Ai cũng lo màn hình gập sẽ nứt ở nếp gấp. '
        'Máy đếm tới một triệu lần, như mở máy cả trăm lần mỗi ngày trong hơn hai mươi năm. '
        'Màn hình bên trong vẫn sáng, vẫn chạm được bình thường. '
@@ -47,8 +49,8 @@ SAY = ('Cỗ máy gập chiếc iPhone bạn đang mong suốt bảy tuần. '
        'Bản lề lỏng dần, máy đóng không còn khít, mở cũng không phẳng hẳn. '
        'Màn hình qua được một triệu lần, cái khớp nhỏ mới là chỗ mòn trước.')
 
-SHOW = ('Cỗ máy gập chiếc iPhone bạn đang mong suốt bảy tuần. '
-        'Ngày đêm không nghỉ, nó mở ra rồi gập vào chiếc iPhone Duo. '
+SHOW = ('Bạn thấy cỗ máy này gập iPhone Duo suốt bảy tuần. '
+        'Ngày đêm không nghỉ, nó mở ra rồi gập vào, hết lần này đến lần khác. '
         'Ai cũng lo màn hình gập sẽ nứt ở nếp gấp. '
         'Máy đếm tới 1 triệu lần, như mở máy cả trăm lần mỗi ngày trong hơn hai mươi năm. '
         'Màn hình bên trong vẫn sáng, vẫn chạm được bình thường. '
@@ -60,7 +62,7 @@ shot(SAY, show=SHOW,
      year_pos=2026,
      beats=[
          dict(k='mo', cuts=[dict(clip='st_tay_gap_may', ss=2.9, cx=0.5, nguoi=True),          # giây 0: tay người thật, không chữ
-                            dict(clip='mk_may_gap', own=True, at='chiếc')]),
+                            dict(clip='mk_may_gap', own=True, at='cỗ máy')]),
          dict(k='dem', cuts=[dict(clip='st_ngay_dem', cx=0.7),
                              dict(clip='mk_bay_tuan', own=True, at='không nghỉ'),
                              dict(clip='st_canh_tay_may', cx=0.25, at='nó mở')]),

@@ -1,0 +1,32 @@
+chủ đề   : D:\AI_VIDEO\meta-microsoft-sap-v5-reel
+làm việc : C:\Users\trant\AppData\Local\Temp\doc_meta-microsoft-sap-v5
+giao vào : D:\AI_VIDEO\output\meta-microsoft-sap-v5-reel-<ngày>
+MIỄN (ngoại lệ đã duyệt): tối đa 2 con số | 14, 12, 7, 28, 97,8, 287, 2.253, 11, 30, 11
+MIỄN (ngoại lệ đã duyệt): câu 1 theo một trong ba kiểu mở | hook_kind='ban'
+MIỄN (ngoại lệ đã duyệt): sau đáp án: một cảnh hậu quả rồi kết (1–3 câu) | 8 câu (không tính thẻ cuối)
+MIỄN (ngoại lệ đã duyệt): số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...) | câu 11: 2.253
+CPU      : dùng 8/12 luồng, ưu tiên thấp
+
+▶ tải ảnh tư liệu từ Wikimedia Commons
+CẢNH BÁO: các khóa ảnh dùng trong kịch bản nhưng chưa khai trong media(): mt_dc_clonee, mt_dc_ky_su_odense, mt_dc_ky_su_papillion, mt_dc_lam_mat, mt_dc_may_chu, mt_dc_odense, mt_dc_prineville, mt_dc_quat, mt_dc_tu_may, mt_status_ads, mt_status_wa_list, mt_status_wa_loi
+cần tải 0 / 12 ảnh
+
+có 12 / 12 ảnh
+bảng ảnh: D:\AI_VIDEO\meta-microsoft-sap-v5-reel\assets\_sheet.jpg - 12 ảnh. XEM LẠI BẰNG MẮT trước khi dựng.
+
+▶ giọng đọc + nhạc nền + trộn
+11max: cần thêm khoảng 2303 credit, số dư 882859, trần lần chạy 2350
+1/2  112.6s  scene
+Traceback (most recent call last):
+  File "D:\AI_VIDEO\doc\build_audio.py", line 281, in <module>
+    main(sys.argv[1], sys.argv[2])
+  File "D:\AI_VIDEO\doc\build_audio.py", line 181, in main
+    words = tts_11max.synth(s['say'], mp3, CONF, topic)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI_VIDEO\doc\tts_11max.py", line 341, in synth
+    _save(state_path, state)
+  File "D:\AI_VIDEO\doc\tts_11max.py", line 148, in _save
+    os.replace(path + '.part', path)
+PermissionError: [WinError 5] Access is denied: 'D:\\AI_VIDEO\\meta-microsoft-sap-v5-reel\\build\\tts11max\\8f4fa577bff6e4b6d67b4339.json.part' -> 'D:\\AI_VIDEO\\meta-microsoft-sap-v5-reel\\build\\tts11max\\8f4fa577bff6e4b6d67b4339.json'
+
+run.main dừng: BƯỚC HỎNG: giọng đọc + nhạc nền + trộn (mã 1)

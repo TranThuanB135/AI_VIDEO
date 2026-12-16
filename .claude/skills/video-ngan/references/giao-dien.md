@@ -18,7 +18,7 @@ outro('Câu chốt.', title='', kicker='', sub='', beats=[dict(k='ask', img='r_s
 
 Layout dựng sẵn bên dưới đã bị chủ chê: chuyển cảnh nhạt, một ảnh đứng quá lâu. Video mới viết
 `<chu-de>/scene.js` đặt `window.SCENE = { draw(g, {i, list, tau, t}) }`; `reel.js` vẫn lo tiêu đề,
-phụ đề, thanh tiến độ. Chuẩn:
+phụ đề, logo Dealy (không còn thanh tiến độ). Chuẩn:
 
 - **Mỗi câu một ảnh nhận ra ngay** (đồ vật, nơi chốn). Không hoa văn mịn: ảnh đế chip sọc làm nhức mắt.
 - **Một vật đi xuyên suốt** (tấm ảnh bay từ chỗ cũ sang chỗ mới) và cảnh mới **đẩy** cảnh cũ. Không chớp trắng.
@@ -50,7 +50,10 @@ Các beat `lens` liền nhau cùng một ảnh thì kính đứng yên, chỉ đ
 Không đặt chữ ở **270 px trên**, **từ y=1248 trở xuống** và **65 px hai bên**; ảnh thì tràn kín.
 Các trang bên thứ ba đưa số khác nhau (có nơi chỉ chừa 210 px trên, 290 px dưới); đây là mức chặt nhất,
 chưa xác nhận trên trang của Meta. Đăng bài đầu thì xem trên điện thoại.
-Phụ đề kết thúc ở y=1236. Thanh tiến độ ở y=262. Không có dòng ghi nguồn trên hình (16/12/2026).
+Từ 16/12/2026: **phụ đề ở phần tư dưới** (đáy chữ cách đáy khung 430 px, khối chữ y≈1330–1490, tức dưới mốc 1248
+vì chủ muốn chữ rời khỏi vùng giữa hình; nút và mô tả Facebook nằm thấp hơn, nên xem lại trên điện thoại).
+**Không còn thanh tiến độ vàng.** Góc trên phải (right 56 px, top 282 px, rộng 170 px) là **logo Dealy**:
+chỉ chữ "d" quay chậm 45°/giây, chữ "dealy" đứng yên. Không có dòng ghi nguồn trên hình.
 
 ## Chữ
 

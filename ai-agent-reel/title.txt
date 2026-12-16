@@ -1,0 +1,7 @@
+Chatbot trả lời rồi dừng. AI Agent làm tiếp, và Gemini vừa học cách gọi điện 🤖 #AIAgent #Gemini
+
+Google vừa mở Gemini agent: soạn thư, tìm tiệm, gọi điện giùm bạn. Bản mới mở trước ở bốn nước, Việt Nam chưa có. Cuộc thi Zalo AI Challenge chấm đúng loại AI này: gọi đúng công cụ, làm xong việc. Đội vô địch đạt 72,4%.
+
+Chatbot cần bạn hỏi hay, agent cần bạn duyệt đúng.
+
+#Zalo

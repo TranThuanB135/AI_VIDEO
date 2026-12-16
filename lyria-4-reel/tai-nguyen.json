@@ -1,0 +1,380 @@
+{
+ "ghi_chu": "Lyria 4: hình chính là video/đồ họa CHÍNH THỨC của Google DeepMind (trang blog.google và deepmind.google, 15/12/2026), toàn bộ tu-tai, không Pixabay, không hình vẽ. Điều khoản dùng chưa ghi trên trang: chủ xác nhận.",
+ "muc": [
+  {
+   "key": "ly_hero_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "ba người soạn nhạc quanh laptop (phim giới thiệu Lyria 4)",
+   "tu_tai": "lyria__landing-page__hero-film__poster__261214.webm 0.0s dài 2.2s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_hero_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "giao diện sóng âm trong phim giới thiệu",
+   "tu_tai": "lyria__landing-page__hero-film__poster__261214.webm 2.2s dài 1.8s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_hero_c",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "tay cầm dùi trống",
+   "tu_tai": "lyria__landing-page__hero-film__poster__261214.webm 4.0s dài 2.0s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_hero_d",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "cả nhóm xúm quanh laptop",
+   "tu_tai": "lyria__landing-page__hero-film__poster__261214.webm 6.0s dài 2.0s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_hero_e",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "tay trên đàn phím",
+   "tu_tai": "lyria__landing-page__hero-film__poster__261214.webm 8.0s dài 2.0s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_hero_f",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "toàn cảnh phòng thu",
+   "tu_tai": "lyria__landing-page__hero-film__poster__261214.webm 11.5s dài 2.5s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_header",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "tên Lyria 4 trên nền màu",
+   "tu_tai": "lyria_blog_header_16x9.mp4 0.0s dài 2.5s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_inp_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "chọn một khoảng trên sóng âm",
+   "tu_tai": "lyria_blog_asset_edit-inpaint_16-9.mp4 1.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_inp_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "thêm đoạn dây vào khoảng đã chọn",
+   "tu_tai": "lyria_blog_asset_edit-inpaint_16-9.mp4 4.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_inp_c",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "khoảng đang được tạo lại, phần còn lại xám",
+   "tu_tai": "lyria_blog_asset_edit-inpaint_16-9.mp4 7.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ref_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "đoạn ghi âm làm điểm xuất phát",
+   "tu_tai": "lyria_blog_asset_reference-to-audio_16-9.mp4 0.0s dài 2.2s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ref_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "bản phối dựng quanh đoạn ghi âm",
+   "tu_tai": "lyria_blog_asset_reference-to-audio_16-9.mp4 4.0s dài 2.2s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_gen_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "chuyển thể loại Island Pop",
+   "tu_tai": "lyria_blog_asset_Genre_flips_16-9.mp4 0.0s dài 2.0s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_gen_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "chuyển thể loại R&B",
+   "tu_tai": "lyria_blog_asset_Genre_flips_16-9.mp4 6.0s dài 2.0s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_stem_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "các lớp nhạc cụ của một bài",
+   "tu_tai": "lyria_blog_asset_Stem_swaps_16-9.mp4 3.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_stem_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "đổi riêng một lớp nhạc cụ",
+   "tu_tai": "lyria_blog_asset_Stem_swaps_16-9.mp4 12.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_prompt",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "khung nhập mô tả bài hát",
+   "tu_tai": "rt-wm__lyria__landing-page__creation__prompting__261214.webm 4.5s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_stemlist",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "danh sách guitar, bass, trống",
+   "tu_tai": "rt-wm__lyria__landing-page__creation__stem__261214.webm 6.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ext",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "trục thời gian kéo dài bài",
+   "tu_tai": "rt-wm__lyria__landing-page__editing__extended__261214.webm 6.5s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_lyr",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "viết lại lời bài hát",
+   "tu_tai": "rt-wm__lyria__landing-page__editing__lyrics__261214.webm 3.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_remix",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "lệnh làm lại bản phối",
+   "tu_tai": "rt-wm__lyria__landing-page__editing__remix__261214.webm 3.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_instr",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "tách lớp trống và bass",
+   "tu_tai": "rt-wm__lyria__landing-page__creation__instrument__261214.webm 3.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_prompt",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Flow Music: lệnh dựng house track từ các stem",
+   "tu_tai": "lyria__landing-page__how-to__episode-1__1080p__nocaps__261215.webm 57.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_lyrics",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Flow Music: lệnh đổi lời đoạn đầu",
+   "tu_tai": "lyria__landing-page__how-to__episode-1__1080p__nocaps__261215.webm 112.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_wave",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "màn hình laptop: sóng âm và các đoạn",
+   "tu_tai": "lyria__landing-page__how-to__episode-2__1080p__nocaps__261215.webm 17.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_drums",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Flow Music: thêm trống vào bốn nhịp đầu",
+   "tu_tai": "lyria__landing-page__how-to__episode-2__1080p__nocaps__261215.webm 73.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_wave2",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Flow Music: dòng thời gian của bài",
+   "tu_tai": "lyria__landing-page__how-to__episode-2__1080p__nocaps__261215.webm 107.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_stems",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Flow Music: tách bài thành trống, bass, giọng",
+   "tu_tai": "lyria__landing-page__how-to__episode-3__1080p__nocaps__261215.webm 80.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_menu",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Flow Music: menu thao tác trên từng lớp",
+   "tu_tai": "lyria__landing-page__how-to__episode-3__1080p__nocaps__261215.webm 83.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ui_hands",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "tay gõ trên laptop chạy Flow Music",
+   "tu_tai": "lyria__landing-page__how-to__episode-3__1080p__nocaps__261215.webm 104.5s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ppl_wide",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "hai người làm nhạc bên laptop",
+   "tu_tai": "lyria__landing-page__how-to__episode-1__1080p__nocaps__261215.webm 100.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ppl_close",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "hai người trao đổi, cận mặt",
+   "tu_tai": "lyria__landing-page__how-to__episode-1__1080p__nocaps__261215.webm 105.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ppl_ep2",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "phòng thu, hai người bàn bên laptop",
+   "tu_tai": "lyria__landing-page__how-to__episode-2__1080p__nocaps__261215.webm 98.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ppl_ep2c",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "người làm nhạc giải thích, cận",
+   "tu_tai": "lyria__landing-page__how-to__episode-2__1080p__nocaps__261215.webm 102.5s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ppl_ep3",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "người làm nhạc nói, cận",
+   "tu_tai": "lyria__landing-page__how-to__episode-3__1080p__nocaps__261215.webm 77.0s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_songplan",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 4: đồ họa Song Plan chính thức, bản kế hoạch có đoạn, nhịp, nhạc cụ, lời, mốc thời gian"
+  },
+  {
+   "key": "ly_hum",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "ngân nga giai điệu làm điểm xuất phát",
+   "tu_tai": "rt-wm__lyria__landing-page__creation__hum__261214.webm 0.5s dài 2.4s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_ref_c",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "bản phối mới dựng quanh đoạn ghi âm",
+   "tu_tai": "lyria_blog_asset_reference-to-audio_16-9.mp4 8.0s dài 2.2s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_gen_c",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "chuyển thể loại UK Garage",
+   "tu_tai": "lyria_blog_asset_Genre_flips_16-9.mp4 14.0s dài 2.0s, cắt bằng ffmpeg từ video chính thức của Google DeepMind"
+  },
+  {
+   "key": "ly_flowstems",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 7: Flow Music tách bài thành 4 stem (Drums, Bass, Other, Vocals) theo lệnh chat"
+  },
+  {
+   "key": "ly_flowlogo",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 9: thẻ tên \"Google Flow Music / Lyria 4\""
+  },
+  {
+   "key": "ly_sid",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 10: app Gemini kiểm tra SynthID (demo dùng ảnh, chữ \"SynthID watermark was detected\")",
+   "tu_tai": "synthid__gemini-detection.mp4 6.5s dài 5.0s, cắt bằng ffmpeg từ video chính thức của Google DeepMind (trang SynthID)"
+  }
+ ]
+}

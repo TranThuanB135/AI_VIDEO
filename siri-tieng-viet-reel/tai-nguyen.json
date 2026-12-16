@@ -1,0 +1,86 @@
+{
+ "ghi_chu": "Luật 16/12/2026: không hình tự vẽ, không mk_*, không own=True, không ghi nguồn lên hình. Chủ dự án KHÔNG quay màn hình (bỏ toàn bộ q_*). Hình thật đã có sẵn trong assets/ (xem research.md mục 5 và assets/credits.json): ap_* = clip báo chí Apple (cắt từ video hero + clip Dynamic Island); anh_zn_* = ảnh ZNews (báo Việt); anh_sf_* = ảnh Sforum (báo Việt). Chỉ st_* (Pixabay, phụ) là tải tự động.",
+ "muc": [
+  {
+   "key": "ap_siri_orb",
+   "loai": "clip",
+   "nguon": [
+    "apple"
+   ],
+   "can": "Apple Newsroom, video hero Siri AI, đoạn 0–2,7 giây (quả cầu Siri hiện ra). Tệp tải từ zip của chính Apple, cắt đoạn.",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "ap_siri_glow",
+   "loai": "clip",
+   "nguon": [
+    "apple"
+   ],
+   "can": "Apple Newsroom, video hero Siri AI, đoạn 2,7–5,5 giây (dải sáng Siri).",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "ap_siri_dynamic_island",
+   "loai": "clip",
+   "nguon": [
+    "apple"
+   ],
+   "can": "Apple Newsroom (6/2026): vuốt từ Dynamic Island để gọi Siri AI trên iPhone. Tải từ zip của chính Apple.",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "anh_zn_joswiak",
+   "loai": "anh",
+   "nguon": [
+    "bao-vn"
+   ],
+   "can": "ZNews 15/12/2026: Greg Joswiak (Apple) trả lời phóng viên ZNews về Siri AI tiếng Việt (ảnh BTC).",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "anh_zn_gia_vang",
+   "loai": "anh",
+   "nguon": [
+    "bao-vn"
+   ],
+   "can": "ZNews 14/12/2026: người dùng hỏi giá vàng bằng Siri AI tiếng Việt (ảnh Tuấn Anh).",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "anh_sf_nhac_sai",
+   "loai": "anh",
+   "nguon": [
+    "bao-vn"
+   ],
+   "can": "Sforum (CellphoneS) 11/2026: Siri AI tiếng Việt nhắc \"có thể mắc lỗi, hãy xác minh chi tiết quan trọng\" (iOS 27.3 beta).",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "anh_sf_cai_dat_siri",
+   "loai": "anh",
+   "nguon": [
+    "bao-vn"
+   ],
+   "can": "Sforum 11/2026: Cài đặt > Siri trên iOS 27.3 beta, ngôn ngữ Tiếng Việt.",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "anh_sf_tim_anh",
+   "loai": "anh",
+   "nguon": [
+    "bao-vn"
+   ],
+   "can": "Sforum 11/2026: nhờ Siri tìm ảnh bằng tiếng Việt (iOS 27.3 beta).",
+   "giay_toi_thieu": 1
+  },
+  {
+   "key": "anh_sf_hoi_mua",
+   "loai": "anh",
+   "nguon": [
+    "bao-vn"
+   ],
+   "can": "Sforum 11/2026: hỏi Siri \"Hôm qua có mưa không?\" (iOS 27.3 beta).",
+   "giay_toi_thieu": 1
+  }
+ ]
+}

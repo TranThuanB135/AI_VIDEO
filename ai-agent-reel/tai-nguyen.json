@@ -1,0 +1,223 @@
+{
+ "ghi_chu": "Hình chính: video demo chính thức Gemini agent trên blog.google (14/12/2026), ảnh Zalo AI Summit/Challenge 2026 từ Znews. Ba clip st_* là Pixabay, chỉ PHỤ. Không hình vẽ.",
+ "muc": [
+  {
+   "key": "st_tay_dt",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand typing smartphone",
+    "woman typing on smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: tay/mặt người thật cầm điện thoại, nhắn tin (cut nguoi=True). Hình PHỤ, không phải hình của Gemini",
+   "tranh": "logo hãng, chữ nước ngoài to"
+  },
+  {
+   "key": "gm_viec_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 1: Gemini nhận hai rồi ba việc xếp hàng (Call the pharmacy / Check emails / Order paper towels), \"Working on it\"",
+   "tu_tai": "gem_2 (vega_blog_inline2) 0.3s dài 3.4s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "st_goi_dien",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman talking on phone",
+    "man phone call"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: người thật nói chuyện điện thoại (hình PHỤ cho \"gọi điện\")",
+   "tranh": "logo, chữ nước ngoài to"
+  },
+  {
+   "key": "gm_thu_a",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 5: Gemini đang làm việc với Gmail (biểu tượng Gmail, \"Checking emails\")",
+   "tu_tai": "gem_1 (vega_blog_inline1) 7.0s dài 2.2s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_tiem",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 2: Gemini tìm tiệm gần nhà, liệt kê giờ mở cửa",
+   "tu_tai": "gem_1 17.8s dài 3.0s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_sao",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 3: biểu tượng Gemini sáng lên",
+   "tu_tai": "gem_1 0.0s dài 2.6s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_cam_1",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 4: Gemini Live nhìn qua camera điện thoại (balo, áo mưa)",
+   "tu_tai": "gem_1 20.0s dài 4.0s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "z_hoi_truong",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 5: hội trường Zalo AI Summit 2026 (ảnh thật của đúng sự kiện)"
+  },
+  {
+   "key": "z_gs_minh",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 6: GS.TS Nguyễn Lê Minh phát biểu tại Zalo AI Summit 2026"
+  },
+  {
+   "key": "gm_cam_2",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 6: Gemini Live trả lời bằng chữ trên hình camera",
+   "tu_tai": "gem_1 24.0s dài 4.0s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "z_slide_lifemate",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 7: slide \"LifeMate | Task Definition\" tại Zalo AI Challenge 2026: agent phải quyết định gọi công cụ nào"
+  },
+  {
+   "key": "gm_ban_do",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 7: Gemini mở Google Maps làm việc",
+   "tu_tai": "gem_1 15.5s dài 2.4s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_lich",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 7: Gemini thêm sự kiện vào Google Calendar (làm xong việc)",
+   "tu_tai": "gem_1 11.0s dài 1.8s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_chao",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 8: Gemini nhắn \"Good morning\" rồi hỏi có soạn thư không (chatbot kiểu trả lời)",
+   "tu_tai": "gem_1 2.0s dài 3.2s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_do_cam",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 9: \"nhìn\": camera Gemini Live quét thùng thực phẩm",
+   "tu_tai": "gem_3 (vega_blog_inline3) 2.0s dài 5.0s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_do_sheet",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 9: \"xem kết quả\": Gemini làm xong bảng tính",
+   "tu_tai": "gem_3 7.0s dài 2.2s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_do_thu",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 2: Gemini soạn thư Gmail có nút gửi",
+   "tu_tai": "gem_3 9.0s dài 4.0s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "z_trustedai",
+   "loai": "anh",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 10: đội TrustedAI nhận giải nhất LifeMate, Zalo AI Challenge 2026"
+  },
+  {
+   "key": "gm_cam_3",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 10: khung trắng khoanh cây dù, Gemini nói còn thiếu cây dù",
+   "tu_tai": "gem_1 28.0s dài 6.0s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_yes",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 11: người dùng trả lời \"yes!\" (1-tap approval)",
+   "tu_tai": "gem_1 5.0s dài 2.2s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "gm_thu_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Câu 11: bản thư nháp có nút Send chờ bạn bấm",
+   "tu_tai": "gem_1 9.0s dài 3.2s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  },
+  {
+   "key": "st_tra_tien",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "paying with smartphone QR code",
+    "scan qr code payment shop"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 11: ngón tay người thật bấm xác nhận trên điện thoại (hình PHỤ cho \"gửi tin hay trả tiền\")",
+   "tranh": "logo ngân hàng/thẻ lớn"
+  },
+  {
+   "key": "gm_viec_b",
+   "loai": "clip",
+   "nguon": [
+    "tu-tai"
+   ],
+   "can": "Thẻ cuối: ba việc đã xếp xong, Gemini \"Working on it\" (gần giống hình đầu)",
+   "tu_tai": "gem_2 3.0s dài 3.0s, cắt bằng ffmpeg từ video demo chính thức trên blog Google"
+  }
+ ]
+}

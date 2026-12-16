@@ -108,6 +108,9 @@ def preflight(topic, scenes, conf):
         errors += ['%s: %s' % (label, detail) for good, label, detail in short_rules(scenes, conf) if not good]
         # luật 11: còn câu D/S thì dừng TRƯỚC khi tốn credit giọng đọc
         errors += ['%s: %s' % (label, detail) for good, label, detail in nguon_rules(topic, scenes) if not good]
+        # luật hình chứng minh (16/12/2026): mỗi câu phải ghi hình cho thấy điều gì, trước khi tốn credit
+        from check import hinh_rules
+        errors += ['%s: %s' % x for x in hinh_rules(topic, scenes)[0]]
     if errors:
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 

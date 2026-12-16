@@ -65,6 +65,12 @@ CONF = dict(
     # 'doan' người xem được đoán hoặc tự xếp hạng, 'loi-ich' thấy lợi ích ngay trong 3 giây.
     mo_dau='',
     mo_dau_canh='',                # người xem THẤY gì ở giây 0, ~1,5 và tới giây 3 (tả bằng lời)
+    # Luật payoff 2 giây đầu (16/12/2026): kết quả hoặc hình đáng xem nhất của video phải hiện trong 2 giây đầu,
+    # không để dành tới cuối. Tả bằng lời: hình/kết quả nào, hiện ở giây mấy.
+    payoff_2s='',
+    # Luật mời thử (16/12/2026): đề tài cho người xem tự thử trên máy của mình thì câu cuối mời họ thử rồi
+    # bình luận kết quả. Đặt True chỉ khi đề tài thật sự thử được; khi đó câu cuối phải có chữ "thử".
+    cho_thu=False,
 )
 
 

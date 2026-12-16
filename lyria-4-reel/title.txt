@@ -1,0 +1,7 @@
+Google ra mắt Lyria 4, mô hình nhạc AI vạch sẵn bố cục bài hát trước khi tạo từng nốt #Lyria4 #NhacAI
+
+Bản kế hoạch có mốc thời gian nên bạn chỉnh riêng được một đoạn, một nhạc cụ hay lời mà giữ nguyên phần còn lại. Mỗi bài tạo ra hoặc sửa đều gắn dấu SynthID.
+
+Nhạc AI giờ có dàn ý trước, và có dấu để kiểm tra sau.
+
+#Google

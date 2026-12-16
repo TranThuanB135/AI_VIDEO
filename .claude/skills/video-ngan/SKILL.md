@@ -135,7 +135,10 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    vào engine theo `references/giao-dien.md`.
 9. **Chú thích (`title.txt`) dưới 380 ký tự**, tính cả dấu cách, xuống dòng, hashtag và emoji
    (emoji tính 2). Facebook chỉ tích "chú thích chất lượng cao" ở 10–400 ký tự và chưa rõ cách đếm emoji;
-   một reel 15/12 dưới 400 theo cách mình đếm vẫn trượt. Đếm bằng máy, không ước bằng mắt.
+   một reel 15/12 dưới 400 theo cách mình đếm vẫn trượt. **16/12: bài Azure 332 ký tự (trong 10–400, kể cả khi
+   bỏ hashtag còn 296) vẫn báo "Viết chú thích dài từ 10-400 ký tự", nên độ dài một mình KHÔNG phải nguyên nhân
+   đã biết.** Meta không công bố cách chấm (đã tìm). Chưa có bài nào được biết là đạt để so; khi chủ thấy một bài
+   có dấu tích, gửi `title.txt` của nó để so với bài trượt trước khi đổi luật. Đếm bằng máy, không ước bằng mắt.
    Quá dài thì bớt hashtag rồi mới cắt câu giữa; giữ nguyên câu mở. **Không có dòng nguồn trong `title.txt`.**
    `check.py`, `run.py` và `fbcheck.py` đều chặn trên 380. **Khuôn `title.txt`:** dòng 1 là **tiêu đề ngắn** (+ 0–1 emoji +
    2–3 hashtag), dòng trắng, 2–3 câu mô tả, dòng trắng, một câu chốt, hashtag còn lại; tổng cả tệp tối đa 5 hashtag.
@@ -148,6 +151,12 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
     đã **bỏ**. Câu hỏi tu từ trong thân bài vẫn được, miễn không đòi người xem trả lời. `check.py`, `run.py` và
     `fbcheck.py` chặn các mẫu rõ: câu cuối kết bằng "?", "bình luận", "comment", "thả tim", "thả cảm xúc",
     "chia sẻ cho/với...", "share", "tag", "gắn thẻ", "bỏ phiếu", "bạn có dám/muốn...", "chọn A hay B".
+    **Ngoại lệ duy nhất (chủ chốt 16/12/2026, xem luật "Mời thử" ở mục Móc câu):** đề tài cho người xem tự thử trên máy
+    mình (`conf(cho_thu=True)`) thì **câu cuối của lời đọc** được mời "thử rồi bình luận kết quả của bạn". Máy chỉ miễn
+    đúng chữ "bình luận"/"comment" trong câu cuối có chữ "thử"; chia sẻ, tag, thả tim, bỏ phiếu, hỏi có/không vẫn chặn,
+    và câu cuối vẫn không được kết bằng dấu hỏi. **Rủi ro đã biết:** Meta xếp việc đòi bình luận vào nhóm câu mồi tương tác
+    có thể bị hạ phân phối; ngoại lệ này là quyết định của chủ để thử trên đề tài thử được, và chưa có số liệu cho thấy nó lợi hơn hại.
+    `title.txt` vẫn không được xin bình luận.
 11. **Mỗi câu lời đọc phải đối chiếu nguồn chính trước khi dựng** (chủ chốt 16/12/2026). Nguồn chính là trang chính thức
     (trang trạng thái, blog hãng, thông cáo) hoặc báo lớn; bài tổng hợp chỉ để tìm đường tới nguồn chính. `research.md`
     có bảng từng câu với cột **Nguồn** (tên trang, URL, ngày đăng) và cột **Mức**. **Đây là MỘT cách phân loại duy nhất** cho
@@ -249,8 +258,10 @@ Zack D. Films, FactTechz). Mỗi dòng dưới đây là một mục trong "LU�
 
 Máy không kiểm được hết: **cú đảo ở câu kết** (ví dụ "Máy bay thì không sao, ví của bạn mới có sao")
 và **hình cuối gần giống hình đầu** để người xem lỡ xem lại. Hai việc này người viết tự đọc lại.
-Phụ đề của họ nằm ở khoảng 3/4 chiều cao; trên Reels phần đó bị giao diện Facebook che, nên giữ
-phụ đề ở đáy vùng an toàn như `reel.js` đang làm (sát y=1248).
+Phụ đề của họ nằm ở khoảng 3/4 chiều cao. Từ 16/12/2026 phụ đề của Dealy cũng nằm ở **phần tư dưới** khung
+(đáy chữ cách đáy khung 430 px, khối chữ khoảng y=1330–1490), chủ chốt sau khi xem bản Bluetooth trên điện thoại.
+Không còn thanh tiến độ vàng ở trên cùng; góc trên bên phải là **logo Dealy**, chỉ chữ "d" quay chậm
+(`reel.js`, `RL_LOGO`; tệp gốc `doc/assets/dealy-stacked-dark.svg`).
 
 ### Móc câu (`check.py` và `run.py` chặn)
 
@@ -259,6 +270,25 @@ phụ đề ở đáy vùng an toàn như `reel.js` đang làm (sát y=1248).
 - Trước khi gửi duyệt, khai `conf(hook_q='người xem thắc mắc gì sau câu 1', answer_at=<câu số mấy trả lời>)`.
   Đáp án nằm ở câu 1 hoặc 2 thì **viết lại**. Máy chỉ kiểm được số từ và số câu; việc câu 1 có lỡ nói
   đáp án hay không thì người viết phải tự đọc lại.
+- **Luật payoff 2 giây đầu (chủ chốt 16/12/2026).** Kết quả hoặc hình đáng xem nhất của video phải hiện trong **2 giây đầu**,
+  không để dành tới cuối. Lý do (một reel, chưa phải quy luật): "Nhỏ một giọt nước lên màn hình" đạt 1.279 view, người xem
+  trung bình chỉ ở lại 5 giây trên 37 giây, 0 bình luận, 0 chia sẻ; người xem bỏ đi trước khi thấy kết quả. Cách làm: mở bằng
+  **kết quả** (vết nước loang trên màn hình, đồng hồ đã nhảy sang giờ sai), rồi dùng câu 1 để nói đó là gì, sau đó mới kể
+  cách đến được đó. Khai `conf(payoff_2s='hình/kết quả nào hiện ở giây 0-2')`; `check.py` báo LƯU Ý nếu thiếu khai báo hoặc hình
+  giây 0 là ảnh tĩnh. Máy không biết hình nào đáng xem nhất, người viết tự mở video xem 2 giây đầu. Luật này **không** thay luật
+  `mo_dau` và "giây 0 có tay người thật": kết quả cũng nên có người hoặc vật thật trong khung. **Còn lưu ý:** số liệu là một
+  video, nên chưa kết luận được "payoff sớm là nguyên nhân"; ghi kết quả của 2–3 reel mở theo luật này vào `VIDEOS.md` rồi mới nâng thành luật cứng.
+- **Luật mời thử (chủ chốt 16/12/2026).** Khi đề tài cho người xem **tự thử trên máy mình** (nhỏ giọt nước, bật một cài đặt,
+  gõ một lệnh, mở một menu), đặt `conf(cho_thu=True)` và viết **câu cuối** mời họ thử rồi kể kết quả, ví dụ "Bạn thử trên máy
+  mình rồi bình luận xem nó ra sao." Câu cuối phải có chữ "thử" và **không** kết bằng dấu hỏi. Đề tài không thử được (tin tức,
+  lịch sử, sự cố của hãng) thì **không** dùng luật này và vẫn kết bằng câu chốt như luật 10. Lý do: cùng reel giọt nước có 0 bình
+  luận; người xem làm được điều được nói tới thì mới có chuyện để nói. Ngoại lệ của luật 10 áp dụng ở đây và chỉ ở đây.
+- **4 giây đầu (16/12/2026, chủ báo người xem bỏ trước giây thứ 4; CHƯA có số liệu Insights để xác nhận nguyên nhân, đây là
+  giả thuyết từ việc xem lại 4 giây đầu của Lyria 4 và Bluetooth):** (1) hình đầu tiên phải là **chính vật hoặc chính màn hình
+  của câu 1**, không phải clip kho chung chung (Bluetooth mở bằng bàn tay cầm điện thoại, không thấy biểu tượng Bluetooth nào);
+  (2) câu 1 nói điều **người xem thấy ngay trên hình**, không đợi tới câu 3 mới thấy vật chính; (3) giây 0–1 đã có chuyển
+  động mạnh hoặc chữ nhận ra được, không để 2 giây đầu là cảnh nền mờ. Khi có số liệu 3 giây của các reel đã đăng
+  (`VIDEOS.md`), so reel mở bằng chính vật với reel mở bằng cảnh chung rồi mới thành luật cứng.
 - Ví dụ hỏng thật: "Bạn tưởng mạng quốc tế bay qua vệ tinh, nhưng khoảng 99% đang đi dưới đáy biển"
   (nói luôn đáp án); "Quên bật chế độ máy bay thì máy bay gần như chắc chắn không rơi" (như trên);
   "Quên chế độ máy bay, chuyến bay có gặp nguy không?" (bản 3: câu hỏi chung, không có tình huống).
@@ -295,6 +325,35 @@ Sâu **không** là dài hay nhiều số. Sâu là người xem hiểu **vì sa
 Bài học từ reel Microsoft + Meta: bản đầu ngắn (41 giây) và v5 kể sâu hơn (119 giây: cái gì hỏng, vì sao lan, bao lâu, hậu quả bằng số),
 nhưng chính v5 lộ ra 8 câu D và 2 câu S vì bước tự đọc lại nguồn bị làm sau khi đã viết xong lời đọc. Sâu mà không đúng thì vô nghĩa: **mức T trước, chiều sâu sau**.
 `check.py` chỉ nhắc (LƯU Ý) khi lời đọc có chữ chung chung như "sự cố lớn", "ảnh hưởng nghiêm trọng"; phần còn lại người viết tự đọc.
+
+### Hình chứng minh: mỗi câu có hình cho thấy đúng điều nó nói (chủ chốt 16/12/2026: "hình ảnh phải xác nghĩa, làm dẫn chứng")
+
+Hình thật của đúng đề tài **chưa đủ**: hình phải **chứng minh điều câu đang đọc**. Câu nói "kế hoạch có đoạn, nhịp, nhạc cụ, lời" thì hình là đồ họa liệt kê đúng những thứ đó;
+câu nói "chỉnh riêng một đoạn" thì hình là sóng âm có hai mốc và chỉ vùng giữa được làm lại. Người ngồi cạnh laptop, tay trên đàn, nền màu trừu tượng là hình **cùng chủ đề** nhưng không chứng minh gì.
+
+1. **Bảng `research.md` có thêm hai cột** (sau cột nguồn): `Hình chứng minh điều gì` (mỗi hình trong câu đó, tên khóa hình + điều NÓ CHO THẤY, đọc từ chính khung hình, không đoán theo tên file) và `Kết luận hình`:
+   - **chứng minh**: hình cho thấy đúng điều câu nói (số, nhãn, hành động, mốc có thật trên hình);
+   - **một phần**: chỉ chứng minh một vế (ghi vế nào thiếu);
+   - **chung**: hình cùng chủ đề, không chứng minh điều câu nói.
+2. **Câu nào kết luận `chung` (và không phải câu K) phải được sửa trước bước gen giọng**, theo thứ tự: (a) tìm hình chứng minh trong nguồn chính (trang, video demo, tập hướng dẫn, trang sản phẩm liên quan);
+   (b) sửa hoặc thay câu thành điều có hình chứng minh (ưu tiên: gộp câu lặp ý, thay bằng câu có dữ kiện mới và có hình); (c) nếu nguồn thực sự không có hình thì ghi lý do trong `research.md` để chủ quyết, **không** lấp bằng clip kho hay hình vẽ.
+3. Hình **không đúng loại dữ liệu** (demo kiểm tra ảnh đi kèm câu nói về âm thanh) chỉ được ghi `một phần` kèm ghi chú nói rõ chỗ lệch.
+4. Hình có cả khung rộng 16:9 (giao diện, sóng âm, đồ họa nhiều chữ) phải **xem lại ở khổ dọc**: nếu cắt mất chữ hoặc mốc chứng minh thì dựng khung dọc (hình đủ rộng đặt giữa, nền mờ cùng hình), không để cắt giữa.
+5. **Mỗi lần sửa lời đọc thì rà lại cả cột hình**; câu mới nào cũng phải có dòng riêng.
+
+`check.py` và `run.py` kiểm được **phần cấu trúc** (`hinh_rules`): bảng phải có cột `Hình chứng minh điều gì` và `Kết luận hình`; mỗi câu phải có mô tả và kết luận hợp lệ (chứng minh / một phần / chung), thiếu thì **HỎNG và `run.py` chặn trước khi tốn credit**.
+Máy chỉ **nhắc (LƯU Ý)** khi một câu không phải câu K mà kết luận `chung`, hoặc khi một hình dùng trong câu không được nhắc tên trong ô của câu đó.
+Máy **không kiểm được** hình có thật sự cho thấy điều đó: người viết phải mở `nhap.mp4` hoặc từng clip và xem, rồi mới ghi `chứng minh`. Điền `chứng minh` mà chưa xem hình là lỗi hơn là bỏ trống.
+
+Ví dụ (reel Lyria 4, 16/12/2026):
+
+| Câu | Hình | Kết luận |
+|---|---|---|
+| "Bản kế hoạch chia bài thành các đoạn... kèm tốc độ nhịp, nhạc cụ và lời" | đồ họa chính thức "Song Plan" liệt kê duration, bpm 92, Verse/Pre-Chorus/Chorus có mốc giờ và lời | chứng minh |
+| "Bạn chỉnh riêng được một đoạn" | video chính thức: hai mốc 01:04:02 và 01:12:36, chỉ vùng giữa được tạo lại, phần còn lại xám | chứng minh |
+| "Mỗi bài đều gắn dấu SynthID, ai cũng kiểm tra được bằng app Gemini" | video chính thức app Gemini báo "SynthID watermark was detected", nhưng demo dùng ảnh | một phần (loại dữ liệu lệch) |
+| "Google nói các mô hình nhạc AI đầu tiên làm đúng vậy" | không có hình của mô hình đời trước trong nguồn; chỉ có khung gõ lệnh của Lyria | một phần (không có hình thật của vế "đời trước") |
+| câu cũ "Bản kế hoạch ấy luôn giữ cấu trúc và mốc thời gian" | chỉ có hình người làm nhạc | chung → bỏ câu, dồn ý vào câu đáp án có hình |
 
 ### Dữ kiện (`check.py` chặn)
 
@@ -395,7 +454,7 @@ python run.py ../<ten> --only deliver      # giao hàng + tự chạy fbcheck.py
 gần cuối mỗi beat, ghép thành `output/_nhap/<chu-de>/xem-thu.jpg`, đo sẵn độ sáng và viền đen. `--video` ra
 `output/_nhap/<chu-de>/nhap.mp4`. Nháp mới đè nháp cũ; bản giao thì không bao giờ bị đè.
 
-**Thứ tự chặn trước khi tốn credit:** `research.md` có bảng `Mức` và không còn câu D/S (luật 11) → `check.py` sạch → báo con số credit → chủ duyệt → mới chạy giọng.
+**Thứ tự chặn trước khi tốn credit:** `research.md` có bảng `Mức` và không còn câu D/S (luật 11) → cột hình chứng minh đủ, không còn câu `chung` → `check.py` sạch → báo con số credit → chủ duyệt → mới chạy giọng.
 
 **Chạy từng bước bằng `--only`**, đừng chạy một mạch, để báo chủ dự án theo mốc của lô:
 danh sách móc câu + kịch bản + `research.md` → bản nháp chuyển động cả lô → thời lượng thật + credit còn lại
@@ -447,6 +506,7 @@ Rồi chấm thêm bảng bắt buộc dưới đây. Mục nào trượt thì s
 - [ ] Mỗi số liệu có nguồn đọc được.
 - [ ] **Mỗi câu lời đọc có dòng trong bảng `research.md` với nguồn chính** (trang chính thức hoặc báo lớn), ngày đăng và
       **Mức T**; không còn câu D (chưa đọc lại) hay S (suy luận viết như sự thật) (luật 11).
+- [ ] **Hình chứng minh** (luật hình chứng minh): bảng `research.md` có cột `Hình chứng minh điều gì` và `Kết luận hình` cho từng câu; mọi câu không phải câu K đều `chứng minh` hoặc `một phần` có ghi vế thiếu; **không còn câu `chung`** (đã sửa lời hoặc tìm hình); đã xem từng hình ở khổ dọc, chữ và mốc chứng minh không bị cắt.
 - [ ] **Kể một mạch**: cái gì hỏng, vì sao lan, hậu quả bằng số; không chữ chung chung, không nhồi nhiều sự kiện.
 - [ ] **Không có hình của sự kiện khác** và không hình AI sinh; hình chung đã ghi "chung, không phải ảnh sự cố" trong `research.md`.
 - [ ] **Credit**: đã báo con số chính xác (cả thẻ cuối) và được duyệt trước khi chạy giọng; lời đọc đã chốt (luật 12).
@@ -458,7 +518,8 @@ Chất lượng video của Facebook:
 - [ ] Không đăng lại nội dung đã đăng; MP4.
 - [ ] Nhịp 1,5–2 giây một cảnh, không cảnh tĩnh quá 3 giây.
 - [ ] Chú thích dưới 380 ký tự, không link, không câu mồi (xin thích, lưu, gửi, theo dõi, bình luận theo mẫu).
-- [ ] **Lời đọc, thẻ cuối và chú thích kết bằng câu chốt**, không hỏi có/không, không đòi bình luận, thả tim, chia sẻ, tag.
+- [ ] **Lời đọc, thẻ cuối và chú thích kết bằng câu chốt**, không hỏi có/không, không đòi bình luận, thả tim, chia sẻ, tag (ngoại lệ: đề tài thử được, `cho_thu=True`, câu cuối lời đọc mời thử rồi bình luận).
+- [ ] Kết quả hoặc hình đáng xem nhất nằm trong 2 giây đầu và đã khai `payoff_2s`.
 
 ## 6. Ba cái bẫy đã gặp thật
 

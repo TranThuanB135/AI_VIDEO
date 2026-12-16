@@ -127,6 +127,9 @@ ENGAGE = re.compile(
     r'bạn có (?:dám|muốn)[^.?!\n]*|chọn [^.?!\n]{1,40} hay [^.?!\n]{1,40})', re.IGNORECASE)
 
 
+THU = re.compile(r'\bthử\b', re.IGNORECASE)
+
+
 def engage_hits(text):
     """Các cụm xin tương tác tìm thấy trong text (rỗng nếu sạch)."""
     return sorted({m.group(0).strip() for m in ENGAGE.finditer(unicodedata.normalize('NFC', text or ''))})
@@ -147,6 +150,12 @@ def bait_rules(S, CONF, title=''):
                     ('"%s"' % last) if ends_with_question(last) else 'câu cuối: "%s"' % last))
     spoken = ' '.join(x['show'] for x in S) + ' ' + ' / '.join(CONF.get('cta') or [])
     hits = engage_hits(spoken)
+    # Luật mời thử (16/12/2026): đề tài cho tự thử (conf cho_thu=True) thì CÂU CUỐI được mời "thử rồi bình luận
+    # kết quả". Chỉ miễn đúng chữ bình luận/comment trong câu cuối có chữ "thử"; chia sẻ, tag, thả tim, bỏ phiếu vẫn chặn.
+    if CONF.get('cho_thu') and sens and THU.search(sens[-1][0]):
+        rest = ' '.join(x['show'] for x in S).replace(sens[-1][0], ' ') + ' ' + ' / '.join(CONF.get('cta') or [])
+        hits = sorted(set(engage_hits(rest)) | {h for h in engage_hits(sens[-1][0])
+                                                 if not re.fullmatch(r'bình luận|comment', h, re.IGNORECASE)})
     res.append((not hits, 'lời đọc và thẻ cuối không xin tương tác (bình luận, thả tim, chia sẻ, tag, hỏi có/không)',
                 ', '.join('"%s"' % h for h in hits)))
     if title:
@@ -215,6 +224,88 @@ def nguon_rules(topic, S):
     if not (bad or ds):
         res.append((True, label, '%d dòng, 0 câu D/S' % len(rows)))
     return res
+
+
+# ── Luật hình chứng minh (chủ chốt 16/12/2026: "hình ảnh phải xác nghĩa, làm dẫn chứng cho đúng câu đang đọc") ──
+# research.md phải có hai cột ngoài "Mức": "Hình chứng minh điều gì" (mỗi hình cho thấy điều gì) và "Kết luận hình"
+# (chứng minh / một phần / chung). Câu nào chỉ có hình chung thì phải sửa lời hoặc tìm hình TRƯỚC khi gen giọng.
+# Máy kiểm được: cột có đủ, mỗi câu có mô tả và kết luận hợp lệ, mỗi cut trong script.py được nhắc tên trong ô của câu đó,
+# số câu "chung" (không phải câu K). Máy KHÔNG kiểm được hình có thật sự cho thấy điều đó: người viết phải mở hình xem.
+HINH_COL, KETLUAN_COL = 'hình chứng minh', 'kết luận hình'
+KETLUAN_OK = ('chứng minh', 'một phần', 'chung')
+
+
+def research_hinh(text):
+    """Đọc bảng "từng câu" trong research.md: bảng có cột "Mức" và cột "Hình chứng minh...".
+    Trả về [(ô đầu, mức, ô hình hoặc None nếu thiếu cột, kết luận hoặc None nếu thiếu cột)]; bảng không có cột hình bị bỏ qua."""
+    tables, cur, cols = [], None, None
+    for ln in (text or '').splitlines():
+        if not ln.lstrip().startswith('|'):
+            cols, cur = None, None
+            continue
+        cells = [c.strip() for c in ln.strip().strip('|').split('|')]
+        plain = [re.sub(r'[*`]', '', c).strip().lower() for c in cells]
+        if cols is None:
+            if 'mức' in plain:
+                h = [i for i, c in enumerate(plain) if c.startswith(HINH_COL)]
+                k = [i for i, c in enumerate(plain) if c.startswith(KETLUAN_COL)]
+                cols = (plain.index('mức'), h[0] if h else None, k[0] if k else None)
+                cur = []
+                tables.append((cols, cur))
+            continue
+        if re.fullmatch(r'[-: ]*', ''.join(cells)):
+            continue
+        lv, h, k = cols
+        m = re.match(r'[*`\s]*([TDSK])(?![A-Za-zÀ-ỹ])', cells[lv]) if lv < len(cells) else None
+        cur.append((cells[0][:40], m.group(1) if m else '?',
+                    cells[h] if h is not None and h < len(cells) else None,
+                    re.sub(r'[*`]', '', cells[k]).strip().lower() if k is not None and k < len(cells) else None))
+    for cols, rows in tables:
+        if cols[1] is not None:
+            return rows
+    return []
+
+
+def _nhac_ten(key, cell):
+    """Khóa hình có được nhắc trong ô không: đủ khóa, hoặc phần sau tiền tố (ly_hero_a -> hero_a)."""
+    c = cell.lower()
+    k = key.lower()
+    return k in c or ('_' in k and k.split('_', 1)[1] in c)
+
+
+def hinh_rules(topic, S):
+    """Trả về (hong, luu): hai danh sách (nhãn, chi tiết). HỎNG chặn run.py trước khi tốn credit; LƯU Ý chỉ nhắc."""
+    label = 'research.md: cột "Hình chứng minh điều gì" và "Kết luận hình" cho từng câu (luật hình chứng minh)'
+    path = os.path.join(topic, 'research.md')
+    if not os.path.exists(path):
+        return [(label, 'thiếu research.md')], []
+    with io.open(path, encoding='utf-8-sig') as f:
+        rows = research_hinh(f.read())
+    sens = [(a, b) for a, b, outro in sentences_full(S) if not outro]
+    if not rows or all(r[2] is None for r in rows):
+        return [(label, 'bảng chưa có cột "Hình chứng minh điều gì": mỗi câu ghi từng hình cho thấy điều gì (SKILL.md, luật hình chứng minh)')], []
+    if all(r[3] is None for r in rows):
+        return [(label, 'bảng chưa có cột "Kết luận hình" (chứng minh / một phần / chung)')], []
+    hong, luu = [], []
+    rows = rows[:len(sens)]
+    for i, (cell0, lv, hinh, kl) in enumerate(rows, 1):
+        if not hinh or len(hinh) < 8:
+            hong.append((label, 'câu %d chưa ghi hình chứng minh điều gì' % i))
+        if not kl or not any(kl.startswith(x) for x in KETLUAN_OK):
+            hong.append((label, 'câu %d: "Kết luận hình" phải bắt đầu bằng chứng minh / một phần / chung (đang là "%s")' % (i, (kl or '')[:30])))
+        elif kl.startswith('chung') and lv != 'K':
+            luu.append(('câu %d chỉ có hình chung (không phải câu K)' % i,
+                        'sửa lời hoặc tìm hình chứng minh trước khi gen giọng; không có hình trong nguồn thì ghi lý do và chủ quyết'))
+        b = sens[i - 1][1] if i - 1 < len(sens) else None
+        if b and hinh:
+            keys = [c.get('clip') or c.get('img') for c in (b.get('cuts') or []) if (c.get('clip') or c.get('img'))]
+            keys += [x for x in (b.get('clip'), b.get('img')) if x]
+            miss = [k for k in dict.fromkeys(keys) if not _nhac_ten(k, hinh)]
+            if miss:
+                luu.append(('câu %d: hình chưa được mô tả trong cột chứng minh' % i, ', '.join(miss)))
+    if len(rows) < len(sens):
+        hong.append((label, '%d dòng / %d câu' % (len(rows), len(sens))))
+    return hong, luu
 
 
 def generic_phrases(S):
@@ -308,6 +399,26 @@ def open_rules(S, CONF):
                 'hình đổi trước giây %.0f (giây 0,5 khác giây 3)' % OPEN_SWITCH_MAX,
                 '%d hình trong 3 giây đầu, hình 2 bắt đầu ở ~%s giây'
                 % (n_open, ('%.1f' % sw) if sw is not None else '?')))
+    return res
+
+
+def payoff_rules(S, CONF):
+    """Luật payoff 2 giây đầu và luật mời thử (16/12/2026). Chỉ cảnh báo (LƯU Ý), không chặn: máy không biết hình nào là
+    đáng xem nhất, chỉ kiểm được người viết đã khai và hình đầu có chuyển động. Trả về danh sách (đạt?, nhãn, chi tiết)."""
+    res = []
+    full, V = sentences_full(S), visuals(S)
+    if not full or not V:
+        return res
+    pay = (CONF.get('payoff_2s') or '').strip()
+    res.append((len(pay.split()) >= 6, 'kết quả/hình đáng xem nhất đã khai nằm trong 2 giây đầu',
+                pay or "thiếu conf(payoff_2s='hình hoặc kết quả nào hiện ở giây 0-2')"))
+    res.append((V[0]['kind'] in ('clip', 'own') and not V[0]['static'],
+                'hình giây 0-2 là cảnh chuyển động (nơi payoff hiện)', '%s' % (V[0]['key'] or 'scene.js')))
+    last = full[-1][0]
+    if CONF.get('cho_thu'):
+        res.append((bool(THU.search(last)), 'đề tài thử được: câu cuối mời người xem thử (có chữ "thử")', '"%s"' % last))
+    else:
+        res.append((True, 'mời thử: đề tài này không đánh dấu cho_thu (không bắt buộc)', 'đặt conf(cho_thu=True) nếu người xem tự thử được'))
     return res
 
 
@@ -535,6 +646,15 @@ def check_script(topic):
     if short:
         for good, label, detail in nguon_rules(topic, S):
             ck(good, label, detail)
+        h_hong, h_luu = hinh_rules(topic, S)
+        for label, detail in h_hong:
+            ck(False, label, detail)
+        for label, detail in h_luu:
+            warn(False, label, detail)
+        if not h_hong:
+            ck(True, 'research.md: mỗi câu có hình chứng minh điều gì (luật hình chứng minh)', '%d lưu ý' % len(h_luu))
+        for good, label, detail in payoff_rules(S, CONF):
+            warn(good, label, detail)
         gp = generic_phrases(S)
         warn(not gp, 'lời đọc không dùng chữ chung chung (chiều sâu: nói tên, số, cơ chế cụ thể)', ', '.join('"%s"' % g for g in gp))
         # Dòng đầu title.txt phải là một tiêu đề ngắn (cùng ngưỡng với skill tieu-de, nguồn: quydinh.py)
