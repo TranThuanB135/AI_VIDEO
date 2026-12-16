@@ -7,7 +7,10 @@ description: Dựng video ngắn 10-140 giây khổ dọc 9:16 cho Facebook Reel
 
 Cùng engine với phim tài liệu (`doc/`) nhưng chạy ở **chế độ `kind='short'`**.
 Đọc `doc/README.md` mục "Video ngắn" trước khi gõ lệnh.
-Mẫu để chép: **`bill-gia-reel/`** (reel đầu tiên theo luật **3 giây đầu** 13/12/2026: giây 0 là tay người thật,
+Mẫu mới nhất (16/12/2026, đạt `check.py` đủ 58 mục, hình thật, không vẽ): **`ai-agent-reel/`**. Dạng tin sự kiện dài:
+`meta-microsoft-sap-v5-reel/` (119 giây, hình thật là ảnh chụp trang trạng thái; làm với 4 mục `check.py` được miễn theo
+chủ duyệt, xem `references/de-xuat-tin-su-kien.md`).
+Mẫu cũ để chép cách mở đầu: **`bill-gia-reel/`** (reel đầu tiên theo luật **3 giây đầu** 13/12/2026: giây 0 là tay người thật,
 3 hình trong 3 giây đầu, 18 hình khác nhau, 0 ảnh tĩnh, mọi hình khai trong `tai-nguyen.json`).
 `an-danh-reel/` bản 2 vẫn đúng luật số hình nhưng **trượt luật 3 giây đầu** (giây 0 là giao diện vẽ, không có người):
 chép cách cắt hình, đừng chép cách mở đầu. Các reel cũ (`may-bay-reel/` bản 4, `photo-reel/`, `charge-reel/`...)
@@ -43,6 +46,21 @@ nào trong đó**, còn chữ dẫn nguồn hiện trong video. Ba luật sau **
    trong thư mục chủ đề làm hồ sơ nội bộ, không hiện ra ngoài. Vì video không ghi tên tác giả, **không dùng ảnh
    có giấy phép bắt buộc ghi tên (CC BY, BY-SA)**: `check.py` báo HỎNG. Dùng CC0, phạm vi công cộng, giấy phép
    Pixabay/Pexels, hoặc ảnh báo chí đã có phép (ghi rõ trong `credits.json`).
+
+### Chủ chốt 16/12/2026 (bổ sung): đúng sự kiện, một mạch, mỗi câu có nguồn chính
+
+Rút ra từ các reel AI Agent, Microsoft + Meta và Siri làm ngày 16/12.
+
+4. **Không dùng hình của sự kiện khác để minh họa sự kiện này.** Ví dụ đã gặp: ảnh thẻ lên máy bay viết tay của
+   vụ CrowdStrike 7/2024 cho vụ Azure 12/2026; ảnh "Facebook down" 2021 cho vụ 14/12/2026. Hình không phải của
+   đúng sự kiện chỉ được làm phụ khi là tư liệu chung (phòng máy chủ, sân bay), lời đọc **không nói** như thể
+   đang thấy sự kiện, và `research.md` ghi rõ "chung, không phải ảnh sự cố". **Không dùng hình do AI sinh ra.**
+5. **Nghiên cứu nhiều nguồn, đi sâu, kể MỘT mạch rõ ràng.** Một reel một chuyện, giải thích cụ thể từng bước: cái gì
+   hỏng, vì sao lan ra, hậu quả bằng số (bao nhiêu máy, bao nhiêu chuyến, bao lâu). Tránh chữ chung chung
+   ("sự cố lớn", "ảnh hưởng nghiêm trọng", "gây sốc"), tránh nhồi nhiều sự kiện vào một video. Hai việc xảy ra
+   cùng ngày không tự động thành một reel: cần một sợi nối thật sự, nếu không thì tách hai reel.
+6. **Tiêu đề phải tự nhiên** như người Việt nói, có chủ thể cụ thể, đúng sự thật trong `research.md`, không hỏi,
+   không giật gân sai (xem mục "Tiêu đề" bên dưới).
 
 **Chuẩn hiện hành (chủ chốt 11/12/2026): ảnh thật + hoạt hình gắn lên ảnh + chữ HTML thiết kế rõ ràng.**
 Hai video đầu chỉ có hình khối vẽ bằng mã và phụ đề nhỏ sát đáy; chủ đánh giá quá kém cả hình lẫn nội dung.
@@ -99,7 +117,7 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    đề tài đã qua phần "Trước hết" ở trên — đừng chọn đề tài vì dữ kiện có sẵn.
 2. **Kiểm lại cả dữ kiện cũ trước khi dùng.** Câu văn gọn lại thì dễ sai.
 3. **Hình chính là ảnh/clip thật của đúng đề tài; không vẽ** (xem khối "Chủ chốt 16/12/2026" ở trên). Không còn
-   luật một phần ba hình tự làm, không `own=True`, không `mockup.py`, không sơ đồ vẽ.
+   luật một phần ba hình tự làm, không `own=True`, không `mockup.py`, không sơ đồ vẽ, không hình AI sinh.
    **Không bao giờ nhờ chủ quay hay chụp gì**: mục tiêu là AI tự dựng trọn video (chốt 13/12/2026).
    **Cảnh có người phải là người thật quay**, không vẽ hoạt hình người (chủ chê, chốt 13/12/2026).
 4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
@@ -125,6 +143,17 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
     đã **bỏ**. Câu hỏi tu từ trong thân bài vẫn được, miễn không đòi người xem trả lời. `check.py`, `run.py` và
     `fbcheck.py` chặn các mẫu rõ: câu cuối kết bằng "?", "bình luận", "comment", "thả tim", "thả cảm xúc",
     "chia sẻ cho/với...", "share", "tag", "gắn thẻ", "bỏ phiếu", "bạn có dám/muốn...", "chọn A hay B".
+11. **Mỗi câu lời đọc phải đối chiếu nguồn chính trước khi dựng** (chủ chốt 16/12/2026). Nguồn chính là trang chính thức
+    (trang trạng thái, blog hãng, thông cáo) hoặc báo lớn; bài tổng hợp chỉ để tìm đường tới nguồn chính. `research.md`
+    có bảng từng câu với cột **Nguồn** (tên trang, URL, ngày đăng) và cột **Đã tự đọc lại?**. Câu chưa có nguồn chắc
+    thì **bỏ**, không giữ "cho đủ ý". Nguồn do người khác chuyển lại mà mình chưa tự mở đọc thì ghi rõ là chưa đọc lại
+    và không dùng cho con số hay giờ giấc cụ thể. Lệch múi giờ (UTC, GMT+7) thì quy đổi và ghi trong bảng.
+12. **Mỗi lần tiêu credit phải có chủ duyệt, và con số phải chính xác** (chủ chốt 16/12/2026). Trước khi xin duyệt, chạy
+    ước tính khô cho **toàn bộ** mục giọng gồm cả thẻ cuối (ký tự × 1,15, tính theo từng mục như engine), rồi nói
+    con số đó. Duyệt cho một mức thì đặt `TTS11MAX_BUDGET` đúng mức đó, và dừng báo lại nếu engine tính vượt.
+    Bộ nhớ giọng tính **theo từng mục** (cả câu `say` của một `shot`, thẻ cuối riêng): sửa một chữ là đọc lại
+    cả mục (reel AI Agent sửa một câu tốn lại 667 credit), nên **chốt lời đọc xong mới xin duyệt**. Mỗi lần đọc lại
+    là một lần xin duyệt mới.
 
 ## 3. Làm theo lô 5–7 reel
 
@@ -139,7 +168,7 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
 Chủ vẫn duyệt đủ kịch bản, hình và credit, chỉ là duyệt một lần cho cả lô. Câu hỏi hay lời bàn ý tưởng
 **chưa phải** lệnh làm. Chủ bảo làm **một** reel thì vẫn đi đủ các bước, chỉ là lô có một video.
 
-Mỗi reel: **một ý duy nhất**, 30–45 giây, điều người xem **đang tưởng sai**, một lần **lật ý** giữa bài,
+Mỗi reel: **một ý duy nhất**, 30–45 giây (tin sự kiện kể một mạch có thể tới 140 giây, xem `references/de-xuat-tin-su-kien.md`), điều người xem **đang tưởng sai**, một lần **lật ý** giữa bài,
 một câu **dễ nhớ**, và câu chốt cuối **trả lời đúng tiêu đề** (không hỏi người xem).
 
 ### 3 giây đầu: người xem cần gì để dừng lướt (13/12/2026, `check.py` và `run.py` chặn)
@@ -221,10 +250,13 @@ phụ đề ở đáy vùng an toàn như `reel.js` đang làm (sát y=1248).
 
 ### Tiêu đề (dòng đầu `title.txt`)
 
-Cùng công thức với câu mở: **câu kể, không hỏi**, có **tên riêng hoặc con số** người xem biết
-(Apple, iPhone, Zalo, 3–5 triệu), và một **sự thật ngược** hoặc **điều bị giấu**. Dạng "N mẹo…" là dạng
-yếu nhất trong bản phân tích khoảng 1.200 short: biến mẹo thành một chuyện có vật thật.
-Ví dụ: "Điện thoại không làm rơi máy bay. Nó làm bạn mất 3–5 triệu ✈️".
+**Tự nhiên, như người Việt nói với nhau** (chủ chốt 16/12/2026: có tiêu đề "đã thấy kì cục"). Câu kể, không hỏi,
+có **chủ thể cụ thể** (tên sản phẩm, sự kiện, con số có thật trong `research.md`), nói đúng điều video kể và không
+hơn. Không công thức ép ("sự thật ngược", "điều bị giấu"), không chữ giật ("sốc", "bí mật", "không ngờ"), không
+dấu hỏi, không câu mồi, không dẫn nguồn. Dạng "N mẹo…" yếu nhất: biến mẹo thành một chuyện có vật thật.
+Ví dụ tốt: "Ngày 14/12, Microsoft và Facebook cùng gặp sự cố, nhưng là hai vụ khác nhau".
+Cách đề xuất 3 phương án và checklist đầy đủ nằm ở skill **`tieu-de`** (`.claude/skills/tieu-de/`); chạy nó sau khi
+`research.md` xong và trước khi dựng.
 
 ### Dữ kiện (`check.py` chặn)
 
@@ -238,8 +270,8 @@ Mỗi câu vẫn là **một beat**; beat có `cuts` thì chiếu lần lượt 
 
 ```python
 dict(k='may', head='Google [[vẫn thấy]]',          # chữ của beat đứng suốt câu, không nhảy ở mỗi cut
-     cuts=[dict(clip='mk_khong_luu', own=True),     # cut đầu bắt đầu cùng câu
-           dict(clip='st_dau_chan', at='không lưu')])  # bắt đầu khi đọc tới "không lưu"
+     cuts=[dict(clip='ms_az_card'),                 # cut đầu bắt đầu cùng câu (ảnh/clip thật)
+           dict(clip='st_ms_switch', at='không lưu')])  # bắt đầu khi đọc tới "không lưu"
 ```
 
 Mỗi cut có đúng một trong hai: `clip='khoa'` (đoạn video `assets/clips/khoa.mp4`, `render.py` tự tách
@@ -251,7 +283,8 @@ ngay trên beat. Không tìm thấy cụm `at` thì cut được chia đều tro
 
 Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một khóa (xem `an-danh-reel/tai-nguyen.json`):
 
-- **`"nguon": "mockup"`** + `"canh"`: giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
+- **`"nguon": "mockup"`** + `"canh"` (**ĐÃ BỎ cho reel mới từ 16/12/2026**, `check.py` báo HỎNG hình tự vẽ; phần này chỉ còn
+  để đọc các reel cũ): giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
   `doc/mockup.py` (Pillow, không cần trình duyệt), có nhãn "Hình minh họa". `python mockup.py --list`
   xem các cảnh có sẵn; đề tài mới thì viết cảnh vào một file riêng `doc/canh/<ten_reel>.py` (hàm `draw(t, dur)` + `@scene`,
   tiền tố tên cảnh riêng cho mỗi reel). `mockup.py` tự nạp mọi file trong `doc/canh/`; đồ dùng chung (trang Cài đặt
@@ -372,6 +405,12 @@ Rồi chấm thêm bảng bắt buộc dưới đây. Mục nào trượt thì s
 - [ ] Đã đọc ít nhất ba loại nguồn (video, mạng xã hội, báo), ghi trong `research.md`.
 - [ ] Đủ sáu điều ở mục 1: câu mở, người hoặc góc Việt Nam, vì sao và thế nào, cú lật, vật thật, đổi gì cho người xem.
 - [ ] Mỗi số liệu có nguồn đọc được.
+- [ ] **Mỗi câu lời đọc có dòng trong bảng `research.md` với nguồn chính** (trang chính thức hoặc báo lớn), ngày đăng và
+      "đã tự đọc lại?"; câu chưa có nguồn chắc đã bỏ (luật 11).
+- [ ] **Kể một mạch**: cái gì hỏng, vì sao lan, hậu quả bằng số; không chữ chung chung, không nhồi nhiều sự kiện.
+- [ ] **Không có hình của sự kiện khác** và không hình AI sinh; hình chung đã ghi "chung, không phải ảnh sự cố" trong `research.md`.
+- [ ] **Credit**: đã báo con số chính xác (cả thẻ cuối) và được duyệt trước khi chạy giọng; lời đọc đã chốt (luật 12).
+- [ ] Tiêu đề tự nhiên, đã chạy skill `tieu-de` và chủ chọn một trong ba.
 
 Chất lượng video của Facebook:
 - [ ] 15–140 giây, 1080×1920, khung dọc, không viền.
@@ -397,6 +436,7 @@ Chất lượng video của Facebook:
 - `kich-ban-ngan.md` — móc câu, một ý, khung 8 câu, `say`/`show`, `title.txt`
 - `hoat-hinh.md` — viết `fx` vẽ toàn khung bằng canvas (cách cũ, chỉ khi beat không đáp ứng được)
 - `kiem-tien.md` — điều kiện kiếm tiền của Meta đã đọc trang gốc, và những chỗ còn chưa biết
+- `de-xuat-tin-su-kien.md` — **đề xuất chưa áp dụng**: nới bốn luật (số con số, câu 1, số câu sau đáp án, quy số lớn) cho dạng tin sự kiện
 
 ## 8. Sau khi đăng: đo rồi mới làm lô sau
 

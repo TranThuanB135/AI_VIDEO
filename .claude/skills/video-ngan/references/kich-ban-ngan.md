@@ -107,7 +107,7 @@ Meta coi là câu tương tác và nói sẽ giảm phân phối, kể cả lờ
 ## `title.txt`
 
 ```
-<Câu kể có tên riêng hoặc con số, sự thật ngược; không hỏi> #tag1 #tag2 #tag3
+<Câu kể tự nhiên, có chủ thể cụ thể (tên riêng hoặc con số có thật); không hỏi> #tag1 #tag2 #tag3
 
 <2–3 dòng mô tả, chỉ nêu điều có trong video và có trong research.md>
 
