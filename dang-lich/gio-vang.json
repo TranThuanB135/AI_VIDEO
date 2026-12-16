@@ -1,6 +1,6 @@
 {
-  "_CANH_BAO": "TẤT CẢ GIÁ TRỊ TRONG TỆP NÀY LÀ GIỮ CHỖ, KHÔNG PHẢI SỐ LIỆU THẬT. Bảng giờ vàng thật của trang Dealy sẽ được chủ dự án gửi sau; khi có thì thay cả tệp này, không cần sửa dang_lich.py.",
-  "la_gia_tri_giu_cho": true,
+  "_CANH_BAO": "Khung giờ theo thứ dựa trên nghiên cứu quốc tế (đọc 16/12/2026), CHƯA kiểm chứng bằng số liệu Dealy và không có số liệu riêng cho Việt Nam hay Reels. Không khung nào ở mức 'chắc'. toi_da_moi_ngay và khoang_cach_toi_thieu_phut vẫn là giá trị giữ chỗ. Chi tiết, nguồn, dữ liệu thô: gio-vang.md.",
+  "la_gia_tri_giu_cho": false,
   "mui_gio": "Asia/Ho_Chi_Minh (UTC+7, cố định, không có giờ mùa hè)",
   "trang": {
     "ten": "Dealy",
@@ -8,14 +8,34 @@
   },
   "toi_da_moi_ngay": 3,
   "khoang_cach_toi_thieu_phut": 180,
+  "_giu_cho": ["toi_da_moi_ngay", "khoang_cach_toi_thieu_phut"],
   "khung_gio_theo_thu": {
-    "thu_2": ["12:15", "19:30", "21:15"],
-    "thu_3": ["12:15", "19:30", "21:15"],
-    "thu_4": ["12:15", "19:30", "21:15"],
-    "thu_5": ["12:15", "19:30", "21:15"],
-    "thu_6": ["12:15", "19:30", "21:15"],
-    "thu_7": ["10:30", "15:00", "20:00"],
-    "chu_nhat": ["10:30", "15:00", "20:00"]
+    "thu_2": ["12:15", "17:30", "21:00"],
+    "thu_3": ["08:00", "12:15", "20:00"],
+    "thu_4": ["08:00", "12:15", "20:00"],
+    "thu_5": ["09:00", "12:30", "20:00"],
+    "thu_6": ["08:00", "12:30", "20:00"],
+    "thu_7": ["09:30", "17:30", "20:30"],
+    "chu_nhat": ["09:30", "17:30", "20:30"]
+  },
+  "bang_chung": {
+    "_ghi_chu": "Giờ trong nghiên cứu là giờ địa phương khán giả, nên với khán giả Việt Nam dùng thẳng, không đổi múi giờ. Mức: kha-chac = nhiều nghiên cứu cùng chỉ khung đó; suy-luan = ít nguồn, mâu thuẫn, hoặc ngoại suy từ Mỹ/châu Âu. Chưa có số liệu Dealy (VIDEOS.md bảng 48 giờ trống).",
+    "ngay_doc": "2026-12-16",
+    "nguon": [
+      "Sprout Social 31/03/2026: ~2 tỷ tương tác, ~307k hồ sơ, 27/11/2025-27/02/2026, giờ địa phương",
+      "Buffer 19/10/2026: 14 triệu bài Facebook, giờ địa phương, không riêng Reels",
+      "Hootsuite 14/12/2026: >1 triệu bài, 118 nước, giờ địa phương; nói giờ Reels ít quan trọng",
+      "Iconosquare 27/11/2026: 1,92 triệu bài, 7.876 tài khoản, 11/2025-10/2026; có số liệu Reels theo buổi",
+      "Metricool 30/07/2026, SocialPilot (không ghi ngày), Later 15/01/2026 (PST, chỉ áp dụng Mỹ): mẫu không rõ hoặc không áp dụng",
+      "Tinh tế YouTube 10-15/12/2026, 15 video, thói quen nhà xuất bản (không phải Facebook): 20:00 và 11:00"
+    ],
+    "thu_2":    {"12:15": "kha-chac", "17:30": "suy-luan", "21:00": "kha-chac"},
+    "thu_3":    {"08:00": "suy-luan", "12:15": "kha-chac", "20:00": "kha-chac"},
+    "thu_4":    {"08:00": "suy-luan", "12:15": "kha-chac", "20:00": "kha-chac"},
+    "thu_5":    {"09:00": "kha-chac", "12:30": "kha-chac", "20:00": "kha-chac"},
+    "thu_6":    {"08:00": "suy-luan", "12:30": "suy-luan", "20:00": "kha-chac"},
+    "thu_7":    {"09:30": "suy-luan", "17:30": "suy-luan", "20:30": "kha-chac"},
+    "chu_nhat": {"09:30": "suy-luan", "17:30": "suy-luan", "20:30": "kha-chac"}
   },
   "gioi_han_api": {
     "_nguon": "developers.facebook.com/docs/video-api/guides/reels-publishing (đọc 16/12/2026): giờ hẹn phải lớn hơn 10 phút kể từ bây giờ và trong vòng 29 ngày; tối đa 30 Reels đăng qua API trong 24 giờ trượt",
