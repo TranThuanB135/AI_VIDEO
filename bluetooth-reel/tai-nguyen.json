@@ -1,0 +1,402 @@
+{
+ "ghi_chu": "Bluetooth: HÌNH PHA. Ảnh Commons CC0/phạm vi công cộng (Harald, Jelling, rune), clip Pixabay làm PHỤ. KHÔNG dùng logo Bluetooth (không có bản dùng được), không CC BY/BY-SA.",
+ "muc": [
+  {
+   "key": "st_tay_bt",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand smartphone settings",
+    "woman using smartphone close up",
+    "man holding smartphone hand"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: tay/mặt người thật cầm điện thoại (hình PHỤ, mở đầu)",
+   "tranh": "logo hãng lạ, chữ nước ngoài to"
+  },
+  {
+   "key": "anh_da_rune",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "runestone Sweden",
+    "Jelling stone",
+    "runestone"
+   ],
+   "can": "Câu 8: đá Jelling (hình chung về thời vua Harald, không phải ảnh sự kiện thống nhất)",
+   "tranh": "ảnh rune giả, đồ chơi"
+  },
+  {
+   "key": "st_hop",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "business meeting engineers",
+    "people meeting table office"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: cuộc họp kỹ sư (PHỤ, chung, không phải cuộc họp 1996)",
+   "tranh": "logo, chữ nước ngoài to"
+  },
+  {
+   "key": "st_may_dt",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone and laptop on desk",
+    "laptop and phone work"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7: máy tính và điện thoại cạnh nhau (PHỤ)",
+   "tranh": "logo, chữ nước ngoài to"
+  },
+  {
+   "key": "st_rang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smile teeth close up",
+    "dentist teeth",
+    "tooth"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 9: răng (PHỤ, chung; không gán cho vua)",
+   "tranh": "mặt người quá rõ"
+  },
+  {
+   "key": "st_tay_bt2",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "turning on bluetooth phone",
+    "phone screen settings toggle",
+    "smartphone screen swipe"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 10: tay bật Bluetooth trên điện thoại (PHỤ)",
+   "tranh": "logo hãng lạ"
+  },
+  {
+   "key": "st_song",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "radio antenna tower",
+    "radio waves",
+    "wireless signal"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 11: sóng vô tuyến, anten (PHỤ)",
+   "tranh": "logo"
+  },
+  {
+   "key": "st_tai_nghe",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "wireless headphones hand",
+    "earbuds in hand",
+    "bluetooth headphones"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 12: tai nghe không dây (PHỤ), gần giống cảnh đầu",
+   "tranh": "logo"
+  },
+  {
+   "key": "anh_harald",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "Harald Bluetooth statue",
+    "Harald Bluetooth",
+    "Harald Bluetooth coin"
+   ],
+   "can": "Câu 6: Harald Blåtand (Roskilde Domkirke)",
+   "tranh": "ảnh vẽ hiện đại, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_harald2",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "Harald Bluetooth statue",
+    "Harald Bluetooth",
+    "Harald Bluetooth coin"
+   ],
+   "can": "Câu 10: HaraldusBlaatand (hình khắc cổ)",
+   "tranh": "ảnh vẽ hiện đại, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_ega",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "runestone Sweden",
+    "Jelling stone",
+    "runestone"
+   ],
+   "can": "Câu 2: Egå runestone (đá rune thật, hình chung về rune)",
+   "tranh": "ảnh vẽ hiện đại, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_med",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "runestone Sweden",
+    "Jelling stone",
+    "runestone"
+   ],
+   "can": "Câu 3: Runestone in Medeltidsmuseet (đá rune thật, hình chung)",
+   "tranh": "ảnh vẽ hiện đại, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_jelling_kirke",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "Jelling stones",
+    "Jelling runestone Harald",
+    "Jelling church"
+   ],
+   "can": "Câu 9: Jelling, nhà thờ nhìn từ gò (hình chung về nơi vua ở)",
+   "tranh": "ảnh vẽ hiện đại, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "anh_jelling_1591",
+   "loai": "anh",
+   "nguon": [
+    "commons"
+   ],
+   "tim": [
+    "Jelling stones",
+    "Jelling runestone Harald",
+    "Jelling church"
+   ],
+   "can": "Câu 8: Prospect of Jelling 1591 (bản vẽ cổ, ảnh tư liệu)",
+   "tranh": "ảnh vẽ hiện đại, ảnh AI, mô hình đồ chơi"
+  },
+  {
+   "key": "st_da_co",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "ancient stone carving",
+    "old stone wall texture"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 2: đá cổ có khắc (PHỤ, không phải rune thật)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_chu_co",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "ancient scroll parchment writing",
+    "old manuscript writing"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 3: sách cổ, chữ viết cổ (PHỤ, không phải chữ rune)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_ky_su",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "engineers circuit board",
+    "electronics laboratory"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 4: kỹ sư điện tử làm việc (PHỤ, không phải cuộc họp 1996)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_thuyet_trinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man presenting meeting",
+    "business presentation"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 5: người đề xuất trong cuộc họp (PHỤ, không phải Kardach)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_loa",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "bluetooth speaker",
+    "portable speaker music"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 12: loa không dây (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_ghi_ten",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "writing on whiteboard",
+    "brainstorming sticky notes"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 11: ghi tên lên bảng (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_ket_noi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone laptop wireless connection",
+    "smartphone and laptop desk"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 7: điện thoại và máy tính cạnh nhau (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_dan_mach",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "denmark flag",
+    "danish flag waving"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 8: cờ Đan Mạch (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_na_uy",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "norway fjord",
+    "norway landscape"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 8: cảnh Na Uy (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_chu_cai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand writing letters pen",
+    "writing letters close up"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 10: tay viết chữ cái (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_xoa",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "erasing whiteboard",
+    "crossing out text"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 12: gạch/xóa tên cũ (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_xe_bt",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "car dashboard bluetooth",
+    "car infotainment phone"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Thẻ cuối: xe kết nối điện thoại (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_tim_kiem",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "typing search on computer",
+    "search engine computer typing"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 10: tìm kiếm trên máy tính (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  },
+  {
+   "key": "st_giay_to",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "signing documents paperwork",
+    "reviewing documents desk"
+   ],
+   "giay_toi_thieu": 2,
+   "can": "Câu 10: giấy tờ nhãn hiệu (PHỤ)",
+   "tranh": "logo hãng, chữ nước ngoài to, cảnh vẽ"
+  }
+ ]
+}
