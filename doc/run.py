@@ -99,11 +99,15 @@ def preflight(topic, scenes, conf):
     good, label, detail = voice_rule(conf)
     if not good:
         errors.append(detail)
+    from check import bait_rules
+    # câu mồi tương tác bị chặn cho MỌI loại phim (chốt 16/12/2026), cả phim tài liệu dài
+    errors += ['%s: %s' % (label, detail) for good, label, detail in bait_rules(scenes, conf, title) if not good]
     if conf['kind'] == 'short':
-        from check import short_rules, bait_rules
+        from check import short_rules, nguon_rules
         errors += ['%s: %s' % (label, detail) for label, detail in title_length_rules(title)[0]]
         errors += ['%s: %s' % (label, detail) for good, label, detail in short_rules(scenes, conf) if not good]
-        errors += ['%s: %s' % (label, detail) for good, label, detail in bait_rules(scenes, conf, title) if not good]
+        # luật 11: còn câu D/S thì dừng TRƯỚC khi tốn credit giọng đọc
+        errors += ['%s: %s' % (label, detail) for good, label, detail in nguon_rules(topic, scenes) if not good]
     if errors:
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 

@@ -157,6 +157,11 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
       muốn dùng thì mở nguồn gốc đọc rồi đổi thành T (ghi URL, ngày), không thì **bỏ câu**.
     - **S** = kết luận suy ra, không nguồn nào nói (ví dụ "hai vụ riêng biệt", "cùng một nguyên nhân"). **Không viết như sự thật**
       ở bất kỳ đâu. Chỉ được nói đúng độ chắc ("chưa nguồn nào nói hai việc này liên quan"); ghi S và lý do trong bảng.
+    **Máy chặn trước khi tốn credit** (từ 16/12/2026): bảng từng câu trong `research.md` phải có cột tên đúng **`Mức`** với
+    giá trị `T`, `D`, `S` hoặc `K` (K = câu không nêu dữ kiện, như câu dẫn hay câu chốt; tối đa một phần ba số câu).
+    `check.py` HỎNG và `run.py` dừng nếu thiếu bảng, thiếu dòng cho một câu, hoặc còn dòng D hay S; mẫu cột:
+    `| Câu | Lời đọc | Mức | Nguồn chính (URL, ngày) | Hình |`. Làm bước này khi **viết kịch bản**, không chờ tới lúc giọng đã đọc xong.
+    Muốn dùng câu D thì mở nguồn gốc đọc, đổi thành T; câu S thì viết lại đúng điều nguồn nói (ví dụ "chưa nguồn nào nói hai việc này liên quan").
     Một dữ kiện đã chuyển D → T thì được dùng đồng thời trong kịch bản, chú thích và tiêu đề; chưa chuyển thì cả ba chỗ đều không
     dùng, nên kịch bản và tiêu đề không bao giờ đánh giá khác nhau về cùng một dữ kiện. Lệch múi giờ (UTC, GMT+7) thì quy đổi
     và ghi trong bảng. (Trước 16/12 luật còn cho dùng D khi không có con số hay giờ giấc; luật này siết lại cho một nghĩa.)
@@ -276,6 +281,21 @@ Mọi thứ về tiêu đề nằm ở skill **`tieu-de`** (`.claude/skills/tieu
 - **Ví dụ tốt và xấu: một bảng duy nhất** ở `tieu-de/SKILL.md` mục 8 (bản đầy đủ `tieu-de/references/vi-du.md`). Đừng chép thêm
   ví dụ vào đây để hai nơi khỏi lệch nhau.
 
+### Chiều sâu: một mạch, nguyên nhân cụ thể, có nguồn (chủ chốt 16/12/2026: "nội dung phải sâu, đúng sự thật")
+
+Sâu **không** là dài hay nhiều số. Sâu là người xem hiểu **vì sao**, và mỗi bước có tên, con số, giờ giấc hoặc cơ chế cụ thể mà
+`research.md` đỡ được. Thử từng câu: bỏ nó đi thì người xem mất một bước của câu chuyện, hay chỉ mất một câu "cho đủ"?
+
+| Chung chung (tránh) | Cụ thể có nguồn (reel Microsoft + Meta v5, câu 4–9) |
+|---|---|
+| "Microsoft gặp sự cố lớn, ảnh hưởng nghiêm trọng." | "Trên các máy trong kho có phần mềm tên Host Agent, lo quản lý từng máy chủ. Đêm đó nó bị lỗi bộ nhớ, tự tắt hoặc không bật lên được." |
+| "Lỗi lan rộng khắp thế giới." | "Lỗi xảy ra cùng lúc ở nhiều khu vực Azure." (nguồn nói nhiều vùng, không nói "thế giới": bài học về nói đúng độ chắc) |
+| "Sau đó mọi thứ dần ổn." | "Tới 7 giờ 28 sáng giờ Việt Nam, khoảng 97,8% máy đã chạy lại. 11 giờ 30 trưa Microsoft mới báo xong." |
+
+Bài học từ reel Microsoft + Meta: bản đầu ngắn (41 giây) và v5 kể sâu hơn (119 giây: cái gì hỏng, vì sao lan, bao lâu, hậu quả bằng số),
+nhưng chính v5 lộ ra 8 câu D và 2 câu S vì bước tự đọc lại nguồn bị làm sau khi đã viết xong lời đọc. Sâu mà không đúng thì vô nghĩa: **mức T trước, chiều sâu sau**.
+`check.py` chỉ nhắc (LƯU Ý) khi lời đọc có chữ chung chung như "sự cố lớn", "ảnh hưởng nghiêm trọng"; phần còn lại người viết tự đọc.
+
 ### Dữ kiện (`check.py` chặn)
 
 **Mỗi câu đẩy câu chuyện đi tiếp một bước** (vì sao, rồi sao nữa), không phải mỗi câu một dữ kiện.
@@ -363,7 +383,7 @@ cd doc
 python tai_nguyen.py ../<ten> --tat-ca     # mockup + clip/ảnh tự tải, rồi MỞ assets/_sheet.jpg ra xem
 python fetch_media.py ../<ten>             # ảnh Commons khai bằng media() (nếu có)
 python preview.py ../<ten>                 # XEM THỬ HÌNH, chưa tốn credit  ← luôn làm bước này trước
-python check.py ../<ten>                   # kịch bản + ảnh, gồm "mỗi câu đúng một beat"
+python check.py ../<ten>                   # kịch bản + ảnh, gồm "mỗi câu đúng một beat" và bảng Mức T/D/S (luật 11)
 python run.py ../<ten> --only audio        # giọng đọc (TỐN CREDIT)
 python run.py ../<ten> --only srt
 python run.py ../<ten> --only video        # ~1000 khung cho 40 giây, vài phút
@@ -374,6 +394,8 @@ python run.py ../<ten> --only deliver      # giao hàng + tự chạy fbcheck.py
 **`preview.py` là bước tiết kiệm nhất.** Với video dạng beat nó chụp khung đầu (ảnh bìa) và một khung
 gần cuối mỗi beat, ghép thành `output/_nhap/<chu-de>/xem-thu.jpg`, đo sẵn độ sáng và viền đen. `--video` ra
 `output/_nhap/<chu-de>/nhap.mp4`. Nháp mới đè nháp cũ; bản giao thì không bao giờ bị đè.
+
+**Thứ tự chặn trước khi tốn credit:** `research.md` có bảng `Mức` và không còn câu D/S (luật 11) → `check.py` sạch → báo con số credit → chủ duyệt → mới chạy giọng.
 
 **Chạy từng bước bằng `--only`**, đừng chạy một mạch, để báo chủ dự án theo mốc của lô:
 danh sách móc câu + kịch bản + `research.md` → bản nháp chuyển động cả lô → thời lượng thật + credit còn lại

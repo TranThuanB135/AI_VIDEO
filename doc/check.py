@@ -159,6 +159,70 @@ def bait_rules(S, CONF, title=''):
     return res
 
 
+# ── Luật 11 (16/12/2026): mỗi câu lời đọc có mức nguồn T / D / S / K trong research.md ──
+# T = đã tự đọc nguồn chính; D = nguồn người khác chuyển lại, chưa đọc lại; S = kết luận suy ra, không nguồn nào nói;
+# K = câu không nêu dữ kiện (dẫn, chốt). Chỉ T và K được qua cổng: D và S phải được nâng lên T (đọc nguồn gốc, hoặc viết lại
+# câu đúng điều nguồn nói) TRƯỚC khi tốn credit giọng đọc. Định dạng và ví dụ: video-ngan/SKILL.md luật 11.
+LEVEL_OK = ('T', 'K')
+K_MAX_SHARE = 1 / 3      # K không phải kẽ hở: tối đa một phần ba số câu
+GENERIC_PHRASES = ('sự cố lớn', 'ảnh hưởng nghiêm trọng', 'gây sốc', 'gây chấn động', 'sự thật bất ngờ', 'vấn đề nghiêm trọng',
+                   'hậu quả khôn lường', 'thiệt hại nặng nề', 'chấn động')
+
+
+def research_levels(text):
+    """Đọc bảng có cột "Mức" trong research.md. Trả về [(ô đầu của dòng, mức hoặc '?')]."""
+    rows, col = [], None
+    for ln in (text or '').splitlines():
+        if not ln.lstrip().startswith('|'):
+            col = None
+            continue
+        cells = [c.strip() for c in ln.strip().strip('|').split('|')]
+        plain = [re.sub(r'[*`]', '', c).strip().lower() for c in cells]
+        if col is None:
+            if 'mức' in plain:
+                col = plain.index('mức')
+            continue
+        if re.fullmatch(r'[-: ]*', ''.join(cells)):
+            continue
+        if col < len(cells):
+            m = re.match(r'[*`\s]*([TDSK])(?![A-Za-zÀ-ỹ])', cells[col])
+            rows.append((cells[0][:40], m.group(1) if m else '?'))
+    return rows
+
+
+def nguon_rules(topic, S):
+    """Trả về danh sách (đạt?, nhãn, chi tiết). Dùng chung cho check.py và run.py (chặn trước khi tốn credit)."""
+    label = 'research.md: mọi câu lời đọc ở mức T (đã tự đọc nguồn chính), không còn D/S (luật 11)'
+    path = os.path.join(topic, 'research.md')
+    if not os.path.exists(path):
+        return [(False, label, 'thiếu research.md')]
+    with io.open(path, encoding='utf-8-sig') as f:
+        rows = research_levels(f.read())
+    need = sum(1 for _, _, outro in sentences_full(S) if not outro)
+    if not rows:
+        return [(False, label, 'research.md chưa có bảng có cột "Mức" (T/D/S/K) cho từng câu: xem SKILL.md luật 11')]
+    res = []
+    bad = [(c, m) for c, m in rows if m not in 'TDSK' or m == '?']
+    if bad:
+        res.append((False, label, 'mức không hợp lệ (chỉ T, D, S, K): ' + '; '.join('%s → %s' % b for b in bad[:6])))
+    ds = [(c, m) for c, m in rows if m in ('D', 'S')]
+    if ds:
+        res.append((False, label, 'còn câu chưa đọc lại nguồn gốc hoặc suy luận: ' + '; '.join('%s [%s]' % x for x in ds[:12])
+                    + ' (đọc nguồn gốc rồi nâng lên T, hoặc viết lại câu đúng điều nguồn nói, hoặc bỏ câu)'))
+    res.append((len(rows) >= need, 'research.md: bảng Mức có đủ dòng cho mọi câu lời đọc', '%d dòng / %d câu' % (len(rows), need)))
+    k = sum(1 for _, m in rows if m == 'K')
+    res.append((k <= max(1, K_MAX_SHARE * len(rows)), 'mức K (câu không nêu dữ kiện) tối đa một phần ba số câu', '%d / %d' % (k, len(rows))))
+    if not (bad or ds):
+        res.append((True, label, '%d dòng, 0 câu D/S' % len(rows)))
+    return res
+
+
+def generic_phrases(S):
+    """Cụm chung chung trong lời đọc (chiều sâu: nói con số, tên, cơ chế cụ thể thay vào)."""
+    text = unicodedata.normalize('NFC', ' '.join(x['show'] for x in S)).lower()
+    return [g for g in GENERIC_PHRASES if g in text]
+
+
 def spoken_words(sent):
     """Số tiếng ước khi đọc: chữ số đọc thành khoảng hai tiếng."""
     return sum(2 if re.search(r'\d', w) else 1 for w in sent.split())
@@ -466,9 +530,13 @@ def check_script(topic):
     ck(bool(title) and CAPTION_MIN <= n <= CAPTION_MAX,
        'title.txt dài %d-%d ký tự' % (CAPTION_MIN, CAPTION_MAX),
        ('%d ký tự' % n) if title else 'thiếu title.txt')
+    for good, label, detail in bait_rules(S, CONF, title):      # mọi loại phim, cả phim tài liệu dài (16/12/2026)
+        ck(good, label, detail)
     if short:
-        for good, label, detail in bait_rules(S, CONF, title):
+        for good, label, detail in nguon_rules(topic, S):
             ck(good, label, detail)
+        gp = generic_phrases(S)
+        warn(not gp, 'lời đọc không dùng chữ chung chung (chiều sâu: nói tên, số, cơ chế cụ thể)', ', '.join('"%s"' % g for g in gp))
         # Dòng đầu title.txt phải là một tiêu đề ngắn (cùng ngưỡng với skill tieu-de, nguồn: quydinh.py)
         t_hong, t_luu = title_length_rules(title)
         for label, detail in t_hong:

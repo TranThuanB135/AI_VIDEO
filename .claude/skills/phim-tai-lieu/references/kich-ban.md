@@ -11,7 +11,7 @@ thích thú**. Chia bao nhiêu giai đoạn là do câu chuyện cần bao nhiê
 | Đã qua | tùy chuyện | Mỗi giai đoạn: bài toán → đột phá → cơ chế |
 | Hôm nay | 1–2 | Hình dạng hiện nay, chuyện gần người xem (Việt Nam nếu có) |
 | **Tương lai** | **ít nhất 2, khoảng một phần tư đến một phần ba phim** | Mỗi giai đoạn một hướng, ghi rõ đã chạy / đang thử / mới là kế hoạch |
-| Kết | câu hỏi + thẻ cuối | Quay lại câu hỏi mở đầu |
+| Kết | câu chốt + thẻ cuối | Quay lại ý của câu hỏi mở đầu bằng một câu khẳng định, không hỏi người xem |
 
 Một cảnh ≈ 75–85 từ đọc ≈ 17–20 giây. Thẻ chương ≈ 12 từ. Phim 5 giai đoạn đã làm ≈ 8–9 phút;
 thêm giai đoạn thì dài thêm, báo thời lượng và credit trước khi viết.
@@ -43,9 +43,9 @@ Lỗi: kể mốc theo thứ tự, không giải thích **vì sao**, bất ngờ
 
 Phim phải là **một câu chuyện**, không phải nhiều bài rời. Cách giữ mạch:
 
-- **Mở bằng một câu hỏi**, đóng bằng chính câu hỏi đó. Phim bàn phím mở bằng "hàng tỷ người đặt tay
-  lên cùng một thứ... không ai thắc mắc vì sao" và đóng bằng "liệu con người còn cần một bàn phím
-  vật lý không".
+- **Mở bằng một câu hỏi**, đóng bằng **câu chốt trả lời hoặc nói rõ điều chưa ai chắc**, không đóng bằng dấu hỏi (luật 16/12/2026).
+  Phim bàn phím mở bằng "hàng tỷ người đặt tay lên cùng một thứ... không ai thắc mắc vì sao"; phim mới nên đóng bằng một câu khẳng định
+  chỉ nói điều đã có nguồn (hoặc nói rõ "đến nay vẫn chưa ai chắc"), chứ không hỏi "liệu con người còn cần bàn phím không".
 - **Nối chương bằng một câu bắc cầu** ở cảnh cuối mỗi chương: nêu cái còn thiếu, chương sau giải quyết.
 - **Cao trào ở nửa sau**; phần tương lai không được là đoạn đuối nhất.
 - Kết bằng một ý người xem mang về được, không phải bằng tóm tắt.
@@ -84,18 +84,18 @@ Nói thẳng là còn tranh cãi, nêu cả hai phía. Phim bàn phím làm vậ
 giả thuyết "chống kẹt thanh chữ" phổ biến nhưng không có bằng chứng từ chính Sholes.
 Thà nói "đến nay vẫn chưa ai chắc" còn hơn chọn bừa một giả thuyết.
 
-## Thẻ kêu gọi tương tác
+## Thẻ cuối (không kêu gọi tương tác)
 
 ```python
-outro('Nếu bạn có câu trả lời cho câu hỏi đó, hãy viết xuống phần bình luận. ...',
-      title='Bạn nghĩ sao?', sub='<chính câu hỏi mở của phim>',
+outro('Câu chốt của phim, khẳng định, không hỏi.',
+      title='Dealy', sub='<ý chính của phim, không hỏi>',
       media=['...', '...'])
 ```
 
-Đặt nó **ngay sau câu hỏi mở** để người xem có thứ cụ thể để bình luận.
-Dòng kêu gọi (tối đa ba) và chữ trên nút lấy từ `conf(cta=..., follow=...)`.
-**Không xin thích hay chia sẻ**, cả trong lời đọc lẫn chữ trên màn hình: Meta coi là câu tương tác
-(engagement bait) và nói sẽ giảm phân phối video có câu đó trong âm thanh. Chỉ mời trả lời câu hỏi.
+**Không xin bình luận, thích, chia sẻ, gắn thẻ, không hỏi có/không hay "chọn A hay B"**, cả trong lời đọc lẫn chữ trên màn hình
+(chủ chốt 16/12/2026): Meta coi là câu tương tác (engagement bait) và nói sẽ giảm phân phối video có câu đó trong âm thanh.
+Luật cũ "mời người xem trả lời câu hỏi mở bằng bình luận" đã **bỏ**. `run.py` và `check.py` chặn.
+Dòng `cta` (tối đa ba) và chữ trên nút lấy từ `conf(cta=..., follow=...)`: viết chủ đề của kênh, không viết lời mời.
 Đừng hứa tập tiếp theo tên gì nếu chưa chắc sẽ làm.
 
 ## Nhịp và thời lượng

@@ -154,7 +154,7 @@ card('chapter', 1, 'Giai đoạn một. ...', title='...', kicker='GIAI ĐOẠN 
 sc(1, 'GIAI ĐOẠN 1 · ...', '1946', 'ENIAC', 'chú thích dưới tên',
    'lời đọc của cảnh...', ['dữ kiện 1', 'dữ kiện 2', 'dữ kiện 3'],
    ['c1_eniac', 'c1_eniac2'], 1946)
-outro('lời kêu gọi...', title='Bạn nghĩ sao?', sub='câu hỏi mở của phim', media=[...])
+outro('câu chốt của phim, khẳng định, không hỏi...', title='Dealy', sub='ý chính của phim', media=[...])
 ```
 
 Rồi copy logo vào `<ten>/assets/`, viết `<ten>/title.txt` và chạy `python run.py ../<ten>`.

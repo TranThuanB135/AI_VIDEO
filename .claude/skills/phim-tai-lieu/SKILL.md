@@ -13,6 +13,10 @@ Engine ở `doc/`. Mỗi phim là một thư mục chủ đề `<tên>/` chỉ g
 - **Giọng "Cừu Ngộ Đạo" qua 11max** (mặc định của `docfilm.py`, tốc độ 1.0). Tốn credit.
 - **Giao hàng vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` (từ 13/12/2026; trước đó là `story/out/`). Không chép ra Desktop.
 - **Không xin thích, chia sẻ** trong lời đọc, trên màn hình hay trong `title.txt`.
+- **Không câu mồi tương tác** (chủ chốt 16/12/2026, cùng luật với reel `video-ngan` luật 10): không hỏi để người xem trả lời, không đòi
+  bình luận, thả tim, chia sẻ, tag; **không 👇**; lời đọc, thẻ cuối và `title.txt` **kết bằng câu chốt, không kết bằng dấu hỏi**.
+  `run.py` và `check.py` chặn cho cả phim dài. Câu hỏi mở đầu phim vẫn được; câu cuối là một câu khẳng định (quay lại ý của câu hỏi mở đầu).
+- **Nguồn dữ kiện cùng luật 11 với reel** (xem `video-ngan/SKILL.md`): T, D, S; chỉ T được vào lời đọc, chú thích, tiêu đề.
 - **Chủ dự án không tự quay.** Đừng đề xuất cảnh chủ phải cầm máy quay hay xuất hiện trong hình.
 - **Không bật nhãn AI** khi đăng (chốt 10/12/2026), dù lời đọc là giọng máy.
 
@@ -83,13 +87,13 @@ Viết ở `<ten>/title.txt`, dán thẳng lên Facebook được:
 
 <2–4 dòng mô tả, chỉ nêu điều có trong phim và có trong research.md>
 
-<Câu hỏi mở của phim> 👇
+<Câu chốt của phim, khẳng định, không hỏi người xem, không 👇>
 
 #tag4 #tag5
 ```
 
-**Cả file dài 10–400 ký tự** (kể cả hashtag, xuống dòng; emoji tính 2): quá 400 thì Facebook không chấm
-đạt mục "chú thích chất lượng cao". Thường chỉ đủ chỗ cho tiêu đề, 1–2 câu mô tả, câu hỏi và hashtag.
+**Cả file dài 10–380 ký tự** (kể cả hashtag, xuống dòng; emoji tính 2; ngưỡng ở `doc/quydinh.py`): Facebook chấm "chú thích chất lượng cao"
+ở 10–400 nhưng một reel dưới 400 theo cách đếm của mình vẫn trượt. Thường chỉ đủ chỗ cho tiêu đề, 1–2 câu mô tả, câu chốt và hashtag.
 Tối đa **5 hashtag**, không link, ít chữ viết hoa, không xin thích/chia sẻ. Nội dung có giá hoặc liên kết
 tiếp thị thì ghi ngày lấy giá và nói rõ là có liên kết tiếp thị.
 
