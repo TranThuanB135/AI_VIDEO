@@ -442,13 +442,22 @@ def make(topic, m, again=False):
     return dst
 
 
+def ai_co_san(topic, m):
+    """Ảnh AI đã có sẵn ở assets/<khóa>.jpg do hinh_ai.py (Cloudflare) tạo, credits.json ghi ai=true: dùng luôn.
+    Trả về đường dẫn hoặc ''."""
+    dst = path_of(topic, m)
+    if os.path.exists(dst) and _json(os.path.join(topic, 'assets', 'credits.json')).get(m['key'], {}).get('ai'):
+        return dst
+    return ''
+
+
 def gemini(topic, m):
     """Ảnh Gemini app: assets/gemini/<khóa>.png|jpg|webp -> assets/<khóa>.jpg, ghi là ảnh AI.
     Giữ nguyên ảnh (không xóa dấu Gemini), chỉ thu nhỏ. '' nếu chưa có ảnh trong assets/gemini/."""
     import nguon_hinh
     src = nguon_hinh.gemini_goc(topic, m['key'])
     if not src:
-        return ''
+        return ai_co_san(topic, m)
     from PIL import Image
     dst = path_of(topic, m)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -470,7 +479,7 @@ def gemini_can_tao(topic, items):
     """Danh sách ảnh Gemini còn phải tạo: [(mục, đường dẫn cần đặt)]."""
     import nguon_hinh
     return [(m, os.path.join(topic, nguon_hinh.GEMINI_DIR, m['key'] + '.png')) for m in items
-            if nguon_hinh.loai(m) == 'ai' and not nguon_hinh.gemini_goc(topic, m['key'])]
+            if nguon_hinh.loai(m) == 'ai' and not nguon_hinh.gemini_goc(topic, m['key']) and not ai_co_san(topic, m)]
 
 
 def in_gemini(topic, items):

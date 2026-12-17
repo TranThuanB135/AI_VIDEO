@@ -1,0 +1,196 @@
+{
+ "ai_buc": {
+  "title": "a frustrated person at a laptop looking at a half finished chat reply on the screen, desk lamp, evening room, vertical composition, flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph, no text, no letters",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": false,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI, không phải ảnh thật của sản phẩm hay sự kiện"
+ },
+ "ai_may_chu": {
+  "title": "rows of server racks in a data center with glowing blue lights, a small warning light blinking, wide corridor, vertical composition, flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph, no text, no letters",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": false,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI, không phải ảnh thật của sản phẩm hay sự kiện"
+ },
+ "ai_dong_ho": {
+  "title": "a large round wall clock with long shadow in a quiet office at night, flat colors, vertical composition, flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph, no text, no letters",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": false,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI, không phải ảnh thật của sản phẩm hay sự kiện"
+ },
+ "ai_router": {
+  "title": "a home wifi router on a shelf with green lights and a laptop in the background, cozy room, vertical composition, flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph, no text, no letters",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": false,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI, không phải ảnh thật của sản phẩm hay sự kiện"
+ },
+ "ai_tay_dt": {
+  "title": "a hand holding a smartphone and pressing the screen, flat illustration, soft background, vertical composition, flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph, no text, no letters",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": false,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI, không phải ảnh thật của sản phẩm hay sự kiện"
+ },
+ "cd_chat_cut": {
+  "title": "mockup.py: chat_cut_giua_cau",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "mo-phong",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_cut_chu": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_bao_som": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_gio_vn": {
+  "title": "mockup.py: so_do_buoc",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "so-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_chua_nguyen_nhan": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_ty_le_giam": {
+  "title": "mockup.py: so_do_buoc",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "so-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_7_12": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_cot_gio": {
+  "title": "mockup.py: bieu_do_cot",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "bieu-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_status": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_xem_truoc": {
+  "title": "mockup.py: so_do_buoc",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "so-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_regen": {
+  "title": "mockup.py: chat_thu_lai",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "mo-phong",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_hai_buoc": {
+  "title": "mockup.py: so_do_buoc",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "so-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_luu": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_nhac_lai": {
+  "title": "mockup.py: so_do_buoc",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "so-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_may_ban": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_cung_ten": {
+  "title": "mockup.py: chu_chay",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "chu-chay",
+  "artist": "",
+  "page": "",
+  "url": ""
+ }
+}
