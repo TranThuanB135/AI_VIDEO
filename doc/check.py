@@ -626,8 +626,7 @@ def giong_rules(topic, S, CONF):
 
 # ── Duyệt tổng thể trước khi gen giọng (chủ chốt 17/12/2026: "review tổng thể trước khi gen giọng và gen video chính") ──
 # duyet.md do skill duyet-kich-ban viết. Gen giọng chỉ chạy khi: người duyệt kết luận ĐẠT và ghi "Người duyệt: Claude mây"
-# (chủ chốt 17/12/2026: chủ không duyệt nội dung, Claude mây duyệt thay), chủ đã đồng ý credit (dòng "Credit: chủ đồng ý ...", việc
-# RIÊNG, không gộp vào duyệt nội dung; chủ từng dặn hỏi trước khi tiêu credit), và mã kịch bản trong duyet.md khớp lời đọc hiện tại (sửa một chữ sau khi duyệt là phải duyệt lại).
+# (chủ chốt 17/12/2026: chủ không duyệt nội dung, Claude mây duyệt thay; chủ cũng bỏ bước xác nhận credit), và mã kịch bản trong duyet.md khớp lời đọc hiện tại (sửa một chữ sau khi duyệt là phải duyệt lại).
 def kich_ban_ma(S):
     import hashlib
     raw = '\n'.join(x['say'] for x in S)
@@ -676,15 +675,12 @@ def duyet_rules(topic, S):
     thieu = [h for h in ('3 giây đầu', 'So với số liệu') if not re.search(r'^#+\s*' + h, t, re.M)]
     ng = re.search(r'^Người duyệt:\s*(.+)', t, re.M)
     ng_ok = bool(ng) and bool(re.search(r'claude\s+mây', ng.group(1), re.I))
-    cr = re.search(r'^Credit:\s*(.+)', t, re.M)
-    cr_ok = bool(cr) and bool(re.search(r'chủ đồng ý', cr.group(1), re.I)) and bool(re.search(r'\d', cr.group(1)))
     return [
         (bool(m) and m.group(1) == ma, 'duyet.md đúng với lời đọc hiện tại (mã kịch bản)',
          'duyet.md: %s, hiện tại: %s' % (m.group(1) if m else 'không có mã', ma)),
         (ok_review, 'người duyệt kết luận ĐẠT (duyet.md)', '' if ok_review else 'chưa có dòng "Kết luận: ĐẠT"'),
         (not thieu, 'duyet.md có mục "3 giây đầu" và "So với số liệu"', ('thiếu mục: ' + ', '.join(thieu)) if thieu else ''),
         (ng_ok, 'duyệt nội dung bởi Claude mây (dòng "Người duyệt: Claude mây")', ng.group(1).strip() if ng else 'thiếu dòng "Người duyệt:"'),
-        (cr_ok, 'chủ đã đồng ý credit (dòng "Credit: chủ đồng ý <ngày>, <số credit>")', cr.group(1).strip() if cr else 'thiếu dòng "Credit:"'),
     ]
 
 

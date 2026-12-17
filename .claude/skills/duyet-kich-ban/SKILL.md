@@ -209,21 +209,19 @@ Người duyệt: <ai, ngày giờ>
 
 Kết luận: SỬA          ← hoặc ĐẠT khi bảng "Từng câu" trống, cả bài trả lời được 7 câu, 3 giây đầu không trượt
 Người duyệt: Claude mây  ← người duyệt nội dung (phiên khác người viết); chủ không duyệt nội dung từ 17/12/2026
-Credit: chưa             ← chủ đồng ý credit thì ghi: "chủ đồng ý 17/12, 640 credit" (việc riêng, không phải duyệt nội dung)
 ```
 
 - **Kết luận: ĐẠT** chỉ khi `de-tai.md` đã ĐẠT, bảng "Từng câu" không còn lỗi, cả bảy câu ở mục 2 có câu trả lời cụ thể,
   3 giây đầu (mục 3) không trượt, và mục "So với số liệu" đã ghi đủ (khác số liệu thì có lý do).
 - **Người duyệt: Claude mây:** Claude trên mây duyệt nội dung thay chủ, ở phiên khác người viết. Phiên vừa viết kịch bản không tự duyệt mình.
-- **Credit:** chủ từng dặn hỏi trước khi tiêu credit, nên dòng "Credit: chủ đồng ý <ngày>, <số credit>" vẫn bắt buộc. Chỉ điền khi chủ đã nói đồng ý;
-  người duyệt **không** tự điền, và **không** gộp việc này vào duyệt nội dung.
+- **Credit:** từ 17/12/2026 chủ bỏ luôn bước hỏi credit. Không còn dòng "Credit:" trong `duyet.md`; chỉ ghi số credit ước tính vào báo cáo.
 - Sửa kịch bản xong thì `check.py` in mã mới; mã trong `duyet.md` phải khớp. Sửa một chữ sau khi duyệt là phải duyệt lại.
-- `run.py` chặn bước giọng và dựng bản chính nếu mã lệch, chưa ĐẠT, thiếu "Người duyệt: Claude mây" hoặc chủ chưa đồng ý credit.
+- `run.py` chặn bước giọng và dựng bản chính nếu mã lệch, chưa ĐẠT hoặc thiếu "Người duyệt: Claude mây".
 
-## 9. Báo chủ (chỉ credit, không duyệt nội dung)
+## 9. Báo chủ (chỉ báo, không chờ duyệt)
 
-Từ 17/12/2026 chủ **không duyệt nội dung**: Claude mây duyệt (mục trên). Chỉ báo chủ **ngắn**: tiêu đề, kết luận duyệt (ĐẠT) và **số credit
-chính xác** để chủ đồng ý hay không. Nội dung kịch bản chủ muốn xem thì gửi kèm, nhưng không chờ chủ duyệt. Viết bằng tiếng Việt dễ hiểu,
+Từ 17/12/2026 chủ **không duyệt nội dung**: Claude mây duyệt (mục trên). Chủ cũng không xác nhận credit. Chỉ báo chủ **ngắn**: tiêu đề, kết luận duyệt (ĐẠT) và **số credit
+chính xác** để biết. Nội dung kịch bản chủ muốn xem thì gửi kèm, nhưng không chờ trả lời. Viết bằng tiếng Việt dễ hiểu,
 không dán bảng kỹ thuật.
 
 ## 10. Không làm

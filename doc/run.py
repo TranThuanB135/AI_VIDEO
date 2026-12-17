@@ -111,7 +111,7 @@ def preflight(topic, scenes, conf):
         # luật hình chứng minh (16/12/2026): mỗi câu phải ghi hình cho thấy điều gì, trước khi tốn credit
         from check import hinh_rules
         errors += ['%s: %s' % x for x in hinh_rules(topic, scenes)[0]]
-        # 17/12/2026: ghi chú giọng từng câu, rồi duyệt tổng thể (Claude mây duyệt ĐẠT + chủ đồng ý credit, đúng mã kịch bản)
+        # 17/12/2026: ghi chú giọng từng câu, rồi duyệt tổng thể (Claude mây duyệt ĐẠT, đúng mã kịch bản; chủ không duyệt nội dung hay credit)
         # TRƯỚC khi gen giọng và dựng bản chính. Xem skill duyet-kich-ban.
         from check import giong_rules, duyet_rules, de_tai_rules
         errors += ['%s: %s' % (label, detail) for good, label, detail in de_tai_rules(topic) if not good]

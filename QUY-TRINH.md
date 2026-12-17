@@ -3,7 +3,7 @@
 Thay cách làm cũ (viết theo công thức, máy kiểm đếm chữ, gen giọng rồi mới thấy nội dung yếu). Ba thay đổi chính, theo lời chủ:
 
 1. **Viết là việc quan trọng nhất.** Học cách nói từ video thật (mẫu đầu: Duy Luân), không viết theo công thức.
-2. **Duyệt tổng thể trước khi gen giọng và dựng bản chính.** Bắt lỗi mơ hồ từng câu. Gen giọng chỉ sau khi Claude trên mây duyệt ĐẠT (chủ không duyệt nội dung từ 17/12/2026) và chủ đã đồng ý credit.
+2. **Duyệt tổng thể trước khi gen giọng và dựng bản chính.** Bắt lỗi mơ hồ từng câu. Gen giọng chỉ sau khi Claude trên mây duyệt ĐẠT (chủ không duyệt nội dung và không xác nhận credit, chủ chốt 17/12/2026).
 3. **Kết theo tình huống**, không hỏi mở để kéo bình luận. **Cách đọc có ngữ cảnh**: mỗi câu có ghi chú giọng.
 
 ## Ai làm gì
@@ -12,7 +12,7 @@ Thay cách làm cũ (viết theo công thức, máy kiểm đếm chữ, gen gi�
 |---|---|
 | **Claude trên mây** (kênh chat của chủ) | Soạn nội dung: chọn góc kể, viết kịch bản và ghi chú giọng. Duyệt kịch bản **thay chủ** (skill `duyet-kich-ban`, ở phiên khác người viết; chủ chốt 17/12/2026: bỏ bước chủ duyệt nội dung). Duyệt bản dựng thử bằng khung hình. |
 | **Claude Code trên máy chủ** (`D:\AI_VIDEO`) | Điều tra nguồn, tải hình chính thức của sản phẩm và sự kiện, tạo hình AI (`doc/hinh_ai.py`), vẽ mockup giao diện, dựng nháp, gen giọng, dựng bản chính, kiểm `check.py` và `fbcheck.py`. |
-| **Chủ dự án** | **Không quay, không chụp gì cho video.** **Không duyệt nội dung** (Claude trên mây duyệt thay). Chỉ xác nhận credit, ngắn, tách riêng. Nghe và xem bản cuối (Claude không nghe được âm thanh). Đăng. |
+| **Chủ dự án** | **Không quay, không chụp gì cho video.** **Không duyệt nội dung** (Claude trên mây duyệt thay). Không xác nhận credit (bỏ 17/12/2026, trần `TTS11MAX_BUDGET` vẫn là chốt chặn kỹ thuật). Nghe và xem bản cuối (Claude không nghe được âm thanh). Đăng. |
 
 ## Các bước
 
@@ -24,9 +24,9 @@ Thay cách làm cũ (viết theo công thức, máy kiểm đếm chữ, gen gi�
 | 3 | Viết kịch bản theo tám kỹ thuật, chọn kiểu kết, ghi chú giọng từng câu | mây | `kich-ban.md`, `script.py`, `title.txt` | `check.py` |
 | 4 | Kiểm kỹ thuật | máy | `check.py` không còn HỎNG; in **mã kịch bản** | |
 | 5 | **Duyệt tổng thể**: đọc cả bài như người lạ, kiểm riêng 3 giây đầu (câu 1, chữ, hình ở 0,1s/1,5s/3s), so với số liệu thật của trang, rồi từng câu bắt lỗi mơ hồ | mây (phiên khác người viết) | `duyet.md`, Kết luận ĐẠT hoặc SỬA | `run.py` |
-| 6 | Ghi "Người duyệt: Claude mây" vào `duyet.md`; báo chủ **ngắn**: tiêu đề và credit ước tính chính xác, xin xác nhận credit (không gửi nội dung để duyệt) | mây | dòng "Người duyệt:" và dòng "Credit: chủ đồng ý ..." trong `duyet.md` | `run.py` |
+| 6 | Ghi "Người duyệt: Claude mây" vào `duyet.md`; chạy ước tính credit chính xác và ghi vào báo cáo (chỉ báo, không chờ chủ trả lời) | mây | dòng "Người duyệt:" trong `duyet.md` | `run.py` |
 | 7 | Hình: tải hình chính thức của sản phẩm và sự kiện, tạo hình AI, vẽ mockup giao diện, dựng nháp không tiếng | máy | `assets/`, `nhap.mp4` (`preview.py --video`, không tốn credit) | |
-| 8 | Gen giọng 11max | máy | giọng đọc | `run.py` chặn nếu mã kịch bản lệch, chưa ĐẠT, thiếu "Người duyệt: Claude mây", chủ chưa xác nhận credit |
+| 8 | Gen giọng 11max | máy | giọng đọc | `run.py` chặn nếu mã kịch bản lệch, chưa ĐẠT, thiếu "Người duyệt: Claude mây" |
 | 9 | Dựng bản chính, `check.py`, `fbcheck.py`, giao | máy | `output/<chu-de>-<ngày>/` | |
 | 10 | Chủ nghe, xem, đăng; 48 giờ sau gửi ảnh số liệu, Claude ghi vào `VIDEOS.md` và `duyet-kich-ban/references/so-lieu-trang.md` | chủ + mây | | |
 
@@ -56,7 +56,7 @@ Giọng: ghi chú cảm xúc, ngắt, nhấn trong `kich-ban.md`. Truyền vào 
 | Loại | Luật |
 |---|---|
 | **Vẫn chặn** (kỹ thuật, quyết định của chủ) | đề tài có lý do; có câu hỏi người xem (`hook_q`); nhịp cắt 1,5–2 giây, đủ hình khác nhau, không lặp hình, ảnh tĩnh ngắn; giây 0 có chuyển động (clip, hình vẽ động, hoặc ảnh có zoom/lia); khung đầu không chữ tiêu đề; chuyện cũ có ảnh tư liệu; mỗi câu nguồn mức T và hình chứng minh; không câu mồi tương tác; chú thích 10–380 ký tự; giọng 11max; lời đọc không chữ số |
-| **Mới chặn** | `de-tai.md` có "Kết luận đề tài: ĐẠT"; kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, có mục "3 giây đầu" và "So với số liệu", "Người duyệt: Claude mây", "Credit: chủ đồng ý", mã khớp (chặn bước giọng và dựng) |
+| **Mới chặn** | `de-tai.md` có "Kết luận đề tài: ĐẠT"; kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, có mục "3 giây đầu" và "So với số liệu", "Người duyệt: Claude mây", mã khớp (chặn bước giọng và dựng) |
 | **Thành gợi ý** (in LƯU Ý, người duyệt quyết) | câu 1 ngắn; câu 1 không chào; câu hỏi đầu là câu người xem hay hỏi; số con số và mốc năm; số lớn quy ra vật quen; giây 0 là chính vật hoặc người thật; payoff 2 giây đầu |
 | **Đã bỏ** | không hình tự vẽ (`own=True`) và chặn hình AI ở 3 giây đầu (bỏ 17/12/2026: chủ không quay, mọi hình tự tạo); câu 1 theo ba kiểu (cam / dau-tien / ban); đáp án ở 50–80% lời đọc; đáp án không lộ ở câu 1–2; sau đáp án 1–3 câu; ngoại lệ "mời thử rồi bình luận"; thẻ cuối mặc định "Bạn nghĩ sao?" và dòng mời bình luận |
 

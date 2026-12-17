@@ -170,12 +170,12 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
     Một dữ kiện đã chuyển D → T thì được dùng đồng thời trong kịch bản, chú thích và tiêu đề; chưa chuyển thì cả ba chỗ đều không
     dùng, nên kịch bản và tiêu đề không bao giờ đánh giá khác nhau về cùng một dữ kiện. Lệch múi giờ (UTC, GMT+7) thì quy đổi
     và ghi trong bảng. (Trước 16/12 luật còn cho dùng D khi không có con số hay giờ giấc; luật này siết lại cho một nghĩa.)
-12. **Mỗi lần tiêu credit phải có chủ duyệt, và con số phải chính xác** (chủ chốt 16/12/2026). Trước khi xin duyệt, chạy
+12. **Con số credit phải chính xác** (chủ chốt 16/12/2026; từ 17/12/2026 chủ bỏ bước xin duyệt credit, chỉ còn báo số). Trước khi gen giọng, chạy
     ước tính khô cho **toàn bộ** mục giọng gồm cả thẻ cuối (ký tự × 1,15, tính theo từng mục như engine), rồi nói
-    con số đó. Duyệt cho một mức thì đặt `TTS11MAX_BUDGET` đúng mức đó, và dừng báo lại nếu engine tính vượt.
+    con số đó. Đặt `TTS11MAX_BUDGET` đúng mức đó làm trần, và dừng báo lại nếu engine tính vượt.
     Bộ nhớ giọng tính **theo từng mục** (cả câu `say` của một `shot`, thẻ cuối riêng): sửa một chữ là đọc lại
-    cả mục (reel AI Agent sửa một câu tốn lại 667 credit), nên **chốt lời đọc xong mới xin duyệt**. Mỗi lần đọc lại
-    là một lần xin duyệt mới.
+    cả mục (reel AI Agent sửa một câu tốn lại 667 credit), nên **chốt lời đọc xong mới gen giọng**. Mỗi lần đọc lại
+    là một lần tính credit lại.
 
 
 ## 3. Làm theo lô 5–7 reel

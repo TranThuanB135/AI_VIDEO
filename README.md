@@ -17,7 +17,7 @@ Mỗi phim là một **chủ đề** (một thư mục), dùng chung một **eng
 ## Làm reel mới (quy trình 17/12/2026)
 
 Đọc [QUY-TRINH.md](QUY-TRINH.md): viết kịch bản (skill `video-ngan`), duyệt tổng thể (skill `duyet-kich-ban`),
-Claude mây duyệt (chủ chỉ xác nhận credit), rồi mới gen giọng và dựng. Hình AI minh họa: `doc/hinh_ai.py`.
+Claude mây duyệt (chủ không duyệt nội dung, không xác nhận credit), rồi mới gen giọng và dựng. Hình AI minh họa: `doc/hinh_ai.py`.
 
 ## Làm phim mới
 

@@ -17,7 +17,7 @@ mở không hiệu quả, và **các luật duyệt cũ không làm ra video t�
 - **Chỉ một bản dọc 1080×1920.**
 - **Giọng "Cừu Ngộ Đạo" qua 11max, kể cả bản thử.** Không đặt `voice=` trong `script.py`. Tốn **1,15 credit mỗi ký tự**,
   khoảng **15,5 credit mỗi giây** phim. Bản xem thử miễn phí là `preview.py --video` (không tiếng).
-- **Gen giọng và dựng bản chính chỉ sau khi duyệt tổng thể (Claude mây duyệt thay chủ) và chủ đồng ý credit** (17/12/2026, `run.py` chặn).
+- **Gen giọng và dựng bản chính chỉ sau khi duyệt tổng thể (Claude mây duyệt thay chủ)** (17/12/2026, `run.py` chặn). Chủ không duyệt nội dung và không xác nhận credit.
 - **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè.
 - **Không xin thích, chia sẻ, bình luận**; **không kết bằng câu hỏi mở**. Kết theo tình huống (`conf(ket=...)`).
 - **Chủ dự án không quay, không chụp gì cho video** (chốt lại 17/12/2026). Không bao giờ yêu cầu chủ quay, chụp hay xuất hiện.
@@ -65,8 +65,8 @@ Ra ba tệp: `kich-ban.md` (bảng câu + giọng), `script.py`, `title.txt` (ti
 
 Dùng skill **`duyet-kich-ban`**: đọc cả bài, kiểm riêng **3 giây đầu**, **so với số liệu thật của trang**
 (`duyet-kich-ban/references/so-lieu-trang.md`), rồi bắt lỗi mơ hồ từng câu. Người duyệt nội dung là **Claude trên mây, ở phiên khác người viết** (chủ chốt 17/12/2026: chủ không duyệt nội dung nữa). Ra `duyet.md`
-với **mã kịch bản** do `check.py` in, **Kết luận: ĐẠT/SỬA**, dòng **Người duyệt: Claude mây**. Credit là việc riêng: báo chủ ngắn
-tiêu đề và số credit chính xác, chủ đồng ý thì ghi dòng **Credit: chủ đồng ý <ngày>, <số credit>**. Không gộp hai việc này.
+với **mã kịch bản** do `check.py` in, **Kết luận: ĐẠT/SỬA**, dòng **Người duyệt: Claude mây**. Chủ cũng không xác nhận credit
+nữa (chủ chốt 17/12/2026): chỉ ghi số credit chính xác vào báo cáo.
 
 ## 4. Luật không được phá (tóm tắt; nguyên văn ở `references/luat-chu-chot.md`)
 
@@ -76,8 +76,8 @@ tiêu đề và số credit chính xác, chủ đồng ý thì ghi dòng **Credi
    **không** dùng hình AI làm bằng chứng, không dùng hình của sự kiện khác. Giao diện app đúng từng bước thì ảnh trang trợ giúp
    chính thức hoặc mockup vẽ bằng code. Còn lại hình AI là nguồn chính, kể cả 3 giây đầu. Không ghi nguồn trên video, không ảnh
    CC BY/BY-SA. Mỗi câu có **hình** cho thấy điều nó nói (`research.md`).
-3. **Credit**: báo con số chính xác cả thẻ cuối, chủ đồng ý credit rồi mới chạy, đặt `TTS11MAX_BUDGET` đúng mức. Chốt lời đọc xong mới
-   xin duyệt: sửa một chữ là đọc lại cả mục (luật 12).
+3. **Credit**: báo con số chính xác cả thẻ cuối (chỉ báo, không chờ chủ), đặt `TTS11MAX_BUDGET` đúng mức làm trần. Chốt lời đọc xong
+   mới gen giọng: sửa một chữ là đọc lại cả mục (luật 12).
 4. **Chú thích `title.txt`** 10–380 ký tự, tối đa 5 hashtag, không link, không câu mồi, không dòng nguồn (luật 9, `doc/quydinh.py`).
 5. **Không báo "xong"** khi chưa có MP4 chạy được, `check.py` và `fbcheck.py` không còn HỎNG.
 6. **Claude không nghe được âm thanh**, chỉ xem được vài khung: luôn nói rõ chủ phải tự nghe và xem cả đoạn.
@@ -102,7 +102,7 @@ python tai_nguyen.py ../<ten> --tat-ca     # hình vẽ code + ảnh Commons + �
 python fetch_media.py ../<ten>             # ảnh Commons khai bằng media() (nếu có)
 python preview.py ../<ten>                 # XEM THỬ HÌNH, chưa tốn credit  ← luôn làm bước này trước
 python check.py ../<ten>                   # kỹ thuật: beat, bảng Mức T/D/S, kiểu kết, ghi chú giọng; in MÃ KỊCH BẢN
-#   → skill duyet-kich-ban: duyet.md "Kết luận: ĐẠT", dòng "Người duyệt: Claude mây", chủ đồng ý credit → dòng "Credit: chủ đồng ý ..."
+#   → skill duyet-kich-ban: duyet.md "Kết luận: ĐẠT", dòng "Người duyệt: Claude mây"
 python run.py ../<ten> --only audio        # giọng đọc (TỐN CREDIT), run.py chặn nếu duyet.md chưa đủ
 python run.py ../<ten> --only srt
 python run.py ../<ten> --only video        # ~1000 khung cho 40 giây, vài phút
@@ -115,8 +115,7 @@ gần cuối mỗi beat, ghép thành `output/_nhap/<chu-de>/xem-thu.jpg`, đo s
 `output/_nhap/<chu-de>/nhap.mp4`. Nháp mới đè nháp cũ; bản giao thì không bao giờ bị đè.
 
 **Thứ tự chặn trước khi tốn credit:** `research.md` có bảng `Mức` và không còn câu D/S (luật 11) → cột hình chứng minh đủ →
-`check.py` sạch → `kich-ban.md` có ghi chú giọng → **duyệt tổng thể** (`duyet.md` ĐẠT, mã khớp) → báo con số credit → **chủ đồng ý credit**
-(dòng "Credit: chủ đồng ý ...") → mới chạy giọng.
+`check.py` sạch → `kich-ban.md` có ghi chú giọng → **duyệt tổng thể** (`duyet.md` ĐẠT, mã khớp) → báo con số credit (không chờ chủ) → mới chạy giọng.
 
 **Chạy từng bước bằng `--only`**, đừng chạy một mạch, để báo chủ dự án theo mốc của lô:
 danh sách móc câu + kịch bản + `research.md` → bản nháp chuyển động cả lô → thời lượng thật + credit còn lại
