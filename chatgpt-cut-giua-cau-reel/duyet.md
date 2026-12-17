@@ -23,10 +23,10 @@ Các mục dưới do Claude Code điền để khớp khuôn và để người
 
 - **Nói gì:** câu 1 đọc khoảng 2,4 giây, một ý (ChatGPT trả lời cụt giữa câu).
 - **Chữ trên hình:** khung đầu không có tiêu đề; chỉ có phụ đề và dòng "Câu trả lời dừng ở đây" trong khung chat.
-- **Hình ở các mốc:** 0,1 giây khung chat chung (chưa phải ảnh thật) đã có câu hỏi và vài chữ trả lời, con trỏ nhấp nháy; khoảng 1,3 giây câu dừng và hiện "Câu trả lời dừng ở đây";
-  khoảng 1,8 giây chuyển sang hình AI người bực nhìn màn hình laptop (không chữ). Sáng, chuyển động từ giây 0.
-- **Nghe và nhìn:** câu 1 nói "cụt giữa câu" và hình cho thấy đúng câu trả lời cụt. Đã xem `xem-thu.jpg` (output/_nhap/chatgpt-cut-giua-cau-reel).
-- Lưu ý: hình ở 0,1 giây là khung chat vẽ bằng code, không phải vật thật như hai bài giữ tốt nhất (44%); khung chat đủ gần "vật thật" của đề tài này.
+- **Hình ở các mốc:** 0,1 giây ảnh AI giống thật người đàn ông ôm đầu nhìn laptop (zoom nhẹ, sáng, không chữ); khoảng 1,2 giây chuyển sang clip kho người sốt ruột trước máy;
+  khoảng 2,4 giây clip người gõ máy tính; khoảng 4 giây ảnh chụp trang sự cố chính thức của OpenAI.
+- **Nghe và nhìn:** câu 1 nói "cụt giữa câu", hình cho thấy người đang bực với máy (cảm giác của người xem), chưa phải màn hình cụt thật (bản làm lại bỏ khung chat giả theo ý chủ). Đã xem `xem-thu.jpg` (output/_nhap/chatgpt-cut-giua-cau-reel).
+- Lưu ý: hình ở 0,1 giây là ảnh AI cảnh chung, không phải vật thật của đề tài; nếu số đo 48 giờ thấp thì thử mở bằng ảnh chụp trang sự cố.
 
 ## So với số liệu
 
@@ -60,7 +60,7 @@ Chưa nghe được giọng thật (Claude không nghe được âm thanh): ch�
 ## Hạn chế còn lại
 
 - Câu 6 chữ "Regenerate": thử giọng một câu ngắn trước khi gen cả bài.
-- Hình AI (5 hình) chỉ minh họa, không làm bằng chứng; khung chat vẽ bằng code là cảnh chung, không phải giao diện ChatGPT thật.
+- Hình làm lại 18/12/2026 (chủ yêu cầu bỏ hình vẽ bằng code): 8 clip từ ảnh chụp trang chính thức OpenAI, 6 clip kho, 5 ảnh AI giống thật (chỉ minh họa, **cần bật nhãn "Thông tin về AI" khi đăng**), 2 hình vẽ bằng code (biểu đồ, hai bước). Giọng và lời không đổi, mã kịch bản không đổi.
 - Tiêu đề tạm ghi phương án A; chủ đổi trước khi đăng nếu muốn.
 
 Kết luận: ĐẠT

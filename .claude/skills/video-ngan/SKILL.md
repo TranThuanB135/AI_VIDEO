@@ -86,6 +86,10 @@ nữa (chủ chốt 17/12/2026): chỉ ghi số credit chính xác vào báo cá
 
 ## 5. Hình
 
+**Thứ tự chọn hình (chủ chốt 17/12/2026 chiều):** ảnh/clip chính thức hoặc **ảnh chụp trang công khai chính thức** (`"nguon": "chup"`) → clip kho (cảnh chung) →
+hình AI giống thật (cảnh chung kho không có; khi đăng bật nhãn AI) → **hình vẽ bằng code chỉ là đường cuối, tối đa 1–2 cảnh mỗi video**. Đừng vẽ khung chat,
+giao diện hay thẻ chữ bằng code cho cả bài: reel ChatGPT 17/12 làm 15 cảnh vẽ code bị chê "máy làm" và phải làm lại.
+
 Kỹ thuật hình (3 giây đầu, nhịp cắt 1,5–2 giây, hình chứng minh, `tai-nguyen.json`, clip người, chuyển cảnh, bẫy độ sáng và viền):
 **`references/dung-hinh.md`** và `references/giao-dien.md`. Giây 0 nên cho thấy **chính điều câu 1 nói** (cut đầu `vat=True`),
 bằng ảnh chính thức, hình AI hay mockup đều được, miễn có chuyển động. Hình AI: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng

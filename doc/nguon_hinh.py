@@ -22,7 +22,7 @@ import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-TEN = {'that': 'ảnh/clip thật (Commons)', 'code': 'hình vẽ bằng code',
+TEN = {'that': 'ảnh/clip thật (Commons, ảnh chụp trang chính thức)', 'code': 'hình vẽ bằng code',
        'ai': 'ảnh AI Gemini (minh họa)', 'kho': 'clip kho (phụ)', '?': 'không rõ nguồn'}
 CHINH = ('that', 'code', 'ai')           # hình chính (không phải clip kho)
 BANG_CHUNG = ('that', 'code')            # làm được hình cho câu nêu dữ kiện
@@ -54,7 +54,7 @@ def loai(m):
         return 'ai'
     if any(x in KHO_NGUON for x in ns):
         return 'kho'
-    if 'commons' in ns:
+    if 'commons' in ns or 'chup' in ns:
         return 'that'
     return '?'
 
@@ -77,7 +77,7 @@ def loai_khoa(topic):
             for k, c in json.load(f).items():
                 src = (c.get('src') or '').lower()
                 out[k] = ('ai' if c.get('ai') else 'code' if src.startswith('tự làm') else
-                          'kho' if any(x in src for x in KHO_NGUON) else 'that' if 'commons' in src else '?')
+                          'kho' if any(x in src for x in KHO_NGUON) else 'that' if ('commons' in src or 'ảnh chụp' in (c.get('lic') or '').lower()) else '?')
     for m in doc(topic).get('muc', []):
         out[m['key']] = loai(m)
     return out
@@ -107,7 +107,10 @@ def muc_rules(m):
     k, lo, out = m.get('key', '?'), loai(m), []
     if lo == '?':
         out.append((True, '%s: "nguon" phải là "commons", "code", "ai", "gemini" hoặc clip kho ["pixabay"...]' % k))
-    if lo == 'that':
+    if lo == 'that' and 'chup' in nguon_ds(m):
+        if not str(m.get('url', '')).startswith('https://') or not m.get('anh'):
+            out.append((True, '%s: ảnh chụp trang công khai phải có "url" (https) và "anh" (tên tệp trong assets/chup/)' % k))
+    elif lo == 'that':
         if not str(m.get('file', '')).startswith('File:'):
             out.append((True, '%s: ảnh Commons phải chỉ đúng tệp ("file": "File:...") đã mở xem, không tìm theo từ khóa' % k))
     if lo == 'code':
@@ -175,6 +178,9 @@ def ke_hoach_rules(topic):
         hong.append('clip kho %d / %d hình (tối đa 1/3): đề tài chưa đủ hình riêng của nó' % (dem['kho'], n))
     if n and not dem['that']:
         luu.append('không có ảnh thật nào từ Commons: kiểm lại xem đề tài có vật/người/sự kiện thật để cho xem không')
+    if dem['code'] > 2:
+        luu.append('hình vẽ bằng code %d hình: chỉ là đường cuối, tối đa 1–2 cảnh mỗi video (chủ chốt 17/12/2026 chiều); '
+                   'ưu tiên ảnh chụp trang chính thức, clip kho, ảnh AI giống thật' % dem['code'])
     thua = [k for k in muc if k not in khac]
     if thua:
         luu.append('mục chưa dùng trong kế hoạch: ' + ', '.join(thua))

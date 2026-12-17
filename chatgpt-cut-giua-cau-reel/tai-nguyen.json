@@ -1,169 +1,236 @@
 {
- "ghi_chu": "Kế hoạch hình reel chatgpt-cut-giua-cau (18/12/2026): hình chứng minh là hình vẽ bằng code, hình AI chỉ minh họa.",
+ "ghi_chu": "Kế hoạch hình reel chatgpt-cut-giua-cau, làm lại 18/12/2026: ảnh chụp trang chính thức, clip kho, ảnh AI giống thật; hình vẽ bằng code chỉ 2 cảnh.",
  "cau": [
   {
    "y": "Câu 1: người xem thấy ChatGPT trả lời cụt giữa câu",
    "hinh": [
-    "cd_chat_cut",
-    "ai_buc"
+    "ai_buc",
+    "st_buc_xuc"
    ],
    "k": true
   },
   {
    "y": "Câu 2: OpenAI báo câu trả lời có thể kết thúc sớm lúc 0 giờ 8 phút",
    "hinh": [
-    "cd_may_ban",
-    "cd_gio_vn",
-    "cd_bao_som",
-    "ai_may_chu"
+    "st_go_may",
+    "chup_cur_gio",
+    "chup_cur",
+    "chup_cur_chu"
    ]
   },
   {
    "y": "Câu 3: chưa nêu nguyên nhân, tỉ lệ lỗi đang giảm",
    "hinh": [
-    "cd_chua_nguyen_nhan",
-    "cd_ty_le_giam"
+    "chup_main",
+    "chup_cur_giam"
    ]
   },
   {
    "y": "Câu 4: sự cố cùng tên hôm 7/12 kéo dài hơn mười bốn tiếng rưỡi",
    "hinh": [
     "ai_dong_ho",
-    "cd_cung_ten",
-    "cd_7_12",
+    "chup_d7",
+    "chup_d7_dong",
     "cd_cot_gio"
    ]
   },
   {
    "y": "Câu 5: xem trang trạng thái trước khi sửa máy hay đổi mạng",
    "hinh": [
-    "cd_status",
-    "cd_xem_truoc",
+    "st_phone_sot",
+    "chup_he_thong",
     "ai_router"
    ]
   },
   {
    "y": "Câu 6: hướng dẫn OpenAI bấm Regenerate rồi tải lại trang",
    "hinh": [
-    "cd_regen",
-    "cd_hai_buoc",
-    "ai_tay_dt"
+    "st_tay_dt",
+    "ai_loi",
+    "cd_hai_buoc"
    ]
   },
   {
    "y": "Câu 7: lưu video để lần sau làm đúng hai bước",
    "hinh": [
-    "cd_luu",
-    "cd_nhac_lai"
+    "st_luu",
+    "ai_tay_dt",
+    "st_binh_tinh"
    ],
    "k": true
   }
  ],
  "muc": [
   {
-   "key": "cd_chat_cut",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "canh": "chat_cut_giua_cau",
-   "giay": 2.4,
-   "tham_so": {},
-   "can": "khung chat chung: câu trả lời chạy chữ rồi dừng giữa chừng"
-  },
-  {
    "key": "ai_buc",
    "loai": "anh",
    "nguon": "cloudflare",
-   "prompt": "a frustrated person at a laptop looking at a half finished chat reply on the screen, desk lamp, evening room, vertical composition",
-   "minh_hoa": "người bực vì câu trả lời cụt (minh họa, không phải ảnh thật)"
+   "prompt": "a frustrated man at night staring at a laptop, hands on his head, desk lamp, shallow depth of field, vertical composition",
+   "minh_hoa": "người bực nhìn màn hình laptop (cảnh chung, ảnh AI giống thật)"
   },
   {
-   "key": "cd_bao_som",
+   "key": "st_buc_xuc",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "chu-chay",
-   "canh": "chu_chay",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "frustrated man laptop",
+    "impatient woman phone waiting"
+   ],
+   "can": "người sốt ruột nhìn máy, cảnh chung cho câu 1"
+  },
+  {
+   "key": "st_go_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "typing on laptop close up",
+    "hands typing keyboard"
+   ],
+   "can": "tay gõ máy tính, cảnh chung cho câu 2"
+  },
+  {
+   "key": "chup_cur_gio",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+   "anh": "cur_full",
+   "khung": [
+    0,
+    150,
+    1075
+   ],
+   "khung_den": [
+    40,
+    450,
+    600
+   ],
+   "giay": 3.0,
+   "can": "trang sự cố của OpenAI: dòng giờ Fri, Dec 18, 2026, 12:08 AM (giờ máy chụp là giờ Việt Nam)"
+  },
+  {
+   "key": "chup_cur",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+   "anh": "cur_full",
+   "khung": [
+    0,
+    100,
+    1075
+   ],
+   "khung_den": [
+    30,
+    170,
+    980
+   ],
+   "giay": 2.4,
+   "can": "trang sự cố của OpenAI: tên sự cố, Monitoring, nội dung cập nhật"
+  },
+  {
+   "key": "chup_cur_chu",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+   "anh": "cur_full",
+   "khung": [
+    10,
+    380,
+    1000
+   ],
+   "khung_den": [
+    30,
+    440,
+    880
+   ],
+   "giay": 1.6,
+   "can": "trang sự cố của OpenAI: dòng Some ChatGPT responses may end early"
+  },
+  {
+   "key": "chup_main",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://status.openai.com/",
+   "anh": "main_full",
+   "khung": [
+    0,
+    100,
+    1075
+   ],
+   "khung_den": [
+    20,
+    180,
+    950
+   ],
+   "giay": 2.4,
+   "can": "trang chủ status.openai.com: We are currently experiencing issues, sự cố ChatGPT"
+  },
+  {
+   "key": "chup_cur_giam",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://status.openai.com/",
+   "anh": "main_full",
+   "khung": [
+    40,
+    480,
+    1000
+   ],
+   "khung_den": [
+    40,
+    560,
+    960
+   ],
    "giay": 1.8,
-   "tham_so": {
-    "dong": [
-     "Một số câu trả lời có thể kết thúc sớm"
-    ],
-    "co": 88,
-    "nhan": "OpenAI báo trên trang trạng thái"
-   },
-   "can": "dòng cập nhật của OpenAI, đúng nội dung N2"
+   "can": "trang chủ status.openai.com: Monitoring, Ongoing for, Affects ChatGPT"
   },
   {
-   "key": "cd_gio_vn",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "so-do",
-   "canh": "so_do_buoc",
-   "giay": 2.6,
-   "tham_so": {
-    "tieu_de": "Đổi sang giờ Việt Nam",
-    "buoc": [
-     "17:08 UTC, 17/12",
-     "Cộng 7 giờ",
-     "0:08 sáng, 18/12"
-    ]
-   },
-   "can": "đổi giờ báo từ UTC sang giờ Việt Nam"
-  },
-  {
-   "key": "ai_may_chu",
+   "key": "ai_dong_ho",
    "loai": "anh",
    "nguon": "cloudflare",
-   "prompt": "rows of server racks in a data center with glowing blue lights, a small warning light blinking, wide corridor, vertical composition",
-   "minh_hoa": "trung tâm dữ liệu (minh họa chung)"
+   "prompt": "a wall clock showing late night in a quiet office, long shadows, shallow depth of field, vertical composition",
+   "minh_hoa": "thời gian dài (cảnh chung, ảnh AI giống thật)"
   },
   {
-   "key": "cd_chua_nguyen_nhan",
+   "key": "chup_d7",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "chu-chay",
-   "canh": "chu_chay",
-   "giay": 1.6,
-   "tham_so": {
-    "dong": [
-     "Chưa nêu nguyên nhân"
-    ],
-    "co": 96,
-    "nhan": "OpenAI"
-   },
-   "can": "OpenAI chưa nêu nguyên nhân (N2)"
+   "nguon": "chup",
+   "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+   "anh": "d7_full",
+   "khung": [
+    0,
+    150,
+    1075
+   ],
+   "khung_den": [
+    30,
+    200,
+    980
+   ],
+   "giay": 2.4,
+   "can": "trang sự cố 7/12 của OpenAI: Resolved, Tue, Dec 8, 12:33 AM"
   },
   {
-   "key": "cd_ty_le_giam",
+   "key": "chup_d7_dong",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "so-do",
-   "canh": "so_do_buoc",
-   "giay": 2.0,
-   "tham_so": {
-    "tieu_de": "Cập nhật của OpenAI",
-    "buoc": [
-     "Đang theo dõi",
-     "Tỉ lệ lỗi đang giảm"
-    ]
-   },
-   "can": "trạng thái Monitoring và tỉ lệ lỗi đang giảm (N2)"
-  },
-  {
-   "key": "cd_7_12",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "chu-chay",
-   "canh": "chu_chay",
-   "giay": 1.6,
-   "tham_so": {
-    "dong": [
-     "Hôm 7/12"
-    ],
-    "co": 130,
-    "nhan": "Sự cố cùng tên"
-   },
-   "can": "mốc ngày 7/12 của sự cố cùng tên (N2)"
+   "nguon": "chup",
+   "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+   "anh": "d7_full",
+   "khung": [
+    60,
+    1560,
+    980
+   ],
+   "khung_den": [
+    60,
+    1700,
+    950
+   ],
+   "giay": 2.4,
+   "can": "trang sự cố 7/12: dòng thời gian, Mon, Dec 7, 10:01 AM (14 hours earlier)"
   },
   {
    "key": "cd_cot_gio",
@@ -189,60 +256,61 @@
    "can": "14 giờ 35 phút so với một ngày 24 giờ (N2 tự tính)"
   },
   {
-   "key": "ai_dong_ho",
-   "loai": "anh",
-   "nguon": "cloudflare",
-   "prompt": "a large round wall clock with long shadow in a quiet office at night, flat colors, vertical composition",
-   "minh_hoa": "thời gian kéo dài (minh họa chung)"
+   "key": "st_phone_sot",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman looking at phone worried",
+    "man checking smartphone anxious"
+   ],
+   "can": "người nhìn điện thoại sốt ruột, cảnh chung cho câu 5"
   },
   {
-   "key": "cd_status",
+   "key": "chup_he_thong",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "chu-chay",
-   "canh": "chu_chay",
-   "giay": 1.8,
-   "tham_so": {
-    "dong": [
-     "status.openai.com"
-    ],
-    "co": 84,
-    "nhan": "Xem trang này trước"
-   },
-   "can": "địa chỉ trang trạng thái của OpenAI"
-  },
-  {
-   "key": "cd_xem_truoc",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "so-do",
-   "canh": "so_do_buoc",
-   "giay": 2.2,
-   "tham_so": {
-    "tieu_de": "Gặp câu cụt",
-    "buoc": [
-     "Xem status.openai.com",
-     "Rồi mới sửa máy hay đổi mạng"
-    ]
-   },
-   "can": "hai việc theo thứ tự: xem trang trạng thái rồi mới sửa máy"
+   "nguon": "chup",
+   "url": "https://status.openai.com/",
+   "anh": "main_full",
+   "khung": [
+    40,
+    900,
+    800
+   ],
+   "khung_den": [
+    60,
+    933,
+    740
+   ],
+   "giay": 2.0,
+   "can": "trang chủ status.openai.com: mục System status, ChatGPT có cảnh báo"
   },
   {
    "key": "ai_router",
    "loai": "anh",
    "nguon": "cloudflare",
-   "prompt": "a home wifi router on a shelf with green lights and a laptop in the background, cozy room, vertical composition",
-   "minh_hoa": "sửa máy, đổi mạng (minh họa chung)"
+   "prompt": "a home wifi router with green lights on a shelf next to a laptop, cozy room, shallow depth of field, vertical composition",
+   "minh_hoa": "đổi mạng, sửa máy (cảnh chung, ảnh AI giống thật)"
   },
   {
-   "key": "cd_regen",
+   "key": "st_tay_dt",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "canh": "chat_thu_lai",
-   "giay": 3.0,
-   "tham_so": {},
-   "can": "khung chat chung: bấm Regenerate thì câu trả lời chạy lại đủ"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand tapping smartphone screen",
+    "finger pressing phone screen"
+   ],
+   "can": "tay bấm màn hình điện thoại, cảnh chung cho câu 6"
+  },
+  {
+   "key": "ai_loi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a black smartphone lying on a wooden desk, its screen showing only a large bright red exclamation mark icon on a dark background, close up photograph, shallow depth of field, vertical composition",
+   "minh_hoa": "điện thoại báo lỗi chỉ có biểu tượng (cảnh chung, ảnh AI giống thật)"
   },
   {
    "key": "cd_hai_buoc",
@@ -258,80 +326,38 @@
      "Không được: tải lại trang"
     ]
    },
-   "can": "hai bước trong bài trợ giúp N4"
+   "can": "hai bước trong bài trợ giúp OpenAI (N4)"
+  },
+  {
+   "key": "st_luu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "thumb tapping smartphone screen",
+    "man holding smartphone saving"
+   ],
+   "can": "tay cầm điện thoại, cảnh chung cho câu 7"
   },
   {
    "key": "ai_tay_dt",
    "loai": "anh",
    "nguon": "cloudflare",
-   "prompt": "a hand holding a smartphone and pressing the screen, flat illustration, soft background, vertical composition",
-   "minh_hoa": "tay bấm màn hình (minh họa chung)"
+   "prompt": "a hand holding a smartphone, bright natural light, shallow depth of field, vertical composition",
+   "minh_hoa": "tay cầm điện thoại (cảnh chung, ảnh AI giống thật)"
   },
   {
-   "key": "cd_luu",
+   "key": "st_binh_tinh",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "chu-chay",
-   "canh": "chu_chay",
-   "giay": 1.6,
-   "tham_so": {
-    "dong": [
-     "Lưu video này"
-    ],
-    "co": 110,
-    "nhan": "Lần sau câu trả lời cụt"
-   },
-   "can": "thẻ chữ kêu lưu video"
-  },
-  {
-   "key": "cd_nhac_lai",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "so-do",
-   "canh": "so_do_buoc",
-   "giay": 2.2,
-   "tham_so": {
-    "tieu_de": "Hai bước",
-    "buoc": [
-     "Bấm Regenerate",
-     "Tải lại trang"
-    ]
-   },
-   "can": "nhắc lại đúng hai bước"
-  },
-  {
-   "key": "cd_may_ban",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "chu-chay",
-   "canh": "chu_chay",
-   "giay": 1.6,
-   "tham_so": {
-    "dong": [
-     "Chưa chắc",
-     "lỗi ở máy bạn"
-    ],
-    "co": 110,
-    "nhan": "Câu trả lời cụt"
-   },
-   "can": "thẻ chữ: chưa chắc lỗi ở máy bạn (câu 2)"
-  },
-  {
-   "key": "cd_cung_ten",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "chu-chay",
-   "canh": "chu_chay",
-   "giay": 1.6,
-   "tham_so": {
-    "dong": [
-     "Sự cố cùng tên",
-     "từng xảy ra"
-    ],
-    "co": 96,
-    "nhan": "Điều đáng chú ý"
-   },
-   "can": "sự cố cùng tên từng xảy ra trước đó (N2)"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man working laptop calm desk",
+    "woman using laptop at desk"
+   ],
+   "can": "người làm việc bình tĩnh trước máy, cảnh chung cho câu 7"
   }
  ]
 }

@@ -442,6 +442,67 @@ def make(topic, m, again=False):
     return dst
 
 
+def chup_anh(topic, m):
+    """Ảnh chụp trang công khai ("nguon": "chup", "url", "anh"): chụp ở khổ điện thoại (430 px, x2,5) nếu chưa có
+    assets/chup/<anh>.png. Chụp lúc làm hình, không phải của chủ; chỉ trang công khai, không đăng nhập. Trả về đường dẫn."""
+    dst = os.path.join(topic, 'assets', 'chup', m['anh'] + '.png')
+    if os.path.exists(dst):
+        return dst
+    from render import CHROME
+    from playwright.sync_api import sync_playwright
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    with sync_playwright() as pw:
+        br = pw.chromium.launch(executable_path=CHROME, args=['--disable-gpu', '--hide-scrollbars'])
+        pg = br.new_page(viewport={'width': 430, 'height': 932}, device_scale_factor=2.5, locale=m.get('ngon_ngu', 'en-US'))
+        pg.goto(m['url'], timeout=60000, wait_until='networkidle')
+        pg.wait_for_timeout(2500)
+        pg.screenshot(path=dst, full_page=True)
+        br.close()
+    print('  chụp    : %-16s <- %s' % (m['key'], m['url']))
+    return dst
+
+
+def make_chup(topic, m, again=False):
+    """Clip zoom/lia từ ảnh chụp trang: "khung": [x, y, rộng] lúc đầu, "khung_den": [x, y, rộng] lúc cuối (px của ảnh chụp,
+    khung tự cao theo tỉ lệ 9:16), "giay". Ra assets/clips/<khóa>.mp4 1080x1920."""
+    from PIL import Image
+    from render import ff
+    dst = os.path.join(topic, 'assets', 'clips', m['key'] + '.mp4')
+    if os.path.exists(dst) and not again:
+        return dst
+    im = Image.open(chup_anh(topic, m)).convert('RGB')
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    k0 = m.get('khung') or [0, 0, im.width]
+    k1 = m.get('khung_den') or k0
+    giay, fps = float(m.get('giay') or 2.5), 24
+    n = max(2, int(round(giay * fps)))
+    p = subprocess.Popen([ff('ffmpeg'), '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920',
+                          '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18',
+                          '-preset', 'veryfast', dst], stdin=subprocess.PIPE)
+    for i in range(n):
+        u = i / (n - 1)
+        u = u * u * (3 - 2 * u)
+        x, y, w = [a + (b - a) * u for a, b in zip(k0, k1)]
+        w = min(w, im.width)
+        h = w * 1920 / 1080
+        if h > im.height:
+            h, w = im.height, im.height * 1080 / 1920
+        x = max(0, min(x, im.width - w))
+        y = max(0, min(y, im.height - h))
+        p.stdin.write(im.crop((int(x), int(y), int(x + w), int(y + h))).resize((1080, 1920), Image.LANCZOS).tobytes())
+    p.stdin.close()
+    if p.wait() != 0:
+        raise SystemExit('FFmpeg không ghi được %s' % dst)
+    cf = os.path.join(topic, 'assets', 'credits.json')
+    creds = _json(cf)
+    creds[m['key']] = dict(title='Ảnh chụp trang công khai: ' + m['url'], src=m['url'],
+                           lic='Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)',
+                           artist='', page=m['url'], url=m['url'])
+    _save(cf, creds)
+    print('  dựng    : %-16s <- chụp %s' % (m['key'], m['anh']))
+    return dst
+
+
 def ai_co_san(topic, m):
     """Ảnh AI đã có sẵn ở assets/<khóa>.jpg do hinh_ai.py (Cloudflare) tạo, credits.json ghi ai=true: dùng luôn.
     Trả về đường dẫn hoặc ''."""
@@ -611,7 +672,9 @@ def ensure(topic, verbose=True):
             continue
         if os.path.exists(path_of(topic, m)):
             continue
-        if lo == 'code':
+        if 'chup' in nguon_hinh.nguon_ds(m):
+            make_chup(topic, m)
+        elif lo == 'code':
             make(topic, m)
         elif not fetch(topic, m):
             left.append(m['key'])
@@ -643,7 +706,7 @@ def main():
     if '--gemini' in flags:
         in_gemini(topic, items)
         return
-    tai_ve = lambda m: nguon_hinh.loai(m) in ('that', 'kho')
+    tai_ve = lambda m: nguon_hinh.loai(m) in ('that', 'kho') and 'chup' not in nguon_hinh.nguon_ds(m)
     if '--doi' in flags:
         key = flags[flags.index('--doi') + 1]
         m = next((m for m in items if m['key'] == key), None)
@@ -665,7 +728,9 @@ def main():
     allf = '--tat-ca' in flags
     if '--lam' in flags or allf:
         for m in items:
-            if nguon_hinh.loai(m) == 'code':
+            if 'chup' in nguon_hinh.nguon_ds(m):
+                make_chup(topic, m, again='--lam' in flags)
+            elif nguon_hinh.loai(m) == 'code':
                 make(topic, m, again='--lam' in flags)
             elif nguon_hinh.loai(m) == 'ai':
                 gemini(topic, m) or print('  CHỜ ẢNH GEMINI: %s (xem --gemini)' % m['key'])

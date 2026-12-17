@@ -10,9 +10,8 @@ Câu hỏi của người xem: "Sao ChatGPT đang trả lời thì dừng giữa
 2. **Câu bất ngờ:** "Điều đáng chú ý: sự cố cùng tên này từng xảy ra hôm 7/12, và lần đó kéo dài hơn mười bốn tiếng rưỡi." (số tự tính từ
    trang trạng thái, N2). Người xem thấy ngay đây không phải chuyện vài phút. *Điểm yếu nói thẳng:* OpenAI chưa nêu nguyên nhân, kịch bản
    nói đúng điều đó (câu 3), không đoán nguyên nhân (bản đầu có phần streaming từ tài liệu API đã bị cắt, 18/12/2026).
-3. **Hình 3 giây đầu:** mockup giao diện chat vẽ bằng code (không logo, không chữ thật của ChatGPT): một câu trả lời chạy chữ
-   rồi **dừng giữa câu**, con trỏ nhấp nháy. Có chuyển động từ giây 0. **Hình còn lại** (chốt 18/12/2026): thẻ chữ và sơ đồ vẽ bằng code từ nội dung đã đọc ở nguồn chính, biểu đồ cột 14,6 giờ so với một ngày,
-   khung chat chung lần hai (bấm Regenerate), cộng năm hình AI tranh phẳng chỉ minh họa (không làm bằng chứng). Không chụp trang web, không logo.
+3. **Hình 3 giây đầu:** ảnh AI giống thật một người ôm đầu nhìn laptop (zoom nhẹ từ giây 0), rồi clip người sốt ruột trước máy. **Hình còn lại** (làm lại 18/12/2026): ảnh chụp trang công khai chính thức của OpenAI (status.openai.com, trang sự cố 18/12 và 7/12) dựng thành clip zoom/lia,
+   clip kho Pixabay và ảnh AI giống thật cho cảnh chung (cần nhãn AI khi đăng), hai hình vẽ bằng code (biểu đồ 14,6 giờ, sơ đồ hai bước). Không khung chat giả.
    Không cần chủ quay hay chụp gì.
 4. **Đã có ai làm:** Tìm bằng WebSearch ngày 17/12/2026 hai truy vấn (tiếng Việt và đúng tiêu đề tiếng Anh): chỉ thấy trang theo dõi sự cố
    (uptimerobot, pulsetic) và vài bản tin tiếng Anh về các sự cố khác của OpenAI trong tháng 12; **không thấy video hay bài tiếng Việt**
