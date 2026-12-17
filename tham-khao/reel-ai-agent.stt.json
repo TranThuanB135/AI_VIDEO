@@ -1,0 +1,2135 @@
+{
+ "duration": 1081.5133125,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.02,
+   "text": "Chào các bạn, video này mình muốn chia sẻ với các bạn là AI agent là gì"
+  },
+  {
+   "start": 3.02,
+   "end": 5.46,
+   "text": "và các bạn có thể dùng nó cho những mục đích như thế nào"
+  },
+  {
+   "start": 5.46,
+   "end": 8.96,
+   "text": "AI agent nó khác gì, sau với lại những chét bot mà bình thường các bạn hay dùng"
+  },
+  {
+   "start": 8.96,
+   "end": 12.24,
+   "text": "và mình cũng đề cập luôn là khi nào thì bạn chỉ cần xạc lau là đủ rồi"
+  },
+  {
+   "start": 12.24,
+   "end": 14.42,
+   "text": "và khi nào thì bạn mới cần tới local AI"
+  },
+  {
+   "start": 14.42,
+   "end": 17.54,
+   "text": "Rồi, bây giờ thì mà các bạn coi video mình nói về AI agent ha"
+  },
+  {
+   "start": 17.54,
+   "end": 22.54,
+   "text": "Mình hy vọng là cái video này sẽ giúp các bạn có thể áp dụng được những thông tin này vào việc làm của các bạn"
+  },
+  {
+   "start": 22.54,
+   "end": 24.88,
+   "text": "Mình có chia sẻ rất nhiều những cách xài khác nhau"
+  },
+  {
+   "start": 24.88,
+   "end": 30.3,
+   "text": "Bất kể là các bạn có sài máy mạnh rất xuyện cho tới 1 laptop bình thường các bạn cũng sẽ dùng được"
+  },
+  {
+   "start": 30.3,
+   "end": 31.42,
+   "text": "Bây giờ bắt đầu ha"
+  },
+  {
+   "start": 33.42,
+   "end": 36.62,
+   "text": "Bây giờ trước khi mà đi sau vào chi tiết thì mình muốn giải thích với các bạn là"
+  },
+  {
+   "start": 36.62,
+   "end": 37.9,
+   "text": "Agent thực chức là gì?"
+  },
+  {
+   "start": 37.9,
+   "end": 41.5,
+   "text": "Bình thường khi mà các bạn xài chat gbt hay là Clor hay là Gemini"
+  },
+  {
+   "start": 41.5,
+   "end": 43.58,
+   "text": "Các bạn hỏi đáp 1 câu gì đó đơn giản"
+  },
+  {
+   "start": 43.58,
+   "end": 45.98,
+   "text": "Đó là hình thức của chatbot đó các bạn"
+  },
+  {
+   "start": 45.98,
+   "end": 49.34,
+   "text": "Và đó là những hình thức mà xuất hiện từ những ngày đầu của AI"
+  },
+  {
+   "start": 49.34,
+   "end": 52.22,
+   "text": "Ví dụ như từ năm 2021-2022 thì các bạn thấy là"
+  },
+  {
+   "start": 52.22,
+   "end": 55.3,
+   "text": "những cái con chắc bót như vậy nó đã giúp chúng ta khá là nhiều việc rồi"
+  },
+  {
+   "start": 55.3,
+   "end": 57.14,
+   "text": "nhưng mà sau đó người ta mới là con hỏi là"
+  },
+  {
+   "start": 57.14,
+   "end": 58.94,
+   "text": "tại sao tôi cứ phải nói đi nói lại"
+  },
+  {
+   "start": 58.94,
+   "end": 61.34,
+   "text": "thế bây giờ AI nó có thể tự làm được hay không?"
+  },
+  {
+   "start": 61.34,
+   "end": 64.34,
+   "text": "và từ đó người ta bắt đầu nghiên cứu và người ta sinh ra một cái khai niệm mới"
+  },
+  {
+   "start": 64.34,
+   "end": 65.62,
+   "text": "nó gọi là AI agent"
+  },
+  {
+   "start": 65.62,
+   "end": 66.94,
+   "text": "thật ra nó không mới được các bạn"
+  },
+  {
+   "start": 66.94,
+   "end": 69.5,
+   "text": "khai niệm agent nó đã có trong quân lĩnh vực AI từ rất là lâu rồi"
+  },
+  {
+   "start": 69.5,
+   "end": 71.66,
+   "text": "nhưng mà ở cái bối cảnh mà chúng ta đang nói với nhau"
+  },
+  {
+   "start": 71.66,
+   "end": 75.06,
+   "text": "thì agent mình đang nói tới sẽ là trong cái bối cảnh của EOM"
+  },
+  {
+   "start": 75.06,
+   "end": 76.38,
+   "text": "cũng mua hình cung lượng lớn nha các bạn"
+  },
+  {
+   "start": 76.38,
+   "end": 80.06,
+   "text": "thì agent bản chất là các bạn cũng sẽ chát với một công cụ UI nào đó"
+  },
+  {
+   "start": 80.06,
+   "end": 81.66,
+   "text": "nhưng mà nó không chỉ trả lời cho các bạn"
+  },
+  {
+   "start": 81.66,
+   "end": 83.66,
+   "text": "và nó còn có thể tự làm việc dùm các bạn luôn"
+  },
+  {
+   "start": 83.66,
+   "end": 86.26,
+   "text": "ví dụ, các bạn có thể nhờ một con agent nó đi lên web"
+  },
+  {
+   "start": 86.26,
+   "end": 90.38,
+   "text": "kiếm thông tin cho các bạn, xong rồi nhập thông tin cho các bạn và báo cáo lại kết quả bằng 1.xl"
+  },
+  {
+   "start": 90.38,
+   "end": 93.58,
+   "text": "thì lúc đó là bạn đang sử dụng ở hình thức dưới diện là agent"
+  },
+  {
+   "start": 93.58,
+   "end": 96.7,
+   "text": "chatbot hiện nay, thật ra là những đền tảng cloud"
+  },
+  {
+   "start": 96.7,
+   "end": 98.7,
+   "text": "như chatgbt, hegemini, clor"
+  },
+  {
+   "start": 98.7,
+   "end": 102.1,
+   "text": "bây giờ họ cũng không có phân biệt quá là rõ ràng giữa chatbot với agent"
+  },
+  {
+   "start": 102.1,
+   "end": 103.46,
+   "text": "mà nó gồm chung vào hết luôn"
+  },
+  {
+   "start": 103.46,
+   "end": 106.7,
+   "text": "một cái giao diện các bạn muốn hỏi thông tin thông thường thì nó là dạng chatbot"
+  },
+  {
+   "start": 106.7,
+   "end": 110.62,
+   "text": "hoặc khi mà các bạn bắt đầu yêu cầu nó làm một cái việc gì đó thì nó sẽ trở thành một cái chế độ agent"
+  },
+  {
+   "start": 110.62,
+   "end": 115.1,
+   "text": "và lúc này các bạn thậm chí còn không cần phải đổi ở một cái núp gạc hay là một cái cần gạc gì hết"
+  },
+  {
+   "start": 115.1,
+   "end": 116.46,
+   "text": "tất cả mọi thứ đều tự động ha"
+  },
+  {
+   "start": 116.46,
+   "end": 119.46,
+   "text": "và kể khi các bạn chạy những công cụ mà nó trực tiếp trên máy của các bạn"
+  },
+  {
+   "start": 119.46,
+   "end": 121.22,
+   "text": "nó cũng sẽ tự động quyết định cho các bạn luôn"
+  },
+  {
+   "start": 121.22,
+   "end": 122.94,
+   "text": "đó là một cái điểm rất tuyệt vời của AI hiện nay"
+  },
+  {
+   "start": 122.94,
+   "end": 125.66,
+   "text": "và một cái mô hình agent thì nó sẽ bao gồm mấy thứ sau"
+  },
+  {
+   "start": 125.66,
+   "end": 128.9,
+   "text": "đầu tiên là các bạn sẽ cần cái bộ nảo để cho con agent nó suy nghĩ đúng không"
+  },
+  {
+   "start": 128.9,
+   "end": 133.02,
+   "text": "Nó chính là những mô hình AI, những mô hình nguồn ngữ lớn hoặc là những mô hình VLM"
+  },
+  {
+   "start": 133.02,
+   "end": 135.78,
+   "text": "Tức là vừa nguồn nguồn ngữ lớn mà kết hợp với lại xử lý hình ảnh nữa"
+  },
+  {
+   "start": 135.78,
+   "end": 138.42,
+   "text": "Nhưng mà nếu chỉ có bộ nảo không thì nó chưa làm được gì"
+  },
+  {
+   "start": 138.42,
+   "end": 139.86,
+   "text": "Các bạn phải cho nó tay chân"
+  },
+  {
+   "start": 139.86,
+   "end": 143.98,
+   "text": "Thì những tay chân đó trong ký lĩnh vực ở ELM thì nó gọi là tuân"
+  },
+  {
+   "start": 143.98,
+   "end": 148.5,
+   "text": "Và đó là những công cụ để mà ví dụ độc ghi phi, điều khiển trình duyệt"
+  },
+  {
+   "start": 148.5,
+   "end": 152.22,
+   "text": "Mở web, đi tìm thông tin, ghi phi xl"
+  },
+  {
+   "start": 152.22,
+   "end": 155.18,
+   "text": "Hay là vik-code python thì đó đều là những tuân các bạn"
+  },
+  {
+   "start": 155.18,
+   "end": 158.34,
+   "text": "Thì bây giờ chúng ta có nảo rồi, chúng ta có tay chân rồi"
+  },
+  {
+   "start": 158.34,
+   "end": 161.26,
+   "text": "Bây giờ phải có cái mình, để mà cái nảo nó giao tiếp với tay chân"
+  },
+  {
+   "start": 161.26,
+   "end": 162.62,
+   "text": "và nó nói tay chân làm việc đúng không?"
+  },
+  {
+   "start": 162.62,
+   "end": 165.26,
+   "text": "Thì cái mình đó, nó gọi là harness"
+  },
+  {
+   "start": 165.26,
+   "end": 167.74,
+   "text": "hay nó một cách đơn giản hơn các bạn có thể nghĩ"
+  },
+  {
+   "start": 167.74,
+   "end": 169.5,
+   "text": "Nó giống như là một cái bộ khung"
+  },
+  {
+   "start": 169.5,
+   "end": 172.98,
+   "text": "để cái nảo nó có thể điều khiển và nó có thể chi cập được vào những cái túi mà nó cần"
+  },
+  {
+   "start": 172.98,
+   "end": 175.14,
+   "text": "Và đối với là agent thì nó không phải là đi một chiều không"
+  },
+  {
+   "start": 175.14,
+   "end": 177.3,
+   "text": "Nó không phải là một workflow theo gọi là linear"
+  },
+  {
+   "start": 177.3,
+   "end": 180.94,
+   "text": "Mà trong rất nhiều trường hợp các bạn sẽ thấy là agent nó thử ở nhiều cái thứ khác nhau"
+  },
+  {
+   "start": 180.94,
+   "end": 184.5,
+   "text": "Được thì ok, ra kết quả còn không nó sẽ tự động nó sửa lại"
+  },
+  {
+   "start": 184.5,
+   "end": 186.26,
+   "text": "Tự động nó cải tiến cái kết quả của nó"
+  },
+  {
+   "start": 186.26,
+   "end": 189.62,
+   "text": "ở ngay trong một cái vòng lập đó mà các bạn không cần phải chát gì thêm luôn"
+  },
+  {
+   "start": 189.62,
+   "end": 191.82,
+   "text": "thì cái vòng lập này người ta hay gọi nó là Agent Loop"
+  },
+  {
+   "start": 191.82,
+   "end": 192.98,
+   "text": "hay là Agent Trace"
+  },
+  {
+   "start": 192.98,
+   "end": 194.98,
+   "text": "rồi, nãy giờ là chúng ta đã nói phần khái niệm rồi"
+  },
+  {
+   "start": 194.98,
+   "end": 196.98,
+   "text": "bây giờ vào thẳng luôn phần demo"
+  },
+  {
+   "start": 196.98,
+   "end": 198.78,
+   "text": "để các bạn coi thử và các bạn sẽ biết nó là gì ha"
+  },
+  {
+   "start": 198.78,
+   "end": 200.54,
+   "text": "mấy cái này nếu mà các bạn mới nghe qua về mặt lý thuyết"
+  },
+  {
+   "start": 200.54,
+   "end": 202.26,
+   "text": "thì nghe nó hơi bị khó hiểu và giật mình"
+  },
+  {
+   "start": 202.26,
+   "end": 204.1,
+   "text": "nhưng mà giờ các bạn nhìn lên do dựng là các bạn sẽ biết liền"
+  },
+  {
+   "start": 204.1,
+   "end": 206.46,
+   "text": "để các bạn dễ hình dung thì bây giờ mình demo bằng một cái app"
+  },
+  {
+   "start": 206.46,
+   "end": 208.3,
+   "text": "mà rất nhiều bạn đang xài, đó là claw"
+  },
+  {
+   "start": 208.3,
+   "end": 210.1,
+   "text": "Gemini tương tự, chat gbt cũng tương tự"
+  },
+  {
+   "start": 210.1,
+   "end": 213.46,
+   "text": "Nhưng các bạn tại bình thường mình thấy xài, lo cho nên là mình để mua cho các bạn coi bằng claw thôi."
+  },
+  {
+   "start": 213.46,
+   "end": 214.62,
+   "text": "Rồi, bây giờ vào ha."
+  },
+  {
+   "start": 214.62,
+   "end": 216.86,
+   "text": "Ở đây mình đang có một cuộc hội thoại mới nãy."
+  },
+  {
+   "start": 216.86,
+   "end": 218.98,
+   "text": "Mình mới vừa học xong, sau đó mình làm cái video này."
+  },
+  {
+   "start": 218.98,
+   "end": 221.46,
+   "text": "Thì các bạn thấy là mình có một số câu hỏi."
+  },
+  {
+   "start": 221.46,
+   "end": 223.46,
+   "text": "Mình hỏi nó rất là đơn giản thôi."
+  },
+  {
+   "start": 223.46,
+   "end": 225.66,
+   "text": "Là giải thích cho mình về một cái khái niệm mà mình chưa biết."
+  },
+  {
+   "start": 225.66,
+   "end": 228.26,
+   "text": "Và lúc này nó đưa ra cho mình những cái biểu đồ khác nhau."
+  },
+  {
+   "start": 228.26,
+   "end": 229.7,
+   "text": "Sau mình nó giải thích về khái niệm."
+  },
+  {
+   "start": 229.7,
+   "end": 232.22,
+   "text": "Đây là một cái tình huống sử dụng về chết bót rất là truyền thống."
+  },
+  {
+   "start": 232.22,
+   "end": 233.54,
+   "text": "Chắc chắn là các bạn đã biết rồi."
+  },
+  {
+   "start": 233.54,
+   "end": 235.54,
+   "text": "Thế thì agent thì mình sai nó như thế nào?"
+  },
+  {
+   "start": 235.54,
+   "end": 237.54,
+   "text": "Đây, cho các bạn coi 1 cái ví dụ"
+  },
+  {
+   "start": 237.54,
+   "end": 238.54,
+   "text": "Đây, đây là 1 cái ví dụ ha"
+  },
+  {
+   "start": 238.54,
+   "end": 242.54,
+   "text": "Thì các bạn thấy là cái câu lệnh mà mình nói là bạn hãy dùng extension của Chrome"
+  },
+  {
+   "start": 242.54,
+   "end": 245.54,
+   "text": "Tại vì clone nó có extension mà truy cập vào cái đường dẫn này nè"
+  },
+  {
+   "start": 245.54,
+   "end": 247.54,
+   "text": "Tôi lock in dùm bạn luôn rồi"
+  },
+  {
+   "start": 247.54,
+   "end": 249.54,
+   "text": "Và bạn hãy khám phá những tính năng ở trong đây"
+  },
+  {
+   "start": 249.54,
+   "end": 251.54,
+   "text": "Và đưa ra 1 cái đánh giá, 1 cái assessment"
+  },
+  {
+   "start": 251.54,
+   "end": 253.54,
+   "text": "Để coi là cái nền tảng và cái công cụ này"
+  },
+  {
+   "start": 253.54,
+   "end": 255.54,
+   "text": "Nó chạy như thế nào, nó có phù hợp hay không đó"
+  },
+  {
+   "start": 255.54,
+   "end": 258.54,
+   "text": "Giỡ ra sao nó tốt, ra sao nó có ưu nhục điểm như cần cải thiện"
+  },
+  {
+   "start": 258.54,
+   "end": 259.54,
+   "text": "Thì các bạn thấy là"
+  },
+  {
+   "start": 259.54,
+   "end": 263.98,
+   "text": "một câu Chrome của mình ngắn gọn không cần phải có gì phức tạp hết"
+  },
+  {
+   "start": 263.98,
+   "end": 267.86,
+   "text": "nhưng mà bản thân con claw bây giờ nó đã biết nó cần phải chạy ở Agent 1"
+  },
+  {
+   "start": 267.86,
+   "end": 269.54,
+   "text": "là nó làm những gì"
+  },
+  {
+   "start": 269.54,
+   "end": 272.5,
+   "text": "thì ví dụ hà, ở đây mình bấm vào trong những cái danh sách"
+  },
+  {
+   "start": 272.5,
+   "end": 274.26,
+   "text": "mà những cái việc mà nó đã làm"
+  },
+  {
+   "start": 274.26,
+   "end": 277.98,
+   "text": "thì cái này chính là cái gọi là Agent Trace hay Agent Loop mà lúc nãy mình nói với các bạn"
+  },
+  {
+   "start": 277.98,
+   "end": 279.58,
+   "text": "thì các bạn sẽ thấy là đầu tiên nó làm gì"
+  },
+  {
+   "start": 279.58,
+   "end": 280.9,
+   "text": "nó load một skill lên"
+  },
+  {
+   "start": 280.9,
+   "end": 283.38,
+   "text": "sau đó nó bắt đầu nó mở claw ở trong Chrome ra"
+  },
+  {
+   "start": 283.38,
+   "end": 285.22,
+   "text": "sau đó nó mở cái trang web mà mình chỉ định"
+  },
+  {
+   "start": 285.22,
+   "end": 289.66,
+   "text": "Xong rồi nó bắt đầu tạo thành những task, những yêu cầu công việc khác nhau"
+  },
+  {
+   "start": 289.66,
+   "end": 293.58,
+   "text": "Xong nó chạy một số cái lệnh gì đó của nó để nó thao tác ở trong Chrome"
+  },
+  {
+   "start": 293.58,
+   "end": 297.02,
+   "text": "Rồi kể cả, bây giờ bấm cho các bạn coi nè, Use Claw in Chrome"
+  },
+  {
+   "start": 297.02,
+   "end": 298.58,
+   "text": "Tức là ở trong Chrome thì nó làm gì?"
+  },
+  {
+   "start": 298.58,
+   "end": 301.78,
+   "text": "Nó sẽ click, nó sẽ đi chụp màn hình, xong rồi nó phân tích"
+  },
+  {
+   "start": 301.78,
+   "end": 304.02,
+   "text": "Thì tất cả những thứ này các bạn thấy nên mình đâu có yêu cầu đó"
+  },
+  {
+   "start": 304.02,
+   "end": 308.1,
+   "text": "Nó tự biết là nó cần phải gọi những công cụ gì ra để nó hoàn thành công việc của mình"
+  },
+  {
+   "start": 308.1,
+   "end": 309.74,
+   "text": "Và đây chính xác là agent đó"
+  },
+  {
+   "start": 309.74,
+   "end": 310.98,
+   "text": "Đẫu gì phức tạp các bạn thấy không?"
+  },
+  {
+   "start": 310.98,
+   "end": 314.7,
+   "text": "Cái mô hình mà mình đây sử dụng ở đây là Claw Opus hay là Claw Sonet"
+  },
+  {
+   "start": 314.7,
+   "end": 320.7,
+   "text": "là cái nảo, còn mấy cái công cụ như là mở, rôm, chụp ảnh màn hình, click chỗ này chỗ kia, nó chính là tuần."
+  },
+  {
+   "start": 320.7,
+   "end": 325.1,
+   "text": "Vậy là các bạn đã xa agent rồi đó, như khi các bạn đã xa agent rồi mà các bạn cũng không để ý đúng không?"
+  },
+  {
+   "start": 325.1,
+   "end": 329.7,
+   "text": "Một cái rất tuyệt vời của agent ở thời điểm này đó là nó giúp các bạn tự động hóa được rất nhiều việc ha"
+  },
+  {
+   "start": 329.7,
+   "end": 334.3,
+   "text": "và mình khuyến khích là các bạn thử coi cái việc nào mà các bạn hay làm mà mang tính lập đi lập lại"
+  },
+  {
+   "start": 334.3,
+   "end": 338.7,
+   "text": "thì các bạn thử dụng agent áp dụng vào, mình nghĩ là các bạn sẽ thiết kiệm được khá nhiều thời gian."
+  },
+  {
+   "start": 338.7,
+   "end": 342.6,
+   "text": "Agent thì nó có 2 cách để các bạn sử dụng, một là bạn có thể chạy hết lên trên cloud luôn."
+  },
+  {
+   "start": 342.6,
+   "end": 345.52,
+   "text": "như con claw này thì đa số mọi thứ nó đều diễn ra trên cloud"
+  },
+  {
+   "start": 345.52,
+   "end": 348.02,
+   "text": "trừ cái việc mà nó điều khiển trên việc của mình thôi"
+  },
+  {
+   "start": 348.02,
+   "end": 350.72,
+   "text": "nhưng mà các bạn muốn chạy trực tiếp hết ở trên máy cũng được"
+  },
+  {
+   "start": 350.72,
+   "end": 351.84,
+   "text": "chúng mình cũng sẽ nói tới"
+  },
+  {
+   "start": 351.84,
+   "end": 353.6,
+   "text": "bây giờ mình có một cái ví dụ khác nha các bạn"
+  },
+  {
+   "start": 353.6,
+   "end": 356.6,
+   "text": "mình có một cái outline video"
+  },
+  {
+   "start": 356.6,
+   "end": 359.36,
+   "text": "mình tính làm là các bạn vacoder"
+  },
+  {
+   "start": 359.36,
+   "end": 360.8,
+   "text": "thì nên biết những cái thông tin gì"
+  },
+  {
+   "start": 360.8,
+   "end": 362.6,
+   "text": "thì mình có cái video đó rồi các bạn có thể xem lại"
+  },
+  {
+   "start": 362.6,
+   "end": 365.84,
+   "text": "thì mình sẵn mình làm một cái outline của video rồi"
+  },
+  {
+   "start": 365.84,
+   "end": 369.36,
+   "text": "mình muốn là có một cái can web hay là một cái thông tin gì đó"
+  },
+  {
+   "start": 369.36,
+   "end": 371.6,
+   "text": "để mà nó viết lại cho nó đẹp đẻ"
+  },
+  {
+   "start": 371.6,
+   "end": 374.08,
+   "text": "thì mình nhờ nó là viết lại cái này dùm mình"
+  },
+  {
+   "start": 374.08,
+   "end": 377.56,
+   "text": "mà nó đâu chỉ có viết ra một cái đạn nội dung như là chết bót truyền thống các bạn không"
+  },
+  {
+   "start": 377.56,
+   "end": 380.44,
+   "text": "ở đây nó biết là nó cần phải gọn cái công cụ tên là Clodox"
+  },
+  {
+   "start": 380.44,
+   "end": 384.4,
+   "text": "và nó đưa cho mình thành một cái bài viết hoàn chỉnh, có phật mát các thứ"
+  },
+  {
+   "start": 384.4,
+   "end": 386.04,
+   "text": "và nó gọi cái công cụ Clodox để lên"
+  },
+  {
+   "start": 386.04,
+   "end": 389.72,
+   "text": "để mình có thể bắt đầu chỉnh sửa vào bên trong đình dạng các thứ nếu mình cần"
+  },
+  {
+   "start": 389.72,
+   "end": 391.76,
+   "text": "hay, một cái bí dụ khác nè"
+  },
+  {
+   "start": 391.76,
+   "end": 394.6,
+   "text": "hôm bữa mình test xong con ZenBook A16 của ASUS"
+  },
+  {
+   "start": 394.6,
+   "end": 396.36,
+   "text": "sau khi mình test xong rồi"
+  },
+  {
+   "start": 396.36,
+   "end": 398.16,
+   "text": "thì bây giờ mình phải nhập thông tin lên weblap láp"
+  },
+  {
+   "start": 398.16,
+   "end": 399.52,
+   "text": "thì ngay xưa là mình phải nhập tay"
+  },
+  {
+   "start": 399.52,
+   "end": 403.18,
+   "text": "Nhưng bây giờ thì agent đã làm cho mình luôn và mình đã xài cái cách này là gần 1 năm nay"
+  },
+  {
+   "start": 403.18,
+   "end": 404.2,
+   "text": "Ngài các bạn thấy không?"
+  },
+  {
+   "start": 404.2,
+   "end": 406.68,
+   "text": "Nhập thông tin của ZenBook A16 lên laptop.tact"
+  },
+  {
+   "start": 406.68,
+   "end": 410.12,
+   "text": "là tại vì ở trên cái trình việc Chrome mình đã lo ím sản tất cả mọi thứ rồi"
+  },
+  {
+   "start": 410.12,
+   "end": 412.86,
+   "text": "thì bây giờ nó sẽ mở Chrome ra, giống này"
+  },
+  {
+   "start": 412.86,
+   "end": 415.0,
+   "text": "nó mở Chrome ra, xong nó tự nhập thông tin"
+  },
+  {
+   "start": 415.0,
+   "end": 418.08,
+   "text": "và các bạn thấy là nó tự đi kiếm những thông tin của con máy này"
+  },
+  {
+   "start": 418.08,
+   "end": 420.72,
+   "text": "cấu hình, màng hình, kích thước, trọng lượng"
+  },
+  {
+   "start": 420.72,
+   "end": 423.2,
+   "text": "dung lượng bên các thứ, nó tự điền vào cho mình luôn"
+  },
+  {
+   "start": 423.2,
+   "end": 424.92,
+   "text": "mình trả phải làm gì hết luôn các bạn"
+  },
+  {
+   "start": 424.92,
+   "end": 427.36,
+   "text": "và có thể trong quá trình mà nó theo tác"
+  },
+  {
+   "start": 427.36,
+   "end": 429.56,
+   "text": "thì có thể là nó sẽ bị fail, nó sẽ gặp lỗi gì đó"
+  },
+  {
+   "start": 429.56,
+   "end": 432.36,
+   "text": "nó tự biết, nó bỏ qua hoặc là nó sẽ khắc phục"
+  },
+  {
+   "start": 432.36,
+   "end": 434.36,
+   "text": "để mà nó tiếp tục hoàn thành công việc của mình"
+  },
+  {
+   "start": 434.36,
+   "end": 435.84,
+   "text": "và cuối cùng thì"
+  },
+  {
+   "start": 435.84,
+   "end": 437.48,
+   "text": "đây, để mình mọi người các bạn coi"
+  },
+  {
+   "start": 437.48,
+   "end": 439.68,
+   "text": "khi mà nó nhập xong thông tin"
+  },
+  {
+   "start": 439.68,
+   "end": 441.96,
+   "text": "thì cái thông tin của nó là như thế này"
+  },
+  {
+   "start": 441.96,
+   "end": 444.12,
+   "text": "tiết kiệm được rất là nhiều thời gian cho mình"
+  },
+  {
+   "start": 444.12,
+   "end": 446.96,
+   "text": "mà kể cả những o mà có combo box để mà chọn lựa các thứ"
+  },
+  {
+   "start": 446.96,
+   "end": 448.32,
+   "text": "là nó đều làm được rất là tốt"
+  },
+  {
+   "start": 448.32,
+   "end": 451.36,
+   "text": "và lúc này mình chỉ cần nhập thêm thông tin về thời gian test bin của mình"
+  },
+  {
+   "start": 451.36,
+   "end": 453.72,
+   "text": "cũng như là những cái bài test gitbin đó là xong"
+  },
+  {
+   "start": 453.72,
+   "end": 457.84,
+   "text": "Cái đoạn này ngày xưa có thể mất của mình 5-10 phút để mình vừa sợp trong tên tổng hợp lại vào nhập"
+  },
+  {
+   "start": 457.84,
+   "end": 460.36,
+   "text": "Bây giờ claw nó làm, mình đi làm chuyện khác"
+  },
+  {
+   "start": 460.36,
+   "end": 462.76,
+   "text": "Các bạn thấy là tính từ đồng hán của nó rất là cao"
+  },
+  {
+   "start": 462.76,
+   "end": 466.08,
+   "text": "Nãy giờ cái mà mình cho các bạn coi thì mình sài từ một cái áp tên là claw"
+  },
+  {
+   "start": 466.08,
+   "end": 470.4,
+   "text": "Và cái mô hình mà mình sử lý thì nó cũng nằm ở trên may, nó nằm ở trên hệ thống của claw"
+  },
+  {
+   "start": 470.4,
+   "end": 475.0,
+   "text": "Nhưng mà sẽ có một số trường hợp mà các bạn bắt buộc phải sử lý dữ liệu ở ngay trên máy tính của mình"
+  },
+  {
+   "start": 475.0,
+   "end": 478.28,
+   "text": "Hoặc chỉ đơn giản là các bạn nghe người ta nói nhiều về loco AI rồi"
+  },
+  {
+   "start": 478.28,
+   "end": 479.72,
+   "text": "Bây giờ các bạn muốn nhịt thử"
+  },
+  {
+   "start": 479.72,
+   "end": 486.0,
+   "text": "Chúc nếu mình có nói là khi nào thì nên xài cloud, khi nào thì nên xài loco thì đợi tới phần đấy, mình sẽ nói rõ ôn nhật điểm của thường cãi"
+  },
+  {
+   "start": 486.0,
+   "end": 489.88,
+   "text": "Nhưng bây giờ mình coi ví dụ trước đã, cứ lên 3 example là đã nhất"
+  },
+  {
+   "start": 489.88,
+   "end": 493.84,
+   "text": "Thì cái agent mà mình đang xãi trên máy mình là các bạn, tên là Hermes agent"
+  },
+  {
+   "start": 493.84,
+   "end": 498.6,
+   "text": "Thì Hermes là một cái nền tảng mà các bạn có thể đau về và các bạn có thể cài đặt trực tiếp lên máy của mình luôn"
+  },
+  {
+   "start": 498.6,
+   "end": 500.44,
+   "text": "Rất là dễ ha và nó cũng miễn phí"
+  },
+  {
+   "start": 500.44,
+   "end": 504.36,
+   "text": "Thì đối với lại cái agent kick-tastician mà mình đang cho các bạn coi đây"
+  },
+  {
+   "start": 504.36,
+   "end": 509.24,
+   "text": "Thì mình nói nó là bạn lên web Elton Data tấm tác các nguồn dữ liệu mà Elton có hỗ trợ"
+  },
+  {
+   "start": 509.24,
+   "end": 511.92,
+   "text": "thì các bạn lúc này sẽ thấy là nó cũng gọi một loạt những tún nữa hông"
+  },
+  {
+   "start": 511.92,
+   "end": 515.24,
+   "text": "thì nó gọi tún gì, nó tìm kiếm web, nó mở web"
+  },
+  {
+   "start": 515.24,
+   "end": 518.36,
+   "text": "xong rồi nó tự dạy thêm một số CUL"
+  },
+  {
+   "start": 518.36,
+   "end": 522.0,
+   "text": "tức là nó gọi cái file nào đó từ trên mạng xuống để nó đọc thông tin"
+  },
+  {
+   "start": 522.0,
+   "end": 525.24,
+   "text": "và sau khi mà nó đọc hết tất cả những thông tin từ tún xong"
+  },
+  {
+   "start": 525.24,
+   "end": 528.76,
+   "text": "nó tự động tổng hợp là kết quả cho mình mà mình không cần phải thao tác gì thêm"
+  },
+  {
+   "start": 528.76,
+   "end": 530.08,
+   "text": "Một câu lệnh rất đơn giản"
+  },
+  {
+   "start": 530.08,
+   "end": 532.2,
+   "text": "và với hôm xe chình mà mới cho các bạn coi"
+  },
+  {
+   "start": 532.2,
+   "end": 535.36,
+   "text": "là kể cả cái phần tún lẫn cái phần model"
+  },
+  {
+   "start": 535.36,
+   "end": 538.0,
+   "text": "là mình đang chạy trực tiếp trên con Asus Pro Xv16 này"
+  },
+  {
+   "start": 538.0,
+   "end": 540.18,
+   "text": "Tại vì con này thì nó thuộc cái dòng RTX PAP"
+  },
+  {
+   "start": 540.18,
+   "end": 542.26,
+   "text": "cho nên là cái Khanan Series AI của nó khá là OK"
+  },
+  {
+   "start": 542.26,
+   "end": 544.5,
+   "text": "Đó, bây giờ quay trở lại với con Hermes Agen này"
+  },
+  {
+   "start": 544.5,
+   "end": 545.68,
+   "text": "Thì như mình nói lúc nãy các bạn"
+  },
+  {
+   "start": 545.68,
+   "end": 547.9,
+   "text": "Tại vì mọi thứ là nó đều chạy local ở trên máy mình hết"
+  },
+  {
+   "start": 547.9,
+   "end": 549.82,
+   "text": "cho nên là giữ liệu nó đâu bị rửa ra cloud luôn"
+  },
+  {
+   "start": 549.82,
+   "end": 552.56,
+   "text": "Nếu như mà các bạn có một số cái yêu cầu nào đó đặt thù"
+  },
+  {
+   "start": 552.56,
+   "end": 554.44,
+   "text": "thì lúc này nó có thể đáp ứng được"
+  },
+  {
+   "start": 554.44,
+   "end": 556.44,
+   "text": "Hoặc ví dụ ở đây mình kêu nó là"
+  },
+  {
+   "start": 556.44,
+   "end": 558.12,
+   "text": "tìm phi quy định"
+  },
+  {
+   "start": 558.12,
+   "end": 560.44,
+   "text": "Chúng nhạc để nó load cái giao diện lên"
+  },
+  {
+   "start": 560.44,
+   "end": 564.0,
+   "text": "Mình kêu nó là trên desktop có mấy phi về quy định việc làm"
+  },
+  {
+   "start": 564.0,
+   "end": 567.0,
+   "text": "tìm thử có phi nào viết về quy định nghĩ thai sản không"
+  },
+  {
+   "start": 567.0,
+   "end": 569.44,
+   "text": "thì ở đây là trên desktop mình có cái folder này nè các bạn"
+  },
+  {
+   "start": 569.44,
+   "end": 570.72,
+   "text": "thì mình giả lập"
+  },
+  {
+   "start": 570.72,
+   "end": 573.84,
+   "text": "là một cái công ty họ ban hành những cái quy định trong những cái phai work và PDF"
+  },
+  {
+   "start": 573.84,
+   "end": 576.96,
+   "text": "thì bây giờ mình nhờ con agent local nó tự đi, nó tìm kiếm cho mình"
+  },
+  {
+   "start": 576.96,
+   "end": 580.32,
+   "text": "thì lúc này con hôm x agent nó tự biết là nó cần phải đi kiếm cái file mà mình muốn"
+  },
+  {
+   "start": 580.32,
+   "end": 582.48,
+   "text": "thì mình nói là ở trên desktop thì nó vô desktop nó kiếm"
+  },
+  {
+   "start": 582.48,
+   "end": 586.0,
+   "text": "xong rồi nó bắt đầu nó scan cái file đó coi là nó có thông tin gì"
+  },
+  {
+   "start": 586.0,
+   "end": 587.56,
+   "text": "xong rồi nó mở file ra"
+  },
+  {
+   "start": 587.56,
+   "end": 589.72,
+   "text": "các bạn thấy không? nó tự mở file"
+  },
+  {
+   "start": 589.72,
+   "end": 591.4,
+   "text": "tự đi vào những cái đường dẫn đó"
+  },
+  {
+   "start": 591.4,
+   "end": 593.76,
+   "text": "xong rồi mở file xong nó bắt đầu nó đọc"
+  },
+  {
+   "start": 593.76,
+   "end": 596.2,
+   "text": "và nó cuối cùng nó đưa lại được cái thông tin"
+  },
+  {
+   "start": 596.2,
+   "end": 597.72,
+   "text": "liên quan tới việc nghĩ thai sản"
+  },
+  {
+   "start": 597.72,
+   "end": 600.06,
+   "text": "Một tình huống dưới dụng mình nghĩ là rất là dễ để hình dung"
+  },
+  {
+   "start": 600.06,
+   "end": 601.06,
+   "text": "cái đề cloud làm được không?"
+  },
+  {
+   "start": 601.06,
+   "end": 601.56,
+   "text": "được"
+  },
+  {
+   "start": 601.56,
+   "end": 603.72,
+   "text": "nhưng mà local thì nó vẫn sẽ có một số giá trị nhất định"
+  },
+  {
+   "start": 603.72,
+   "end": 605.68,
+   "text": "Một cái điểm thú vị của Hermes Agent"
+  },
+  {
+   "start": 605.68,
+   "end": 607.88,
+   "text": "đó là các bạn không chỉ sài được từ máy tính đâu"
+  },
+  {
+   "start": 607.88,
+   "end": 609.88,
+   "text": "mà các bạn có thể sài được từ liện thoại các bạn nữa"
+  },
+  {
+   "start": 609.88,
+   "end": 612.02,
+   "text": "ví dụ mình có thể nhắn cho nó từ Telegram"
+  },
+  {
+   "start": 612.02,
+   "end": 614.52,
+   "text": "mình mở một cái cử sứu chát mà mình setup với Hermes thôi"
+  },
+  {
+   "start": 614.52,
+   "end": 616.36,
+   "text": "cái này trên giao diện của Hermes các bạn có thể làm được"
+  },
+  {
+   "start": 616.36,
+   "end": 618.46,
+   "text": "sau khi mà các bạn đã kết nối Telegram bot vào xong"
+  },
+  {
+   "start": 618.46,
+   "end": 620.46,
+   "text": "hoặc nếu mà các bạn không thích các bạn sài app khác cũng được"
+  },
+  {
+   "start": 620.46,
+   "end": 621.18,
+   "text": "lag cũng được"
+  },
+  {
+   "start": 621.18,
+   "end": 624.66,
+   "text": "mình thấy là Facebook Messenger cũng có và rất nhiều áp chát khác cũng được hỗ trợ"
+  },
+  {
+   "start": 624.66,
+   "end": 626.34,
+   "text": "thì nó giống như là một cái cổng như thế đó"
+  },
+  {
+   "start": 626.34,
+   "end": 629.14,
+   "text": "bây giờ thay vì bạn phải ngồi bạn gõ trực tiếp trên máy tính của mình"
+  },
+  {
+   "start": 629.14,
+   "end": 631.86,
+   "text": "thì khi mà các bạn ra đường các bạn vẫn có thể nhắn tin được với agent của mình"
+  },
+  {
+   "start": 631.86,
+   "end": 633.3,
+   "text": "có thể là nhiều khi các bạn đang ở xa"
+  },
+  {
+   "start": 633.3,
+   "end": 636.06,
+   "text": "nhưng mà các bạn cần kiếm một cái thông tin là đó của phai đang làm trên desktop"
+  },
+  {
+   "start": 636.06,
+   "end": 638.98,
+   "text": "hay các bạn nhờ nó vào trình duyệt tìm kiếm thông tin và tổng hợp cho bạn"
+  },
+  {
+   "start": 638.98,
+   "end": 642.18,
+   "text": "thì lúc đó là agent nó hoàn toàn có thể làm được tự xa luôn ha"
+  },
+  {
+   "start": 642.18,
+   "end": 644.66,
+   "text": "và đó cũng là một trong những giá trị rất là hay của agent hiện nay"
+  },
+  {
+   "start": 644.66,
+   "end": 646.74,
+   "text": "cả những agent trên cloud, lẫn agent local"
+  },
+  {
+   "start": 646.74,
+   "end": 649.7,
+   "text": "bây giờ đều hỗ trợ thì cái kiểu remote control như thế này nha các bạn"
+  },
+  {
+   "start": 649.7,
+   "end": 652.06,
+   "text": "và đối với lại Hermes mà mình đang chạy cho các bạn coi đây á"
+  },
+  {
+   "start": 652.06,
+   "end": 655.3,
+   "text": "thì các bạn thấy là mình đang sử dụng cái model mà nó chạy trực tiếp trên máy luôn"
+  },
+  {
+   "start": 655.3,
+   "end": 657.9,
+   "text": "nó tên là QN3.8 27 tỷ tham số"
+  },
+  {
+   "start": 657.9,
+   "end": 660.9,
+   "text": "và khi mà nó chạy các bạn thấy, ví dụ ở đây mình coi quay lại cái lúc nó chạy nè"
+  },
+  {
+   "start": 660.9,
+   "end": 663.3,
+   "text": "thì các bạn thấy cái phần GPU của Nvidia nó vọt lên"
+  },
+  {
+   "start": 663.3,
+   "end": 668.82,
+   "text": "VRAM nó cũng tăng lên tại vì nó lốt 1 cái model chắc gần 20GB, 11GB vào trong VRAM mà"
+  },
+  {
+   "start": 668.82,
+   "end": 670.78,
+   "text": "rồi lúc mà nó xử lý thì các bạn thấy là"
+  },
+  {
+   "start": 670.78,
+   "end": 672.78,
+   "text": "hoạt các hứa nó cũng sẽ quay lên rồi đó nhưng mà"
+  },
+  {
+   "start": 672.78,
+   "end": 675.18,
+   "text": "Bởi vì các bạn có cái máy mạnh để cho nó chạy thôi đúng không?"
+  },
+  {
+   "start": 675.18,
+   "end": 678.46,
+   "text": "Ngoài Hermes ra thì một số công cụ khác mà các bạn có thể dùng"
+  },
+  {
+   "start": 678.46,
+   "end": 679.78,
+   "text": "nó cũng có tính ăn tương đương"
+  },
+  {
+   "start": 679.78,
+   "end": 683.46,
+   "text": "Một cái rất dễ sài luôn, mình muốn giới thiệu với các bạn tên là Bionic"
+  },
+  {
+   "start": 683.46,
+   "end": 686.26,
+   "text": "Đây là một cái ứng dụng của LM Studio"
+  },
+  {
+   "start": 686.26,
+   "end": 689.5,
+   "text": "và các bạn cũng có thể dùng được nó cả với Cloud AI"
+  },
+  {
+   "start": 689.5,
+   "end": 691.7,
+   "text": "lẫn các model mà các bạn tự host cũng được hết"
+  },
+  {
+   "start": 691.7,
+   "end": 694.78,
+   "text": "Thì ưu điểm của Bionic đó là giao diện của nó rất dễ sài luôn nha các bạn"
+  },
+  {
+   "start": 694.78,
+   "end": 696.78,
+   "text": "Đây, nó chạy lên rồi nè"
+  },
+  {
+   "start": 696.78,
+   "end": 698.98,
+   "text": "Các bạn thấy là mình cũng làm cái task giống vậy đó"
+  },
+  {
+   "start": 698.98,
+   "end": 701.18,
+   "text": "Mình cũng nói với nó, đây là những cái tài liệu mình đang có"
+  },
+  {
+   "start": 701.18,
+   "end": 703.3,
+   "text": "rồi tìm coi có quy định gì mình nghĩ thay sản hay không"
+  },
+  {
+   "start": 703.3,
+   "end": 704.46,
+   "text": "mà cái châu chuyện nó dễ xài lắm"
+  },
+  {
+   "start": 704.46,
+   "end": 706.58,
+   "text": "các bạn vô, các bạn chọn cái model mà các bạn thích"
+  },
+  {
+   "start": 706.58,
+   "end": 707.42,
+   "text": "xong mà các bạn đau lốt"
+  },
+  {
+   "start": 707.42,
+   "end": 708.62,
+   "text": "rồi các bạn bắt đầu hỏi thôi"
+  },
+  {
+   "start": 708.62,
+   "end": 710.46,
+   "text": "so với lại Hommage thì nó ít tính ăn hơn"
+  },
+  {
+   "start": 710.46,
+   "end": 712.82,
+   "text": "hiện tại thì mình cũng chưa thấy có cái tính ăn điều khiển từ xa"
+  },
+  {
+   "start": 712.82,
+   "end": 713.86,
+   "text": "mà từ những cái app chát khác"
+  },
+  {
+   "start": 713.86,
+   "end": 716.1,
+   "text": "nếu muốn thì các bạn phải xảy app Bionic trên điện thoại cơ"
+  },
+  {
+   "start": 716.1,
+   "end": 719.1,
+   "text": "nhưng mà cơ bản thì mình thấy là nếu mà các bạn mới bắt đầu xài"
+  },
+  {
+   "start": 719.1,
+   "end": 720.18,
+   "text": "thì xảy Bionic đi"
+  },
+  {
+   "start": 720.18,
+   "end": 721.3,
+   "text": "tại vì nó đơn giản hơn"
+  },
+  {
+   "start": 721.3,
+   "end": 724.46,
+   "text": "khi mà các bạn bắt đầu đã quen và nắm được khái điểm Agent là gì rồi"
+  },
+  {
+   "start": 724.46,
+   "end": 726.46,
+   "text": "và các bạn có những việc nó phức tạp hơn"
+  },
+  {
+   "start": 726.46,
+   "end": 728.46,
+   "text": "thì khi đó các bạn cài thêm Hermes"
+  },
+  {
+   "start": 728.46,
+   "end": 730.76,
+   "text": "hoặc là nếu các bạn thích các bạn có thể sẽ open claw cũng được"
+  },
+  {
+   "start": 730.76,
+   "end": 733.76,
+   "text": "open claw thì nó cũng là một sản phẩm kiểu kiểu như là Hermes"
+  },
+  {
+   "start": 733.76,
+   "end": 735.56,
+   "text": "nhưng mà nó đi theo một hướng phát triển sản phẩm khác thôi"
+  },
+  {
+   "start": 735.56,
+   "end": 737.16,
+   "text": "nhưng mà về cơ bản thì nó cũng là agent"
+  },
+  {
+   "start": 737.16,
+   "end": 738.76,
+   "text": "trực tiếp trên mấy tính của mình"
+  },
+  {
+   "start": 738.76,
+   "end": 740.86,
+   "text": "và nãy giờ các bạn thấy ví dụ như"
+  },
+  {
+   "start": 740.86,
+   "end": 742.66,
+   "text": "Bionic này hay là Hermes"
+  },
+  {
+   "start": 742.66,
+   "end": 744.96,
+   "text": "thì khi mà mình cấu hình những cái nảo"
+  },
+  {
+   "start": 744.96,
+   "end": 746.16,
+   "text": "mô đồ AI"
+  },
+  {
+   "start": 746.16,
+   "end": 748.76,
+   "text": "thì các bạn có thể cho một là mô đồ trực tiếp trên máy"
+  },
+  {
+   "start": 748.76,
+   "end": 750.76,
+   "text": "nhưng trong trường hợp mà máy không đủ cấu hình"
+  },
+  {
+   "start": 750.76,
+   "end": 752.46,
+   "text": "hoặc các bạn không muốn chạy ở trên máy các bạn"
+  },
+  {
+   "start": 752.46,
+   "end": 753.46,
+   "text": "được không sao"
+  },
+  {
+   "start": 753.46,
+   "end": 756.06,
+   "text": "các bạn hoàn toàn có thể sử dụng những mùa hình trên cloud"
+  },
+  {
+   "start": 756.06,
+   "end": 758.06,
+   "text": "lúc đó các bạn có thể gọi những dịch vụ cloud"
+  },
+  {
+   "start": 758.06,
+   "end": 761.86,
+   "text": "không chỉ là Gemini, Clown, DeepSync, Quen"
+  },
+  {
+   "start": 761.86,
+   "end": 765.86,
+   "text": "bất cứ dịch vụ nào có hỗ trợ mở API của AI ra"
+  },
+  {
+   "start": 765.86,
+   "end": 766.86,
+   "text": "là các bạn có thể dùng được"
+  },
+  {
+   "start": 766.86,
+   "end": 768.26,
+   "text": "nãy giờ các bạn đã coi ví dụ rồi"
+  },
+  {
+   "start": 768.26,
+   "end": 770.26,
+   "text": "các bạn thấy được cách agent nó chạy rồi"
+  },
+  {
+   "start": 770.26,
+   "end": 774.46,
+   "text": "kể cả dịch vụ phổ biến như Clown này kia cho tới Hermes"
+  },
+  {
+   "start": 774.46,
+   "end": 777.96,
+   "text": "bây giờ thì khi nào xài Cloud AI và Local AI"
+  },
+  {
+   "start": 777.96,
+   "end": 779.26,
+   "text": "uống nhật điểm từng cá là gì?"
+  },
+  {
+   "start": 779.26,
+   "end": 780.86,
+   "text": "Mình nói được Cloud AI trước"
+  },
+  {
+   "start": 780.86,
+   "end": 782.46,
+   "text": "nếu như bạn là người dùng cá nhân"
+  },
+  {
+   "start": 782.46,
+   "end": 784.02,
+   "text": "hoặc là các bạn là doanh nghiệp"
+  },
+  {
+   "start": 784.02,
+   "end": 786.98,
+   "text": "nhưng mà các bạn có những nhu cầu nó đã cụ thể hóa rồi"
+  },
+  {
+   "start": 786.98,
+   "end": 788.74,
+   "text": "và các bạn không vướng những thứ liên quan tới lục"
+  },
+  {
+   "start": 788.74,
+   "end": 790.22,
+   "text": "cái lá chút nữa lục cầu AI mình nói sau"
+  },
+  {
+   "start": 790.22,
+   "end": 791.66,
+   "text": "thì các bạn cứ sạch cloud là được"
+  },
+  {
+   "start": 791.66,
+   "end": 793.2,
+   "text": "Tại vì khi mà các bạn sạch"
+  },
+  {
+   "start": 793.2,
+   "end": 795.2,
+   "text": "những model như là cloud hoa chết GBT này kia thì"
+  },
+  {
+   "start": 795.2,
+   "end": 796.4,
+   "text": "ít nhất là ở thời điểm hiện tại"
+  },
+  {
+   "start": 796.4,
+   "end": 797.68,
+   "text": "chi phí nó đang rất rẽ"
+  },
+  {
+   "start": 797.68,
+   "end": 798.94,
+   "text": "mà model thì lại rất tốt"
+  },
+  {
+   "start": 798.94,
+   "end": 799.54,
+   "text": "ví dụ hả?"
+  },
+  {
+   "start": 799.54,
+   "end": 800.86,
+   "text": "Bây giờ các bạn sạch cloud sonet"
+  },
+  {
+   "start": 800.86,
+   "end": 802.94,
+   "text": "hay các bạn sạch mấy con GBT son"
+  },
+  {
+   "start": 802.94,
+   "end": 805.94,
+   "text": "hay là quen 3.8 mà là cái phiên bản"
+  },
+  {
+   "start": 805.94,
+   "end": 808.24,
+   "text": "mà quen họ tự host, Alibaba họ tự host"
+  },
+  {
+   "start": 808.24,
+   "end": 810.64,
+   "text": "thì khả năng cao là nó sẽ tốt hơn"
+  },
+  {
+   "start": 810.64,
+   "end": 812.64,
+   "text": "sau với mô đồ mà các bạn tự hốt trên máy với các bạn"
+  },
+  {
+   "start": 812.64,
+   "end": 815.64,
+   "text": "Tại vì cái mô đồ mà bạn hốt trên máy thường là nó đã phải được nén lại rồi"
+  },
+  {
+   "start": 815.64,
+   "end": 819.64,
+   "text": "Nên hồi là one-tice tại đồ, nó không phải là một mô đồ phun như là cái gốc nữa"
+  },
+  {
+   "start": 819.64,
+   "end": 823.64,
+   "text": "Và để mà các bạn hốt được cái mô đồ gốc đó thì máy tính xác tay bình thường là không nổ nha các bạn"
+  },
+  {
+   "start": 823.64,
+   "end": 827.64,
+   "text": "Các bạn nhiều khi cần phải có nguyên một data center để phục vụ cho cái việc đó"
+  },
+  {
+   "start": 827.64,
+   "end": 830.64,
+   "text": "Thì cho nên là cái sức mạnh, sử lý, cái năng lực của nó tốt hơn nhiều"
+  },
+  {
+   "start": 830.64,
+   "end": 831.64,
+   "text": "là chuyện hoàn toàn có thể hiểu được"
+  },
+  {
+   "start": 831.64,
+   "end": 834.64,
+   "text": "Mà dưa kể là các công ty AI bây giờ cơ bản là họ đang muốn có người dùng"
+  },
+  {
+   "start": 834.64,
+   "end": 839.0,
+   "text": "Họ đang muốn thuyết phục người ta đổi qua sử dụng AI so với cách truyền thống"
+  },
+  {
+   "start": 839.0,
+   "end": 841.32,
+   "text": "Cho nên là giá cơ bản hiện nay vẫn đang rất rẻ"
+  },
+  {
+   "start": 841.32,
+   "end": 843.68,
+   "text": "Các bạn thấy là mấy công ty AI hiện nay cơ bản thôi đang chấp nhận lỗ đó"
+  },
+  {
+   "start": 843.68,
+   "end": 845.68,
+   "text": "Nhưng mà rẻ thì mình sai thôi các bạn"
+  },
+  {
+   "start": 845.68,
+   "end": 848.48,
+   "text": "Và đó là lý do tại sao mình nói là nếu bạn là người dùng cái nhân"
+  },
+  {
+   "start": 848.48,
+   "end": 850.32,
+   "text": "Không cần lý tới lột cơ AI luôn"
+  },
+  {
+   "start": 850.32,
+   "end": 852.88,
+   "text": "Hoặc là bạn có nhu cầu cụ thể nào thì mới cần thôi"
+  },
+  {
+   "start": 852.88,
+   "end": 855.2,
+   "text": "Còn không thì cứ lo JetGBT này kia"
+  },
+  {
+   "start": 855.2,
+   "end": 857.12,
+   "text": "Kể cả ha, các bạn thích Hermes đúng không?"
+  },
+  {
+   "start": 857.12,
+   "end": 858.24,
+   "text": "Bạn cứ sai Hermes"
+  },
+  {
+   "start": 858.24,
+   "end": 861.12,
+   "text": "Nhưng mà phần nảo bạn đâu cần nhất thiết là phải host trên máy của mình"
+  },
+  {
+   "start": 861.12,
+   "end": 866.12,
+   "text": "Bạn mốc API từ Gemini, Clor, JetDBT vào, rối, belasong"
+  },
+  {
+   "start": 866.12,
+   "end": 870.92,
+   "text": "Nhưng mà lưu ý nha, một số dịch vụ sẽ không cho phép các bạn đăng nhập bằng cái gói subscription"
+  },
+  {
+   "start": 870.92,
+   "end": 872.52,
+   "text": "Cháu bạn sẽ phải trả tiền API riêng"
+  },
+  {
+   "start": 872.52,
+   "end": 876.82,
+   "text": "Và trả tiền subscription riêng, hai thứ đó là gần như đa số dịch vụ sẽ riêng nhau"
+  },
+  {
+   "start": 876.82,
+   "end": 879.22,
+   "text": "Đó, thế còn nhực điểm của CloudAI là gì?"
+  },
+  {
+   "start": 879.22,
+   "end": 882.22,
+   "text": "Một số người hay nói là mất mạng các bạn vẫn dạy được LocalAI"
+  },
+  {
+   "start": 882.22,
+   "end": 885.22,
+   "text": "Nhưng mà thời này dễ gì mất mạng các bạn nhất là khi các bạn ở Việt Nam"
+  },
+  {
+   "start": 885.22,
+   "end": 890.52,
+   "text": "Cái mà mình nghĩ là nhực điểm lớn hơn đó là các bạn sẽ phụ thuộc vào cái dịch vụ đó mà các bạn đang dùng"
+  },
+  {
+   "start": 890.52,
+   "end": 893.0,
+   "text": "nhưng mà lại một lần nữa bạn là người dùng cái nhân thì phụ thuộc có sao đâu"
+  },
+  {
+   "start": 893.0,
+   "end": 895.4,
+   "text": "mai mốt lẫn nó sập thì cùng lắm mà mình đổi một dịch phụ khác thôi"
+  },
+  {
+   "start": 895.4,
+   "end": 897.04,
+   "text": "Rồi có những thứ liên quan tới huyền niên tư"
+  },
+  {
+   "start": 897.04,
+   "end": 900.04,
+   "text": "tại vì cơ bản là dữ liệu của bạn nó bị submit lên trên những cái dịch phụ clown"
+  },
+  {
+   "start": 900.04,
+   "end": 901.32,
+   "text": "mà thậm chí là clown nước ngoài nữa"
+  },
+  {
+   "start": 901.32,
+   "end": 903.52,
+   "text": "nhưng mà người dùng cái nhân thì chứ chắc là các bạn quan tâm"
+  },
+  {
+   "start": 903.52,
+   "end": 906.72,
+   "text": "thì những cái chỗ mà nó là nhược điểm về mặt bản chất của clown AI"
+  },
+  {
+   "start": 906.72,
+   "end": 909.24,
+   "text": "thì nó lại trở thành ưu điểm của local AI"
+  },
+  {
+   "start": 909.24,
+   "end": 912.2,
+   "text": "Ở ví dụ ha bữa giờ mình có cho các bạn coi là mình có mua 1 cái máy"
+  },
+  {
+   "start": 912.2,
+   "end": 913.36,
+   "text": "sau đó mình tự host khác thứ"
+  },
+  {
+   "start": 913.36,
+   "end": 917.2,
+   "text": "hay là như chính những series RTX Park hay con Asus Rack P16 này"
+  },
+  {
+   "start": 917.2,
+   "end": 919.52,
+   "text": "thì nó là những cái máy được sinh ra để chạy local AI"
+  },
+  {
+   "start": 919.52,
+   "end": 920.72,
+   "text": "thì cái ưu điểm nó là gì?"
+  },
+  {
+   "start": 920.72,
+   "end": 922.16,
+   "text": "Thứ nhất là bạn tự kiểm soát là phần cứng"
+  },
+  {
+   "start": 922.16,
+   "end": 925.36,
+   "text": "bạn không có 1 cái limit nào về số lực sử dụng"
+  },
+  {
+   "start": 925.36,
+   "end": 927.28,
+   "text": "bạn không bị giới hạn về thời gian"
+  },
+  {
+   "start": 927.28,
+   "end": 929.44,
+   "text": "bạn đương nhiên là bạn phải trả tiền cho cái máy rồi"
+  },
+  {
+   "start": 929.44,
+   "end": 931.84,
+   "text": "nhưng mà bạn sẽ không có cái tiền mà bạn bị bill mỗi tháng"
+  },
+  {
+   "start": 931.84,
+   "end": 934.08,
+   "text": "nếu như mà các bạn chạy local AI trực tiếp trên máy"
+  },
+  {
+   "start": 934.08,
+   "end": 936.56,
+   "text": "thì về mặt cơ bản là chi phí bạn sẽ dễ kiểm soát hơn"
+  },
+  {
+   "start": 936.56,
+   "end": 937.76,
+   "text": "chưa chắc tiết kiểm hơn nha"
+  },
+  {
+   "start": 937.76,
+   "end": 940.48,
+   "text": "mình khá chắc là ở thời điểm này khi mà các bạn đi mua những cái máy"
+  },
+  {
+   "start": 940.48,
+   "end": 944.0,
+   "text": "Để chạy Logo AI thì nó sẽ mắc hơn so với các bạn sử dụng API khá là nhiều"
+  },
+  {
+   "start": 944.0,
+   "end": 947.0,
+   "text": "Một cái ô điểm nữa là đặc biệt là với những công cụ liên quan đến media"
+  },
+  {
+   "start": 947.0,
+   "end": 950.88,
+   "text": "Chị các bạn tạo hình tựa video thì các bạn sẽ không có bị vướng những cái giới hạn"
+  },
+  {
+   "start": 950.88,
+   "end": 952.8,
+   "text": "Hoặc là các bạn sẽ không bị vướng về phần chi phí"
+  },
+  {
+   "start": 952.8,
+   "end": 957.08,
+   "text": "Tại vì giá của mấy cái model chạy video hay là hình ảnh các thứ thì ok"
+  },
+  {
+   "start": 957.08,
+   "end": 958.88,
+   "text": "Đúng là bây giờ nó đang mắc thiệt"
+  },
+  {
+   "start": 958.88,
+   "end": 961.2,
+   "text": "Nhưng mà với những cái model mà chủ yếu hoạt động với chữ"
+  },
+  {
+   "start": 961.2,
+   "end": 963.08,
+   "text": "Hay là nhận xét về hình ảnh gì đó"
+  },
+  {
+   "start": 963.08,
+   "end": 964.24,
+   "text": "Thì không lãng kể đâu các bạn"
+  },
+  {
+   "start": 964.24,
+   "end": 968.24,
+   "text": "Một cái quan trọng hơn, mình nghĩ là Logo AI thì nó sẽ hủy ích hơn cho đối tượng khách hàng là doanh nghiệp"
+  },
+  {
+   "start": 968.24,
+   "end": 970.74,
+   "text": "nhất là doanh nghiệp vừa và nhỏ, doanh nghiệp lớn cũng được nữa"
+  },
+  {
+   "start": 970.74,
+   "end": 973.74,
+   "text": "Tại vì thứ nhất là các bạn sẽ kiểm sát được phần cứng của bạn"
+  },
+  {
+   "start": 973.74,
+   "end": 977.24,
+   "text": "và bạn có một cái cục đầu tư bang đầu đó và cái phần vận hành mỗi tháng nữa"
+  },
+  {
+   "start": 977.24,
+   "end": 980.74,
+   "text": "nhưng mà bạn có một cái trí phí và bạn kiểm sát được và bạn giữ đáng được"
+  },
+  {
+   "start": 980.74,
+   "end": 982.24,
+   "text": "thì đó là một cái yếu tố rất là quan trọng"
+  },
+  {
+   "start": 982.24,
+   "end": 983.74,
+   "text": "Tại vì mình có nói chuyện với nhiều khách hàng của mình"
+  },
+  {
+   "start": 983.74,
+   "end": 985.24,
+   "text": "những khách hàng mà họ đang tử hốt"
+  },
+  {
+   "start": 985.24,
+   "end": 987.24,
+   "text": "thì đa số đều cành sên những thứ đó"
+  },
+  {
+   "start": 987.24,
+   "end": 992.24,
+   "text": "và thứ 2 là họ không muốn dữ liệu của mình được đưa lên trên cloud AI"
+  },
+  {
+   "start": 992.24,
+   "end": 995.24,
+   "text": "tại vì những dữ liệu đó, nó không chỉ là dân thu này kia các bạn"
+  },
+  {
+   "start": 995.24,
+   "end": 999.24,
+   "text": "mà đôi khi nó còn là dữ liệu về khách hàng, nó còn là thông tin khách hàng cái kiểu nữa"
+  },
+  {
+   "start": 999.24,
+   "end": 1003.24,
+   "text": "thì đúng nghĩa là theo luật Việt Nam mình nha, là không được submit lên mấy API nước ngoài đó"
+  },
+  {
+   "start": 1003.24,
+   "end": 1006.24,
+   "text": "thì bây giờ chúng ta đã có những quy định, những nghiệp định đó rồi"
+  },
+  {
+   "start": 1006.24,
+   "end": 1007.24,
+   "text": "thì bắt bột sẽ phải tổn thụ theo"
+  },
+  {
+   "start": 1007.24,
+   "end": 1010.24,
+   "text": "thì cái chi phí mà các bạn đầu tư cho những hệ thống JAI logo"
+  },
+  {
+   "start": 1010.24,
+   "end": 1013.24,
+   "text": "đôi khi nó rẻ hơn sau với thời gian và chi phí bạn phải đi dễ trình"
+  },
+  {
+   "start": 1013.24,
+   "end": 1014.24,
+   "text": "hay là khách phục vấn đề"
+  },
+  {
+   "start": 1014.24,
+   "end": 1016.24,
+   "text": "và đương nhiên, nhược điểm của logo AI thì mình đã nói rồi"
+  },
+  {
+   "start": 1017.24,
+   "end": 1021.36,
+   "text": "Hose chắc chắn không thể mạnh, không thể thông minh, không thể chạy nhanh như những mô đồ tương đương"
+  },
+  {
+   "start": 1021.36,
+   "end": 1022.86,
+   "text": "mà nó đang hose ở trên cloud"
+  },
+  {
+   "start": 1022.86,
+   "end": 1026.76,
+   "text": "Mà mô đồ mà đã hose ở trên mấy loco rồi thì chắc chắn là không thể so được luôn"
+  },
+  {
+   "start": 1026.76,
+   "end": 1028.36,
+   "text": "Ví dụ các bạn thấy bí dật lo opus không?"
+  },
+  {
+   "start": 1028.36,
+   "end": 1030.44,
+   "text": "Mình sẽ loco AI khá là nhiều cho các hệ thống"
+  },
+  {
+   "start": 1030.44,
+   "end": 1033.72,
+   "text": "Nhưng mà riêng với vietcode mình vẫn tin vật lo opus nhất"
+  },
+  {
+   "start": 1033.72,
+   "end": 1036.72,
+   "text": "Và những cái máy dạng như con ProArt P16 này các bạn"
+  },
+  {
+   "start": 1036.72,
+   "end": 1039.96,
+   "text": "Thì ban đầu NVIDIA họ xin ra những cái rộng laptop này"
+  },
+  {
+   "start": 1039.96,
+   "end": 1042.72,
+   "text": "là để lập trình viên người ta làm những việc VI"
+  },
+  {
+   "start": 1042.72,
+   "end": 1044.8,
+   "text": "thì người ta có thể test trước ở trên con máy này"
+  },
+  {
+   "start": 1044.8,
+   "end": 1048.68,
+   "text": "sau đó khi mà người ta diploay lên các hệ thống lớn hơn thì nó sẽ chạy bằng những mô đồ"
+  },
+  {
+   "start": 1048.68,
+   "end": 1051.68,
+   "text": "bựa trên hệ thống chạy GPU của Nvidia"
+  },
+  {
+   "start": 1051.68,
+   "end": 1052.4,
+   "text": "nhưng mà"
+  },
+  {
+   "start": 1052.4,
+   "end": 1055.0,
+   "text": "khi mà agent nó phát triển ở cái mức này rồi và những mô đồ"
+  },
+  {
+   "start": 1055.0,
+   "end": 1058.96,
+   "text": "đặc biệt là những mô đồ OpenWay như Quen hay GMA4 các bạn"
+  },
+  {
+   "start": 1058.96,
+   "end": 1060.0,
+   "text": "bây giờ nó tốt quá"
+  },
+  {
+   "start": 1060.0,
+   "end": 1063.84,
+   "text": "cho nên việc mà các bạn sử dụng agent trực tiếp trên máy nó dần dần khả thi hơn"
+  },
+  {
+   "start": 1063.84,
+   "end": 1066.36,
+   "text": "chỉ có mỗi cái là bây giờ máy chế máy này giá nó cao thôi ha"
+  },
+  {
+   "start": 1066.36,
+   "end": 1069.6,
+   "text": "rồi đó là những cái ương dược điểm của việc chạy loco AI và cloud AI"
+  },
+  {
+   "start": 1069.6,
+   "end": 1070.6,
+   "text": "nhắc lại lần nữa ha"
+  },
+  {
+   "start": 1070.6,
+   "end": 1072.92,
+   "text": "nếu mà các bạn là người dùng cá nhân cứ sạc cloud thôi"
+  },
+  {
+   "start": 1072.92,
+   "end": 1076.24,
+   "text": "hoặc là các bạn có thể chạy cái phần tún ở trực tiếp trên máy của mình"
+  },
+  {
+   "start": 1076.24,
+   "end": 1078.24,
+   "text": "nhưng mà model thì cứ sạch lao cho mình"
+  },
+  {
+   "start": 1078.24,
+   "end": 1079.74,
+   "text": "Còn danh nghiệp nó sẽ là một câu chuyện khác"
+  },
+  {
+   "start": 1079.74,
+   "end": 1081.74,
+   "text": "Mình sẽ có một cái video riêng mình nói về danh nghiệp sau"
+  }
+ ]
+}
