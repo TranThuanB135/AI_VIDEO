@@ -90,6 +90,18 @@ nên **không gửi gì lên 11max**. Bố cục, màu và hình động đúng 
 Nó đo sẵn hai ngưỡng hay làm hỏng bản dựng thật: độ sáng trung bình > 45 (cổng của `check.py`)
 và hai mép sáng hơn 24 (ngưỡng dò viền của `fbcheck.py`).
 
+Ảnh minh họa AI (khi Commons không có ảnh hợp), cần khóa `GEMINI_API_KEY` đặt bằng `setx`:
+
+```sh
+python tao_hinh.py ../keyboard c3_chip "a glowing silicon chip on a dark desk, macro"
+python tao_hinh.py ../keyboard --file ../keyboard/hinh_ai.json   # {"khoa": "mô tả", ...}
+python tao_hinh.py ../keyboard c3_chip "..." --nhap --lai         # nháp rẻ, làm lại
+python tao_hinh.py ../keyboard --file ../keyboard/hinh_ai.json --batch   # nửa giá, chờ tới 24 giờ
+```
+
+Ảnh ra `assets/<khóa>.jpg`, nguồn ghi vào `credits.json` là ảnh AI. Không cho AI viết chữ trong ảnh.
+Reel có ảnh AI thì bật nhãn nội dung AI khi đăng.
+
 Từng bước chạy riêng được:
 
 ```sh

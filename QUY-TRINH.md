@@ -84,7 +84,7 @@ Chủ hỏi: AI nào làm hình tốt, rẻ, Claude Code gọi được. Đề x
 | Công cụ | Giá | Claude Code gọi thế nào | Ghi chú |
 |---|---|---|---|
 | **FLUX.1 [schnell] trên Cloudflare Workers AI** (đề xuất) | 10.000 neuron miễn phí mỗi ngày; theo bảng giá, một ảnh 4 bước khoảng 60 neuron, tức khoảng 150 ảnh/ngày không mất tiền (ước tính, chưa đo). Vượt thì 0,011 USD cho 1.000 neuron | `python doc/hinh_ai.py ../<chu-de> <khoa> "<mô tả tiếng Anh>"`, khóa ở `Keys/cloudflare.txt` | Mô hình giấy phép Apache-2.0. Ảnh vuông, engine tự cắt dọc. Chất lượng khá, chữ trong ảnh hay sai |
-| Gemini "Nano Banana 2.1" (Google AI API) | khoảng 0,034 USD một ảnh 1K (bảng giá Google), không có gói miễn phí | gọi API bằng khóa Google AI Studio (chưa viết công cụ) | Đẹp hơn, sửa ảnh theo lời được. Chỉ khi cần và chủ duyệt chi |
+| Gemini "Nano Banana 2.1" (Google AI API) | khoảng 0,034 USD một ảnh 1K (bảng giá Google), không có gói miễn phí | `python doc/tao_hinh.py ../<chu-de> <khoa> "<mô tả>"` (đã có, hợp nhất từ nhánh obkffk; `--batch` nửa giá; cũng gọi được FLUX), khóa Google AI Studio. Chủ chưa chọn giữa `hinh_ai.py` và `tao_hinh.py`: giữ cả hai, cùng ghi `ai=True` vào credits.json | Đẹp hơn, sửa ảnh theo lời được. Chỉ khi cần và chủ duyệt chi |
 
 Cần chủ làm một lần: tạo tài khoản Cloudflare miễn phí, tạo API token chỉ có quyền Workers AI, ghi vào `Keys/cloudflare.txt`
 (dòng `Account: ...` và `Token: ...`). `hinh_ai.py` chưa chạy thử thật.
