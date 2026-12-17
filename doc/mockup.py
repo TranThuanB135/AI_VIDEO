@@ -1,5 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Tự làm "cảnh quay màn hình" và sơ đồ động bằng Pillow, không cần người quay, không cần trình duyệt.
+"""Hình vẽ bằng code (Pillow + numpy), không cần người quay, không cần trình duyệt.
+
+Từ 17/12/2026 (chọn đề tài theo hình) đây là một trong ba nguồn hình chính, chỉ cho bốn kiểu
+(khai "ve" trong tai-nguyen.json, xem nguon_hinh.VE_KIEU): sơ đồ, chữ chạy, mô phỏng, biểu đồ.
+KHÔNG vẽ người, KHÔNG vẽ lại giao diện của sản phẩm thật (chủ chê 15/12/2026). Các cảnh giao diện vẽ lại
+cũ (mo_an_danh, bill_gia, doc/canh/goi_video_gia.py...) chỉ còn để đọc reel cũ.
+Cảnh dùng chung có tham số (doc/canh/code_chung.py): so_do_buoc, chu_chay, bieu_do_cot — truyền
+"tham_so" trong tai-nguyen.json, không phải viết cảnh mới cho mỗi reel.
+
+(Mô tả cũ:) Tự làm "cảnh quay màn hình" và sơ đồ động bằng Pillow.
 
   python mockup.py --list                          # các cảnh có sẵn
   python mockup.py <canh> <ra.mp4> [giay]          # dựng một cảnh ra MP4 1080x1920, 24 khung/giây
@@ -797,16 +806,19 @@ for _f in sorted(_glob.glob(os.path.join(HERE, 'canh', '*.py'))):
     exec(compile(open(_f, encoding='utf-8').read(), _f, 'exec'), globals())
 
 
-def frame(name, t, dur=None):
-    """Khung ở giây t của cảnh dài `dur`. Hoạt cảnh được co/giãn để chạy trọn trong `dur`."""
+def frame(name, t, dur=None, params=None):
+    """Khung ở giây t của cảnh dài `dur`. Hoạt cảnh được co/giãn để chạy trọn trong `dur`.
+    params: "tham_so" của mục trong tai-nguyen.json, truyền vào hàm vẽ (cảnh dùng chung như so_do_buoc, chu_chay)."""
     fn, d0 = SCENES[name]
     dur = float(dur or d0)
-    return fn(t * d0 / dur, d0).convert('RGB')
+    return (fn(t * d0 / dur, d0, **params) if params else fn(t * d0 / dur, d0)).convert('RGB')
 
 
-def render(name, out, dur=None, fps=FPS):
+def render(name, out, dur=None, fps=FPS, params=None):
     """Dựng cảnh ra MP4 H.264 (yuv420p) để clips.py tách khung như mọi đoạn video khác."""
     from render import ff
+    if name not in SCENES:
+        raise SystemExit('chưa có cảnh "%s": viết vào doc/canh/<reel>.py (python mockup.py --list xem cảnh có sẵn)' % name)
     fn, d0 = SCENES[name]
     dur = float(dur or d0)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
@@ -815,7 +827,7 @@ def render(name, out, dur=None, fps=FPS):
                           '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'veryfast', out],
                          stdin=subprocess.PIPE)
     for i in range(int(round(dur * fps))):
-        p.stdin.write(frame(name, i / fps, dur).tobytes())
+        p.stdin.write(frame(name, i / fps, dur, params).tobytes())
     p.stdin.close()
     if p.wait() != 0:
         raise SystemExit('FFmpeg không ghi được %s' % out)

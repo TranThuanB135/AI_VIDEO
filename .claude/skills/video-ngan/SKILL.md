@@ -38,6 +38,12 @@ cầm). Không làm cảnh báo lừa đảo, hacker, mẹo bảo mật chung, t
    (`vn`). Ghi vào `conf(topic_why={...})`.
 3. Biết **lấy hình từ đâu** cho từng loại cảnh: sản phẩm, sự kiện có thật thì hình chính thức; giao diện app thì ảnh trang trợ
    giúp chính thức hoặc mockup vẽ bằng code; còn lại là hình AI (`QUY-TRINH.md` mục "Hình").
+4. **Tìm hình trước khi chốt đề tài** (nhánh hình-trước, 17/12/2026): lập kế hoạch hình từng câu trong `tai-nguyen.json` mục
+   `"cau"` (`{"y": ..., "hinh": [khóa...]}`, mọi khóa khai trong `"muc"`) rồi chạy `python tai_nguyen.py ../<ten> --du-hinh`.
+   **THIẾU HÌNH thì đổi đề tài**, không lấp bằng clip kho chung chung. Máy kiểm (`doc/nguon_hinh.py`): mỗi câu có ít nhất một
+   hình chính (ảnh Commons đúng tệp, hình vẽ bằng code, hình AI); câu nêu dữ kiện có hình làm bằng chứng (ảnh thật hoặc hình vẽ
+   bằng code, **hình AI không làm bằng chứng**); hình đầu của câu 1 không phải clip kho; từ 15 hình khác nhau; clip kho chỉ phụ,
+   tối đa 1/3. Kết quả ghi vào `de-tai.md` khi duyệt đề tài; luật hình AI vẫn theo `QUY-TRINH.md` (được dùng cả ở 3 giây đầu).
 
 **Duyệt đề tài trước khi viết** (skill `duyet-kich-ban` mục 0): ra `de-tai.md` có "Kết luận đề tài: ĐẠT". Đề tài không qua
 thì không viết; `check.py` và `run.py` chặn nếu thiếu.
@@ -90,7 +96,9 @@ Những chỗ `references/dung-hinh.md` và `luat-chu-chot.md` đòi "hình th�
 
 ```sh
 cd doc
-python tai_nguyen.py ../<ten> --tat-ca     # mockup + clip/ảnh tự tải, rồi MỞ assets/_sheet.jpg ra xem
+python tai_nguyen.py ../<ten> --du-hinh    # 0. kế hoạch hình "cau" đủ chưa; THIẾU HÌNH thì đổi đề tài
+python tai_nguyen.py ../<ten> --gemini     #    (chỉ khi dùng ảnh Gemini; dịch vụ ảnh AI chủ chưa chọn, xem hinh_ai.py) in câu lệnh
+python tai_nguyen.py ../<ten> --tat-ca     # hình vẽ code + ảnh Commons + ảnh AI + clip kho, rồi MỞ assets/_sheet.jpg ra xem
 python fetch_media.py ../<ten>             # ảnh Commons khai bằng media() (nếu có)
 python preview.py ../<ten>                 # XEM THỬ HÌNH, chưa tốn credit  ← luôn làm bước này trước
 python check.py ../<ten>                   # kỹ thuật: beat, bảng Mức T/D/S, kiểu kết, ghi chú giọng; in MÃ KỊCH BẢN

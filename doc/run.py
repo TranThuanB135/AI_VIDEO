@@ -119,6 +119,10 @@ def preflight(topic, scenes, conf):
         errors += ['%s: %s' % x for x in ai_rules(topic, scenes)[0]]
         errors += ['%s: %s' % (label, detail) for good, label, detail in giong_rules(topic, scenes, conf) if not good]
         errors += ['%s: %s' % (label, detail) for good, label, detail in duyet_rules(topic, scenes) if not good]
+        # chọn đề tài theo hình (17/12/2026): kế hoạch hình đủ, clip kho chỉ phụ, ảnh AI chỉ minh họa
+        import nguon_hinh
+        errors += ['kế hoạch hình: ' + d for d in nguon_hinh.ke_hoach_rules(topic)[0]]
+        errors += ['nguồn hình: ' + d for d in nguon_hinh.kich_ban_rules(topic, scenes)[0]]
     if errors:
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 
@@ -179,6 +183,9 @@ def deliver(topic, name, conf):
     with open(os.path.join(target, 'info.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(info_lines(topic, name, conf, video)) + '\n')
     print('\nĐã giao vào:', target)
+    nhan = [ln for ln in info_lines(topic, name, conf, video) if ln.startswith('nhãn AI') and 'BẬT' in ln]
+    if nhan:
+        print('  ' + nhan[0])
     for f in sorted(os.listdir(target)):
         print('  %-44s %8.1f MB' % (f, os.path.getsize(os.path.join(target, f)) / 1e6))
     return target

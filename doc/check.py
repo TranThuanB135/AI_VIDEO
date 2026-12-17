@@ -436,7 +436,7 @@ def shot_rules(S):
     bad += ['%s không zoom/lia (frm = to)' % v['key'] for v in still if not v['zoom']]
     st = sum(v['sec'] for v in still)
     res.append((not bad and st <= STILL_SHARE * total,
-                'ảnh tĩnh ≤ %.1f giây mỗi ảnh, có zoom/lia, tổng ≤ 1/4' % STILL_MAX,
+                'ảnh tĩnh ≤ %.1f giây mỗi ảnh, có zoom/lia, tổng ≤ 1/2' % STILL_MAX,
                 '; '.join(bad) or '%d ảnh, %.0f%% thời lượng' % (len(still), 100 * st / max(total, 1e-6))))
     dup = sorted({k for k in keys if keys.count(k) > 1})
     res.append((not dup, 'không dùng lại cùng một hình', ', '.join(dup) or 'đạt'))
@@ -799,6 +799,22 @@ def check_script(topic):
             ck(True, 'research.md: mỗi câu có hình chứng minh điều gì (luật hình chứng minh)', '%d lưu ý' % len(h_luu))
         for good, label, detail in payoff_rules(S, CONF):
             warn(good, label, detail)
+        print('\n== HÌNH: CHỌN ĐỀ TÀI THEO HÌNH (17/12/2026) ==')
+        import nguon_hinh
+        k_hong, k_luu, k_tom = nguon_hinh.ke_hoach_rules(topic)
+        for d in k_hong:
+            ck(False, 'kế hoạch hình (tai-nguyen.json "cau")', d)
+        for d in k_luu:
+            warn(False, 'kế hoạch hình', d)
+        if not k_hong:
+            ck(True, 'kế hoạch hình đủ: mỗi câu có hình chính, clip kho ≤ 1/3', k_tom)
+        s_hong, s_luu, s_tom = nguon_hinh.kich_ban_rules(topic, S)
+        for d in s_hong:
+            ck(False, 'nguồn hình trong kịch bản', d)
+        for d in s_luu:
+            warn(False, 'nguồn hình trong kịch bản', d)
+        if not s_hong:
+            ck(True, 'nguồn hình trong kịch bản: clip kho chỉ phụ, ảnh AI chỉ minh họa', s_tom)
         gp = generic_phrases(S)
         warn(not gp, 'lời đọc không dùng chữ chung chung (chiều sâu: nói tên, số, cơ chế cụ thể)', ', '.join('"%s"' % g for g in gp))
         # Dòng đầu title.txt phải là một tiêu đề ngắn (cùng ngưỡng với skill tieu-de, nguồn: quydinh.py)

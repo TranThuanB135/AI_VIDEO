@@ -1,8 +1,21 @@
 # -*- coding: utf-8 -*-
 """Chuẩn bị mọi hình của một reel TỰ ĐỘNG, không cần người quay: đọc <chu-de>/tai-nguyen.json.
 
+Từ 17/12/2026 chỉ còn MỘT hướng: chọn đề tài theo hình (xem nguon_hinh.py và SKILL.md video-ngan).
+Lập "cau" (kế hoạch hình từng câu) và "muc" TRƯỚC khi viết lời, rồi:
+
+  python tai_nguyen.py <chu-de> --du-hinh      # ĐỦ HÌNH thì viết lời; THIẾU thì đổi đề tài
+  python tai_nguyen.py <chu-de> --gemini       # danh sách ảnh chủ cần tạo bằng app Gemini (câu lệnh + tên tệp)
+
+Ba nguồn hình chính, đều miễn phí:
+  "nguon": "commons", "file": "File:Tên tệp.jpg"   ảnh/clip thật, tải đúng tệp đó; giấy phép CC0/phạm vi công cộng
+  "nguon": "code", "canh": ..., "ve": ...            hình vẽ bằng code (doc/canh/*.py), "tham_so" cho cảnh dùng chung
+  "nguon": "gemini", "prompt": ..., "minh_hoa": ...  ảnh chủ tạo bằng app Gemini miễn phí, đặt ở
+                                                     assets/gemini/<khóa>.png (hoặc .jpg, .webp); chỉ minh họa
+Clip kho ["pixabay"] / ["pexels"] chỉ là phần PHỤ, phải ghi "can".
+
   python tai_nguyen.py <chu-de>                # xem mục nào đã có, mục nào thiếu
-  python tai_nguyen.py <chu-de> --lam          # tự dựng các cảnh "mockup" (giao diện vẽ lại, sơ đồ động)
+  python tai_nguyen.py <chu-de> --lam          # dựng lại các hình vẽ bằng code ("code", tên cũ "mockup")
   python tai_nguyen.py <chu-de> --tai          # tự tải clip/ảnh miễn phí còn thiếu (Pexels, Pixabay, Commons)
   python tai_nguyen.py <chu-de> --doi <khoa>   # bỏ clip/ảnh vừa tải của <khoa>, lấy ứng viên kế tiếp
   python tai_nguyen.py <chu-de> --xem <khoa>   # ghép ảnh thu nhỏ các ứng viên để CHỌN, chưa tải clip nào
@@ -10,11 +23,11 @@
   python tai_nguyen.py <chu-de> --bang         # ghép assets/_sheet.jpg: một khung mỗi hình, để XEM BẰNG MẮT
   python tai_nguyen.py <chu-de> --tat-ca       # --lam + --tai + --bang (run.py và preview.py tự gọi --lam --tai)
 
-Mỗi mục trong tai-nguyen.json:
+Mỗi mục trong tai-nguyen.json ("muc"):
   key      khóa dùng trong script.py (clip='key' hoặc img='key')
   loai     "clip" -> assets/clips/<key>.mp4  |  "anh" -> assets/<key>.jpg
-  nguon    "mockup" (kèm "canh": tên cảnh trong mockup.py, "giay")
-           hoặc danh sách nguồn tải theo thứ tự thử: ["pexels", "pixabay", "commons"]
+  nguon    "commons" + "file" | "code" + "canh", "ve", "giay", "tham_so" | "gemini" + "prompt", "minh_hoa"
+           hoặc clip kho (phụ): danh sách nguồn tải theo thứ tự thử ["pixabay", "pexels"] + "tim"
   tim      các cụm tìm kiếm tiếng Anh, thử lần lượt
   giay_toi_thieu  clip phải dài ít nhất chừng này (mặc định 3)
   can      hình phải cho thấy gì (để người/AI xem bảng ảnh mà duyệt)
@@ -237,10 +250,46 @@ def find_commons(q, clip, need):
 
 
 FINDERS = dict(pexels=find_pexels, pixabay=find_pixabay, commons=find_commons)
+CAN_TEN = re.compile(r'(?<![a-z])cc(?![a-z0-9])[^a-z]*by(?![a-z])')     # CC BY, CC BY-SA: bắt buộc ghi tên
+
+
+def lic_ok(lic):
+    """Giấy phép dùng được cho reel: không NC/ND/fair use, và không bắt ghi tên (video không ghi nguồn)."""
+    lo = (lic or '').lower()
+    return bool(lo) and not any(b in lo for b in BAD_LIC) and not CAN_TEN.search(lo)
+
+
+def find_commons_file(title):
+    """Đúng một tệp Commons theo tên ("File:..."): [ứng viên] hoặc []."""
+    qs = dict(action='query', format='json', titles=title, prop='imageinfo',
+              iiprop='url|size|mime|extmetadata', iiurlwidth=1920)
+    data = _get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(qs))
+    out = []
+    for p in (data.get('query') or {}).get('pages', {}).values():
+        ii = (p.get('imageinfo') or [{}])[0]
+        if not ii.get('url'):
+            continue
+        meta = ii.get('extmetadata') or {}
+        val = lambda k: re.sub(r'<[^>]+>', '', html.unescape((meta.get(k) or {}).get('value', ''))).strip()
+        video = (ii.get('mime') or '').startswith('video/')
+        out.append(dict(url=ii['url'] if video else ii.get('thumburl') or ii['url'], w=ii.get('width'),
+                        h=ii.get('height'), dur=float(ii.get('duration') or 0), src='Wikimedia Commons',
+                        lic=val('LicenseShortName'), licurl=val('LicenseUrl'), artist=val('Artist')[:120],
+                        page=ii.get('descriptionurl', ''), title=p.get('title', ''), tim=title,
+                        thumb=ii.get('thumburl', '')))
+    return out
 
 
 def candidates(m, loi=None):
     clip = m['loai'] == 'clip'
+    if m.get('file'):                              # Commons đúng tệp đã chọn (hướng 17/12/2026)
+        try:
+            return [dict(c, tim=m['file']) for c in find_commons_file(m['file']) if lic_ok(c.get('lic'))]
+        except Exception as e:
+            print('  commons "%s": %s' % (m['file'], _sach(e)))
+            if loi is not None:
+                loi.append('commons')
+            return []
     need = float(m.get('giay_toi_thieu') or (3 if clip else 0))
     seen, out = set(), []
     for src in m['nguon']:
@@ -378,18 +427,106 @@ def fetch(topic, m, step=0, chon=None):
 
 
 def make(topic, m, again=False):
+    """Hình vẽ bằng code ("nguon": "code", tên cũ "mockup"): dựng cảnh trong doc/canh/*.py ra MP4."""
     import mockup
     dst = os.path.join(topic, 'assets', 'clips', m['key'] + '.mp4')
     if os.path.exists(dst) and not again:
         return dst
-    mockup.render(m['canh'], dst, m.get('giay'))
+    mockup.render(m['canh'], dst, m.get('giay'), params=m.get('tham_so'))
     cf = os.path.join(topic, 'assets', 'credits.json')
     creds = _json(cf)
-    creds[m['key']] = dict(title='mockup.py: ' + m['canh'], src='tự làm', lic='Tự làm (giao diện vẽ lại)',
-                           artist='', page='', url='')
+    creds[m['key']] = dict(title='mockup.py: ' + m['canh'], src='tự làm', lic='Tự làm (vẽ bằng code)',
+                           ve=m.get('ve', ''), artist='', page='', url='')
     _save(cf, creds)
-    print('  dựng    : %-16s <- mockup %s' % (m['key'], m['canh']))
+    print('  dựng    : %-16s <- code %s' % (m['key'], m['canh']))
     return dst
+
+
+def gemini(topic, m):
+    """Ảnh chủ tạo bằng app Gemini: assets/gemini/<khóa>.png|jpg|webp -> assets/<khóa>.jpg, ghi là ảnh AI.
+    Giữ nguyên ảnh (không xóa dấu Gemini), chỉ thu nhỏ. '' nếu chủ chưa đặt ảnh vào."""
+    import nguon_hinh
+    src = nguon_hinh.gemini_goc(topic, m['key'])
+    if not src:
+        return ''
+    from PIL import Image
+    dst = path_of(topic, m)
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+        im = Image.open(src).convert('RGB')
+        if max(im.size) > 2400:
+            im.thumbnail((2400, 2400))
+        im.save(dst, quality=92)
+        print('  ảnh AI  : %-16s <- %s' % (m['key'], os.path.relpath(src, topic)))
+    cf = os.path.join(topic, 'assets', 'credits.json')
+    creds = _json(cf)
+    creds[m['key']] = dict(title='Gemini: ' + m.get('minh_hoa', ''), src='Gemini (chủ tạo bằng app miễn phí)',
+                           lic='Ảnh AI tự tạo', ai=True, prompt=m.get('prompt', ''), artist='', page='', url='')
+    _save(cf, creds)
+    return dst
+
+
+def gemini_can_tao(topic, items):
+    """Danh sách ảnh Gemini chủ còn phải tạo: [(mục, đường dẫn cần đặt)]."""
+    import nguon_hinh
+    return [(m, os.path.join(topic, nguon_hinh.GEMINI_DIR, m['key'] + '.png')) for m in items
+            if nguon_hinh.loai(m) == 'ai' and not nguon_hinh.gemini_goc(topic, m['key'])]
+
+
+def in_gemini(topic, items):
+    can = gemini_can_tao(topic, items)
+    if not can:
+        print('Không còn ảnh Gemini nào phải tạo.')
+        return can
+    print('\n== ẢNH GEMINI CẦN TẠO (%d) ==' % len(can))
+    print('Mở app Gemini (bản miễn phí), gõ từng câu lệnh, tải ảnh về và lưu đúng tên tệp. Ảnh chỉ để MINH HỌA;'
+          ' khi đăng reel có ảnh này thì BẬT nhãn AI.')
+    for m, p in can:
+        print('\n- %s  (minh họa: %s)' % (m['key'], m.get('minh_hoa', '')))
+        print('  câu lệnh : %s' % m.get('prompt', ''))
+        print('  lưu vào  : %s' % os.path.relpath(p, os.path.dirname(topic)))
+    return can
+
+
+def du_hinh(topic, items):
+    """Kiểm đủ hình TRƯỚC khi viết lời: kế hoạch (không mạng) + từng tệp Commons có thật và giấy phép dùng được.
+    Trả về True nếu đủ."""
+    import nguon_hinh
+    hong, luu, tom = nguon_hinh.ke_hoach_rules(topic)
+    print('\n== KIỂM ĐỦ HÌNH: %s ==' % os.path.basename(topic))
+    if tom:
+        print('  ' + tom)
+    for m in items:
+        if nguon_hinh.loai(m) != 'that' or not str(m.get('file', '')).startswith('File:'):
+            continue
+        try:
+            found = find_commons_file(m['file'])
+        except Exception as e:
+            luu.append('%s: không mở được Commons (%s), kiểm lại trên máy có mạng' % (m['key'], _sach(e)))
+            continue
+        if not found:
+            hong.append('%s: không có tệp %s trên Commons' % (m['key'], m['file']))
+            continue
+        c = found[0]
+        if not lic_ok(c.get('lic')):
+            hong.append('%s: giấy phép "%s" không dùng được (cần CC0/phạm vi công cộng; CC BY phải ghi tên mà video'
+                        ' không ghi nguồn)' % (m['key'], c.get('lic') or '?'))
+        elif m['loai'] == 'anh' and min(c.get('w') or 0, c.get('h') or 0) < 720:
+            luu.append('%s: ảnh nhỏ (%sx%s), lên khổ dọc sẽ mờ' % (m['key'], c.get('w'), c.get('h')))
+        else:
+            print('  có      : %-16s %s · %s' % (m['key'], c.get('lic'), (c.get('artist') or '')[:40]))
+    for m, p in gemini_can_tao(topic, items):
+        luu.append('%s: chờ bạn tạo ảnh Gemini (python tai_nguyen.py %s --gemini)' % (m['key'], topic))
+    for s in luu:
+        print('  LƯU Ý   : ' + s)
+    for s in hong:
+        print('  THIẾU   : ' + s)
+    if hong:
+        print('\nKẾT LUẬN: THIẾU HÌNH. Đổi đề tài (hoặc tìm thêm ảnh Commons, hình vẽ bằng code) trước khi viết lời.'
+              ' Không ghép clip kho chung chung cho đủ.')
+        return False
+    print('\nKẾT LUẬN: ĐỦ HÌNH. Viết lời đọc theo kế hoạch "cau".')
+    return True
 
 
 def sheet(topic, items):
@@ -437,7 +574,11 @@ def status(topic, items):
     for m in items:
         p = path_of(topic, m)
         ok = os.path.exists(p)
-        how = 'mockup ' + m['canh'] if m['nguon'] == 'mockup' else '/'.join(m['nguon'])
+        import nguon_hinh
+        lo = nguon_hinh.loai(m)
+        how = ('code ' + m.get('canh', '') if lo == 'code' else 'gemini (chủ tạo)' if lo == 'ai'
+               else 'commons ' + m['file'][5:] if m.get('file') else '/'.join(nguon_hinh.nguon_ds(m)) + ' (phụ)'
+               if lo == 'kho' else '/'.join(nguon_hinh.nguon_ds(m)))
         print('  %s %-16s %-5s %-22s %s' % ('có  ' if ok else 'THIẾU', m['key'], m['loai'], how[:22],
                                             m.get('can', '')[:60]))
         if not ok:
@@ -448,19 +589,28 @@ def status(topic, items):
 def ensure(topic, verbose=True):
     """run.py và preview.py gọi trước khi dựng: tự làm mockup, tự tải phần còn thiếu.
     Trả về danh sách khóa vẫn thiếu."""
+    import nguon_hinh
     items = load(topic)
-    left = []
+    left, ai_thieu = [], []
     for m in items:
+        lo = nguon_hinh.loai(m)
+        if lo == 'ai':                       # luôn gọi: chủ có thể vừa thay ảnh Gemini mới
+            if not gemini(topic, m):
+                ai_thieu.append(m['key'])
+            continue
         if os.path.exists(path_of(topic, m)):
             continue
-        if m['nguon'] == 'mockup':
+        if lo == 'code':
             make(topic, m)
         elif not fetch(topic, m):
             left.append(m['key'])
     if left and verbose:
-        print('chưa có hình cho: %s\n  (thiếu khóa Keys/pexels.txt, Keys/pixabay.txt, hoặc tìm không ra: '
-              'sửa "tim" trong tai-nguyen.json rồi chạy lại)' % ', '.join(left))
-    return left
+        print('chưa có hình cho: %s\n  (tệp Commons sai tên/giấy phép, thiếu khóa Keys/pixabay.txt, hoặc tìm không ra: '
+              'sửa tai-nguyen.json rồi chạy lại)' % ', '.join(left))
+    if ai_thieu and verbose:
+        print('chưa có ảnh Gemini: %s\n  (python tai_nguyen.py %s --gemini để xem câu lệnh và tên tệp)'
+              % (', '.join(ai_thieu), topic))
+    return left + ai_thieu
 
 
 def main():
@@ -474,10 +624,19 @@ def main():
     items = load(topic)
     if not items:
         raise SystemExit('không thấy %s' % os.path.join(topic, 'tai-nguyen.json'))
+    import nguon_hinh
+    if '--du-hinh' in flags:
+        ok = du_hinh(topic, items)
+        in_gemini(topic, items)
+        raise SystemExit(0 if ok else 1)
+    if '--gemini' in flags:
+        in_gemini(topic, items)
+        return
+    tai_ve = lambda m: nguon_hinh.loai(m) in ('that', 'kho')
     if '--doi' in flags:
         key = flags[flags.index('--doi') + 1]
         m = next((m for m in items if m['key'] == key), None)
-        if not m or m['nguon'] == 'mockup':
+        if not m or not tai_ve(m):
             raise SystemExit('%s không phải mục tải về' % key)
         print(fetch(topic, m, step=1) or 'hết ứng viên cho %s: đổi "tim" trong tai-nguyen.json' % key)
         return
@@ -485,7 +644,7 @@ def main():
         if flag in flags:
             key = flags[flags.index(flag) + 1]
             m = next((m for m in items if m['key'] == key), None)
-            if not m or m['nguon'] == 'mockup':
+            if not m or not tai_ve(m):
                 raise SystemExit('%s không phải mục tải về' % key)
             if flag == '--xem':
                 print(xem(topic, m))
@@ -495,11 +654,13 @@ def main():
     allf = '--tat-ca' in flags
     if '--lam' in flags or allf:
         for m in items:
-            if m['nguon'] == 'mockup':
+            if nguon_hinh.loai(m) == 'code':
                 make(topic, m, again='--lam' in flags)
+            elif nguon_hinh.loai(m) == 'ai':
+                gemini(topic, m) or print('  CHỜ ẢNH GEMINI: %s (xem --gemini)' % m['key'])
     if '--tai' in flags or allf:
         for m in items:
-            if m['nguon'] != 'mockup' and not os.path.exists(path_of(topic, m)):
+            if tai_ve(m) and not os.path.exists(path_of(topic, m)):
                 fetch(topic, m) or print('  KHÔNG TÌM RA: %s' % m['key'])
     if '--bang' in flags or allf:
         print('bảng ảnh:', sheet(topic, items) or '(chưa có hình nào)')

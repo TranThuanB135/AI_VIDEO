@@ -136,8 +136,9 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None, cam=''):
     Hình do `fx` vẽ toàn khung bằng canvas (xem player.js), nên không cần ảnh tư liệu.
 
     beats = dạng NÊN DÙNG: ảnh thật + hoạt hình + chữ HTML (reel.js), mỗi câu một beat.
-            Beat có `own=True` là hình tự vẽ (sơ đồ động, giao diện vẽ lại). Từ 16/12/2026 video ngắn KHÔNG
-            dùng: check.py báo HỎNG nếu có. Hình chính là ảnh/clip thật của đúng đề tài.
+            Nguồn của mỗi hình khai trong tai-nguyen.json (17/12/2026, chọn đề tài theo hình, xem nguon_hinh.py):
+            ảnh Commons, hình vẽ bằng code (sơ đồ, chữ chạy, mô phỏng, biểu đồ), ảnh Gemini chỉ minh họa,
+            clip kho chỉ phụ. `own=True` chỉ còn cho cảnh scene.js tự vẽ không có khóa hình.
             Beat có `archive=True` là ảnh tư liệu phủ kín khung, bắt buộc ở câu nhắc chuyện cũ.
             Beat có `shots=n` khi scene.js tự cắt n cảnh trong câu đó (check.py chia thời lượng cho n).
             Beat có `cuts=[...]` để CẮT NHIỀU HÌNH TRONG MỘT CÂU (luật 13/12: 1,5–2 giây một hình).
