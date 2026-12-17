@@ -20,7 +20,8 @@ mở không hiệu quả, và **các luật duyệt cũ không làm ra video t�
 - **Gen giọng và dựng bản chính chỉ sau khi duyệt tổng thể và chủ duyệt** (17/12/2026, `run.py` chặn).
 - **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè.
 - **Không xin thích, chia sẻ, bình luận**; **không kết bằng câu hỏi mở**. Kết theo tình huống (`conf(ket=...)`).
-- **Chủ dự án không tự quay.** Không đề xuất cảnh chủ cầm máy hay xuất hiện.
+- **Chủ dự án không quay, không chụp gì cho video** (chốt lại 17/12/2026). Không bao giờ yêu cầu chủ quay, chụp hay xuất hiện.
+  Mọi hình do Claude Code tải hoặc tạo: bảng chọn nguồn ở `QUY-TRINH.md` mục "Hình".
 - **Không bật nhãn AI** khi đăng (chốt 10/12/2026). Đã nói rủi ro một lần, đừng nhắc lại. Riêng reel có hình AI trông như
   ảnh thật (`hinh_ai.py --anh-that`), `fbcheck.py` nhắc bật nhãn cho bài đó (luật Meta 12/2026), chủ quyết.
 - **Không đăng, không lên lịch Facebook** thay chủ.
@@ -35,7 +36,8 @@ cầm). Không làm cảnh báo lừa đảo, hacker, mẹo bảo mật chung, t
 1. Có **một câu hỏi thật của người xem** nói được bằng lời của họ (`conf(hook_q=...)`). Không nói được thì chưa có đề tài.
 2. Trả lời được ít nhất một trong: người xem **đang làm sai** gì (`sai`), **tuần này** có tin (`tin`), **đang xảy ra ở Việt Nam**
    (`vn`). Ghi vào `conf(topic_why={...})`.
-3. Có **hình thật của chính đề tài** (ảnh báo chí của hãng, Commons, video demo chính thức). Không có thì bỏ đề tài.
+3. Biết **lấy hình từ đâu** cho từng loại cảnh: sản phẩm, sự kiện có thật thì hình chính thức; giao diện app thì ảnh trang trợ
+   giúp chính thức hoặc mockup vẽ bằng code; còn lại là hình AI (`QUY-TRINH.md` mục "Hình").
 
 **Duyệt đề tài trước khi viết** (skill `duyet-kich-ban` mục 0): ra `de-tai.md` có "Kết luận đề tài: ĐẠT". Đề tài không qua
 thì không viết; `check.py` và `run.py` chặn nếu thiếu.
@@ -64,9 +66,10 @@ lời đọc đánh số, cột giọng, tiêu đề, credit ước tính.
 
 1. **Không bịa.** Mỗi câu lời đọc có dòng trong bảng `research.md`, cột **Mức**: chỉ **T** (đã tự đọc nguồn chính) và **K** (câu
    không nêu dữ kiện, tối đa một phần ba) được dùng. Còn D hay S thì `run.py` chặn (luật 11).
-2. **Hình chính là hình thật của đúng đề tài.** Không hình tự vẽ (`own=True`), không hình của sự kiện khác, không ghi nguồn trên
-   video, không ảnh CC BY/BY-SA. Mỗi câu có **hình chứng minh** điều nó nói (`research.md`). **Hình AI chỉ để minh họa khái niệm,
-   không làm bằng chứng, không ở 3 giây đầu** (chủ chốt 17/12/2026; `QUY-TRINH.md` mục "Hình AI").
+2. **Hình theo loại cảnh** (chủ chốt 17/12/2026, `QUY-TRINH.md` mục "Hình"). Sản phẩm, sự kiện có thật thì dùng hình chính thức,
+   **không** dùng hình AI làm bằng chứng, không dùng hình của sự kiện khác. Giao diện app đúng từng bước thì ảnh trang trợ giúp
+   chính thức hoặc mockup vẽ bằng code. Còn lại hình AI là nguồn chính, kể cả 3 giây đầu. Không ghi nguồn trên video, không ảnh
+   CC BY/BY-SA. Mỗi câu có **hình** cho thấy điều nó nói (`research.md`).
 3. **Credit**: báo con số chính xác cả thẻ cuối, chủ duyệt rồi mới chạy, đặt `TTS11MAX_BUDGET` đúng mức. Chốt lời đọc xong mới
    xin duyệt: sửa một chữ là đọc lại cả mục (luật 12).
 4. **Chú thích `title.txt`** 10–380 ký tự, tối đa 5 hashtag, không link, không câu mồi, không dòng nguồn (luật 9, `doc/quydinh.py`).
@@ -77,9 +80,10 @@ lời đọc đánh số, cột giọng, tiêu đề, credit ước tính.
 ## 5. Hình
 
 Kỹ thuật hình (3 giây đầu, nhịp cắt 1,5–2 giây, hình chứng minh, `tai-nguyen.json`, clip người, chuyển cảnh, bẫy độ sáng và viền):
-**`references/dung-hinh.md`** và `references/giao-dien.md`. Giây 0 nên là **chính vật của câu 1** (cut đầu `vat=True`) hoặc người
-thật đang làm (`nguoi=True`). Hình AI minh họa: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng Anh>"` (chưa chạy thử thật), mặc định kiểu tranh phẳng;
-chỉ dùng cho hình so sánh, ẩn dụ, cảnh tưởng tượng, không bao giờ thay hình thật của sản phẩm hay sự kiện.
+**`references/dung-hinh.md`** và `references/giao-dien.md`. Giây 0 nên cho thấy **chính điều câu 1 nói** (cut đầu `vat=True`),
+bằng ảnh chính thức, hình AI hay mockup đều được, miễn có chuyển động. Hình AI: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng
+Anh>"` (chưa chạy thử thật), mặc định kiểu tranh phẳng, không để chữ trong hình. Giao diện app: `mockup.py`, chữ do bộ dựng chèn.
+Những chỗ `references/dung-hinh.md` và `luat-chu-chot.md` đòi "hình thật, không hình tự vẽ" đã được thay bằng bảng chọn nguồn này.
 
 ## 6. Dây chuyền
 
@@ -147,10 +151,10 @@ Chép số mới vào `duyet-kich-ban/references/so-lieu-trang.md` theo mục "C
 
 ## 9. Còn hạn chế — phải nói thẳng mỗi lần
 
-- **Hình trong kính phóng to** (`lens=`) mới có bốn kiểu về bộ nhớ và là hình vẽ: reel mới không dùng (luật hình thật).
-- **Không có đoạn phim quay thật của chủ kênh.** Hình chính lấy từ ảnh báo chí chính thức và Commons của đúng đề
-  tài; clip kho tải theo từ khóa nên **phải xem bảng ảnh** mới biết có khớp không. Không có hình thật của đề
-  tài thì không làm (không thay bằng hình vẽ hay vật khác).
+- **Hình trong kính phóng to** (`lens=`) mới có bốn kiểu về bộ nhớ và là hình vẽ.
+- **Không có đoạn phim quay thật của chủ kênh** và sẽ không có. Hình lấy từ nguồn chính thức, hình AI và mockup; clip kho tải theo
+  từ khóa nên **phải xem bảng ảnh** mới biết có khớp không.
+- **Hình AI chưa chạy thử thật** (chưa có khóa Cloudflare), chưa biết chất lượng thực tế.
 - **Người trong clip kho là người lạ, không phải người Việt trong đúng tình huống**, và giấy phép
   Pixabay không bảo đảm người trong hình đã ký đồng ý làm mẫu.
 - **Máy chủ đám mây của Claude không tải được clip, không mở được Chrome**: bước tải hình và bước dựng

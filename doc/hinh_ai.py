@@ -10,8 +10,9 @@ tức khoảng 150 ảnh mỗi ngày không mất tiền. Ảnh ra vuông, reel.
   python hinh_ai.py ../<chu-de> <khoa> "<mô tả>" --seed 7 --steps 6
   python hinh_ai.py ../<chu-de> <khoa> "<mô tả>" --anh-that        # không thêm kiểu tranh (xem dưới)
 
-LUẬT (chủ chốt 17/12/2026): hình AI CHỈ để MINH HỌA KHÁI NIỆM (hình so sánh, ẩn dụ, cảnh tưởng tượng), KHÔNG làm
-bằng chứng cho sản phẩm hay sự kiện có thật, KHÔNG nằm trong 3 giây đầu. check.py và run.py chặn hình AI ở 3 giây đầu.
+LUẬT (chủ chốt 17/12/2026): chủ không quay gì, mọi hình tự tạo. Hình AI là nguồn chính cho minh họa, cảnh so sánh, cảnh
+mở đầu (được dùng cả ở 3 giây đầu). KHÔNG làm bằng chứng cho sản phẩm hay sự kiện có thật (dùng hình chính thức), KHÔNG
+dùng cho giao diện app từng bước (AI viết sai chữ: dùng mockup.py). Không để chữ trong hình AI: chữ do bộ dựng chèn.
 
 Mặc định thêm kiểu tranh phẳng vào mô tả, để hình không bị nhầm là ảnh thật. Luật Meta (12/2026): hình AI mà người
 xem có thể tưởng là ảnh thật thì phải bật nhãn "Thông tin về AI", thiếu nhãn thì bị hạn chế đề xuất tới người chưa
@@ -33,7 +34,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEYFILE = os.path.join(HERE, '..', 'Keys', 'cloudflare.txt')
 MODEL = '@cf/black-forest-labs/flux-1-schnell'
-KIEU_TRANH = ', flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph'
+KIEU_TRANH = ', flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph, no text, no letters'
 LIC = 'AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)'
 
 
@@ -88,7 +89,7 @@ def main():
     cf = os.path.join(adir, 'credits.json')
     creds = json.load(io.open(cf, encoding='utf-8')) if os.path.exists(cf) else {}
     creds[key] = dict(title=prompt, src='AI', lic=LIC, ai=True, trong_nhu_that=that, seed=seed, steps=steps,
-                      note='hình AI minh họa khái niệm, không phải ảnh thật của sản phẩm hay sự kiện')
+                      note='hình AI, không phải ảnh thật của sản phẩm hay sự kiện')
     io.open(cf, 'w', encoding='utf-8').write(json.dumps(creds, ensure_ascii=False, indent=1))
     print('đã tạo %s (%d byte). MỞ RA XEM trước khi dùng.' % (out, os.path.getsize(out)))
 

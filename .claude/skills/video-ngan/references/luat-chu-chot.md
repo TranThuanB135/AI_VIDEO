@@ -1,5 +1,7 @@
 # Luật chủ đã chốt (11–16/12/2026), giữ nguyên văn
 
+> **Thay đổi 17/12/2026 (chủ: "tôi không quay cái nào hết"):** mọi chỗ dưới đây đòi "hình thật của đúng đề tài", "không hình tự vẽ (own=True)", "giây 0 có tay/mặt người thật" hay "không có hình thật thì bỏ đề tài" **không còn bắt buộc**. Chọn nguồn hình theo bảng ở `QUY-TRINH.md` mục "Hình": sản phẩm, sự kiện có thật dùng hình chính thức; giao diện app dùng ảnh trang trợ giúp hoặc mockup; còn lại hình AI là nguồn chính, kể cả 3 giây đầu. Không bao giờ yêu cầu chủ quay hay chụp.
+
 Tách từ `SKILL.md` cũ ngày 17/12/2026 khi viết lại skill. Đây là các quyết định của chủ dự án về **đề tài, nguồn, hình,
 credit, chú thích**: vẫn còn hiệu lực, trừ những chỗ ghi **[17/12: đã đổi]** bên dưới. Phần viết kịch bản mới nằm ở
 `kich-ban-ngan.md`; phần duyệt ở skill `duyet-kich-ban`.

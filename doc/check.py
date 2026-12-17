@@ -376,8 +376,9 @@ def open_rules(S, CONF):
     if kind in ('chuyen-cua-ban', 'doan'):
         res.append((bool(YOU.search(first)), 'câu 1 nói thẳng với người xem ("bạn")', '"%s"' % first))
     v0 = V[0]
-    moving = v0['kind'] in ('clip', 'own') and not v0['static']
-    res.append((moving, 'giây 0 là hình đang chuyển động, không phải ảnh tĩnh',
+    # 17/12/2026: chủ không quay gì, mọi hình tự tạo (ưu tiên AI). Ảnh (kể cả ảnh AI) có zoom/lia cũng tính là chuyển động.
+    moving = not v0['static'] and (v0['kind'] in ('clip', 'own') or v0['zoom'])
+    res.append((moving, 'giây 0 có chuyển động (đoạn video, hình vẽ động, hoặc ảnh có zoom/lia), không đứng yên',
                 '%s (%s)' % (v0['key'] or 'scene.js', 'đứng yên' if v0['static'] else v0['kind'])))
     # 17/12/2026: "giây 0 có tay/mặt người thật" chuyển thành gợi ý (goi_y_rules): luật cứng này đẩy reel mở bằng
     # clip kho người lạ thay vì chính vật của câu 1 (reel Bluetooth mở bằng tay cầm điện thoại, không thấy biểu tượng).
@@ -404,7 +405,7 @@ def payoff_rules(S, CONF):
     pay = (CONF.get('payoff_2s') or '').strip()
     res.append((len(pay.split()) >= 6, 'kết quả/hình đáng xem nhất đã khai nằm trong 2 giây đầu',
                 pay or "thiếu conf(payoff_2s='hình hoặc kết quả nào hiện ở giây 0-2')"))
-    res.append((V[0]['kind'] in ('clip', 'own') and not V[0]['static'],
+    res.append(((V[0]['kind'] in ('clip', 'own') or V[0]['zoom']) and not V[0]['static'],
                 'hình giây 0-2 là cảnh chuyển động (nơi payoff hiện)', '%s' % (V[0]['key'] or 'scene.js')))
     # 17/12/2026: bỏ luật mời thử rồi bình luận; kết theo tình huống ở ket_rules().
     return res
@@ -512,14 +513,8 @@ def short_rules(S, CONF):
                 ', '.join(sorted(why)) if why else "thiếu conf(topic_why={'sai'|'tin'|'vn': '...'})"))
     q = (CONF.get('hook_q') or '').strip()
     res.append((bool(q), 'đã ghi câu hỏi của người xem mà video trả lời', q or "thiếu conf(hook_q='...')"))
-    V = visuals(S)
-    if V:
-        tot = sum(v['sec'] for v in V)
-        # Chủ chốt 16/12/2026: không còn đòi hình tự làm; hình chính phải là ảnh/clip thật của đúng đề tài.
-        # Không có hình vẽ (own=True: sơ đồ, màn hình vẽ lại, hoạt hình minh họa).
-        own = sorted({v['key'] or '(cảnh tự cắt)' for v in V if v['own']})
-        res.append((not own, 'không có hình tự vẽ (own=True), hình chính là ảnh/clip thật',
-                    ', '.join(own) or 'không có'))
+    # 17/12/2026: bỏ luật "không hình tự vẽ (own=True)". Chủ không quay gì, mọi hình tự tạo: hình AI là nguồn chính cho
+    # minh họa, cảnh giao diện app vẽ bằng code (mockup) để chữ đúng. Hình vẽ được liệt kê ở mục GỢI Ý để người duyệt xem.
     return res + viral_rules(S, CONF) + ket_rules(S, CONF)
 
 
@@ -578,8 +573,13 @@ def goi_y_rules(S, CONF):
     b0 = full[0][1] or {}
     c0 = (b0.get('cuts') or [b0])[0]
     if V:
-        res.append((bool(c0.get('nguoi')) or bool(c0.get('vat')), 'giây 0 là chính vật của câu 1 hoặc người thật đang làm (cut vat=True / nguoi=True)',
+        res.append((bool(c0.get('nguoi')) or bool(c0.get('vat')),
+                    'giây 0 cho thấy chính điều câu 1 nói (ảnh thật, hình AI hay mockup; cut vat=True)',
                     c0.get('clip') or c0.get('img') or 'scene.js'))
+        own = sorted({v['key'] or '(cảnh vẽ bằng code)' for v in V if v['own']})
+        if own:
+            res.append((False, 'có cảnh vẽ bằng code (own=True): người duyệt xem chữ trên giao diện đúng từng bước',
+                        ', '.join(own)))
     return res
 
 
@@ -634,24 +634,15 @@ def kich_ban_ma(S):
 
 
 def ai_rules(topic, S):
-    """Hình AI (chủ chốt 17/12/2026): chỉ minh họa khái niệm, không làm bằng chứng, không nằm trong 3 giây đầu.
-    Trả về (hong, luu): hai danh sách (nhãn, chi tiết)."""
+    """Hình AI (chủ chốt 17/12/2026): nguồn chính cho minh họa, được dùng cả ở 3 giây đầu; không làm bằng chứng cho
+    sản phẩm hay sự kiện có thật. Trả về (hong, luu): hai danh sách (nhãn, chi tiết). hong hiện luôn rỗng."""
     import docfilm
     cf = os.path.join(docfilm.assets_dir(topic), 'credits.json')
     creds = json.load(io.open(cf, encoding='utf-8')) if os.path.exists(cf) else {}
     hong, luu = [], []
-    t, dau, dung = 0.0, [], []
-    for v in visuals(S):
-        k = v['key']
-        if k and (creds.get(k) or {}).get('ai'):
-            dung.append(k)
-            if t < OPEN_SEC:
-                dau.append(k)
-        t += v['sec']
-    if dau:
-        hong.append(('3 giây đầu là hình thật, không phải hình AI (chủ chốt 17/12/2026)', ', '.join(sorted(set(dau)))))
+    dung = [v['key'] for v in visuals(S) if v['key'] and (creds.get(v['key']) or {}).get('ai')]
     if dung:
-        luu.append(('có hình AI: người duyệt xác nhận từng hình chỉ minh họa khái niệm, không làm bằng chứng',
+        luu.append(('có hình AI: người duyệt xác nhận không hình nào làm bằng chứng cho sản phẩm, sự kiện, giao diện thật',
                     ', '.join(sorted(set(dung)))))
         that = sorted({k for k in dung if creds[k].get('trong_nhu_that')})
         if that:

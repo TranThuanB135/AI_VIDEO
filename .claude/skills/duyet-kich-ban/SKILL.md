@@ -34,8 +34,9 @@ Chủ chốt 17/12/2026: đề tài nhạt thì viết hay mấy cũng khó. **�
    (`references/so-lieu-trang.md`): họ có hiểu đề tài mà không cần biết trước gì không?
 2. **Bất ngờ hay góc riêng ở đâu?** Viết ra **một câu** làm người xem khựng lại (điều họ tin bị cãi, việc họ đã làm mà không
    để ý, lý do không ngờ). Không viết được câu đó thì BỎ.
-3. **Có hình không?** Hình thật của chính đề tài cho 3 giây đầu (vật thật, cảnh thật, màn hình thật), và đủ hình cho phần còn
-   lại (hình thật, hoặc hình AI chỉ để minh họa khái niệm, chủ chốt 17/12/2026). Không có hình thật cho 3 giây đầu thì BỎ.
+3. **Có hình không?** Mỗi loại cảnh lấy hình từ đâu (`QUY-TRINH.md` mục "Hình"): sản phẩm, sự kiện có thật cần hình chính
+   thức; giao diện app cần ảnh trang trợ giúp hoặc mockup; còn lại là hình AI. Chủ không quay, không chụp gì: không tính đến
+   hình chủ tự làm. Sản phẩm, sự kiện chính của đề tài mà không có hình chính thức nào thì BỎ.
 4. **Ai đã làm rồi, mình khác ở đâu?** Tìm nhanh hai ba video cùng đề tài (Facebook, YouTube, TikTok tiếng Việt). Ghi mình khác ở
    góc kể, ở dữ kiện mới, hay ở việc người xem làm theo được. Không khác thì BỎ hoặc đổi góc.
 5. **Dạng gì, khớp số liệu trang không?** Mẹo làm được ngay (dạng được lưu nhiều nhất), giải thích vì sao, hay tin. Độ dài dự kiến
@@ -99,9 +100,9 @@ phần còn lại, rồi trả lời:
    (bài thấp nhất trang mở bằng câu liệt kê ba thứ). Đọc to mất bao nhiêu giây?
 2. **Chữ gì trên hình?** Chữ trên khung đầu (tiêu đề lớn, phụ đề) có đọc được trong một giây, tối đa bốn chữ cho dòng lớn,
    không trùng y lời đọc? Tắt tiếng mà chỉ nhìn chữ thì người xem có hiểu không?
-3. **Hình gì ở 0,1 giây, 1,5 giây, 3 giây?** Ghi từng mốc. Hình ở 0,1 giây phải là **vật thật hoặc cảnh thật đúng đề tài**,
-   đang chuyển động (hai bài giữ tốt nhất trang đều vậy). Trượt khi: hình vẽ, hình AI, người không liên quan đề tài, ảnh stock
-   mờ, khung tối đứng yên.
+3. **Hình gì ở 0,1 giây, 1,5 giây, 3 giây?** Ghi từng mốc. Hình ở 0,1 giây phải cho thấy **chính điều câu 1 nói**, rõ, sáng,
+   đang chuyển động (ảnh chính thức, hình AI hay mockup đều được). Trượt khi: hình không liên quan câu 1, người lạ không liên
+   quan đề tài, ảnh mờ, khung tối đứng yên, hình AI có chữ sai.
 4. **Nghe, nhìn có cùng một ý không?** Câu 1 nói về cái gì thì hình 0–3 giây phải cho thấy chính cái đó.
 
 Có xem được khung hình thật thì xem (`preview.py` ra `xem-thu.jpg`); chưa có thì đọc danh sách cảnh trong `script.py` và ghi rõ
@@ -118,8 +119,8 @@ không đoán.
 4. **Kết hợp dạng không?** Video mẹo: có các bước bấm rõ trên hình để người xem lưu lại. Không xin chia sẻ, bình luận.
 5. **Số đã cũ chưa?** Số cũ hơn 14 ngày thì ghi rõ, và nhắc chủ gửi ảnh số liệu mới (cách cập nhật ở cuối tệp số liệu).
 
-Khác số liệu không tự động là SỬA: ghi rõ khác ở đâu và vì sao vẫn giữ, để chủ quyết. Riêng mở đầu bằng hình vẽ, người không
-liên quan, khung đứng yên (mục 3.3) thì SỬA.
+Khác số liệu không tự động là SỬA: ghi rõ khác ở đâu và vì sao vẫn giữ, để chủ quyết. Riêng mở đầu bằng hình không liên quan câu 1,
+người lạ, khung đứng yên (mục 3.3) thì SỬA.
 
 ## 5. Đọc từng câu: bắt lỗi mơ hồ
 
@@ -229,4 +230,5 @@ dung và credit cùng lúc. Viết bằng tiếng Việt dễ hiểu, không dá
 - Không bịa số liệu trang, không lấy số từ trí nhớ: chỉ từ `references/so-lieu-trang.md` hoặc ảnh chủ gửi, kèm ngày.
 - Không viết kịch bản khi `de-tai.md` chưa ĐẠT.
 - Không chấp nhận hình AI làm bằng chứng cho sản phẩm, sự kiện, giao diện app có thật (chủ chốt 17/12/2026). Mỗi hình AI
-  `check.py` liệt kê (LƯU Ý "có hình AI"), người duyệt xác nhận nó chỉ minh họa khái niệm và ghi vào `duyet.md`.
+  `check.py` liệt kê (LƯU Ý "có hình AI"), người duyệt xem từng hình và ghi vào `duyet.md`.
+- Không bao giờ đề nghị chủ quay hay chụp hình cho video.

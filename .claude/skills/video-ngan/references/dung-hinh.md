@@ -1,5 +1,7 @@
 # Dựng hình cho reel (kỹ thuật)
 
+> **Thay đổi 17/12/2026 (chủ: "tôi không quay cái nào hết"):** mọi chỗ dưới đây đòi "hình thật của đúng đề tài", "không hình tự vẽ (own=True)", "giây 0 có tay/mặt người thật" hay "không có hình thật thì bỏ đề tài" **không còn bắt buộc**. Chọn nguồn hình theo bảng ở `QUY-TRINH.md` mục "Hình": sản phẩm, sự kiện có thật dùng hình chính thức; giao diện app dùng ảnh trang trợ giúp hoặc mockup; còn lại hình AI là nguồn chính, kể cả 3 giây đầu. Không bao giờ yêu cầu chủ quay hay chụp.
+
 Tách từ `SKILL.md` cũ ngày 17/12/2026. Phần này là **kỹ thuật hình**: 3 giây đầu, nhịp cắt, hình chứng minh, tải hình,
 clip người, chuyển cảnh, bẫy đã gặp. Vẫn đúng, trừ chỗ ghi **[17/12: đã đổi]**:
 
