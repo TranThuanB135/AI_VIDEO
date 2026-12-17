@@ -31,6 +31,8 @@ import sys
 import urllib.error
 import urllib.request
 
+sys.stdout.reconfigure(encoding='utf-8')   # console Windows (cp1252) không in được tiếng Việt: lỗi sau khi ảnh đã lưu làm lệnh thoát mã 1
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEYFILE = os.path.join(HERE, '..', 'Keys', 'cloudflare.txt')
 MODEL = '@cf/black-forest-labs/flux-1-schnell'
