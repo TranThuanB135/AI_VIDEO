@@ -208,19 +208,23 @@ Người duyệt: <ai, ngày giờ>
 | 3 | khẳng định không nguồn | tìm nguồn T hoặc bỏ |
 
 Kết luận: SỬA          ← hoặc ĐẠT khi bảng "Từng câu" trống, cả bài trả lời được 7 câu, 3 giây đầu không trượt
-Chủ duyệt: chưa         ← điền ngày và lời chủ khi chủ đã đọc kịch bản và đồng ý, ví dụ "17/12 chủ nhắn: ok"
+Người duyệt: Claude mây  ← người duyệt nội dung (phiên khác người viết); chủ không duyệt nội dung từ 17/12/2026
+Credit: chưa             ← chủ đồng ý credit thì ghi: "chủ đồng ý 17/12, 640 credit" (việc riêng, không phải duyệt nội dung)
 ```
 
 - **Kết luận: ĐẠT** chỉ khi `de-tai.md` đã ĐẠT, bảng "Từng câu" không còn lỗi, cả bảy câu ở mục 2 có câu trả lời cụ thể,
   3 giây đầu (mục 3) không trượt, và mục "So với số liệu" đã ghi đủ (khác số liệu thì có lý do).
-- **Chủ duyệt:** chỉ điền khi chủ dự án đã đọc chính bản này và nói đồng ý (ghi ngày và lời chủ). Người duyệt **không** tự điền.
+- **Người duyệt: Claude mây:** Claude trên mây duyệt nội dung thay chủ, ở phiên khác người viết. Phiên vừa viết kịch bản không tự duyệt mình.
+- **Credit:** chủ từng dặn hỏi trước khi tiêu credit, nên dòng "Credit: chủ đồng ý <ngày>, <số credit>" vẫn bắt buộc. Chỉ điền khi chủ đã nói đồng ý;
+  người duyệt **không** tự điền, và **không** gộp việc này vào duyệt nội dung.
 - Sửa kịch bản xong thì `check.py` in mã mới; mã trong `duyet.md` phải khớp. Sửa một chữ sau khi duyệt là phải duyệt lại.
-- `run.py` chặn bước giọng và dựng bản chính nếu mã lệch, chưa ĐẠT hoặc chủ chưa duyệt.
+- `run.py` chặn bước giọng và dựng bản chính nếu mã lệch, chưa ĐẠT, thiếu "Người duyệt: Claude mây" hoặc chủ chưa đồng ý credit.
 
-## 9. Gửi chủ
+## 9. Báo chủ (chỉ credit, không duyệt nội dung)
 
-Gửi chủ **một lần**: toàn bộ lời đọc (đánh số câu), cột giọng, tiêu đề, 3 giây đầu (câu 1 và hình 0,1 giây), so với số liệu trang, kết luận duyệt và số credit ước tính. Chủ duyệt nội
-dung và credit cùng lúc. Viết bằng tiếng Việt dễ hiểu, không dán bảng kỹ thuật.
+Từ 17/12/2026 chủ **không duyệt nội dung**: Claude mây duyệt (mục trên). Chỉ báo chủ **ngắn**: tiêu đề, kết luận duyệt (ĐẠT) và **số credit
+chính xác** để chủ đồng ý hay không. Nội dung kịch bản chủ muốn xem thì gửi kèm, nhưng không chờ chủ duyệt. Viết bằng tiếng Việt dễ hiểu,
+không dán bảng kỹ thuật.
 
 ## 10. Không làm
 
