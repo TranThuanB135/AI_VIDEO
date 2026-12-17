@@ -89,6 +89,17 @@ Kỹ thuật hình (3 giây đầu, nhịp cắt 1,5–2 giây, hình chứng mi
 **`references/dung-hinh.md`** và `references/giao-dien.md`. Giây 0 nên cho thấy **chính điều câu 1 nói** (cut đầu `vat=True`),
 bằng ảnh chính thức, hình AI hay mockup đều được, miễn có chuyển động. Hình AI: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng
 Anh>"` (chưa chạy thử thật), mặc định kiểu tranh phẳng, không để chữ trong hình. Giao diện app: `mockup.py`, chữ do bộ dựng chèn.
+
+**Ba cách tạo hình AI, theo thứ tự dùng** (chủ chốt 17/12/2026):
+1. **Cloudflare, `hinh_ai.py`** trước: FLUX.1 schnell, khoảng 3 giây một ảnh, trong gói miễn phí. Ảnh vuông 1024, chất lượng đủ cho tranh
+   phẳng minh họa (đã thử 17/12/2026).
+2. **Gemini app qua Claude in Chrome** khi cần ảnh đẹp hơn hoặc Cloudflare không ra được. Claude Code **tự làm**, không nhờ chủ thao tác tay:
+   dùng extension Claude in Chrome mở `https://gemini.google.com/app` (Chrome của chủ đã đăng nhập Google), gõ mô tả (lấy từ
+   `python tai_nguyen.py ../<ten> --gemini`), tải ảnh về `assets/gemini/<khóa>.png`, chạy `--tat-ca` để nhập; credits.json ghi
+   `ai: true`, nguồn "Gemini app". Chủ nói gói miễn phí tạo được **khoảng 20 hình** (theo lời chủ, chưa kiểm). Chỉ tạo ảnh, không làm gì khác
+   trong tài khoản Google. **Gemini đòi đăng nhập hoặc báo hết lượt thì dừng và báo.** Kiểm ảnh có **dấu nước nhìn thấy** không: có thì cắt hoặc
+   zoom tránh góc đó, hoặc ghi chú trong báo cáo; không xóa dấu nước. Chưa chạy thử thật cách này (máy chưa có extension sẵn sàng khi viết).
+3. **Gemini API, `tao_hinh.py`** chỉ khi chủ bật thanh toán Google (tháng 12/2026 khóa hiện có bị 429, hạn mức miễn phí của model ảnh bằng 0).
 Những chỗ `references/dung-hinh.md` và `luat-chu-chot.md` đòi "hình thật, không hình tự vẽ" đã được thay bằng bảng chọn nguồn này.
 
 ## 6. Dây chuyền
@@ -97,7 +108,7 @@ Những chỗ `references/dung-hinh.md` và `luat-chu-chot.md` đòi "hình th�
 ```sh
 cd doc
 python tai_nguyen.py ../<ten> --du-hinh    # 0. kế hoạch hình "cau" đủ chưa; THIẾU HÌNH thì đổi đề tài
-python tai_nguyen.py ../<ten> --gemini     #    (chỉ khi dùng ảnh Gemini; dịch vụ ảnh AI chủ chưa chọn, xem hinh_ai.py) in câu lệnh
+python tai_nguyen.py ../<ten> --gemini     #    (khi dùng ảnh Gemini app) in câu lệnh; Claude Code tự tạo qua Chrome, xem mục 5
 python tai_nguyen.py ../<ten> --tat-ca     # hình vẽ code + ảnh Commons + ảnh AI + clip kho, rồi MỞ assets/_sheet.jpg ra xem
 python fetch_media.py ../<ten>             # ảnh Commons khai bằng media() (nếu có)
 python preview.py ../<ten>                 # XEM THỬ HÌNH, chưa tốn credit  ← luôn làm bước này trước

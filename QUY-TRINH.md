@@ -86,8 +86,15 @@ Chủ hỏi: AI nào làm hình tốt, rẻ, Claude Code gọi được. Đề x
 | **FLUX.1 [schnell] trên Cloudflare Workers AI** (đề xuất) | 10.000 neuron miễn phí mỗi ngày; theo bảng giá, một ảnh 4 bước khoảng 60 neuron, tức khoảng 150 ảnh/ngày không mất tiền (ước tính, chưa đo). Vượt thì 0,011 USD cho 1.000 neuron | `python doc/hinh_ai.py ../<chu-de> <khoa> "<mô tả tiếng Anh>"`, khóa ở `Keys/cloudflare.txt` | Mô hình giấy phép Apache-2.0. Ảnh vuông, engine tự cắt dọc. Chất lượng khá, chữ trong ảnh hay sai |
 | Gemini "Nano Banana 2.1" (Google AI API) | khoảng 0,034 USD một ảnh 1K (bảng giá Google), không có gói miễn phí | `python doc/tao_hinh.py ../<chu-de> <khoa> "<mô tả>"` (đã có, hợp nhất từ nhánh obkffk; `--batch` nửa giá; cũng gọi được FLUX), khóa Google AI Studio. Chủ chưa chọn giữa `hinh_ai.py` và `tao_hinh.py`: giữ cả hai, cùng ghi `ai=True` vào credits.json | Đẹp hơn, sửa ảnh theo lời được. Chỉ khi cần và chủ duyệt chi |
 
-Cần chủ làm một lần: tạo tài khoản Cloudflare miễn phí, tạo API token chỉ có quyền Workers AI, ghi vào `Keys/cloudflare.txt`
-(dòng `Account: ...` và `Token: ...`). `hinh_ai.py` chưa chạy thử thật.
+Đã làm (17/12/2026): tài khoản Cloudflare, token Workers AI và Account ID trong `Keys/cloudflare.txt` (dòng `Account: ...` và `Token: ...`).
+`hinh_ai.py` đã chạy thử thật: ảnh vuông 1024, khoảng 3 giây một ảnh.
+
+**Thứ tự dùng:** (1) Cloudflare `hinh_ai.py` trước; (2) **Gemini app qua Claude in Chrome** khi cần ảnh đẹp hơn hoặc Cloudflare không ra
+được: Claude Code trên máy mở `https://gemini.google.com/app` bằng extension Claude in Chrome (Chrome của chủ đã đăng nhập Google), gõ
+mô tả, tải ảnh về `assets/gemini/`, chạy `python tai_nguyen.py ../<chu-de> --tat-ca` để nhập (ghi `ai: true`, nguồn "Gemini app"). Chủ nói gói
+miễn phí tạo được khoảng 20 hình (theo lời chủ, chưa kiểm). **Không nhờ chủ thao tác tay.** Chỉ tạo ảnh, không làm gì khác trong tài khoản Google;
+đòi đăng nhập hoặc hết lượt thì dừng và báo; kiểm dấu nước nhìn thấy, có thì cắt/zoom tránh hoặc ghi chú, không xóa; (3) Gemini API
+(`tao_hinh.py`) chỉ khi chủ bật thanh toán Google.
 
 **Luật dùng:** xem mục "Hình" ở trên. Hình AI không làm bằng chứng cho sản phẩm hay sự kiện có thật; còn lại dùng thoải mái,
 kể cả 3 giây đầu.

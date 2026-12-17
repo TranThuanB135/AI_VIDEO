@@ -5,12 +5,12 @@ Từ 17/12/2026 chỉ còn MỘT hướng: chọn đề tài theo hình (xem ngu
 Lập "cau" (kế hoạch hình từng câu) và "muc" TRƯỚC khi viết lời, rồi:
 
   python tai_nguyen.py <chu-de> --du-hinh      # ĐỦ HÌNH thì viết lời; THIẾU thì đổi đề tài
-  python tai_nguyen.py <chu-de> --gemini       # danh sách ảnh chủ cần tạo bằng app Gemini (câu lệnh + tên tệp)
+  python tai_nguyen.py <chu-de> --gemini       # danh sách ảnh cần tạo bằng app Gemini (Claude Code tự làm qua Claude in Chrome, câu lệnh + tên tệp)
 
 Ba nguồn hình chính, đều miễn phí:
   "nguon": "commons", "file": "File:Tên tệp.jpg"   ảnh/clip thật, tải đúng tệp đó; giấy phép CC0/phạm vi công cộng
   "nguon": "code", "canh": ..., "ve": ...            hình vẽ bằng code (doc/canh/*.py), "tham_so" cho cảnh dùng chung
-  "nguon": "gemini", "prompt": ..., "minh_hoa": ...  ảnh chủ tạo bằng app Gemini miễn phí, đặt ở
+  "nguon": "gemini", "prompt": ..., "minh_hoa": ...  ảnh Gemini app miễn phí (Claude Code tạo qua Chrome), đặt ở
                                                      assets/gemini/<khóa>.png (hoặc .jpg, .webp); chỉ minh họa
 Clip kho ["pixabay"] / ["pexels"] chỉ là phần PHỤ, phải ghi "can".
 
@@ -443,8 +443,8 @@ def make(topic, m, again=False):
 
 
 def gemini(topic, m):
-    """Ảnh chủ tạo bằng app Gemini: assets/gemini/<khóa>.png|jpg|webp -> assets/<khóa>.jpg, ghi là ảnh AI.
-    Giữ nguyên ảnh (không xóa dấu Gemini), chỉ thu nhỏ. '' nếu chủ chưa đặt ảnh vào."""
+    """Ảnh Gemini app: assets/gemini/<khóa>.png|jpg|webp -> assets/<khóa>.jpg, ghi là ảnh AI.
+    Giữ nguyên ảnh (không xóa dấu Gemini), chỉ thu nhỏ. '' nếu chưa có ảnh trong assets/gemini/."""
     import nguon_hinh
     src = nguon_hinh.gemini_goc(topic, m['key'])
     if not src:
@@ -460,14 +460,14 @@ def gemini(topic, m):
         print('  ảnh AI  : %-16s <- %s' % (m['key'], os.path.relpath(src, topic)))
     cf = os.path.join(topic, 'assets', 'credits.json')
     creds = _json(cf)
-    creds[m['key']] = dict(title='Gemini: ' + m.get('minh_hoa', ''), src='Gemini (chủ tạo bằng app miễn phí)',
+    creds[m['key']] = dict(title='Gemini: ' + m.get('minh_hoa', ''), src='Gemini app',
                            lic='Ảnh AI tự tạo', ai=True, prompt=m.get('prompt', ''), artist='', page='', url='')
     _save(cf, creds)
     return dst
 
 
 def gemini_can_tao(topic, items):
-    """Danh sách ảnh Gemini chủ còn phải tạo: [(mục, đường dẫn cần đặt)]."""
+    """Danh sách ảnh Gemini còn phải tạo: [(mục, đường dẫn cần đặt)]."""
     import nguon_hinh
     return [(m, os.path.join(topic, nguon_hinh.GEMINI_DIR, m['key'] + '.png')) for m in items
             if nguon_hinh.loai(m) == 'ai' and not nguon_hinh.gemini_goc(topic, m['key'])]
@@ -479,8 +479,10 @@ def in_gemini(topic, items):
         print('Không còn ảnh Gemini nào phải tạo.')
         return can
     print('\n== ẢNH GEMINI CẦN TẠO (%d) ==' % len(can))
-    print('Mở app Gemini (bản miễn phí), gõ từng câu lệnh, tải ảnh về và lưu đúng tên tệp. Ảnh chỉ để MINH HỌA;'
-          ' khi đăng reel có ảnh này thì BẬT nhãn AI.')
+    print('Claude Code TỰ LÀM, không nhờ chủ: dùng Claude in Chrome mở https://gemini.google.com/app (Chrome của chủ đã đăng nhập Google), '
+          'gõ từng câu lệnh, tải ảnh về và lưu đúng tên tệp. Chỉ tạo ảnh, không làm gì khác trong tài khoản; hết lượt hoặc đòi đăng nhập thì dừng và báo. '
+          'Ảnh chỉ để MINH HỌA; xem ảnh có dấu nước nhìn thấy không, có thì cắt/zoom tránh góc đó hoặc ghi chú. '
+          'Hình AI trông như ảnh thật thì khi đăng bật nhãn AI.')
     for m, p in can:
         print('\n- %s  (minh họa: %s)' % (m['key'], m.get('minh_hoa', '')))
         print('  câu lệnh : %s' % m.get('prompt', ''))
@@ -576,7 +578,7 @@ def status(topic, items):
         ok = os.path.exists(p)
         import nguon_hinh
         lo = nguon_hinh.loai(m)
-        how = ('code ' + m.get('canh', '') if lo == 'code' else 'gemini (chủ tạo)' if lo == 'ai'
+        how = ('code ' + m.get('canh', '') if lo == 'code' else 'gemini app' if lo == 'ai'
                else 'commons ' + m['file'][5:] if m.get('file') else '/'.join(nguon_hinh.nguon_ds(m)) + ' (phụ)'
                if lo == 'kho' else '/'.join(nguon_hinh.nguon_ds(m)))
         print('  %s %-16s %-5s %-22s %s' % ('có  ' if ok else 'THIẾU', m['key'], m['loai'], how[:22],
@@ -594,7 +596,7 @@ def ensure(topic, verbose=True):
     left, ai_thieu = [], []
     for m in items:
         lo = nguon_hinh.loai(m)
-        if lo == 'ai':                       # luôn gọi: chủ có thể vừa thay ảnh Gemini mới
+        if lo == 'ai':                       # luôn gọi: ảnh Gemini có thể vừa được thay mới
             if not gemini(topic, m):
                 ai_thieu.append(m['key'])
             continue

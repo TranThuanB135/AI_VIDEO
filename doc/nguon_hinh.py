@@ -36,7 +36,7 @@ KHO_NGUON = ('pixabay', 'pexels')
 KHO_MAX = 1 / 3          # clip kho: tối đa 1/3 thời lượng (kịch bản) và 1/3 số hình (kế hoạch)
 KE_HOACH_MIN = 15        # kế hoạch phải có ít nhất chừng này hình khác nhau (reel ~35 giây, khớp luật nhịp cắt)
 KE_HOACH_NEN = 18
-GEMINI_DIR = os.path.join('assets', 'gemini')      # chủ đặt ảnh tải từ app Gemini vào đây, tên = khóa
+GEMINI_DIR = os.path.join('assets', 'gemini')      # ảnh tải từ app Gemini (Claude Code tạo qua Chrome) đặt vào đây, tên = khóa
 GEMINI_EXT = ('.png', '.jpg', '.jpeg', '.webp')
 
 
@@ -84,7 +84,7 @@ def loai_khoa(topic):
 
 
 def gemini_goc(topic, key):
-    """Ảnh gốc chủ tải từ app Gemini (assets/gemini/<khóa>.png|jpg|webp), hoặc ''."""
+    """Ảnh gốc tải từ app Gemini (assets/gemini/<khóa>.png|jpg|webp), hoặc ''."""
     for e in GEMINI_EXT:
         p = os.path.join(topic, GEMINI_DIR, key + e)
         if os.path.exists(p):
@@ -124,7 +124,7 @@ def muc_rules(m):
         for f in ('prompt', 'minh_hoa'):
             if len(str(m.get(f, '')).split()) < 3:
                 out.append((True, '%s: ảnh Gemini thiếu "%s" (%s)' % (
-                    k, f, 'câu lệnh để chủ gõ vào app Gemini' if f == 'prompt' else 'ảnh minh họa cho ý gì')))
+                    k, f, 'câu lệnh gõ vào app Gemini' if f == 'prompt' else 'ảnh minh họa cho ý gì')))
     if lo == 'kho' and len(str(m.get('can', '')).split()) < 3:
         out.append((True, '%s: clip kho phải ghi "can" (clip cho thấy đúng điều gì của câu nào)' % k))
     return out
