@@ -1,0 +1,7 @@
+Facebook báo mất mạng dù wifi đầy vạch, trang trợ giúp của Meta không nêu nguyên nhân #Facebook #Wifi
+
+Meta bảo kiểm tra mạng và khởi động lại máy. Apple tả cảnh máy nối wifi mà không ra được internet, còn Facebook từng mất kết nối vì mạng nối các trung tâm dữ liệu của họ bị đứt.
+
+Muốn biết lỗi ở đâu, thử cùng wifi đó trên một thiết bị khác, rồi sang dữ liệu di động.
+
+#Dealy
