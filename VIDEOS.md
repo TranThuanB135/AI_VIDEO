@@ -34,7 +34,8 @@ ngày đó nên vẫn nằm ở `story/out/`; bản cũ và bản không dùng �
 ## Số liệu 48 giờ sau khi đăng
 
 Ghi **48 giờ sau khi đăng** từ Meta Business Suite → Nội dung → mở từng bài. Lô sau giữ kiểu móc câu
-của **2 reel tốt nhất** lô trước (xem `.claude/skills/video-ngan/SKILL.md` mục 7).
+của **2 reel tốt nhất** lô trước (xem `.claude/skills/video-ngan/SKILL.md` mục 8). Số đã đọc đến nay của 20 bài (đọc 16/12/2026) nằm ở
+`.claude/skills/duyet-kich-ban/references/so-lieu-trang.md`; bảng dưới ghi các bài đăng từ nay.
 
 | Video | Ngày đăng | Kiểu móc câu | Xem 3 giây / tiếp cận | Xem TB (giây) | % xem hết | Lưu | Chia sẻ | Ghi chú |
 |---|---|---|---|---|---|---|---|---|

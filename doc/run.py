@@ -111,6 +111,14 @@ def preflight(topic, scenes, conf):
         # luật hình chứng minh (16/12/2026): mỗi câu phải ghi hình cho thấy điều gì, trước khi tốn credit
         from check import hinh_rules
         errors += ['%s: %s' % x for x in hinh_rules(topic, scenes)[0]]
+        # 17/12/2026: ghi chú giọng từng câu, rồi duyệt tổng thể (người duyệt ĐẠT + chủ duyệt, đúng mã kịch bản)
+        # TRƯỚC khi gen giọng và dựng bản chính. Xem skill duyet-kich-ban.
+        from check import giong_rules, duyet_rules, de_tai_rules
+        errors += ['%s: %s' % (label, detail) for good, label, detail in de_tai_rules(topic) if not good]
+        from check import ai_rules
+        errors += ['%s: %s' % x for x in ai_rules(topic, scenes)[0]]
+        errors += ['%s: %s' % (label, detail) for good, label, detail in giong_rules(topic, scenes, conf) if not good]
+        errors += ['%s: %s' % (label, detail) for good, label, detail in duyet_rules(topic, scenes) if not good]
     if errors:
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 
@@ -135,6 +143,14 @@ def info_lines(topic, name, conf, video):
         lines.append('mã nguồn : %s (nhánh %s)' % (r.stdout.strip(), b.stdout.strip()))
     except (OSError, subprocess.CalledProcessError):
         pass
+    try:
+        import check as _ck
+        import docfilm
+        S_, _, _ = docfilm.load(topic)
+        for label, detail in _ck.ai_rules(topic, S_)[1]:
+            lines.append('hình AI  : %s (%s)' % (label, detail))
+    except Exception as e:      # info.txt không được làm hỏng bước giao
+        lines.append('hình AI  : không đọc được (%s)' % e)
     lines.append('kiểm     : check.py đạt (không đạt thì đã không giao)')
     lines.append('đăng xong: đổi tên thư mục thêm -done, fbcheck.py dựa vào đó để chặn đăng lại')
     return lines

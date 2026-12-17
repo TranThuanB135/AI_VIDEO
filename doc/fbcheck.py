@@ -12,6 +12,7 @@ Thoát mã 1 nếu có mục HỎNG. Đạt ở đây không bảo đảm Facebo
 """
 import glob
 import hashlib
+import io
 import json
 import os
 import re
@@ -140,7 +141,13 @@ def main():
     ck(not (body and ends_with_question(body[-1])), 'chú thích kết bằng câu chốt, không kết bằng câu hỏi', '')
 
     print('\n== Làm trên điện thoại khi đăng ==')
-    line('TỰ XEM', 'nhãn "Thông tin về AI": KHÔNG bật', 'chủ chốt 10/12/2026 (SKILL.md mục 0); Meta vẫn có thể tự gắn')
+    info_file = os.path.join(folder, 'info.txt')
+    info = io.open(info_file, encoding='utf-8').read() if os.path.exists(info_file) else ''
+    if 'trông như ảnh thật' in info:
+        line('TỰ XEM', 'nhãn "Thông tin về AI": nên BẬT cho bài này', 'có hình AI trông như ảnh thật (info.txt); '
+             'luật Meta 12/2026: bài thiếu nhãn bị hạn chế đề xuất tới người chưa theo dõi. Chủ quyết')
+    else:
+        line('TỰ XEM', 'nhãn "Thông tin về AI": KHÔNG bật', 'chủ chốt 10/12/2026 (SKILL.md mục 0); Meta vẫn có thể tự gắn')
     line('TỰ XEM', 'muốn kiếm tiền: không phải slideshow', 'ảnh tĩnh nối tiếp nhau không được tính')
 
     print('\n' + ('CHƯA NÊN ĐĂNG: %d mục HỎNG' % len(bad) if bad else 'Không có mục HỎNG.'))

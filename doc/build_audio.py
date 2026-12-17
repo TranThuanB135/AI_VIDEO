@@ -162,6 +162,11 @@ def whoosh(vol=0.06):
 CARDS = ('chapter', 'title', 'outro')
 
 
+def _giong(conf, item):
+    """Thiết lập giọng của một mục: thêm cảm xúc nếu mục có shot(cam=...) (17/12/2026)."""
+    return dict(conf, tts_emotion=item.get('cam') or '')
+
+
 def main(topic, work):
     sys.stdout.reconfigure(encoding='utf-8')
     S, MEDIA, CONF = docfilm.load(topic)
@@ -169,7 +174,7 @@ def main(topic, work):
     items, t = [], 0.0
     paid = tts_11max.is_11max(CONF['voice'])
     if paid:
-        tts_11max.preflight([s['say'] for s in S], CONF, topic)
+        tts_11max.preflight([s['say'] for s in S], CONF, topic, [_giong(CONF, s) for s in S])
     to_display = tts_11max.map_display if paid else map_display
     for i, s in enumerate(S):
         mp3 = os.path.join(work, 'vo_%02d.mp3' % i)
@@ -178,7 +183,7 @@ def main(topic, work):
             # Không tin bộ nhớ theo số thứ tự: bộ nhớ của 11max tính theo chữ + thiết lập.
             if os.path.exists(cache):
                 os.remove(cache)       # để lần sau đổi về edge-tts không dùng nhầm bản 11max
-            words = tts_11max.synth(s['say'], mp3, CONF, topic)
+            words = tts_11max.synth(s['say'], mp3, _giong(CONF, s), topic)
         elif os.path.exists(cache) and os.path.exists(mp3):
             words = [tuple(w) for w in json.load(open(cache, encoding='utf-8'))]
         else:
