@@ -21,7 +21,8 @@ mở không hiệu quả, và **các luật duyệt cũ không làm ra video t�
 - **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè.
 - **Không xin thích, chia sẻ, bình luận**; **không kết bằng câu hỏi mở**. Kết theo tình huống (`conf(ket=...)`).
 - **Chủ dự án không tự quay.** Không đề xuất cảnh chủ cầm máy hay xuất hiện.
-- **Không bật nhãn AI** khi đăng (chốt 10/12/2026). Đã nói rủi ro một lần, đừng nhắc lại.
+- **Không bật nhãn AI** khi đăng (chốt 10/12/2026). Đã nói rủi ro một lần, đừng nhắc lại. Riêng reel có hình AI trông như
+  ảnh thật (`hinh_ai.py --anh-that`), `fbcheck.py` nhắc bật nhãn cho bài đó (luật Meta 12/2026), chủ quyết.
 - **Không đăng, không lên lịch Facebook** thay chủ.
 
 ## 1. Đề tài
@@ -64,8 +65,8 @@ lời đọc đánh số, cột giọng, tiêu đề, credit ước tính.
 1. **Không bịa.** Mỗi câu lời đọc có dòng trong bảng `research.md`, cột **Mức**: chỉ **T** (đã tự đọc nguồn chính) và **K** (câu
    không nêu dữ kiện, tối đa một phần ba) được dùng. Còn D hay S thì `run.py` chặn (luật 11).
 2. **Hình chính là hình thật của đúng đề tài.** Không hình tự vẽ (`own=True`), không hình của sự kiện khác, không ghi nguồn trên
-   video, không ảnh CC BY/BY-SA. Mỗi câu có **hình chứng minh** điều nó nói (`research.md`). Hình AI chỉ để minh họa khái niệm,
-   không làm bằng chứng (`QUY-TRINH.md` mục "Hình AI", chờ chủ chốt).
+   video, không ảnh CC BY/BY-SA. Mỗi câu có **hình chứng minh** điều nó nói (`research.md`). **Hình AI chỉ để minh họa khái niệm,
+   không làm bằng chứng, không ở 3 giây đầu** (chủ chốt 17/12/2026; `QUY-TRINH.md` mục "Hình AI").
 3. **Credit**: báo con số chính xác cả thẻ cuối, chủ duyệt rồi mới chạy, đặt `TTS11MAX_BUDGET` đúng mức. Chốt lời đọc xong mới
    xin duyệt: sửa một chữ là đọc lại cả mục (luật 12).
 4. **Chú thích `title.txt`** 10–380 ký tự, tối đa 5 hashtag, không link, không câu mồi, không dòng nguồn (luật 9, `doc/quydinh.py`).
@@ -77,7 +78,8 @@ lời đọc đánh số, cột giọng, tiêu đề, credit ước tính.
 
 Kỹ thuật hình (3 giây đầu, nhịp cắt 1,5–2 giây, hình chứng minh, `tai-nguyen.json`, clip người, chuyển cảnh, bẫy độ sáng và viền):
 **`references/dung-hinh.md`** và `references/giao-dien.md`. Giây 0 nên là **chính vật của câu 1** (cut đầu `vat=True`) hoặc người
-thật đang làm (`nguoi=True`). Hình AI minh họa: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng Anh>"` (chưa chạy thử thật).
+thật đang làm (`nguoi=True`). Hình AI minh họa: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng Anh>"` (chưa chạy thử thật), mặc định kiểu tranh phẳng;
+chỉ dùng cho hình so sánh, ẩn dụ, cảnh tưởng tượng, không bao giờ thay hình thật của sản phẩm hay sự kiện.
 
 ## 6. Dây chuyền
 

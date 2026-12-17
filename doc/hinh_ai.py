@@ -8,10 +8,15 @@ tức khoảng 150 ảnh mỗi ngày không mất tiền. Ảnh ra vuông, reel.
 
   python hinh_ai.py ../<chu-de> <khoa> "<mô tả tiếng Anh>"        # tạo assets/<khoa>.jpg
   python hinh_ai.py ../<chu-de> <khoa> "<mô tả>" --seed 7 --steps 6
+  python hinh_ai.py ../<chu-de> <khoa> "<mô tả>" --anh-that        # không thêm kiểu tranh (xem dưới)
 
-Chỉ dùng cho HÌNH MINH HỌA KHÁI NIỆM (hình so sánh, ẩn dụ, cảnh tưởng tượng), KHÔNG dùng làm bằng chứng
-cho sản phẩm hay sự kiện có thật (luật "hình thật của chính đề tài" vẫn giữ). Mỗi ảnh tự ghi vào
-assets/credits.json với nhãn "AI" để người duyệt thấy.
+LUẬT (chủ chốt 17/12/2026): hình AI CHỈ để MINH HỌA KHÁI NIỆM (hình so sánh, ẩn dụ, cảnh tưởng tượng), KHÔNG làm
+bằng chứng cho sản phẩm hay sự kiện có thật, KHÔNG nằm trong 3 giây đầu. check.py và run.py chặn hình AI ở 3 giây đầu.
+
+Mặc định thêm kiểu tranh phẳng vào mô tả, để hình không bị nhầm là ảnh thật. Luật Meta (12/2026): hình AI mà người
+xem có thể tưởng là ảnh thật thì phải bật nhãn "Thông tin về AI", thiếu nhãn thì bị hạn chế đề xuất tới người chưa
+theo dõi (96–98% lượt xem của trang). Dùng --anh-that thì ảnh được đánh dấu trong_nhu_that, check.py và fbcheck.py
+nhắc bật nhãn khi đăng. Mỗi ảnh tự ghi vào assets/credits.json với nhãn "AI" để người duyệt thấy.
 
 Khóa: Keys/cloudflare.txt, hai dòng "Account: <account id>" và "Token: <API token chỉ có quyền Workers AI>".
 Khóa không đưa vào git, không in ra. CHƯA chạy thử thật (máy chủ đám mây không có khóa): lần đầu chạy
@@ -28,6 +33,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEYFILE = os.path.join(HERE, '..', 'Keys', 'cloudflare.txt')
 MODEL = '@cf/black-forest-labs/flux-1-schnell'
+KIEU_TRANH = ', flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph'
 LIC = 'AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)'
 
 
@@ -71,6 +77,9 @@ def main():
     topic, key, prompt = a[0], a[1], a[2]
     steps = int(a[a.index('--steps') + 1]) if '--steps' in a else 4
     seed = int(a[a.index('--seed') + 1]) if '--seed' in a else None
+    that = '--anh-that' in a
+    if not that:
+        prompt = prompt.rstrip(' .') + KIEU_TRANH
     adir = os.path.join(os.path.abspath(topic), 'assets')
     os.makedirs(adir, exist_ok=True)
     out = os.path.join(adir, key + '.jpg')
@@ -78,7 +87,7 @@ def main():
         f.write(tao(prompt, steps, seed))
     cf = os.path.join(adir, 'credits.json')
     creds = json.load(io.open(cf, encoding='utf-8')) if os.path.exists(cf) else {}
-    creds[key] = dict(title=prompt, src='AI', lic=LIC, ai=True, seed=seed, steps=steps,
+    creds[key] = dict(title=prompt, src='AI', lic=LIC, ai=True, trong_nhu_that=that, seed=seed, steps=steps,
                       note='hình AI minh họa khái niệm, không phải ảnh thật của sản phẩm hay sự kiện')
     io.open(cf, 'w', encoding='utf-8').write(json.dumps(creds, ensure_ascii=False, indent=1))
     print('đã tạo %s (%d byte). MỞ RA XEM trước khi dùng.' % (out, os.path.getsize(out)))

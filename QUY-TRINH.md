@@ -75,9 +75,16 @@ Chủ hỏi: AI nào làm hình tốt, rẻ, Claude Code gọi được. Đề x
 Cần chủ làm một lần: tạo tài khoản Cloudflare miễn phí, tạo API token chỉ có quyền Workers AI, ghi vào `Keys/cloudflare.txt`
 (dòng `Account: ...` và `Token: ...`). `hinh_ai.py` chưa chạy thử thật.
 
-**Luật dùng (đề xuất, chờ chủ chốt):** hình AI chỉ để **minh họa khái niệm** (hình so sánh như "bộ não, tay chân", cảnh tưởng
+**Luật dùng (chủ chốt 17/12/2026):** hình AI chỉ để **minh họa khái niệm** (hình so sánh như "bộ não, tay chân", cảnh tưởng
 tượng). **Không** dùng làm bằng chứng cho sản phẩm hay sự kiện có thật: chỗ đó vẫn phải là hình thật (luật 16/12/2026). Mỗi ảnh
 AI được ghi `ai: true` trong `assets/credits.json` để người duyệt thấy.
+
+- **3 giây đầu không dùng hình AI**: `check.py` và `run.py` chặn.
+- **Mặc định vẽ kiểu tranh phẳng** (`hinh_ai.py` tự thêm vào mô tả), để người xem không nhầm là ảnh thật.
+- **Nhãn AI khi đăng:** luật Meta 12/2026 bắt bật nhãn "Thông tin về AI" cho hình AI mà người xem có thể tưởng là ảnh thật;
+  thiếu nhãn thì bài bị hạn chế đề xuất tới người chưa theo dõi, mà 96–98% lượt xem của trang đến từ đó. Hình kiểu tranh
+  không thuộc trường hợp này, nên quyết định 10/12 (không bật nhãn) vẫn giữ. Nếu dùng `--anh-that`, `check.py`, `info.txt` và
+  `fbcheck.py` nhắc chủ bật nhãn cho bài đó.
 
 ## Tệp liên quan
 

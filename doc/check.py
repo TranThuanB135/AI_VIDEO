@@ -633,6 +633,32 @@ def kich_ban_ma(S):
     return hashlib.sha256(raw.encode('utf-8')).hexdigest()[:10]
 
 
+def ai_rules(topic, S):
+    """Hình AI (chủ chốt 17/12/2026): chỉ minh họa khái niệm, không làm bằng chứng, không nằm trong 3 giây đầu.
+    Trả về (hong, luu): hai danh sách (nhãn, chi tiết)."""
+    import docfilm
+    cf = os.path.join(docfilm.assets_dir(topic), 'credits.json')
+    creds = json.load(io.open(cf, encoding='utf-8')) if os.path.exists(cf) else {}
+    hong, luu = [], []
+    t, dau, dung = 0.0, [], []
+    for v in visuals(S):
+        k = v['key']
+        if k and (creds.get(k) or {}).get('ai'):
+            dung.append(k)
+            if t < OPEN_SEC:
+                dau.append(k)
+        t += v['sec']
+    if dau:
+        hong.append(('3 giây đầu là hình thật, không phải hình AI (chủ chốt 17/12/2026)', ', '.join(sorted(set(dau)))))
+    if dung:
+        luu.append(('có hình AI: người duyệt xác nhận từng hình chỉ minh họa khái niệm, không làm bằng chứng',
+                    ', '.join(sorted(set(dung)))))
+        that = sorted({k for k in dung if creds[k].get('trong_nhu_that')})
+        if that:
+            luu.append(('hình AI trông như ảnh thật: khi đăng bật nhãn "Thông tin về AI" (luật Meta 12/2026)', ', '.join(that)))
+    return hong, luu
+
+
 def de_tai_rules(topic):
     """Duyệt đề tài trước khi viết (skill duyet-kich-ban mục 0). check.py và run.py chặn nếu chưa đạt."""
     path = os.path.join(topic, 'de-tai.md')
@@ -738,6 +764,11 @@ def check_script(topic):
         print('\n== GIỌNG VÀ DUYỆT (17/12/2026) ==')
         for good, label, detail in de_tai_rules(topic):
             ck(good, label, detail)
+        a_hong, a_luu = ai_rules(topic, S)
+        for label, detail in a_hong:
+            ck(False, label, detail)
+        for label, detail in a_luu:
+            warn(False, label, detail)
         for good, label, detail in giong_rules(topic, S, CONF):
             ck(good, label, detail)
         for good, label, detail in duyet_rules(topic, S):
