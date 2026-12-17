@@ -28,7 +28,39 @@ cách cắt hình.
 Không câu nào trả lời được thì **không làm**, kể cả khi dữ kiện đã có sẵn trong `research.md` của phim dài.
 Phim dài kể lịch sử; reel phải chạm vào thứ người đang lướt đang lo. `check.py` và `run.py` chặn khi thiếu.
 
-## Chủ chốt 16/12/2026: hình thật của chính đề tài, không vẽ, không ghi nguồn lên video
+## Chủ chốt 17/12/2026: chọn đề tài theo hình (hướng duy nhất, thay mọi câu cũ nói ngược lại)
+
+Chủ chốt: chỉ còn một hướng làm nội dung. **Hình đi trước, lời đọc đi sau.**
+
+1. **Lập kế hoạch hình trước khi viết lời.** Ghi vào `tai-nguyen.json` mục `"cau"`: mỗi câu định nói một dòng
+   `{"y": "ý của câu", "hinh": ["khoa1", "khoa2"]}`, và khai mọi khóa trong `"muc"`. Chạy
+   `python tai_nguyen.py ../<ten> --du-hinh`. Kết luận **ĐỦ HÌNH** mới viết `script.py`. **THIẾU HÌNH thì đổi đề tài**,
+   không lấp chỗ trống bằng clip kho chung chung. Luật kiểm (`doc/nguon_hinh.py`, `check.py` và `run.py` chặn):
+   mỗi câu có ít nhất một hình chính; câu nêu dữ kiện (không phải `"k": true`) có ít nhất một hình làm bằng chứng
+   (ảnh thật hoặc hình vẽ bằng code); hình đầu của câu 1 không phải clip kho; ít nhất 15 hình khác nhau (nên 18);
+   clip kho tối đa 1/3 số hình và 1/3 thời lượng.
+2. **Ba nguồn hình miễn phí làm hình chính:**
+   - **Ảnh/clip thật trên Wikimedia Commons** (`"nguon": "commons"`, `"file": "File:..."` chỉ đúng tệp đã mở xem).
+     Chỉ CC0 hoặc phạm vi công cộng (video không ghi tên tác giả nên vẫn cấm CC BY, BY-SA). `--du-hinh` mở từng tệp
+     kiểm giấy phép, cỡ ảnh; giấy phép và tác giả tự ghi vào `assets/credits.json`.
+   - **Hình vẽ bằng code** (`"nguon": "code"`, `"ve"` là một trong `so-do`, `chu-chay`, `mo-phong`, `bieu-do`, `"canh"` là
+     cảnh trong `doc/canh/`, `"tham_so"` tùy cảnh). Cảnh dùng chung ở `doc/canh/code_chung.py`: `so_do_buoc`, `chu_chay`,
+     `bieu_do_cot`, `song_lan`. Kiểu như `robot-tay-reel`. Không vẽ người, không vẽ lại giao diện thật như ảnh chụp.
+     Thay luật cấm `own=True` và cấm `mockup.py` ngày 16/12.
+   - **Ảnh chủ tạo bằng app Gemini miễn phí** (`"nguon": "gemini"`, `"prompt"`, `"minh_hoa"`). Chạy
+     `python tai_nguyen.py ../<ten> --gemini` để in câu lệnh và chỗ lưu (`assets/gemini/<khoa>.png`). Chỉ để **minh họa**
+     (cảnh tái hiện, không khí), **không làm bằng chứng** cho sản phẩm, logo hay sự kiện thật; câu chỉ có ảnh AI
+     phải là câu `"k": true`. Reel có ảnh Gemini thì **BẬT nhãn AI của Meta khi đăng** (`run.py` ghi vào `info.txt`).
+     Ảnh AI nên dưới 1/3 thời lượng.
+3. **Clip kho Pixabay/Pexels** (`"nguon": ["pixabay"]`) chỉ làm **phụ** khi khớp đúng nội dung câu, không mở đầu reel,
+   không đứng một mình cho cả câu.
+4. **Giây 0 có tay hoặc mặt người** không còn bắt buộc (nay là LƯU Ý): mở bằng chính vật hoặc hiện tượng của câu 1.
+5. Ảnh tĩnh mỗi ảnh vẫn ≤ 1,5 giây, luôn có zoom/lia; tổng ảnh tĩnh nay tới **1/2** phim (trước 1/4).
+
+Các reel làm trước 17/12/2026 không có `"cau"` nên `check.py` báo HỎNG phần "HÌNH: CHỌN ĐỀ TÀI THEO HÌNH"; chỉ chép
+cách viết lời. Mẫu `tai-nguyen.json` mới: `doc/mau-tai-nguyen.json`.
+
+## Chủ chốt 16/12/2026: hình thật của chính đề tài, không vẽ, không ghi nguồn lên video (đã sửa bởi khối 17/12/2026 ở trên)
 
 Chủ xem reel iPhone gập và chê: không có chút chất lượng, hình toàn tự dựng, **không có chiếc màn hình gập
 nào trong đó**, còn chữ dẫn nguồn hiện trong video. Ba luật sau **thay** mọi câu cũ ở dưới nói ngược lại
@@ -36,8 +68,8 @@ nào trong đó**, còn chữ dẫn nguồn hiện trong video. Ba luật sau **
 
 1. **Hình chính là ảnh hoặc clip thật của ĐÚNG sản phẩm hoặc sự kiện đang nói tới** (ảnh báo chí chính thức
    của hãng, ảnh Commons). Clip kho chung chung (Pixabay, Pexels) chỉ làm **phụ**, không thay hình của chính
-   đề tài. **Không dùng cảnh vẽ hoạt hình, màn hình vẽ lại, sơ đồ vẽ hay hình minh họa tự vẽ** (`own=True`):
-   `check.py` báo HỎNG. Không còn luật "ít nhất một phần ba hình tự làm".
+   đề tài. Không dùng cảnh vẽ hoạt hình hay màn hình vẽ lại. (Từ 17/12/2026 được dùng hình vẽ bằng code loại sơ đồ,
+   chữ chạy, mô phỏng, biểu đồ, xem khối 17/12.)
 2. **Đề tài nào không tìm được hình thật của chính nó thì không làm.** Trước khi viết kịch bản, tìm ảnh/clip
    của đúng thứ đó (ví dụ iPhone gập thì phải có hình chiếc máy gập, không thay bằng laptop hay tờ giấy).
    Ghi vào `research.md` mục "Hình thật": đã tìm được những hình nào, ở đâu, giấy phép gì. Không tìm đủ thì bỏ đề tài.
@@ -54,7 +86,8 @@ Rút ra từ các reel AI Agent, Microsoft + Meta và Siri làm ngày 16/12.
 4. **Không dùng hình của sự kiện khác để minh họa sự kiện này.** Ví dụ đã gặp: ảnh thẻ lên máy bay viết tay của
    vụ CrowdStrike 7/2024 cho vụ Azure 12/2026; ảnh "Facebook down" 2021 cho vụ 14/12/2026. Hình không phải của
    đúng sự kiện chỉ được làm phụ khi là tư liệu chung (phòng máy chủ, sân bay), lời đọc **không nói** như thể
-   đang thấy sự kiện, và `research.md` ghi rõ "chung, không phải ảnh sự cố". **Không dùng hình do AI sinh ra.**
+   đang thấy sự kiện, và `research.md` ghi rõ "chung, không phải ảnh sự cố". Hình do AI sinh ra chỉ được dùng theo khối
+   17/12/2026 (ảnh Gemini chủ tạo, chỉ minh họa, bật nhãn AI).
 5. **Nghiên cứu nhiều nguồn, đi sâu, kể MỘT mạch rõ ràng.** Một reel một chuyện, giải thích cụ thể từng bước: cái gì
    hỏng, vì sao lan ra, hậu quả bằng số (bao nhiêu máy, bao nhiêu chuyến, bao lâu). Tránh chữ chung chung
    ("sự cố lớn", "ảnh hưởng nghiêm trọng", "gây sốc"), tránh nhồi nhiều sự kiện vào một video. Hai việc xảy ra
@@ -76,7 +109,8 @@ hình ảnh" và "chắp ghép văn bản". Chi tiết ở `references/kiem-tien
 - **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè. Không ra Desktop.
 - **Không xin thích, chia sẻ** — trong lời đọc, trên màn hình, trong `title.txt`.
 - **Chủ dự án không tự quay.** Đừng đề xuất cảnh chủ cầm máy quay hay xuất hiện trong hình.
-- **Không bật nhãn AI** khi đăng (chốt 10/12/2026). Đã nói rủi ro một lần rồi, đừng nhắc lại.
+- **Nhãn AI:** reel có ảnh Gemini thì **bật nhãn AI** khi đăng (chốt 17/12/2026, `info.txt` ghi rõ). Reel không có ảnh AI
+  thì không bật.
 
 ## 1. Đề tài, nghiên cứu và chiều sâu (chủ chốt 15/12/2026)
 
@@ -116,11 +150,11 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    Dữ kiện có sẵn trong `research.md` của phim dài được dùng lại (ghi rõ lấy từ đâu, và phải đạt mức **T** của luật 11),
    nhưng chỉ khi đề tài đã qua phần "Trước hết" ở trên — đừng chọn đề tài vì dữ kiện có sẵn.
 2. **Kiểm lại cả dữ kiện cũ trước khi dùng.** Câu văn gọn lại thì dễ sai.
-3. **Hình chính là ảnh/clip thật của đúng đề tài; không vẽ** (xem khối "Chủ chốt 16/12/2026" ở trên). Không còn
-   luật một phần ba hình tự làm, không `own=True`, không `mockup.py`, không sơ đồ vẽ, không hình AI sinh.
+3. **Hình chính theo khối "Chủ chốt 17/12/2026"**: ảnh/clip thật trên Commons, hình vẽ bằng code (sơ đồ, chữ chạy,
+   mô phỏng, biểu đồ), ảnh Gemini chỉ để minh họa. Clip kho chỉ phụ. Không vẽ hoạt hình, không vẽ lại giao diện thật.
    **Không bao giờ nhờ chủ quay hay chụp gì**: mục tiêu là AI tự dựng trọn video (chốt 13/12/2026).
    **Cảnh có người phải là người thật quay**, không vẽ hoạt hình người (chủ chê, chốt 13/12/2026).
-4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
+4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Ảnh AI chỉ là ảnh Gemini chủ tạo (khối 17/12).
    Ưu tiên CC0 / phạm vi công cộng. Không dùng ảnh CC BY, BY-SA (video không ghi tên tác giả).
 5. **Ảnh và hình phải khớp câu đang đọc.** Hình chung (tư liệu không phải của đúng sự kiện) chỉ làm phụ — ghi rõ "chung" trong
    `research.md`, đừng viết lời đọc như thể người xem đang nhìn thấy sự kiện thật. (Kính phóng to vẽ `lens=` là cách cũ,
@@ -226,8 +260,8 @@ Máy kiểm (mục "LUẬT VIDEO NGẮN"; `run.py` dừng trước khi tốn cre
 | Đã chọn lý do dừng lướt | `mo_dau` là một trong năm khóa trên |
 | Đã tả 3 giây đầu | `mo_dau_canh` ít nhất 6 tiếng |
 | `chuyen-cua-ban`, `doan` nói thẳng với người xem | câu 1 có "bạn" |
-| **Giây 0 là hình đang chuyển động** | hình đầu là đoạn video hoặc mockup, không phải ảnh tĩnh, không `static=True` |
-| **Giây 0 có tay hoặc mặt người thật** | cut đầu là `clip` quay thật (không `own=True`) và có `nguoi=True`. Người vẽ không tính (luật "người thật quay") |
+| **Giây 0 là hình đang chuyển động** | hình đầu là đoạn video hoặc hình vẽ bằng code, không phải ảnh tĩnh, không `static=True` |
+| Giây 0 có tay hoặc mặt người thật (LƯU Ý từ 17/12/2026, không chặn) | cut đầu có `nguoi=True`. Clip kho không được mở đầu |
 | **Hình đổi trước giây 2** | hình thứ hai bắt đầu trước giây 2 (ước theo số tiếng), và có ít nhất 2 hình trong 3 giây đầu |
 | Câu 1 không phải câu hỏi chung chung | câu kể, hoặc câu hỏi có "bạn" |
 
@@ -373,15 +407,25 @@ dict(k='may', head='Google [[vẫn thấy]]',          # chữ của beat đứn
 
 Mỗi cut có đúng một trong hai: `clip='khoa'` (đoạn video `assets/clips/khoa.mp4`, `render.py` tự tách
 khung bằng FFmpeg; `ss=giây` để bỏ đoạn đầu) hoặc `img='khoa'` (ảnh tĩnh, tối đa 1,5 giây). Thêm
-`own=True` cho hình tự làm, `archive=True` cho ảnh tư liệu. Cả câu chỉ một đoạn video thì để `clip='khoa'`
+`own=True` cho hình vẽ bằng code, `archive=True` cho ảnh tư liệu. Cả câu chỉ một đoạn video thì để `clip='khoa'`
 ngay trên beat. Không tìm thấy cụm `at` thì cut được chia đều trong câu.
 
 ### Hình tự động: `tai-nguyen.json` (không ai phải quay)
 
-Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một khóa (xem `an-danh-reel/tai-nguyen.json`):
+Mọi hình của reel khai trong `<ten>/tai-nguyen.json` (mẫu `doc/mau-tai-nguyen.json`): `"cau"` là kế hoạch hình
+từng câu, `"muc"` là danh sách mục, mỗi mục một khóa. Nguồn từ 17/12/2026 (chi tiết ở khối "Chủ chốt 17/12/2026"):
 
-- **`"nguon": "mockup"`** + `"canh"` (**ĐÃ BỎ cho reel mới từ 16/12/2026**, `check.py` báo HỎNG hình tự vẽ; phần này chỉ còn
-  để đọc các reel cũ): giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
+- **`"nguon": "commons"`** + `"file": "File:..."`: đúng tệp đã mở xem trên Commons, chỉ CC0 hoặc phạm vi công cộng.
+- **`"nguon": "code"`** + `"ve"` + `"canh"` + `"tham_so"`: hình vẽ bằng code, dựng bằng `doc/mockup.py`.
+  `python mockup.py --list` xem các cảnh; cảnh chung có tham số ở `doc/canh/code_chung.py`.
+- **`"nguon": "gemini"`** + `"prompt"` + `"minh_hoa"`: ảnh chủ tạo bằng app Gemini, lưu `assets/gemini/<khoa>.png`.
+- **`"nguon": ["pixabay"]`** + `"tim"` + `"can"`: clip kho, chỉ phụ.
+
+Cách khai cũ (chỉ còn để đọc các reel cũ):
+
+
+- **`"nguon": "mockup"`** + `"canh"` (cách khai cũ; từ 17/12/2026 tính như `"code"`, phải thêm `"ve"`, và không vẽ lại
+  giao diện thật như ảnh chụp): giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
   `doc/mockup.py` (Pillow, không cần trình duyệt), có nhãn "Hình minh họa". `python mockup.py --list`
   xem các cảnh có sẵn; đề tài mới thì viết cảnh vào một file riêng `doc/canh/<ten_reel>.py` (hàm `draw(t, dur)` + `@scene`,
   tiền tố tên cảnh riêng cho mỗi reel). `mockup.py` tự nạp mọi file trong `doc/canh/`; đồ dùng chung (trang Cài đặt
@@ -392,9 +436,11 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
   thử lần lượt. Máy này có khóa `Keys/pixabay.txt`; Pexels đang ngừng cấp khóa mới; Commons không cần khóa.
   Khóa không đưa vào git, **không mở, không in ra**. Giấy phép NC/ND bị loại khi tìm; nguồn + giấy phép
   tự ghi vào `assets/credits.json`.
-- Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh.
+- Đặt tên khóa theo loại: `anh_` ảnh Commons, `cd_` hình vẽ bằng code, `ai_` ảnh Gemini, `st_` clip kho.
 
 ```sh
+python tai_nguyen.py ../<ten> --du-hinh    # TRƯỚC KHI VIẾT LỜI: đủ hình hay phải đổi đề tài
+python tai_nguyen.py ../<ten> --gemini     # in câu lệnh Gemini cho chủ tạo ảnh
 python tai_nguyen.py ../<ten>              # mục nào có, mục nào thiếu
 python tai_nguyen.py ../<ten> --tat-ca     # dựng mockup + tải clip/ảnh + ghép assets/_sheet.jpg
 python tai_nguyen.py ../<ten> --xem st_x      # bảng ứng viên đánh số: build/_xem_st_x.jpg
@@ -421,8 +467,8 @@ python tai_nguyen.py ../<ten> --bang          # ghép lại assets/_sheet.jpg sa
   không quay lại vẽ người.
 - Clip kho chỉ làm **phụ**, không đặt `own=True`, và không thay hình thật của chính đề tài.
 - Clip có mặt người, nhất là trẻ em: đừng gán cho họ chuyện xấu trong câu đang đọc.
-- **Clip mở đầu** (giây 0) là clip người thật, đánh `nguoi=True` trên cut đầu (luật 3 giây đầu). Chọn ứng viên
-  thấy rõ tay hoặc mặt ngay khung đầu, không chọn clip mở bằng cảnh trống rồi người mới bước vào.
+- **Clip kho không mở đầu reel** (từ 17/12/2026). Giây 0 là hình chính của câu 1; có tay hoặc mặt người thì đánh
+  `nguoi=True`, nhưng không bắt buộc nữa.
 
 **Giới hạn Pixabay** (100 lượt / 60 giây, giữ kết quả tìm 24 giờ, không tải hàng loạt, tải clip về máy
 mà dùng). `tai_nguyen.py` tự lo: cách nhau ít nhất 2 giây, tối đa 40 lượt/phút tính qua các lần chạy,
@@ -439,7 +485,9 @@ Không chớp trắng, không giật zoom. Không phải khai gì trong `script.
 
 ```sh
 cd doc
-python tai_nguyen.py ../<ten> --tat-ca     # mockup + clip/ảnh tự tải, rồi MỞ assets/_sheet.jpg ra xem
+python tai_nguyen.py ../<ten> --du-hinh    # 0. kế hoạch hình "cau" đủ chưa; THIẾU HÌNH thì đổi đề tài
+python tai_nguyen.py ../<ten> --gemini     #    (nếu có ảnh Gemini) in câu lệnh, chủ tạo và lưu vào assets/gemini/
+python tai_nguyen.py ../<ten> --tat-ca     # hình vẽ code + ảnh Commons + ảnh Gemini + clip kho, rồi MỞ assets/_sheet.jpg ra xem
 python fetch_media.py ../<ten>             # ảnh Commons khai bằng media() (nếu có)
 python preview.py ../<ten>                 # XEM THỬ HÌNH, chưa tốn credit  ← luôn làm bước này trước
 python check.py ../<ten>                   # kịch bản + ảnh, gồm "mỗi câu đúng một beat" và bảng Mức T/D/S (luật 11)
@@ -485,7 +533,8 @@ Mở bảng khung xem thử và trả lời từng câu. Máy không đọc đư
       **một việc đang xảy ra** chưa, hay chỉ thấy chữ?
 - [ ] Câu kết có **một cú đảo nhỏ**, hình cuối gần giống hình đầu.
 - [ ] Đọc riêng câu 1 và câu 2: **chưa lộ đáp án**. Đáp án tới đúng câu `answer_at`.
-- [ ] **Không có hình tự vẽ** (`own=True`); hình chính là ảnh/clip thật của đúng sản phẩm hoặc sự kiện, clip kho chỉ phụ.
+- [ ] **Kế hoạch hình `"cau"` đạt `--du-hinh`**; hình chính là ảnh Commons, hình vẽ bằng code hoặc ảnh Gemini (chỉ minh họa),
+      clip kho chỉ phụ. Có ảnh Gemini thì `info.txt` ghi BẬT nhãn AI.
 - [ ] **Không có chữ dẫn nguồn** trên hình và trong `title.txt`; không dùng ảnh CC BY/BY-SA.
 - [ ] Đã mở `assets/_sheet.jpg`: **mỗi clip tải về khớp ý câu của nó**, không chữ nước ngoài to, không logo lạ.
 - [ ] Cảnh có người đều là **người thật**, chủ thể không bị cắt mất (xem khung ở đoạn đang dùng).
@@ -508,7 +557,7 @@ Rồi chấm thêm bảng bắt buộc dưới đây. Mục nào trượt thì s
       **Mức T**; không còn câu D (chưa đọc lại) hay S (suy luận viết như sự thật) (luật 11).
 - [ ] **Hình chứng minh** (luật hình chứng minh): bảng `research.md` có cột `Hình chứng minh điều gì` và `Kết luận hình` cho từng câu; mọi câu không phải câu K đều `chứng minh` hoặc `một phần` có ghi vế thiếu; **không còn câu `chung`** (đã sửa lời hoặc tìm hình); đã xem từng hình ở khổ dọc, chữ và mốc chứng minh không bị cắt.
 - [ ] **Kể một mạch**: cái gì hỏng, vì sao lan, hậu quả bằng số; không chữ chung chung, không nhồi nhiều sự kiện.
-- [ ] **Không có hình của sự kiện khác** và không hình AI sinh; hình chung đã ghi "chung, không phải ảnh sự cố" trong `research.md`.
+- [ ] **Không có hình của sự kiện khác**; ảnh AI chỉ là ảnh Gemini minh họa; hình chung đã ghi "chung, không phải ảnh sự cố" trong `research.md`.
 - [ ] **Credit**: đã báo con số chính xác (cả thẻ cuối) và được duyệt trước khi chạy giọng; lời đọc đã chốt (luật 12).
 - [ ] Tiêu đề tự nhiên, đã chạy skill `tieu-de` và chủ chọn một trong ba; dòng 1 `title.txt` là tiêu đề ngắn (luật 9).
 

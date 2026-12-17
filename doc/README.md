@@ -35,13 +35,17 @@ Chrome hoặc Edge cài sẵn là đủ, không cần `playwright install`. Rồ
 
 ```powershell
 git pull
-python tai_nguyen.py ..\an-danh-reel --tat-ca   # tự dựng mockup + tự tải clip/ảnh miễn phí -> mở assets\_sheet.jpg xem
+python tai_nguyen.py ..\<ten-reel> --du-hinh  # trước khi viết lời: đủ hình chưa (THIẾU HÌNH thì đổi đề tài)
+python tai_nguyen.py ..\<ten-reel> --gemini   # in câu lệnh cho ảnh Gemini (nếu có), tạo xong lưu vào assets\gemini\
+python tai_nguyen.py ..\an-danh-reel --tat-ca   # vẽ hình code + tải ảnh Commons + nhập ảnh Gemini + clip kho -> mở assets\_sheet.jpg xem
 python preview.py ..\an-danh-reel --video   # nháp không tiếng, không tốn credit -> output\_nhap\an-danh-reel\nhap.mp4
 python run.py ..\an-danh-reel               # giọng + phụ đề + dựng + kiểm + giao -> output\an-danh-reel-<ngày>\
 ```
 
-Hình của reel khai trong `<chu-de>\tai-nguyen.json`: mục `mockup` do `mockup.py` tự vẽ (giao diện điện
-thoại, sơ đồ động), mục còn lại tự tải từ Pexels, Pixabay, Wikimedia Commons. Clip Pexels/Pixabay cần khóa
+Hình của reel khai trong `<chu-de>\tai-nguyen.json` (mẫu `mau-tai-nguyen.json`; luật ở `nguon_hinh.py`). Từ 17/12/2026
+chỉ còn một hướng: chọn đề tài theo hình. `"cau"` là kế hoạch hình từng câu; hình chính là ảnh Commons đúng tệp
+(`"file"`), hình vẽ bằng code (`"nguon": "code"`, `mockup.py`) hoặc ảnh chủ tạo bằng app Gemini (chỉ minh họa, reel có ảnh
+này thì bật nhãn AI khi đăng). Clip Pixabay/Pexels chỉ làm phụ. Clip Pexels/Pixabay cần khóa
 API miễn phí trong `Keys\pexels.txt`, `Keys\pixabay.txt` (thiếu thì chỉ tìm ở Commons). `preview.py` và
 `run.py` tự gọi bước này và dừng trước khi tốn credit nếu còn thiếu hình. Clip nằm ở
 `<chu-de>\assets\clips\` (không theo git); `render.py` tự tách khung bằng FFmpeg (`clips.py`).

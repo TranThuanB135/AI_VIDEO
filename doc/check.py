@@ -62,7 +62,8 @@ SEC_PER_VISUAL_AIM = 1.75  # nên nhắm thời lượng / 1,75 (reel 35 giây: 
 MOVE_MAX = 6.0           # cảnh có chuyển động (đoạn video, hình động tự vẽ) dài nhất
 STATIC_MAX = 3.0         # hình đứng yên hẳn (static=True) dài nhất
 STILL_MAX = 1.5          # ảnh tĩnh (img, không tự vẽ) dài nhất, luôn có zoom/lia
-STILL_SHARE = 0.25       # tổng thời gian ảnh tĩnh tối đa 1/4 phim
+STILL_SHARE = 0.5        # tổng thời gian ảnh tĩnh tối đa 1/2 phim (17/12/2026: ảnh thật Commons là hình chính,
+                         # trước đây 1/4 khi clip kho là hình chính)
 ANSWER_SPAN = (0.5, 0.8) # đáp án bắt đầu trong khoảng này của lời đọc (tính theo số từ)
 AFTER_ANSWER_MAX = 3     # sau câu đáp án tối đa 3 câu (không tính thẻ cuối outro)
 HEAD_MAX_WORDS = 4       # tiêu đề beat tối đa 4 tiếng
@@ -384,11 +385,8 @@ def open_rules(S, CONF):
     moving = v0['kind'] in ('clip', 'own') and not v0['static']
     res.append((moving, 'giây 0 là hình đang chuyển động, không phải ảnh tĩnh',
                 '%s (%s)' % (v0['key'] or 'scene.js', 'đứng yên' if v0['static'] else v0['kind'])))
-    b0 = full[0][1] or {}
-    c0 = (b0.get('cuts') or [b0])[0]
-    person = bool(c0.get('nguoi')) and bool(c0.get('clip')) and not c0.get('own')
-    res.append((person, 'giây 0 có mặt hoặc tay người thật (clip quay, cut nguoi=True)',
-                c0.get('clip') or c0.get('img') or 'scene.js'))
+    # "Giây 0 có tay/mặt người thật" thành LƯU Ý từ 17/12/2026 (payoff_rules): giây 0 phải là hình chính của câu 1,
+    # mà clip người thật gần như chỉ có trong kho Pixabay, nay chỉ là phần phụ (nguon_hinh.py chặn clip kho ở giây 0).
     starts, t = [], 0.0
     for v in V:
         starts.append(t)
@@ -414,6 +412,10 @@ def payoff_rules(S, CONF):
                 pay or "thiếu conf(payoff_2s='hình hoặc kết quả nào hiện ở giây 0-2')"))
     res.append((V[0]['kind'] in ('clip', 'own') and not V[0]['static'],
                 'hình giây 0-2 là cảnh chuyển động (nơi payoff hiện)', '%s' % (V[0]['key'] or 'scene.js')))
+    b0 = full[0][1] or {}
+    c0 = (b0.get('cuts') or [b0])[0]
+    res.append((bool(c0.get('nguoi')), 'giây 0 có tay hoặc mặt người (cut nguoi=True)',
+                'không bắt buộc từ 17/12/2026: mở bằng chính vật/hiện tượng của câu 1 cũng được'))
     last = full[-1][0]
     if CONF.get('cho_thu'):
         res.append((bool(THU.search(last)), 'đề tài thử được: câu cuối mời người xem thử (có chữ "thử")', '"%s"' % last))
@@ -447,7 +449,7 @@ def shot_rules(S):
     bad += ['%s không zoom/lia (frm = to)' % v['key'] for v in still if not v['zoom']]
     st = sum(v['sec'] for v in still)
     res.append((not bad and st <= STILL_SHARE * total,
-                'ảnh tĩnh ≤ %.1f giây mỗi ảnh, có zoom/lia, tổng ≤ 1/4' % STILL_MAX,
+                'ảnh tĩnh ≤ %.1f giây mỗi ảnh, có zoom/lia, tổng ≤ 1/2' % STILL_MAX,
                 '; '.join(bad) or '%d ảnh, %.0f%% thời lượng' % (len(still), 100 * st / max(total, 1e-6))))
     dup = sorted({k for k in keys if keys.count(k) > 1})
     res.append((not dup, 'không dùng lại cùng một hình', ', '.join(dup) or 'đạt'))
@@ -545,14 +547,8 @@ def short_rules(S, CONF):
     nums = [t for t in toks if t not in years]
     res.append((len(nums) <= MAX_NUMBERS, 'tối đa %d con số' % MAX_NUMBERS, ', '.join(nums) or 'không có'))
     res.append((len(years) <= MAX_YEARS, 'tối đa %d mốc năm' % MAX_YEARS, ', '.join(years) or 'không có'))
-    V = visuals(S)
-    if V:
-        tot = sum(v['sec'] for v in V)
-        # Chủ chốt 16/12/2026: không còn đòi hình tự làm; hình chính phải là ảnh/clip thật của đúng đề tài.
-        # Không có hình vẽ (own=True: sơ đồ, màn hình vẽ lại, hoạt hình minh họa).
-        own = sorted({v['key'] or '(cảnh tự cắt)' for v in V if v['own']})
-        res.append((not own, 'không có hình tự vẽ (own=True), hình chính là ảnh/clip thật',
-                    ', '.join(own) or 'không có'))
+    # Nguồn hình (17/12/2026, chọn đề tài theo hình): luật nằm ở nguon_hinh.py, check_script() và run.py gọi riêng.
+    # Luật cũ 16/12 "không có hình tự vẽ" đã bỏ: hình vẽ bằng code (sơ đồ, chữ chạy, mô phỏng, biểu đồ) là hình chính.
     return res + viral_rules(S, CONF)
 
 
@@ -655,6 +651,25 @@ def check_script(topic):
             ck(True, 'research.md: mỗi câu có hình chứng minh điều gì (luật hình chứng minh)', '%d lưu ý' % len(h_luu))
         for good, label, detail in payoff_rules(S, CONF):
             warn(good, label, detail)
+        print('\n== HÌNH: CHỌN ĐỀ TÀI THEO HÌNH (17/12/2026) ==')
+        import nguon_hinh
+        k_hong, k_luu, k_tom = nguon_hinh.ke_hoach_rules(topic)
+        for d in k_hong:
+            ck(False, 'kế hoạch hình (tai-nguyen.json "cau")', d)
+        for d in k_luu:
+            warn(False, 'kế hoạch hình', d)
+        if not k_hong:
+            ck(True, 'kế hoạch hình đủ: mỗi câu có hình chính, clip kho ≤ 1/3', k_tom)
+        s_hong, s_luu, s_tom = nguon_hinh.kich_ban_rules(topic, S)
+        for d in s_hong:
+            ck(False, 'nguồn hình trong kịch bản', d)
+        for d in s_luu:
+            warn(False, 'nguồn hình trong kịch bản', d)
+        if not s_hong:
+            ck(True, 'nguồn hình trong kịch bản: clip kho chỉ phụ, ảnh AI chỉ minh họa', s_tom)
+        ai = nguon_hinh.co_anh_ai(topic, S)
+        if ai:
+            warn(False, 'có ảnh AI (Gemini): BẬT nhãn AI của Meta khi đăng', ', '.join(ai))
         gp = generic_phrases(S)
         warn(not gp, 'lời đọc không dùng chữ chung chung (chiều sâu: nói tên, số, cơ chế cụ thể)', ', '.join('"%s"' % g for g in gp))
         # Dòng đầu title.txt phải là một tiêu đề ngắn (cùng ngưỡng với skill tieu-de, nguồn: quydinh.py)

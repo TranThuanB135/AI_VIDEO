@@ -111,6 +111,10 @@ def preflight(topic, scenes, conf):
         # luật hình chứng minh (16/12/2026): mỗi câu phải ghi hình cho thấy điều gì, trước khi tốn credit
         from check import hinh_rules
         errors += ['%s: %s' % x for x in hinh_rules(topic, scenes)[0]]
+        # chọn đề tài theo hình (17/12/2026): kế hoạch hình đủ, clip kho chỉ phụ, ảnh AI chỉ minh họa
+        import nguon_hinh
+        errors += ['kế hoạch hình: ' + d for d in nguon_hinh.ke_hoach_rules(topic)[0]]
+        errors += ['nguồn hình: ' + d for d in nguon_hinh.kich_ban_rules(topic, scenes)[0]]
     if errors:
         raise SystemExit('CHƯA CHẠY ĐƯỢC:\n  - ' + '\n  - '.join(errors))
 
@@ -136,6 +140,14 @@ def info_lines(topic, name, conf, video):
     except (OSError, subprocess.CalledProcessError):
         pass
     lines.append('kiểm     : check.py đạt (không đạt thì đã không giao)')
+    try:
+        import docfilm
+        import nguon_hinh
+        ai = nguon_hinh.co_anh_ai(topic, docfilm.S or docfilm.load(topic)[0])
+    except Exception:
+        ai = []
+    lines.append('nhãn AI  : ' + ('BẬT nhãn AI khi đăng (có %d ảnh Gemini: %s)' % (len(ai), ', '.join(ai)) if ai
+                                  else 'không có ảnh AI, không cần bật'))
     lines.append('đăng xong: đổi tên thư mục thêm -done, fbcheck.py dựa vào đó để chặn đăng lại')
     return lines
 
@@ -163,6 +175,9 @@ def deliver(topic, name, conf):
     with open(os.path.join(target, 'info.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(info_lines(topic, name, conf, video)) + '\n')
     print('\nĐã giao vào:', target)
+    nhan = [ln for ln in info_lines(topic, name, conf, video) if ln.startswith('nhãn AI') and 'BẬT' in ln]
+    if nhan:
+        print('  ' + nhan[0])
     for f in sorted(os.listdir(target)):
         print('  %-44s %8.1f MB' % (f, os.path.getsize(os.path.join(target, f)) / 1e6))
     return target

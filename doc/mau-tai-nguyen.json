@@ -1,0 +1,127 @@
+{
+ "ghi_chu": "Mẫu 17/12/2026: lập kế hoạch hình trước khi viết lời. Mỗi câu định nói một dòng trong \"cau\"; \"k\": true cho câu không nêu dữ kiện (được dùng riêng ảnh AI). Chạy: python tai_nguyen.py ..\\<ten> --du-hinh",
+ "cau": [
+  {
+   "y": "Câu 1: vật hoặc hiện tượng chính, mở bằng hình đang chuyển động",
+   "hinh": [
+    "cd_mo",
+    "anh_vat"
+   ]
+  },
+  {
+   "y": "Câu 2: cơ chế, giải thích bằng sơ đồ",
+   "hinh": [
+    "anh_chi_tiet",
+    "cd_buoc"
+   ]
+  },
+  {
+   "y": "Câu 3: cảnh tái hiện không có ảnh thật",
+   "hinh": [
+    "ai_canh",
+    "cd_so"
+   ],
+   "k": true
+  },
+  {
+   "y": "Câu 4: việc người xem làm hằng ngày",
+   "hinh": [
+    "anh_ket",
+    "st_tay"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "cd_mo",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "canh": "song_lan",
+   "giay": 2.2,
+   "tham_so": {
+    "nhan": "Sóng vô tuyến"
+   },
+   "can": "sóng lan ra từ một điểm"
+  },
+  {
+   "key": "anh_vat",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Tên tệp đã mở xem.jpg",
+   "can": "ảnh thật của đúng vật"
+  },
+  {
+   "key": "anh_chi_tiet",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Tên tệp khác.jpg",
+   "can": "cận cảnh chi tiết"
+  },
+  {
+   "key": "cd_buoc",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "so-do",
+   "canh": "so_do_buoc",
+   "giay": 2.5,
+   "tham_so": {
+    "tieu_de": "Cách hoạt động",
+    "buoc": [
+     "Bước một",
+     "Bước hai",
+     "Bước ba"
+    ]
+   },
+   "can": "ba bước của cơ chế"
+  },
+  {
+   "key": "ai_canh",
+   "loai": "anh",
+   "nguon": "gemini",
+   "prompt": "Câu lệnh tiếng Anh tả cảnh, khổ dọc 9:16",
+   "minh_hoa": "cảnh tái hiện (không phải ảnh thật)"
+  },
+  {
+   "key": "cd_so",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "bieu-do",
+   "canh": "bieu_do_cot",
+   "giay": 2.2,
+   "tham_so": {
+    "tieu_de": "So sánh",
+    "don_vi": "",
+    "cot": [
+     [
+      "A",
+      10
+     ],
+     [
+      "B",
+      35
+     ]
+    ]
+   },
+   "can": "so sánh hai con số trong research.md"
+  },
+  {
+   "key": "anh_ket",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Tên tệp thứ ba.jpg",
+   "can": "kết quả nhìn thấy được"
+  },
+  {
+   "key": "st_tay",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand smartphone close up"
+   ],
+   "can": "tay bấm điện thoại (phụ)"
+  }
+ ]
+}
