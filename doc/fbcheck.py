@@ -144,10 +144,10 @@ def main():
     info_file = os.path.join(folder, 'info.txt')
     info = io.open(info_file, encoding='utf-8').read() if os.path.exists(info_file) else ''
     if 'trông như ảnh thật' in info:
-        line('TỰ XEM', 'nhãn "Thông tin về AI": nên BẬT cho bài này', 'có hình AI trông như ảnh thật (info.txt); '
-             'luật Meta 12/2026: bài thiếu nhãn bị hạn chế đề xuất tới người chưa theo dõi. Chủ quyết')
+        line('TỰ XEM', 'nhãn "Thông tin về AI": BẬT cho bài này', 'có hình AI trông như ảnh thật (info.txt); '
+             'chủ chốt 17/12/2026: bật khi đăng; luật Meta 12/2026: bài thiếu nhãn bị hạn chế đề xuất tới người chưa theo dõi')
     else:
-        line('TỰ XEM', 'nhãn "Thông tin về AI": KHÔNG bật', 'chủ chốt 10/12/2026 (SKILL.md mục 0); Meta vẫn có thể tự gắn')
+        line('TỰ XEM', 'nhãn "Thông tin về AI": không cần bật', 'không có hình AI giống ảnh thật (chủ chốt 17/12/2026: có thì BẬT); Meta vẫn có thể tự gắn')
     line('TỰ XEM', 'muốn kiếm tiền: không phải slideshow', 'ảnh tĩnh nối tiếp nhau không được tính')
 
     print('\n' + ('CHƯA NÊN ĐĂNG: %d mục HỎNG' % len(bad) if bad else 'Không có mục HỎNG.'))

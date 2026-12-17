@@ -72,7 +72,7 @@ hình ảnh" và "chắp ghép văn bản". Chi tiết ở `references/kiem-tien
 - **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè. Không ra Desktop.
 - **Không xin thích, chia sẻ** — trong lời đọc, trên màn hình, trong `title.txt`.
 - **Chủ dự án không tự quay.** Đừng đề xuất cảnh chủ cầm máy quay hay xuất hiện trong hình.
-- **Không bật nhãn AI** khi đăng (chốt 10/12/2026). Đã nói rủi ro một lần rồi, đừng nhắc lại.
+- **Nhãn AI khi đăng (đổi 17/12/2026 chiều):** video có hình AI giống ảnh thật (chỉ cảnh chung) thì BẬT nhãn "Thông tin về AI"; quyết định 10/12 (không bật) chỉ còn đúng cho video không có hình AI giống thật.
 
 ## 1. Đề tài, nghiên cứu và chiều sâu (chủ chốt 15/12/2026)
 

@@ -8,16 +8,19 @@ tức khoảng 150 ảnh mỗi ngày không mất tiền. Ảnh ra vuông, reel.
 
   python hinh_ai.py ../<chu-de> <khoa> "<mô tả tiếng Anh>"        # tạo assets/<khoa>.jpg
   python hinh_ai.py ../<chu-de> <khoa> "<mô tả>" --seed 7 --steps 6
-  python hinh_ai.py ../<chu-de> <khoa> "<mô tả>" --anh-that        # không thêm kiểu tranh (xem dưới)
+  python hinh_ai.py ../<chu-de> <khoa> "<mô tả>" --tranh           # ngoại lệ: kiểu tranh phẳng (mặc định là ảnh như thật)
 
 LUẬT (chủ chốt 17/12/2026): chủ không quay gì, mọi hình tự tạo. Hình AI là nguồn chính cho minh họa, cảnh so sánh, cảnh
 mở đầu (được dùng cả ở 3 giây đầu). KHÔNG làm bằng chứng cho sản phẩm hay sự kiện có thật (dùng hình chính thức), KHÔNG
 dùng cho giao diện app từng bước (AI viết sai chữ: dùng mockup.py). Không để chữ trong hình AI: chữ do bộ dựng chèn.
 
-Mặc định thêm kiểu tranh phẳng vào mô tả, để hình không bị nhầm là ảnh thật. Luật Meta (12/2026): hình AI mà người
-xem có thể tưởng là ảnh thật thì phải bật nhãn "Thông tin về AI", thiếu nhãn thì bị hạn chế đề xuất tới người chưa
-theo dõi (96–98% lượt xem của trang). Dùng --anh-that thì ảnh được đánh dấu trong_nhu_that, check.py và fbcheck.py
-nhắc bật nhãn khi đăng. Mỗi ảnh tự ghi vào assets/credits.json với nhãn "AI" để người duyệt thấy.
+LUẬT MỚI (chủ chốt 17/12/2026 chiều): mặc định hình AI phải GIỐNG ẢNH THẬT (photorealistic), không còn kiểu tranh phẳng.
+Chỉ dùng cho CẢNH CHUNG (tay cầm điện thoại, người ngồi làm việc, phòng máy chủ, căn phòng...). Sản phẩm, sự kiện, người
+có thật vẫn dùng ảnh chính thức của hãng hoặc báo chí; không bao giờ đưa hình AI như ảnh chụp của một vật thật. Không
+tả logo, tên hãng, khuôn mặt người có thật trong mô tả.
+Luật Meta (12/2026): hình AI giống ảnh thật phải bật nhãn "Thông tin về AI" khi đăng, thiếu nhãn thì bị hạn chế đề xuất
+tới người chưa theo dõi (96–98% lượt xem của trang). Ảnh mặc định được đánh dấu trong_nhu_that; check.py, info.txt và
+fbcheck.py nhắc BẬT nhãn. --tranh (kiểu tranh phẳng, không cần nhãn) chỉ là ngoại lệ. Mỗi ảnh tự ghi vào assets/credits.json với nhãn "AI" để người duyệt thấy.
 
 Khóa: Keys/cloudflare.txt, hai dòng "Account: <account id>" và "Token: <API token chỉ có quyền Workers AI>".
 Khóa không đưa vào git, không in ra. CHƯA chạy thử thật (máy chủ đám mây không có khóa): lần đầu chạy
@@ -36,6 +39,7 @@ sys.stdout.reconfigure(encoding='utf-8')   # console Windows (cp1252) không in 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEYFILE = os.path.join(HERE, '..', 'Keys', 'cloudflare.txt')
 MODEL = '@cf/black-forest-labs/flux-1-schnell'
+KIEU_ANH_THAT = ', photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark'
 KIEU_TRANH = ', flat 2D vector illustration, simple shapes, bold colors, clearly a drawing, not a photograph, no text, no letters'
 LIC = 'AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)'
 
@@ -80,9 +84,8 @@ def main():
     topic, key, prompt = a[0], a[1], a[2]
     steps = int(a[a.index('--steps') + 1]) if '--steps' in a else 4
     seed = int(a[a.index('--seed') + 1]) if '--seed' in a else None
-    that = '--anh-that' in a
-    if not that:
-        prompt = prompt.rstrip(' .') + KIEU_TRANH
+    that = '--tranh' not in a                # mặc định ảnh như thật (cần nhãn AI khi đăng); --anh-that cũ vẫn chạy, giống mặc định
+    prompt = prompt.rstrip(' .') + (KIEU_ANH_THAT if that else KIEU_TRANH)
     adir = os.path.join(os.path.abspath(topic), 'assets')
     os.makedirs(adir, exist_ok=True)
     out = os.path.join(adir, key + '.jpg')
@@ -91,7 +94,7 @@ def main():
     cf = os.path.join(adir, 'credits.json')
     creds = json.load(io.open(cf, encoding='utf-8')) if os.path.exists(cf) else {}
     creds[key] = dict(title=prompt, src='AI', lic=LIC, ai=True, trong_nhu_that=that, seed=seed, steps=steps,
-                      note='hình AI, không phải ảnh thật của sản phẩm hay sự kiện')
+                      note='hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật')
     io.open(cf, 'w', encoding='utf-8').write(json.dumps(creds, ensure_ascii=False, indent=1))
     print('đã tạo %s (%d byte). MỞ RA XEM trước khi dùng.' % (out, os.path.getsize(out)))
 

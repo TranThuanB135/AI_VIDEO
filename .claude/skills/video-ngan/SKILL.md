@@ -22,8 +22,9 @@ mở không hiệu quả, và **các luật duyệt cũ không làm ra video t�
 - **Không xin thích, chia sẻ, bình luận**; **không kết bằng câu hỏi mở**. Kết theo tình huống (`conf(ket=...)`).
 - **Chủ dự án không quay, không chụp gì cho video** (chốt lại 17/12/2026). Không bao giờ yêu cầu chủ quay, chụp hay xuất hiện.
   Mọi hình do Claude Code tải hoặc tạo: bảng chọn nguồn ở `QUY-TRINH.md` mục "Hình".
-- **Không bật nhãn AI** khi đăng (chốt 10/12/2026). Đã nói rủi ro một lần, đừng nhắc lại. Riêng reel có hình AI trông như
-  ảnh thật (`hinh_ai.py --anh-that`), `fbcheck.py` nhắc bật nhãn cho bài đó (luật Meta 12/2026), chủ quyết.
+- **Hình AI giống ảnh thật, chỉ cho cảnh chung** (chủ chốt 17/12/2026 chiều, thay luật "kiểu tranh" và quyết định 10/12): tay cầm điện thoại,
+  người ngồi làm việc, phòng máy chủ... Sản phẩm, sự kiện, người có thật vẫn dùng ảnh chính thức. **Khi đăng phải BẬT nhãn "Thông tin về AI"**
+  của Facebook cho video có hình AI giống thật (`check.py`, `info.txt`, `fbcheck.py` nhắc). Video không có hình AI giống thật thì không cần.
 - **Không đăng, không lên lịch Facebook** thay chủ.
 
 ## 1. Đề tài
@@ -88,7 +89,7 @@ nữa (chủ chốt 17/12/2026): chỉ ghi số credit chính xác vào báo cá
 Kỹ thuật hình (3 giây đầu, nhịp cắt 1,5–2 giây, hình chứng minh, `tai-nguyen.json`, clip người, chuyển cảnh, bẫy độ sáng và viền):
 **`references/dung-hinh.md`** và `references/giao-dien.md`. Giây 0 nên cho thấy **chính điều câu 1 nói** (cut đầu `vat=True`),
 bằng ảnh chính thức, hình AI hay mockup đều được, miễn có chuyển động. Hình AI: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng
-Anh>"` (chưa chạy thử thật), mặc định kiểu tranh phẳng, không để chữ trong hình. Giao diện app: `mockup.py`, chữ do bộ dựng chèn.
+Anh>"` (chưa chạy thử thật), mặc định giống ảnh thật (chỉ cảnh chung), không để chữ trong hình. Giao diện app: `mockup.py`, chữ do bộ dựng chèn.
 
 **Ba cách tạo hình AI, theo thứ tự dùng** (chủ chốt 17/12/2026):
 1. **Cloudflare, `hinh_ai.py`** trước: FLUX.1 schnell, khoảng 3 giây một ảnh, trong gói miễn phí. Ảnh vuông 1024, chất lượng đủ cho tranh

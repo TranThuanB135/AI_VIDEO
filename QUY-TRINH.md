@@ -72,9 +72,9 @@ hoặc tạo. Chọn nguồn theo loại cảnh:
 |---|---|---|
 | Sản phẩm, sự kiện, người có thật | ảnh, video chính thức tải từ nguồn chính (trang báo chí của hãng, Commons, video demo) khi có | hình AI không được làm bằng chứng cho điều có thật |
 | Giao diện app đúng từng bước (ví dụ menu Facebook) | ảnh chụp trên trang trợ giúp chính thức nếu có, hoặc **mockup vẽ bằng code** (`doc/mockup.py`, `own=True`), chữ do bộ dựng chèn | AI hay viết sai chữ trên giao diện |
-| Mọi cảnh còn lại: minh họa, so sánh, cảnh mở đầu, cảnh tưởng tượng | **hình AI là nguồn chính** (`doc/hinh_ai.py`), được dùng cả ở 3 giây đầu; clip kho miễn phí khi hợp | |
+| Mọi cảnh còn lại: minh họa, so sánh, cảnh mở đầu, cảnh tưởng tượng | **hình AI là nguồn chính** (`doc/hinh_ai.py`), **giống ảnh thật**, chỉ cho **cảnh chung** (tay cầm điện thoại, người ngồi làm việc, phòng máy chủ...); được dùng cả ở 3 giây đầu; clip kho miễn phí khi hợp | cảnh chung thì ảnh AI như thật không sai sự thật; vật, sự kiện, người có thật thì không |
 
-Hình AI: ghi `ai: true` trong `credits.json` (tự động), mặc định kiểu tranh phẳng, không để chữ trong hình AI (chữ do bộ dựng
+Hình AI: ghi `ai: true` trong `credits.json` (tự động), mặc định **giống ảnh thật** (photorealistic, chủ chốt 17/12/2026 chiều), không để chữ trong hình AI (chữ do bộ dựng
 chèn). `check.py` liệt kê mọi hình AI và cảnh vẽ bằng code ở mục GỢI Ý để người duyệt xem.
 
 ## Hình AI (Claude Code gọi được)
@@ -99,11 +99,14 @@ miễn phí tạo được khoảng 20 hình (theo lời chủ, chưa kiểm). *
 **Luật dùng:** xem mục "Hình" ở trên. Hình AI không làm bằng chứng cho sản phẩm hay sự kiện có thật; còn lại dùng thoải mái,
 kể cả 3 giây đầu.
 
-- **Mặc định vẽ kiểu tranh phẳng** (`hinh_ai.py` tự thêm vào mô tả), để người xem không nhầm là ảnh thật.
-- **Nhãn AI khi đăng:** luật Meta 12/2026 bắt bật nhãn "Thông tin về AI" cho hình AI mà người xem có thể tưởng là ảnh thật;
-  thiếu nhãn thì bài bị hạn chế đề xuất tới người chưa theo dõi, mà 96–98% lượt xem của trang đến từ đó. Hình kiểu tranh
-  không thuộc trường hợp này, nên quyết định 10/12 (không bật nhãn) vẫn giữ. Nếu dùng `--anh-that`, `check.py`, `info.txt` và
-  `fbcheck.py` nhắc chủ bật nhãn cho bài đó.
+- **Mặc định giống ảnh thật** (`hinh_ai.py` tự thêm "photorealistic photograph..." vào mô tả; `tao_hinh.py` cũng vậy). Kiểu tranh phẳng chỉ còn là ngoại lệ (`--tranh`).
+- **Chỉ cho cảnh chung:** tay cầm điện thoại, người ngồi làm việc, phòng máy chủ, căn phòng, đồ vật không nhãn hiệu. **Sản phẩm, sự kiện,
+  người có thật** vẫn dùng ảnh chính thức của hãng hoặc báo chí. Không bao giờ dùng ảnh AI như ảnh chụp một vật thật; không tả logo,
+  tên hãng, khuôn mặt người có thật trong mô tả.
+- **Nhãn AI khi đăng (chủ chốt 17/12/2026 chiều, thay quyết định 10/12):** video có hình AI giống ảnh thật thì **BẬT nhãn "Thông tin về AI"**
+  của Facebook khi đăng. Luật Meta 12/2026: thiếu nhãn thì bài bị hạn chế đề xuất tới người chưa theo dõi, mà 96–98% lượt xem của trang
+  đến từ đó. `check.py`, `info.txt` và `fbcheck.py` nhắc bật nhãn. Video chỉ có hình vẽ bằng code, ảnh thật, hoặc hình AI kiểu tranh
+  (`--tranh`) thì không cần.
 
 ## Tệp liên quan
 

@@ -20,7 +20,7 @@ Khóa API đặt trong biến môi trường, KHÔNG ghi vào code hay đẩy l�
 
 Lưu ý khi dựng:
 - Đừng bắt AI viết chữ tiếng Việt trong ảnh; để engine chèn chữ (font Inter) cho chắc dấu.
-- Ảnh Gemini có dấu nước SynthID ẩn. Khi đăng Facebook, bật nhãn "Nội dung AI" cho reel có ảnh AI.
+- Ảnh Gemini có dấu nước SynthID ẩn. Khi đăng Facebook, BẬT nhãn "Thông tin về AI" cho reel có ảnh AI giống thật (luật mới 17/12/2026; chỉ cho cảnh chung).
 """
 import base64
 import io
@@ -43,8 +43,9 @@ SIZE = os.environ.get('GEMINI_IMAGE_SIZE', '2K')
 BATCH_URL = 'https://generativelanguage.googleapis.com/v1beta/'
 FLUX_ENDPOINT = os.environ.get('FLUX_ENDPOINT', 'flux-2-pro')
 
-STYLE = ('Vertical 9:16 illustration for a tech explainer reel. Clean, photorealistic or crisp 3D, '
-         'dark background, strong single subject, no text, no letters, no logos, no watermark. ')
+STYLE = ('Vertical 9:16 photorealistic image for a tech explainer reel. It must look like a real photograph: natural lighting, '
+         'realistic details, strong single subject, generic scene only (no real brand, logo, or real person), '
+         'no text, no letters, no watermark. ')
 
 
 def post(url, body, headers, timeout=180):
@@ -135,7 +136,7 @@ def save(topic, key, raw, model, prompt, maker):
 
     cf = os.path.join(out, 'credits.json')
     credits = json.load(open(cf, encoding='utf-8')) if os.path.exists(cf) else {}
-    credits[key] = dict(title='Ảnh minh họa AI: ' + key, lic='AI-generated', ai=True,
+    credits[key] = dict(title='Ảnh minh họa AI: ' + key, lic='AI-generated', ai=True, trong_nhu_that=True,
                         short='Ảnh minh họa tạo bằng AI (%s)' % maker, model=model,
                         prompt=prompt, w=im.width, h=im.height,
                         date=time.strftime('%Y-%m-%d'))
