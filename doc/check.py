@@ -47,7 +47,7 @@ NUM = re.compile(r'(?<![\w.,])(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?(
 # ── Công thức video viral (13/12/2026): xem tận mắt 5 short công nghệ 3,6–17 triệu lượt xem ──
 # Khung đầu là hành động, không chữ tiêu đề; câu đầu là câu KỂ; 2–3 giây một cảnh; đáp án ở khoảng
 # hai phần ba; sau đó chỉ một cảnh hậu quả và câu kết; chữ trên hình rất ít; số lớn quy ra vật quen.
-HOOK_KINDS = {                         # conf(hook_kind=...): ba kiểu câu mở đã thấy
+HOOK_KINDS = {                         # ĐÃ BỎ 17/12/2026 (không còn kiểm); giữ để đọc reel cũ
     'cam': r'\b(đừng|không nên|cấm|khuyên|không muốn|không cho|bảo)\b',   # lời cấm, rồi làm ngược
     'dau-tien': r'\bđầu tiên\b',                                         # lời hứa "đầu tiên"
     'ban': r'\bbạn\b',                                                    # đặt người xem vào tình huống
@@ -63,7 +63,7 @@ MOVE_MAX = 6.0           # cảnh có chuyển động (đoạn video, hình đ�
 STATIC_MAX = 3.0         # hình đứng yên hẳn (static=True) dài nhất
 STILL_MAX = 1.5          # ảnh tĩnh (img, không tự vẽ) dài nhất, luôn có zoom/lia
 STILL_SHARE = 0.25       # tổng thời gian ảnh tĩnh tối đa 1/4 phim
-ANSWER_SPAN = (0.5, 0.8) # đáp án bắt đầu trong khoảng này của lời đọc (tính theo số từ)
+ANSWER_SPAN = (0.5, 0.8) # ĐÃ BỎ 17/12/2026, không còn kiểm. Cũ: đáp án bắt đầu trong khoảng này của lời đọc (tính theo số từ)
 AFTER_ANSWER_MAX = 3     # sau câu đáp án tối đa 3 câu (không tính thẻ cuối outro)
 HEAD_MAX_WORDS = 4       # tiêu đề beat tối đa 4 tiếng
 PAST = re.compile(r'\b(1\d{3}|20[01]\d|ngày xưa|năm xưa|đời đầu|đời cũ|thập niên|thế kỷ)\b', re.I)
@@ -127,7 +127,6 @@ ENGAGE = re.compile(
     r'bạn có (?:dám|muốn)[^.?!\n]*|chọn [^.?!\n]{1,40} hay [^.?!\n]{1,40})', re.IGNORECASE)
 
 
-THU = re.compile(r'\bthử\b', re.IGNORECASE)
 
 
 def engage_hits(text):
@@ -150,12 +149,8 @@ def bait_rules(S, CONF, title=''):
                     ('"%s"' % last) if ends_with_question(last) else 'câu cuối: "%s"' % last))
     spoken = ' '.join(x['show'] for x in S) + ' ' + ' / '.join(CONF.get('cta') or [])
     hits = engage_hits(spoken)
-    # Luật mời thử (16/12/2026): đề tài cho tự thử (conf cho_thu=True) thì CÂU CUỐI được mời "thử rồi bình luận
-    # kết quả". Chỉ miễn đúng chữ bình luận/comment trong câu cuối có chữ "thử"; chia sẻ, tag, thả tim, bỏ phiếu vẫn chặn.
-    if CONF.get('cho_thu') and sens and THU.search(sens[-1][0]):
-        rest = ' '.join(x['show'] for x in S).replace(sens[-1][0], ' ') + ' ' + ' / '.join(CONF.get('cta') or [])
-        hits = sorted(set(engage_hits(rest)) | {h for h in engage_hits(sens[-1][0])
-                                                 if not re.fullmatch(r'bình luận|comment', h, re.IGNORECASE)})
+    # Chủ chốt 17/12/2026: bỏ ngoại lệ "thử rồi bình luận" (hơn 10 video kết bằng câu hỏi mở để ăn bình luận không hiệu quả).
+    # Không xin bình luận ở bất kỳ đâu; kết theo tình huống, xem ket_rules().
     res.append((not hits, 'lời đọc và thẻ cuối không xin tương tác (bình luận, thả tim, chia sẻ, tag, hỏi có/không)',
                 ', '.join('"%s"' % h for h in hits)))
     if title:
@@ -171,7 +166,7 @@ def bait_rules(S, CONF, title=''):
 # ── Luật 11 (16/12/2026): mỗi câu lời đọc có mức nguồn T / D / S / K trong research.md ──
 # T = đã tự đọc nguồn chính; D = nguồn người khác chuyển lại, chưa đọc lại; S = kết luận suy ra, không nguồn nào nói;
 # K = câu không nêu dữ kiện (dẫn, chốt). Chỉ T và K được qua cổng: D và S phải được nâng lên T (đọc nguồn gốc, hoặc viết lại
-# câu đúng điều nguồn nói) TRƯỚC khi tốn credit giọng đọc. Định dạng và ví dụ: video-ngan/SKILL.md luật 11.
+# câu đúng điều nguồn nói) TRƯỚC khi tốn credit giọng đọc. Định dạng và ví dụ: video-ngan/references/luat-chu-chot.md luật 11.
 LEVEL_OK = ('T', 'K')
 K_MAX_SHARE = 1 / 3      # K không phải kẽ hở: tối đa một phần ba số câu
 GENERIC_PHRASES = ('sự cố lớn', 'ảnh hưởng nghiêm trọng', 'gây sốc', 'gây chấn động', 'sự thật bất ngờ', 'vấn đề nghiêm trọng',
@@ -209,7 +204,7 @@ def nguon_rules(topic, S):
         rows = research_levels(f.read())
     need = sum(1 for _, _, outro in sentences_full(S) if not outro)
     if not rows:
-        return [(False, label, 'research.md chưa có bảng có cột "Mức" (T/D/S/K) cho từng câu: xem SKILL.md luật 11')]
+        return [(False, label, 'research.md chưa có bảng có cột "Mức" (T/D/S/K) cho từng câu: xem video-ngan/references/luat-chu-chot.md luật 11')]
     res = []
     bad = [(c, m) for c, m in rows if m not in 'TDSK' or m == '?']
     if bad:
@@ -283,7 +278,7 @@ def hinh_rules(topic, S):
         rows = research_hinh(f.read())
     sens = [(a, b) for a, b, outro in sentences_full(S) if not outro]
     if not rows or all(r[2] is None for r in rows):
-        return [(label, 'bảng chưa có cột "Hình chứng minh điều gì": mỗi câu ghi từng hình cho thấy điều gì (SKILL.md, luật hình chứng minh)')], []
+        return [(label, 'bảng chưa có cột "Hình chứng minh điều gì": mỗi câu ghi từng hình cho thấy điều gì (video-ngan/references/dung-hinh.md, hình chứng minh)')], []
     if all(r[3] is None for r in rows):
         return [(label, 'bảng chưa có cột "Kết luận hình" (chứng minh / một phần / chung)')], []
     hong, luu = [], []
@@ -384,11 +379,8 @@ def open_rules(S, CONF):
     moving = v0['kind'] in ('clip', 'own') and not v0['static']
     res.append((moving, 'giây 0 là hình đang chuyển động, không phải ảnh tĩnh',
                 '%s (%s)' % (v0['key'] or 'scene.js', 'đứng yên' if v0['static'] else v0['kind'])))
-    b0 = full[0][1] or {}
-    c0 = (b0.get('cuts') or [b0])[0]
-    person = bool(c0.get('nguoi')) and bool(c0.get('clip')) and not c0.get('own')
-    res.append((person, 'giây 0 có mặt hoặc tay người thật (clip quay, cut nguoi=True)',
-                c0.get('clip') or c0.get('img') or 'scene.js'))
+    # 17/12/2026: "giây 0 có tay/mặt người thật" chuyển thành gợi ý (goi_y_rules): luật cứng này đẩy reel mở bằng
+    # clip kho người lạ thay vì chính vật của câu 1 (reel Bluetooth mở bằng tay cầm điện thoại, không thấy biểu tượng).
     starts, t = [], 0.0
     for v in V:
         starts.append(t)
@@ -414,11 +406,7 @@ def payoff_rules(S, CONF):
                 pay or "thiếu conf(payoff_2s='hình hoặc kết quả nào hiện ở giây 0-2')"))
     res.append((V[0]['kind'] in ('clip', 'own') and not V[0]['static'],
                 'hình giây 0-2 là cảnh chuyển động (nơi payoff hiện)', '%s' % (V[0]['key'] or 'scene.js')))
-    last = full[-1][0]
-    if CONF.get('cho_thu'):
-        res.append((bool(THU.search(last)), 'đề tài thử được: câu cuối mời người xem thử (có chữ "thử")', '"%s"' % last))
-    else:
-        res.append((True, 'mời thử: đề tài này không đánh dấu cho_thu (không bắt buộc)', 'đặt conf(cho_thu=True) nếu người xem tự thử được'))
+    # 17/12/2026: bỏ luật mời thử rồi bình luận; kết theo tình huống ở ket_rules().
     return res
 
 
@@ -460,15 +448,9 @@ def viral_rules(S, CONF):
     full = sentences_full(S)
     if not full:
         return res
-    first, b0 = full[0][0], full[0][1]
-    ask = first.rstrip().endswith('?')
-    res.append((not ask or bool(YOU.search(first)), 'câu 1 không phải câu hỏi chung chung',
-                ('câu hỏi phải hỏi về "bạn" hoặc đổi thành câu kể: "%s"' % first) if ask else 'câu kể'))
-    kind = (CONF.get('hook_kind') or '').strip()
-    pat = HOOK_KINDS.get(kind)
-    res.append((bool(pat and re.search(pat, first.lower())), 'câu 1 theo một trong ba kiểu mở',
-                ("hook_kind='%s'" % kind) if pat else "thiếu conf(hook_kind='cam'|'dau-tien'|'ban')"))
-    res.append((not GREETING.search(first), 'câu 1 không chào, không giới thiệu kênh', ''))
+    b0 = full[0][1]
+    # 17/12/2026: bỏ luật "câu 1 theo một trong ba kiểu" (cam / dau-tien / ban): công thức ép câu mở thành câu đố.
+    # Câu hỏi đầu và lời chào chuyển thành gợi ý (goi_y_rules). Xem video-ngan/references/kich-ban-ngan.md.
     if b0 is not None:
         txt = [k for k in ('head', 'kick', 'label') if b0.get(k)]
         res.append((not txt, 'khung đầu không có chữ tiêu đề (beat 1 không head/kick/label)',
@@ -484,17 +466,8 @@ def viral_rules(S, CONF):
     res += open_rules(S, CONF)
     res += shot_rules(S)
 
-    at = int(CONF.get('answer_at') or 0)
-    if 1 <= at <= len(full):
-        tot = sum(spoken_words(a) for a, _, _ in full)
-        before = sum(spoken_words(a) for a, _, _ in full[:at - 1])
-        pos = before / max(1, tot)
-        res.append((ANSWER_SPAN[0] <= pos <= ANSWER_SPAN[1], 'đáp án tới ở khoảng hai phần ba',
-                    'câu %d bắt đầu ở %.0f%% lời đọc (cần %.0f–%.0f%%)'
-                    % (at, 100 * pos, 100 * ANSWER_SPAN[0], 100 * ANSWER_SPAN[1])))
-        after = [a for a, _, o in full[at:] if not o]
-        res.append((1 <= len(after) <= AFTER_ANSWER_MAX, 'sau đáp án: một cảnh hậu quả rồi kết (1–%d câu)'
-                    % AFTER_ANSWER_MAX, '%d câu (không tính thẻ cuối)' % len(after)))
+    # 17/12/2026: bỏ luật "đáp án ở 50–80% lời đọc" và "sau đáp án 1–3 câu": giấu đáp án làm video mơ hồ.
+    # Cách mới: nói câu hỏi của người xem, gỡ lo ngay, rồi đào sâu vì sao (references/kich-ban-ngan.md).
 
     noarch = []
     for i, (a, b, _) in enumerate(full):
@@ -506,6 +479,12 @@ def viral_rules(S, CONF):
     res.append((not noarch, 'nhắc chuyện cũ thì ảnh tư liệu kín khung (archive=True)',
                 ', '.join(noarch) or 'đạt'))
 
+    return res
+
+
+def so_lon_chua_quy(S):
+    """Số lớn chưa quy ra vật quen thuộc (gợi ý, không chặn)."""
+    full = sentences_full(S)
     nocmp = []
     for i, (a, _, _) in enumerate(full):
         for m in BIG.finditer(a):
@@ -519,8 +498,7 @@ def viral_rules(S, CONF):
                 big = False                       # mốc năm, không phải số lớn
             if big and not dong and not COMPARE.search(a):
                 nocmp.append('câu %d: %s' % (i + 1, m.group(0).strip()))
-    res.append((not nocmp, 'số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...)', '; '.join(nocmp) or 'đạt'))
-    return res
+    return nocmp
 
 
 def short_rules(S, CONF):
@@ -532,19 +510,8 @@ def short_rules(S, CONF):
     why = {k: v for k, v in (CONF.get('topic_why') or {}).items() if k in ('sai', 'tin', 'vn') and str(v).strip()}
     res.append((bool(why), 'đề tài qua luật chọn đề tài',
                 ', '.join(sorted(why)) if why else "thiếu conf(topic_why={'sai'|'tin'|'vn': '...'})"))
-    first = sens[0][0]
-    n1 = len(first.split())
-    res.append((n1 < HOOK_MAX_WORDS, 'câu 1 ngắn (dưới %d từ)' % HOOK_MAX_WORDS, '%d từ: "%s"' % (n1, first)))
-    q, at = (CONF.get('hook_q') or '').strip(), int(CONF.get('answer_at') or 0)
-    res.append((bool(q), 'đã ghi người xem thắc mắc gì sau câu 1', q or "thiếu conf(hook_q='...')"))
-    res.append((3 <= at <= len(sens), 'đáp án không lộ ở câu 1-2',
-                'câu %d / %d trả lời' % (at, len(sens)) if at else "thiếu conf(answer_at=<số câu>)"))
-    text = ' '.join(a for a, _ in sens)
-    toks = [m.group(0) for m in NUM.finditer(text)]
-    years = [t for t in toks if re.fullmatch(r'1\d{3}|20\d{2}', t)]
-    nums = [t for t in toks if t not in years]
-    res.append((len(nums) <= MAX_NUMBERS, 'tối đa %d con số' % MAX_NUMBERS, ', '.join(nums) or 'không có'))
-    res.append((len(years) <= MAX_YEARS, 'tối đa %d mốc năm' % MAX_YEARS, ', '.join(years) or 'không có'))
+    q = (CONF.get('hook_q') or '').strip()
+    res.append((bool(q), 'đã ghi câu hỏi của người xem mà video trả lời', q or "thiếu conf(hook_q='...')"))
     V = visuals(S)
     if V:
         tot = sum(v['sec'] for v in V)
@@ -553,7 +520,137 @@ def short_rules(S, CONF):
         own = sorted({v['key'] or '(cảnh tự cắt)' for v in V if v['own']})
         res.append((not own, 'không có hình tự vẽ (own=True), hình chính là ảnh/clip thật',
                     ', '.join(own) or 'không có'))
-    return res + viral_rules(S, CONF)
+    return res + viral_rules(S, CONF) + ket_rules(S, CONF)
+
+
+# ── Kết theo tình huống (chủ chốt 17/12/2026) ──
+# "Kết thúc nên tùy theo tình huống: lưu video về máy nếu thấy hữu ích, hẹn và gặp lại... chứ không phải lúc nào
+# cũng hỏi mở để ăn bình luận. Hơn 10 video rồi có hiệu quả đâu." Máy chỉ kiểm được kiểu đã khai và chữ khóa ở câu cuối.
+KET_KINDS = {
+    'chot': ('nhắc lại kết luận bằng một câu', None),
+    'luu': ('video mẹo, hướng dẫn: mời lưu video lại để làm theo', r'\blưu\b'),
+    'viec': ('một việc người xem làm được ngay', None),
+    'hen': ('hẹn gặp lại hoặc hẹn phần sau (chỉ khi phần sau có thật)', r'(hẹn|gặp lại|phần sau|video sau|tập sau|kỳ sau)'),
+}
+
+
+def ket_rules(S, CONF):
+    """Trả về danh sách (đạt?, nhãn, chi tiết). Dùng chung cho check.py và run.py."""
+    full = sentences_full(S)
+    if not full:
+        return []
+    kind = (CONF.get('ket') or '').strip()
+    res = [(kind in KET_KINDS, 'đã chọn kiểu kết theo tình huống',
+            ('ket=%r: %s' % (kind, KET_KINDS[kind][0])) if kind in KET_KINDS
+            else "thiếu conf(ket='%s')" % "'|'".join(KET_KINDS))]
+    pat = KET_KINDS.get(kind, (None, None))[1]
+    if pat:
+        last = full[-1][0]
+        res.append((bool(re.search(pat, last.lower())), 'câu cuối đúng kiểu kết %r' % kind, '"%s"' % last))
+    return res
+
+
+def goi_y_rules(S, CONF):
+    """Gợi ý (LƯU Ý), KHÔNG chặn, kể cả trong run.py. 17/12/2026: các luật cũ dưới đây là công thức máy móc;
+    giữ để người viết tự cân nhắc, người duyệt (skill duyet-kich-ban) mới là người quyết."""
+    res = []
+    full = sentences_full(S)
+    if not full:
+        return res
+    first = full[0][0]
+    n1 = len(first.split())
+    res.append((n1 < HOOK_MAX_WORDS + 4, 'câu 1 gọn (dưới %d từ)' % (HOOK_MAX_WORDS + 4), '%d từ: "%s"' % (n1, first)))
+    ask = first.rstrip().endswith('?')
+    res.append((not ask or bool(YOU.search(first)), 'câu 1 nếu là câu hỏi thì là câu người xem hay tự hỏi',
+                ('"%s"' % first) if ask else 'câu kể'))
+    res.append((not GREETING.search(first), 'câu 1 không mở bằng lời chào (giọng AI không mặt: lời chào là 1-2 giây trống)',
+                '"%s"' % first))
+    text = ' '.join(a for a, _, _ in full)
+    toks = [m.group(0) for m in NUM.finditer(text)]
+    years = [t for t in toks if re.fullmatch(r'1\d{3}|20\d{2}', t)]
+    nums = [t for t in toks if t not in years]
+    res.append((len(nums) <= MAX_NUMBERS + 2, 'không quá %d con số (mỗi số có lý do ở lại)' % (MAX_NUMBERS + 2),
+                ', '.join(nums) or 'không có'))
+    res.append((len(years) <= MAX_YEARS + 1, 'không quá %d mốc năm' % (MAX_YEARS + 1), ', '.join(years) or 'không có'))
+    nocmp = so_lon_chua_quy(S)
+    res.append((not nocmp, 'số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...)', '; '.join(nocmp) or 'đạt'))
+    V = visuals(S)
+    b0 = full[0][1] or {}
+    c0 = (b0.get('cuts') or [b0])[0]
+    if V:
+        res.append((bool(c0.get('nguoi')) or bool(c0.get('vat')), 'giây 0 là chính vật của câu 1 hoặc người thật đang làm (cut vat=True / nguoi=True)',
+                    c0.get('clip') or c0.get('img') or 'scene.js'))
+    return res
+
+
+# ── Ghi chú giọng từng câu (chủ chốt 17/12/2026: "cách đọc phải có ngữ cảnh") ──
+# kich-ban.md có bảng với cột "Giọng": mỗi câu một dòng, ghi cảm xúc, chỗ ngắt, chữ nhấn. Ghi chú nào truyền được
+# vào 11max thì đã viết vào script.py (dấu ngắt <#0.4#> trong say, shot(cam=...)); phần còn lại là ghi chú cho người nghe duyệt.
+def giong_rows(text):
+    """Đọc bảng có cột "Giọng" trong kich-ban.md. Trả về [(ô đầu, ô giọng)]."""
+    rows, col = [], None
+    for ln in (text or '').splitlines():
+        if not ln.lstrip().startswith('|'):
+            col = None
+            continue
+        cells = [c.strip() for c in ln.strip().strip('|').split('|')]
+        plain = [re.sub(r'[*`]', '', c).strip().lower() for c in cells]
+        if col is None:
+            if 'giọng' in plain:
+                col = plain.index('giọng')
+            continue
+        if re.fullmatch(r'[-: ]*', ''.join(cells)):
+            continue
+        rows.append((cells[0][:40], cells[col] if col < len(cells) else ''))
+    return rows
+
+
+def giong_rules(topic, S, CONF):
+    """Trả về danh sách (đạt?, nhãn, chi tiết). Dùng chung cho check.py và run.py (chặn trước khi tốn credit)."""
+    label = 'kich-ban.md: mỗi câu có ghi chú giọng (cảm xúc, ngắt, nhấn)'
+    path = os.path.join(topic, 'kich-ban.md')
+    if not os.path.exists(path):
+        return [(False, label, 'thiếu kich-ban.md (skill duyet-kich-ban, mục "Khuôn kich-ban.md")')]
+    with io.open(path, encoding='utf-8-sig') as f:
+        rows = giong_rows(f.read())
+    need = len(sentences_full(S))
+    if not rows:
+        return [(False, label, 'kich-ban.md chưa có bảng có cột "Giọng"')]
+    empty = [c for c, g in rows if len(re.findall(r'\w+', g)) < 2]
+    res = [(len(rows) >= need, 'kich-ban.md: đủ dòng cho mọi câu (cả thẻ cuối)', '%d dòng / %d câu' % (len(rows), need)),
+           (not empty, label, ('câu thiếu ghi chú: ' + '; '.join(empty[:8])) if empty else '%d câu' % len(rows))]
+    bad = sorted({x.get('cam') for x in S if x.get('cam')} - set(__import__('docfilm').GIONG_CAM))
+    res.append((not bad, 'cảm xúc giọng hợp lệ (shot cam=...)', ', '.join(bad) or 'đạt'))
+    return res
+
+
+# ── Duyệt tổng thể trước khi gen giọng (chủ chốt 17/12/2026: "review tổng thể trước khi gen giọng và gen video chính") ──
+# duyet.md do skill duyet-kich-ban viết. Gen giọng chỉ chạy khi: người duyệt kết luận ĐẠT, CHỦ đã duyệt (ghi ngày và lời chủ),
+# và mã kịch bản trong duyet.md khớp lời đọc hiện tại (sửa một chữ sau khi duyệt là phải duyệt lại).
+def kich_ban_ma(S):
+    import hashlib
+    raw = '\n'.join(x['say'] for x in S)
+    return hashlib.sha256(raw.encode('utf-8')).hexdigest()[:10]
+
+
+def duyet_rules(topic, S):
+    """Trả về danh sách (đạt?, nhãn, chi tiết). run.py chặn bước giọng nếu chưa đạt; check.py chỉ nhắc."""
+    path = os.path.join(topic, 'duyet.md')
+    ma = kich_ban_ma(S)
+    if not os.path.exists(path):
+        return [(False, 'đã duyệt tổng thể kịch bản (duyet.md)', 'thiếu duyet.md; mã kịch bản hiện tại: %s' % ma)]
+    with io.open(path, encoding='utf-8-sig') as f:
+        t = f.read()
+    m = re.search(r'Mã kịch bản:\s*`?([0-9a-f]{6,})', t)
+    ok_review = bool(re.search(r'Kết luận:\s*\**\s*ĐẠT', t))
+    chu = re.search(r'Chủ duyệt:\s*(.+)', t)
+    chu_ok = bool(chu) and len(re.findall(r'\w+', re.sub(r'(chưa|\.\.\.|…)', '', chu.group(1), flags=re.I))) >= 3
+    return [
+        (bool(m) and m.group(1) == ma, 'duyet.md đúng với lời đọc hiện tại (mã kịch bản)',
+         'duyet.md: %s, hiện tại: %s' % (m.group(1) if m else 'không có mã', ma)),
+        (ok_review, 'người duyệt kết luận ĐẠT (duyet.md)', '' if ok_review else 'chưa có dòng "Kết luận: ĐẠT"'),
+        (chu_ok, 'chủ đã duyệt kịch bản (dòng "Chủ duyệt:" có ngày và lời chủ)', chu.group(1).strip() if chu else 'thiếu dòng "Chủ duyệt:"'),
+    ]
 
 
 def voice_rule(CONF):
@@ -586,7 +683,7 @@ def check_script(topic):
            % (len(S), n_say, n_say / wpm, CONF['rate']))
 
     # Số trong lời đọc phải viết bằng chữ, không thì máy đọc sai
-    digits = [i for i, x in enumerate(S) if re.search(r'\d', x['say'])]
+    digits = [i for i, x in enumerate(S) if re.search(r'\d', docfilm.bo_ngat(x['say']))]
     ck(not digits, 'lời đọc không còn chữ số',
        '' if not digits else 'mục %s còn chữ số trong say=' % digits)
 
@@ -621,6 +718,15 @@ def check_script(topic):
         print('\n== LUẬT VIDEO NGẮN ==')
         for good, label, detail in short_rules(S, CONF):
             ck(good, label, detail)
+        print('\n== GỢI Ý (không chặn; người duyệt quyết) ==')
+        for good, label, detail in goi_y_rules(S, CONF):
+            warn(good, label, detail)
+        print('\n== GIỌNG VÀ DUYỆT (17/12/2026) ==')
+        for good, label, detail in giong_rules(topic, S, CONF):
+            ck(good, label, detail)
+        for good, label, detail in duyet_rules(topic, S):
+            warn(good, label, detail + ' (run.py chặn bước giọng nếu chưa đạt)')
+        print('  mã kịch bản hiện tại: %s' % kich_ban_ma(S))
 
     has_outro = any(x['type'] == 'outro' for x in S)
     ck(has_outro, 'có thẻ cuối (câu chốt)', '' if has_outro else 'thiếu outro()')

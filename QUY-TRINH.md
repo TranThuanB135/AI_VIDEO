@@ -1,0 +1,86 @@
+# Quy trình làm reel Dealy (17/12/2026)
+
+Thay cách làm cũ (viết theo công thức, máy kiểm đếm chữ, gen giọng rồi mới thấy nội dung yếu). Ba thay đổi chính, theo lời chủ:
+
+1. **Viết là việc quan trọng nhất.** Học cách nói từ video thật (mẫu đầu: Duy Luân), không viết theo công thức.
+2. **Duyệt tổng thể trước khi gen giọng và dựng bản chính.** Bắt lỗi mơ hồ từng câu. Gen giọng chỉ sau khi chủ duyệt.
+3. **Kết theo tình huống**, không hỏi mở để kéo bình luận. **Cách đọc có ngữ cảnh**: mỗi câu có ghi chú giọng.
+
+## Ai làm gì
+
+| Vai | Làm |
+|---|---|
+| **Claude trên mây** (kênh chat của chủ) | Soạn nội dung: chọn góc kể, viết kịch bản và ghi chú giọng. Duyệt kịch bản (skill `duyet-kich-ban`). Duyệt bản dựng thử bằng khung hình. |
+| **Claude Code trên máy chủ** (`D:\AI_VIDEO`) | Điều tra nguồn, tìm và tải hình thật, tạo hình AI minh họa (`doc/hinh_ai.py`), dựng nháp, gen giọng, dựng bản chính, kiểm `check.py` và `fbcheck.py`. |
+| **Chủ dự án** | Duyệt kịch bản và credit **một lần**. Nghe và xem bản cuối (Claude không nghe được âm thanh). Đăng. |
+
+## Các bước
+
+| # | Bước | Ai | Ra cái gì | Chặn bởi |
+|---|---|---|---|---|
+| 1 | Chọn đề tài: có câu hỏi thật của người xem, có hình thật của chính đề tài | mây + máy | `conf(topic_why=...)`, mục "Hình thật" trong `research.md` | `check.py` |
+| 2 | Nghiên cứu: mỗi câu định nói có nguồn chính mức T | máy | `research.md` (bảng Mức, nguồn, hình chứng minh) | `check.py`, `run.py` |
+| 3 | Viết kịch bản theo tám kỹ thuật, chọn kiểu kết, ghi chú giọng từng câu | mây | `kich-ban.md`, `script.py`, `title.txt` | `check.py` |
+| 4 | Kiểm kỹ thuật | máy | `check.py` không còn HỎNG; in **mã kịch bản** | |
+| 5 | **Duyệt tổng thể**: đọc cả bài như người lạ, rồi từng câu bắt lỗi mơ hồ | mây (phiên khác người viết) | `duyet.md`, Kết luận ĐẠT hoặc SỬA | `run.py` |
+| 6 | Gửi chủ một lần: lời đọc đánh số, cột giọng, tiêu đề, credit ước tính | mây | dòng "Chủ duyệt:" trong `duyet.md` | `run.py` |
+| 7 | Hình: tải hình thật, tạo hình AI minh họa nếu cần, dựng nháp không tiếng | máy | `assets/`, `nhap.mp4` (`preview.py --video`, không tốn credit) | |
+| 8 | Gen giọng 11max | máy | giọng đọc | `run.py` chặn nếu mã kịch bản lệch, chưa ĐẠT, chủ chưa duyệt |
+| 9 | Dựng bản chính, `check.py`, `fbcheck.py`, giao | máy | `output/<chu-de>-<ngày>/` | |
+| 10 | Chủ nghe, xem, đăng; 48 giờ sau ghi số liệu vào `VIDEOS.md` | chủ | | |
+
+Sửa kịch bản sau bước 5 (dù một chữ) thì mã kịch bản đổi: quay lại bước 5. Không đăng hay lên lịch Facebook thay chủ.
+
+## Viết kịch bản
+
+Chi tiết: `.claude/skills/video-ngan/references/kich-ban-ngan.md`. Tóm tắt tám kỹ thuật:
+
+1. Mở bằng câu hỏi của người xem, gỡ lo ngay.
+2. Đi từ chỗ người xem bực.
+3. Một hình ảnh so sánh cho cả khái niệm.
+4. Khoảnh khắc người xem tự nhận ra ("bạn đã xài rồi mà không để ý").
+5. Số liệu từ việc làm thật.
+6. Dám cãi ý quen thuộc rồi chốt rõ phe.
+7. Một lý do bất ngờ.
+8. Kết bằng nhắc lại kết luận một câu.
+
+Kiểu kết (`conf(ket=...)`): `chot` nhắc kết luận, `luu` mời lưu video mẹo để làm theo, `viec` một việc làm ngay, `hen` hẹn phần
+sau khi phần sau có thật. Không hỏi mở, không xin bình luận.
+
+Giọng: ghi chú cảm xúc, ngắt, nhấn trong `kich-ban.md`. Truyền vào 11max được: dấu ngắt `<#0.4#>` trong lời đọc, và cảm xúc
+`shot(cam='surprised')` (chưa biết 11max có chuyển tiếp cảm xúc không: thử một câu ngắn có chủ duyệt trước).
+
+## Máy kiểm gì (sau khi rà lại 17/12/2026)
+
+| Loại | Luật |
+|---|---|
+| **Vẫn chặn** (kỹ thuật, quyết định của chủ) | đề tài có lý do; có câu hỏi người xem (`hook_q`); hình thật, không hình tự vẽ; nhịp cắt 1,5–2 giây, đủ hình khác nhau, không lặp hình, ảnh tĩnh ngắn; giây 0 là hình chuyển động; khung đầu không chữ tiêu đề; chuyện cũ có ảnh tư liệu; mỗi câu nguồn mức T và hình chứng minh; không câu mồi tương tác; chú thích 10–380 ký tự; giọng 11max; lời đọc không chữ số |
+| **Mới chặn** | kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, chủ duyệt, mã khớp (chặn bước giọng và dựng) |
+| **Thành gợi ý** (in LƯU Ý, người duyệt quyết) | câu 1 ngắn; câu 1 không chào; câu hỏi đầu là câu người xem hay hỏi; số con số và mốc năm; số lớn quy ra vật quen; giây 0 là chính vật hoặc người thật; payoff 2 giây đầu |
+| **Đã bỏ** | câu 1 theo ba kiểu (cam / dau-tien / ban); đáp án ở 50–80% lời đọc; đáp án không lộ ở câu 1–2; sau đáp án 1–3 câu; ngoại lệ "mời thử rồi bình luận"; thẻ cuối mặc định "Bạn nghĩ sao?" và dòng mời bình luận |
+
+Lý do bỏ: các luật này ép mọi bài vào một công thức (giấu đáp án, câu đố đầu bài, câu hỏi cuối bài). Kết quả là bài mơ hồ, câu giờ,
+và kết bằng câu hỏi không ai trả lời. Máy không biết câu có rõ hay không; việc đó giao cho bước duyệt.
+
+## Hình AI (Claude Code gọi được)
+
+Chủ hỏi: AI nào làm hình tốt, rẻ, Claude Code gọi được. Đề xuất:
+
+| Công cụ | Giá | Claude Code gọi thế nào | Ghi chú |
+|---|---|---|---|
+| **FLUX.1 [schnell] trên Cloudflare Workers AI** (đề xuất) | 10.000 neuron miễn phí mỗi ngày; theo bảng giá, một ảnh 4 bước khoảng 60 neuron, tức khoảng 150 ảnh/ngày không mất tiền (ước tính, chưa đo). Vượt thì 0,011 USD cho 1.000 neuron | `python doc/hinh_ai.py ../<chu-de> <khoa> "<mô tả tiếng Anh>"`, khóa ở `Keys/cloudflare.txt` | Mô hình giấy phép Apache-2.0. Ảnh vuông, engine tự cắt dọc. Chất lượng khá, chữ trong ảnh hay sai |
+| Gemini "Nano Banana 2.1" (Google AI API) | khoảng 0,034 USD một ảnh 1K (bảng giá Google), không có gói miễn phí | gọi API bằng khóa Google AI Studio (chưa viết công cụ) | Đẹp hơn, sửa ảnh theo lời được. Chỉ khi cần và chủ duyệt chi |
+
+Cần chủ làm một lần: tạo tài khoản Cloudflare miễn phí, tạo API token chỉ có quyền Workers AI, ghi vào `Keys/cloudflare.txt`
+(dòng `Account: ...` và `Token: ...`). `hinh_ai.py` chưa chạy thử thật.
+
+**Luật dùng (đề xuất, chờ chủ chốt):** hình AI chỉ để **minh họa khái niệm** (hình so sánh như "bộ não, tay chân", cảnh tưởng
+tượng). **Không** dùng làm bằng chứng cho sản phẩm hay sự kiện có thật: chỗ đó vẫn phải là hình thật (luật 16/12/2026). Mỗi ảnh
+AI được ghi `ai: true` trong `assets/credits.json` để người duyệt thấy.
+
+## Tệp liên quan
+
+- `.claude/skills/video-ngan/SKILL.md`: skill làm reel (đã viết lại).
+- `.claude/skills/video-ngan/references/kich-ban-ngan.md`: cách viết.
+- `.claude/skills/duyet-kich-ban/SKILL.md`: cách duyệt.
+- `.claude/skills/video-ngan/references/luat-chu-chot.md`, `dung-hinh.md`: luật cũ còn hiệu lực và kỹ thuật hình.

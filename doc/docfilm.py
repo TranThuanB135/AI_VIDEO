@@ -23,6 +23,7 @@ Quy ước quan trọng:
 """
 import importlib.util
 import os
+import re
 import sys
 
 S = []
@@ -48,8 +49,9 @@ CONF = dict(
     brand='',                      # tên hiển thị ở thẻ cuối
     site='',                       # địa chỉ web ở thẻ cuối
     logo='',                       # tên file logo trong assets/ (svg hoặc png), để trống thì không hiện
-    # Thẻ cuối: chỉ mời trả lời câu hỏi, KHÔNG xin thích/chia sẻ (tối đa 3 dòng)
-    cta=['Viết câu trả lời của bạn ở phần bình luận'],
+    # Thẻ cuối: tối đa 3 dòng chữ. Mặc định để trống (chủ chốt 17/12/2026: không kết bằng câu hỏi mở,
+    # không xin bình luận). Dòng nào thêm vào phải hợp với kiểu kết `ket` bên dưới.
+    cta=[],
     follow='THEO DÕI KÊNH',        # chữ trên nút theo dõi
     min_width=900,                 # ảnh nhỏ hơn thế này thì loại khi tải
     # ── Chỉ cho video ngắn (kind='short'), check.py và run.py chặn nếu thiếu ──
@@ -57,9 +59,9 @@ CONF = dict(
     #   sai = người xem đang làm sai gì với máy của họ; tin = tin tức tuần này nhắc tới;
     #   vn  = chuyện đang xảy ra ở Việt Nam.
     topic_why={},
-    hook_q='',                     # người xem thắc mắc gì ngay sau câu 1
-    answer_at=0,                   # câu số mấy (đếm từ 1, cả video) trả lời thắc mắc đó; phải >= 3
-    hook_kind='',                  # kiểu câu mở (13/12/2026): 'cam' lời cấm rồi làm ngược, 'dau-tien', 'ban' đặt người xem vào tình huống
+    hook_q='',                     # câu hỏi của người xem mà video trả lời (nói bằng lời người xem)
+    answer_at=0,                   # ĐÃ BỎ 17/12/2026 (không còn kiểm), giữ để reel cũ chạy được
+    hook_kind='',                  # ĐÃ BỎ 17/12/2026 (không còn kiểm), giữ để reel cũ chạy được
     # 3 giây đầu (13/12/2026): vì sao người xem dừng lướt. 'dang-xay-ra' việc đang diễn ra chưa biết kết cục,
     # 'chuyen-cua-ban' chuyện của chính người xem / sợ thiệt, 'canh-la' cảnh lạ trước mắt,
     # 'doan' người xem được đoán hoặc tự xếp hạng, 'loi-ich' thấy lợi ích ngay trong 3 giây.
@@ -68,10 +70,24 @@ CONF = dict(
     # Luật payoff 2 giây đầu (16/12/2026): kết quả hoặc hình đáng xem nhất của video phải hiện trong 2 giây đầu,
     # không để dành tới cuối. Tả bằng lời: hình/kết quả nào, hiện ở giây mấy.
     payoff_2s='',
-    # Luật mời thử (16/12/2026): đề tài cho người xem tự thử trên máy của mình thì câu cuối mời họ thử rồi
-    # bình luận kết quả. Đặt True chỉ khi đề tài thật sự thử được; khi đó câu cuối phải có chữ "thử".
-    cho_thu=False,
+    cho_thu=False,                 # ĐÃ BỎ 17/12/2026 (luật mời thử rồi bình luận), giữ để reel cũ chạy được
+    # ── Quy trình 17/12/2026 (video-ngan/SKILL.md, skill duyet-kich-ban) ──
+    # Kiểu kết, chọn theo tình huống, KHÔNG kết bằng câu hỏi mở:
+    #   'chot' nhắc lại kết luận bằng một câu; 'luu' video mẹo/hướng dẫn: mời lưu video lại để làm theo;
+    #   'viec' một việc người xem làm được ngay; 'hen' hẹn gặp lại hoặc hẹn phần sau (chỉ khi phần sau có thật).
+    ket='',
 )
+
+# Cảm xúc giọng của MiniMax speech-2.8 (gửi qua 11max trong voice_settings.emotion). `whisper` không có ở 2.8.
+# CHƯA thử trên 11max: lần đầu dùng thì thử một câu ngắn (có chủ duyệt credit) xem 11max có chuyển tiếp không.
+GIONG_CAM = ('happy', 'sad', 'angry', 'fearful', 'disgusted', 'surprised', 'calm', 'fluent')
+PAUSE = re.compile(r'\s*<#\d+(?:\.\d{1,2})?#>\s*')
+
+
+def bo_ngat(text):
+    """Bỏ dấu ngắt giọng <#0.4#> khỏi chữ hiện (phụ đề). Dấu ngắt chỉ dành cho lời đọc."""
+    return PAUSE.sub(' ', text or '').strip()
+
 
 
 def conf(**kw):
@@ -86,9 +102,9 @@ def media(d):
     MEDIA.update(d)
 
 
-def card(kind, ch, say, title='', kicker='', sub='', era='', media=None, year_pos=None, show=None):
+def card(kind, ch, say, title='', kicker='', sub='', era='', media=None, year_pos=None, show=None, cam=''):
     """Thẻ toàn màn hình: kind = 'title' (mở đầu) | 'chapter' (thẻ chương) | 'outro' (kêu gọi)."""
-    S.append(dict(type=kind, ch=ch, say=say, show=show or say, title=title, kicker=kicker,
+    S.append(dict(type=kind, ch=ch, say=say, show=show or bo_ngat(say), title=title, kicker=kicker, cam=cam,
                   sub=sub, era=era, media=media or [],
                   year_pos=year_pos if year_pos is not None else CONF['era'][0],
                   chlabel=''))   # load() điền 'GIAI ĐOẠN x / tổng'
@@ -113,7 +129,7 @@ def _beat_clips(beats):
     return list(dict.fromkeys(keys))
 
 
-def shot(say, fx='', media=None, show=None, year_pos=None, beats=None):
+def shot(say, fx='', media=None, show=None, year_pos=None, beats=None, cam=''):
     """Một cảnh của VIDEO NGẮN — dùng với conf(kind='short').
 
     Khác `sc()`: không có nhãn hiện vật, không khối dữ kiện, không nhãn giai đoạn.
@@ -134,22 +150,29 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None):
               Chữ của beat (head/kick/label) đứng suốt câu, không nhảy lại ở mỗi cut.
             Beat cũng nhận clip='khoa' thay cho img khi cả câu chỉ một đoạn video.
             Beat đầu không có `head`/`kick`/`label`: khung đầu là hành động, không chữ tiêu đề.
+
+    Giọng (17/12/2026): trong `say` được chèn dấu ngắt <#0.4#> (giây, 0.01–99.99, không đặt hai dấu liền nhau);
+    phụ đề tự bỏ dấu này. `cam=` là cảm xúc của cả mục (xem GIONG_CAM); muốn đổi cảm xúc giữa bài thì tách
+    thành nhiều shot(). Ghi chú giọng từng câu nằm ở kich-ban.md (skill duyet-kich-ban).
     """
     if beats:
         fx, media = 'reel', _beat_media(beats)
     S.append(dict(type='scene', ch=0, chlabel='', year='', name='', note='',
-                  say=say, show=show or say, facts=[], media=media or [], fx=fx,
+                  say=say, show=show or bo_ngat(say), facts=[], media=media or [], fx=fx, cam=cam,
                   year_pos=year_pos if year_pos is not None else CONF['era'][0]))
     if beats:
         S[-1]['beats'] = beats
         S[-1]['clips'] = _beat_clips(beats)
 
 
-def outro(say, title='Bạn nghĩ sao?', kicker='CẢM ƠN BẠN ĐÃ XEM', sub='', media=None, show=None, beats=None):
-    """Thẻ cuối. Video ngắn: kết bằng câu chốt, KHÔNG hỏi người xem hay xin bình luận (check.py chặn).
+def outro(say, title=None, kicker='CẢM ƠN BẠN ĐÃ XEM', sub='', media=None, show=None, beats=None, cam=''):
+    """Thẻ cuối. Kết theo kiểu conf(ket=...), KHÔNG hỏi người xem hay xin bình luận (check.py chặn).
+    Video ngắn mặc định không có chữ tiêu đề trên thẻ cuối (trước 17/12/2026 mặc định là "Bạn nghĩ sao?").
     Nội dung nút và dòng chữ lấy từ conf(cta=..., follow=...)."""
+    if title is None:
+        title = '' if CONF.get('kind') == 'short' else 'Cảm ơn bạn đã xem'
     card('outro', 0, say, title=title, kicker=kicker, sub=sub, era=CONF.get('site', ''),
-         media=_beat_media(beats) if beats else media, year_pos=CONF['era'][1], show=show)
+         media=_beat_media(beats) if beats else media, year_pos=CONF['era'][1], show=show, cam=cam)
     if beats:
         S[-1].update(beats=beats, fx='reel', clips=_beat_clips(beats))
 

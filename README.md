@@ -14,6 +14,11 @@ Mỗi phim là một **chủ đề** (một thư mục), dùng chung một **eng
 | `assets/` | Ảnh thương hiệu Facebook (avatar, ảnh bìa trang) — **không liên quan tới video tài liệu**, đừng nhầm với `assets/` bên trong mỗi chủ đề (đó là ảnh tư liệu Commons) |
 | `reference/` *(không theo git)* | Tư liệu tham khảo nhịp điệu/giọng đọc dùng một lần, không phải sản phẩm |
 
+## Làm reel mới (quy trình 17/12/2026)
+
+Đọc [QUY-TRINH.md](QUY-TRINH.md): viết kịch bản (skill `video-ngan`), duyệt tổng thể (skill `duyet-kich-ban`),
+chủ duyệt, rồi mới gen giọng và dựng. Hình AI minh họa: `doc/hinh_ai.py`.
+
 ## Làm phim mới
 
 1. Đọc skill `.claude/skills/phim-tai-lieu/SKILL.md`.

@@ -53,10 +53,15 @@ def _body(text, conf):
     parts = conf['voice'].split(':')
     if len(parts) != 3 or not parts[1] or not re.fullmatch(r'[0-9A-Za-z_\-]+', parts[2]):
         raise TtsError("voice phải có dạng '11max:<provider>:<voice_id>'")
+    vs = dict(speed=conf['tts_speed'], pitch=0, vol=1.0)
+    # Cảm xúc giọng (17/12/2026, shot(cam=...)): chỉ thêm khi có, để bộ nhớ của các mục cũ không đổi băm.
+    # MiniMax gọi trường này là voice_setting.emotion; CHƯA biết 11max có chuyển tiếp không.
+    if conf.get('tts_emotion'):
+        vs['emotion'] = conf['tts_emotion']
     return parts[2], dict(
         text=text, provider=parts[1], model_id=conf['tts_model'], language_code='Vietnamese',
         export_transcript=True,
-        voice_settings=dict(speed=conf['tts_speed'], pitch=0, vol=1.0))
+        voice_settings=vs)
 
 
 def _hash(voice_id, body):
@@ -216,11 +221,12 @@ def _paths(topic, voice_id, body):
     return base + '.mp3', base + '.srt', base + '.json'
 
 
-def preflight(texts, conf, topic):
-    """Tính trước số credit cần cho những đoạn CHƯA có, để không dừng giữa chừng vì thiếu tiền."""
+def preflight(texts, conf, topic, confs=None):
+    """Tính trước số credit cần cho những đoạn CHƯA có, để không dừng giữa chừng vì thiếu tiền.
+    confs: thiết lập riêng của từng đoạn (ví dụ có cảm xúc giọng), cùng thứ tự với texts."""
     need = 0.0
-    for text in texts:
-        voice_id, body = _body(text, conf)
+    for i, text in enumerate(texts):
+        voice_id, body = _body(text, confs[i] if confs else conf)
         mp3, srt, st = _paths(topic, voice_id, body)
         if not (os.path.exists(mp3) and os.path.exists(srt)) and not os.path.exists(st):
             need += len(text) * CREDIT_PER_CHAR
