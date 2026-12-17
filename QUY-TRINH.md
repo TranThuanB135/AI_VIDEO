@@ -18,18 +18,19 @@ Thay cách làm cũ (viết theo công thức, máy kiểm đếm chữ, gen gi�
 
 | # | Bước | Ai | Ra cái gì | Chặn bởi |
 |---|---|---|---|---|
-| 1 | Chọn đề tài: có câu hỏi thật của người xem, có hình thật của chính đề tài | mây + máy | `conf(topic_why=...)`, mục "Hình thật" trong `research.md` | `check.py` |
+| 0 | **Duyệt đề tài trước khi viết**: người xem Việt có quan tâm, câu bất ngờ, hình thật cho 3 giây đầu, ai đã làm và mình khác ở đâu, dạng và độ dài so với số liệu trang | mây | `de-tai.md`, Kết luận đề tài ĐẠT hoặc BỎ | `check.py`, `run.py` |
+| 1 | Chốt đề tài: có câu hỏi thật của người xem, có hình thật của chính đề tài | mây + máy | `conf(topic_why=...)`, mục "Hình thật" trong `research.md` | `check.py` |
 | 2 | Nghiên cứu: mỗi câu định nói có nguồn chính mức T | máy | `research.md` (bảng Mức, nguồn, hình chứng minh) | `check.py`, `run.py` |
 | 3 | Viết kịch bản theo tám kỹ thuật, chọn kiểu kết, ghi chú giọng từng câu | mây | `kich-ban.md`, `script.py`, `title.txt` | `check.py` |
 | 4 | Kiểm kỹ thuật | máy | `check.py` không còn HỎNG; in **mã kịch bản** | |
-| 5 | **Duyệt tổng thể**: đọc cả bài như người lạ, rồi từng câu bắt lỗi mơ hồ | mây (phiên khác người viết) | `duyet.md`, Kết luận ĐẠT hoặc SỬA | `run.py` |
+| 5 | **Duyệt tổng thể**: đọc cả bài như người lạ, kiểm riêng 3 giây đầu (câu 1, chữ, hình ở 0,1s/1,5s/3s), so với số liệu thật của trang, rồi từng câu bắt lỗi mơ hồ | mây (phiên khác người viết) | `duyet.md`, Kết luận ĐẠT hoặc SỬA | `run.py` |
 | 6 | Gửi chủ một lần: lời đọc đánh số, cột giọng, tiêu đề, credit ước tính | mây | dòng "Chủ duyệt:" trong `duyet.md` | `run.py` |
 | 7 | Hình: tải hình thật, tạo hình AI minh họa nếu cần, dựng nháp không tiếng | máy | `assets/`, `nhap.mp4` (`preview.py --video`, không tốn credit) | |
 | 8 | Gen giọng 11max | máy | giọng đọc | `run.py` chặn nếu mã kịch bản lệch, chưa ĐẠT, chủ chưa duyệt |
 | 9 | Dựng bản chính, `check.py`, `fbcheck.py`, giao | máy | `output/<chu-de>-<ngày>/` | |
-| 10 | Chủ nghe, xem, đăng; 48 giờ sau ghi số liệu vào `VIDEOS.md` | chủ | | |
+| 10 | Chủ nghe, xem, đăng; 48 giờ sau gửi ảnh số liệu, Claude ghi vào `VIDEOS.md` và `duyet-kich-ban/references/so-lieu-trang.md` | chủ + mây | | |
 
-Sửa kịch bản sau bước 5 (dù một chữ) thì mã kịch bản đổi: quay lại bước 5. Không đăng hay lên lịch Facebook thay chủ.
+Đề tài không qua bước 0 thì không viết. Sửa kịch bản sau bước 5 (dù một chữ) thì mã kịch bản đổi: quay lại bước 5. Không đăng hay lên lịch Facebook thay chủ.
 
 ## Viết kịch bản
 
@@ -55,7 +56,7 @@ Giọng: ghi chú cảm xúc, ngắt, nhấn trong `kich-ban.md`. Truyền vào 
 | Loại | Luật |
 |---|---|
 | **Vẫn chặn** (kỹ thuật, quyết định của chủ) | đề tài có lý do; có câu hỏi người xem (`hook_q`); hình thật, không hình tự vẽ; nhịp cắt 1,5–2 giây, đủ hình khác nhau, không lặp hình, ảnh tĩnh ngắn; giây 0 là hình chuyển động; khung đầu không chữ tiêu đề; chuyện cũ có ảnh tư liệu; mỗi câu nguồn mức T và hình chứng minh; không câu mồi tương tác; chú thích 10–380 ký tự; giọng 11max; lời đọc không chữ số |
-| **Mới chặn** | kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, chủ duyệt, mã khớp (chặn bước giọng và dựng) |
+| **Mới chặn** | `de-tai.md` có "Kết luận đề tài: ĐẠT"; kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, có mục "3 giây đầu" và "So với số liệu", chủ duyệt, mã khớp (chặn bước giọng và dựng) |
 | **Thành gợi ý** (in LƯU Ý, người duyệt quyết) | câu 1 ngắn; câu 1 không chào; câu hỏi đầu là câu người xem hay hỏi; số con số và mốc năm; số lớn quy ra vật quen; giây 0 là chính vật hoặc người thật; payoff 2 giây đầu |
 | **Đã bỏ** | câu 1 theo ba kiểu (cam / dau-tien / ban); đáp án ở 50–80% lời đọc; đáp án không lộ ở câu 1–2; sau đáp án 1–3 câu; ngoại lệ "mời thử rồi bình luận"; thẻ cuối mặc định "Bạn nghĩ sao?" và dòng mời bình luận |
 
@@ -82,5 +83,6 @@ AI được ghi `ai: true` trong `assets/credits.json` để người duyệt th
 
 - `.claude/skills/video-ngan/SKILL.md`: skill làm reel (đã viết lại).
 - `.claude/skills/video-ngan/references/kich-ban-ngan.md`: cách viết.
-- `.claude/skills/duyet-kich-ban/SKILL.md`: cách duyệt.
+- `.claude/skills/duyet-kich-ban/SKILL.md`: cách duyệt (đề tài, 3 giây đầu, số liệu, từng câu).
+- `.claude/skills/duyet-kich-ban/references/so-lieu-trang.md`: số liệu thật của trang (ngày đọc, nguồn, cách cập nhật).
 - `.claude/skills/video-ngan/references/luat-chu-chot.md`, `dung-hinh.md`: luật cũ còn hiệu lực và kỹ thuật hình.

@@ -113,7 +113,8 @@ def preflight(topic, scenes, conf):
         errors += ['%s: %s' % x for x in hinh_rules(topic, scenes)[0]]
         # 17/12/2026: ghi chú giọng từng câu, rồi duyệt tổng thể (người duyệt ĐẠT + chủ duyệt, đúng mã kịch bản)
         # TRƯỚC khi gen giọng và dựng bản chính. Xem skill duyet-kich-ban.
-        from check import giong_rules, duyet_rules
+        from check import giong_rules, duyet_rules, de_tai_rules
+        errors += ['%s: %s' % (label, detail) for good, label, detail in de_tai_rules(topic) if not good]
         errors += ['%s: %s' % (label, detail) for good, label, detail in giong_rules(topic, scenes, conf) if not good]
         errors += ['%s: %s' % (label, detail) for good, label, detail in duyet_rules(topic, scenes) if not good]
     if errors:

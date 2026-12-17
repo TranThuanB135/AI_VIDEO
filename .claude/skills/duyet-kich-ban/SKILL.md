@@ -1,6 +1,6 @@
 ---
 name: duyet-kich-ban
-description: Duyệt tổng thể kịch bản reel Dealy TRƯỚC khi gen giọng 11max và dựng bản chính. Đọc từng câu bắt lỗi mơ hồ (ai, cái gì, ở đâu, bằng cách nào; có nguồn không; làm theo được ngay không), chấm cả bài theo tám kỹ thuật viết, kiểm kiểu kết, ghi chú giọng, tiêu đề khớp nội dung, rồi viết duyet.md với kết luận ĐẠT hoặc SỬA. Dùng khi đã có script.py, research.md, kich-ban.md của một reel, khi chủ dự án nói "review", "duyệt kịch bản", "kiểm tra nội dung có mơ hồ không", hoặc trước mọi lần xin chủ duyệt credit giọng.
+description: Duyệt đề tài TRƯỚC khi viết, rồi duyệt tổng thể kịch bản reel Dealy TRƯỚC khi gen giọng 11max và dựng bản chính. Duyệt đề tài (de-tai.md), kiểm riêng 3 giây đầu, so với số liệu thật của trang, đọc từng câu bắt lỗi mơ hồ (ai, cái gì, ở đâu, bằng cách nào; có nguồn không; làm theo được ngay không), chấm cả bài theo tám kỹ thuật viết, kiểm kiểu kết, ghi chú giọng, tiêu đề khớp nội dung, rồi viết duyet.md với kết luận ĐẠT hoặc SỬA. Dùng khi chọn đề tài reel mới, khi đã có script.py, research.md, kich-ban.md của một reel, khi chủ dự án nói "review", "duyệt kịch bản", "kiểm tra nội dung có mơ hồ không", hoặc trước mọi lần xin chủ duyệt credit giọng.
 ---
 
 # Duyệt kịch bản trước khi gen giọng
@@ -12,14 +12,62 @@ không đọc xem câu có rõ không. Skill này là bước đọc đó. `chec
 Người duyệt có thể là Claude trên mây (vai "soạn và duyệt" trong `QUY-TRINH.md`) hoặc Claude Code trên máy chủ. Người duyệt
 **không được là người vừa viết kịch bản trong cùng một lượt**: viết xong, nghỉ, rồi đọc lại như người lạ, hoặc giao cho phiên khác.
 
+## Thứ tự
+
+| Mục | Khi nào | Ra |
+|---|---|---|
+| 0. Duyệt đề tài | **trước khi viết** một chữ | `de-tai.md`, Kết luận đề tài: ĐẠT hoặc BỎ |
+| 2. Đọc cả bài | kịch bản xong, `check.py` sạch | `duyet.md` mục "Cả bài" |
+| 3. 3 giây đầu | cùng lúc | `duyet.md` mục "3 giây đầu" |
+| 4. So với số liệu trang | cùng lúc | `duyet.md` mục "So với số liệu" |
+| 5. Từng câu, 6. Giọng | cùng lúc | `duyet.md` mục "Từng câu" |
+
+Số liệu thật của trang nằm ở `references/so-lieu-trang.md` (có ngày và nguồn). Mục 0, 3, 4 đều so với tệp đó.
+
+## 0. Duyệt đề tài (trước khi viết)
+
+Chủ chốt 17/12/2026: đề tài nhạt thì viết hay mấy cũng khó. **Đề tài không qua thì không viết.** Trả lời năm câu vào
+`<ten>-reel/de-tai.md`, mỗi câu bằng điều cụ thể, không bằng tính từ:
+
+1. **Người xem Việt có quan tâm không?** Câu hỏi của họ bằng lời của họ (`hook_q`), và họ gặp chuyện này ở đâu trong đời
+   thật (máy đang cầm, tin tuần này, chuyện ở Việt Nam). Người xem trang đa số từ 35 tuổi trở lên, chưa theo dõi trang
+   (`references/so-lieu-trang.md`): họ có hiểu đề tài mà không cần biết trước gì không?
+2. **Bất ngờ hay góc riêng ở đâu?** Viết ra **một câu** làm người xem khựng lại (điều họ tin bị cãi, việc họ đã làm mà không
+   để ý, lý do không ngờ). Không viết được câu đó thì BỎ.
+3. **Có hình không?** Hình thật của chính đề tài cho 3 giây đầu (vật thật, cảnh thật, màn hình thật), và đủ hình cho phần còn
+   lại (hình thật, hoặc hình AI chỉ để minh họa khái niệm). Không có hình thật cho 3 giây đầu thì BỎ.
+4. **Ai đã làm rồi, mình khác ở đâu?** Tìm nhanh hai ba video cùng đề tài (Facebook, YouTube, TikTok tiếng Việt). Ghi mình khác ở
+   góc kể, ở dữ kiện mới, hay ở việc người xem làm theo được. Không khác thì BỎ hoặc đổi góc.
+5. **Dạng gì, khớp số liệu trang không?** Mẹo làm được ngay (dạng được lưu nhiều nhất), giải thích vì sao, hay tin. Độ dài dự kiến
+   theo mục 4 bên dưới.
+
+Khuôn `de-tai.md`:
+
+```markdown
+# Đề tài: <tên>
+
+Câu hỏi của người xem: ...
+1. Quan tâm: ...
+2. Câu bất ngờ: ...
+3. Hình 3 giây đầu: ...   Hình còn lại: ...
+4. Đã có ai làm: <tên kênh, link> — mình khác ở: ...
+5. Dạng và độ dài: ...
+
+Kết luận đề tài: ĐẠT      ← hoặc BỎ, kèm lý do
+```
+
+`check.py` chặn nếu thiếu `de-tai.md` hoặc thiếu dòng "Kết luận đề tài: ĐẠT".
+
 ## 1. Đầu vào
 
 Thư mục reel `<ten>-reel/` phải có:
 
 - `script.py` (lời đọc `say`, phụ đề `show`, `conf(hook_q=..., ket=...)`)
 - `research.md` (bảng từng câu: Mức T/D/S/K, nguồn chính, hình chứng minh)
-- `kich-ban.md` (bảng từng câu có cột **Giọng**, khuôn ở mục 5)
+- `kich-ban.md` (bảng từng câu có cột **Giọng**, khuôn ở mục 7)
 - `title.txt`
+- `de-tai.md` (mục 0, đã ĐẠT)
+- `assets/_sheet.jpg` hoặc `output/_nhap/<chu-de>/xem-thu.jpg` nếu đã có (để xem khung hình 3 giây đầu)
 
 Chạy `python check.py ../<ten>` trước. Mục HỎNG kỹ thuật phải sửa xong mới duyệt nội dung. `check.py` in **mã kịch bản**
 (10 ký tự): chép vào `duyet.md`.
@@ -42,7 +90,38 @@ Chạy `python check.py ../<ten>` trước. Mục HỎNG kỹ thuật phải s�
 Tám kỹ thuật và ví dụ: `video-ngan/references/kich-ban-ngan.md` mục 1. Bài không cần đủ tám, nhưng **phải có** kỹ thuật 1
 (câu hỏi của người xem), ít nhất một trong 4, 6, 7 (chỗ bất ngờ), và 8 hoặc kiểu kết khác hợp tình huống.
 
-## 3. Đọc từng câu: bắt lỗi mơ hồ
+## 3. Kiểm riêng 3 giây đầu
+
+Gần như mọi reel của trang mất người xem ở **giây 3–5** (`references/so-lieu-trang.md`). Đọc riêng câu 1 và cảnh đầu, che hết
+phần còn lại, rồi trả lời:
+
+1. **Nói gì?** Câu 1 một mình có nói được video về cái gì và vì sao người xem nên ở lại không? Một ý, không liệt kê nhiều thứ
+   (bài thấp nhất trang mở bằng câu liệt kê ba thứ). Đọc to mất bao nhiêu giây?
+2. **Chữ gì trên hình?** Chữ trên khung đầu (tiêu đề lớn, phụ đề) có đọc được trong một giây, tối đa bốn chữ cho dòng lớn,
+   không trùng y lời đọc? Tắt tiếng mà chỉ nhìn chữ thì người xem có hiểu không?
+3. **Hình gì ở 0,1 giây, 1,5 giây, 3 giây?** Ghi từng mốc. Hình ở 0,1 giây phải là **vật thật hoặc cảnh thật đúng đề tài**,
+   đang chuyển động (hai bài giữ tốt nhất trang đều vậy). Trượt khi: hình vẽ, người không liên quan đề tài, ảnh stock mờ,
+   khung tối đứng yên.
+4. **Nghe, nhìn có cùng một ý không?** Câu 1 nói về cái gì thì hình 0–3 giây phải cho thấy chính cái đó.
+
+Có xem được khung hình thật thì xem (`preview.py` ra `xem-thu.jpg`); chưa có thì đọc danh sách cảnh trong `script.py` và ghi rõ
+"chưa xem hình thật". Trượt một điều là SỬA.
+
+## 4. So với số liệu thật của trang
+
+Mở `references/so-lieu-trang.md` và so. **Chỉ trích số có trong tệp đó, ghi kèm ngày đọc**; không có số thì ghi "chưa có số",
+không đoán.
+
+1. **Mở đầu giống bài nào?** Cách mở (hình 0,1 giây, câu 1) giống bài giữ tốt hay bài giữ kém của trang? Ghi tên bài và tỉ lệ 3s.
+2. **Độ dài:** giải thích 35–45 giây; không quá 60 giây (gợi ý của trợ lý AI của Meta 16/12, bộ B). Dài hơn thì nói câu nào bỏ.
+3. **Chỗ bất ngờ ở giây mấy?** Ước theo thứ tự câu (khoảng 2,5–3 giây một câu). Nên rơi vào giây 8–12, không để cuối (bộ B).
+4. **Kết hợp dạng không?** Video mẹo: có các bước bấm rõ trên hình để người xem lưu lại. Không xin chia sẻ, bình luận.
+5. **Số đã cũ chưa?** Số cũ hơn 14 ngày thì ghi rõ, và nhắc chủ gửi ảnh số liệu mới (cách cập nhật ở cuối tệp số liệu).
+
+Khác số liệu không tự động là SỬA: ghi rõ khác ở đâu và vì sao vẫn giữ, để chủ quyết. Riêng mở đầu bằng hình vẽ, người không
+liên quan, khung đứng yên (mục 3.3) thì SỬA.
+
+## 5. Đọc từng câu: bắt lỗi mơ hồ
 
 Với **mọi câu**, hỏi bốn điều. Câu nào trượt một điều thì ghi vào bảng ở `duyet.md` kèm cách sửa.
 
@@ -65,7 +144,7 @@ Với **mọi câu**, hỏi bốn điều. Câu nào trượt một điều thì
 | Từ chung chung | "Đừng bấm link ai gửi." | Link nào, ai gửi, gửi qua đâu? | Nói đúng loại: "link lạ gửi qua Messenger báo tài khoản bị khóa" |
 | Tiêu đề lệch nội dung | Tiêu đề "5 mẹo", kịch bản sau khi sửa chỉ còn 3 | Người xem thấy thiếu, mất tin | Sửa tiêu đề theo nội dung cuối cùng; rà lại tiêu đề mỗi lần bỏ câu |
 
-## 4. Kiểm giọng
+## 6. Kiểm giọng
 
 Đọc cột **Giọng** của `kich-ban.md` cùng lời đọc:
 
@@ -73,7 +152,7 @@ Với **mọi câu**, hỏi bốn điều. Câu nào trượt một điều thì
 - Chỗ ngắt ghi trong bảng đã có dấu `<#x#>` trong `say` chưa; cảm xúc đã có `cam=` trên `shot()` chưa (nếu chọn truyền vào 11max).
 - Giọng nói chuyện: câu ngắn, có "bạn", hỏi rồi đáp liền; không đọc như sách.
 
-## 5. Khuôn `kich-ban.md`
+## 7. Khuôn `kich-ban.md`
 
 ```markdown
 # Kịch bản: <tên reel>
@@ -92,7 +171,7 @@ Kỹ thuật dùng: <1, 4, 6, 8 ...>
 
 Mỗi câu của `show` một dòng, cả câu thẻ cuối. `check.py` chặn nếu thiếu dòng hoặc ô Giọng dưới hai chữ.
 
-## 6. Viết `duyet.md`
+## 8. Viết `duyet.md`
 
 ```markdown
 # Duyệt kịch bản: <tên reel>
@@ -109,27 +188,43 @@ Người duyệt: <ai, ngày giờ>
 6. Kết: ...
 7. Tiêu đề khớp nội dung: ...
 
+## 3 giây đầu
+1. Câu 1 nói: ... (đọc mất ... giây)
+2. Chữ trên hình: ...
+3. Hình 0,1s / 1,5s / 3s: ... / ... / ...   (đã xem hình thật hay chỉ đọc script.py)
+4. Nghe và nhìn cùng một ý: ...
+
+## So với số liệu (references/so-lieu-trang.md, số đọc ngày ...)
+1. Mở đầu giống bài: ...
+2. Độ dài: ...
+3. Bất ngờ ở khoảng giây: ...
+4. Kết hợp dạng: ...
+5. Số đã cũ chưa: ...
+
 ## Từng câu
 | Câu | Lỗi | Sửa |
 |---|---|---|
 | 3 | khẳng định không nguồn | tìm nguồn T hoặc bỏ |
 
-Kết luận: SỬA          ← hoặc ĐẠT khi bảng "Từng câu" trống và cả bài trả lời được 7 câu
+Kết luận: SỬA          ← hoặc ĐẠT khi bảng "Từng câu" trống, cả bài trả lời được 7 câu, 3 giây đầu không trượt
 Chủ duyệt: chưa         ← điền ngày và lời chủ khi chủ đã đọc kịch bản và đồng ý, ví dụ "17/12 chủ nhắn: ok"
 ```
 
-- **Kết luận: ĐẠT** chỉ khi bảng "Từng câu" không còn lỗi và cả bảy câu ở mục 2 có câu trả lời cụ thể.
+- **Kết luận: ĐẠT** chỉ khi `de-tai.md` đã ĐẠT, bảng "Từng câu" không còn lỗi, cả bảy câu ở mục 2 có câu trả lời cụ thể,
+  3 giây đầu (mục 3) không trượt, và mục "So với số liệu" đã ghi đủ (khác số liệu thì có lý do).
 - **Chủ duyệt:** chỉ điền khi chủ dự án đã đọc chính bản này và nói đồng ý (ghi ngày và lời chủ). Người duyệt **không** tự điền.
 - Sửa kịch bản xong thì `check.py` in mã mới; mã trong `duyet.md` phải khớp. Sửa một chữ sau khi duyệt là phải duyệt lại.
 - `run.py` chặn bước giọng và dựng bản chính nếu mã lệch, chưa ĐẠT hoặc chủ chưa duyệt.
 
-## 7. Gửi chủ
+## 9. Gửi chủ
 
-Gửi chủ **một lần**: toàn bộ lời đọc (đánh số câu), cột giọng, tiêu đề, kết luận duyệt và số credit ước tính. Chủ duyệt nội
+Gửi chủ **một lần**: toàn bộ lời đọc (đánh số câu), cột giọng, tiêu đề, 3 giây đầu (câu 1 và hình 0,1 giây), so với số liệu trang, kết luận duyệt và số credit ước tính. Chủ duyệt nội
 dung và credit cùng lúc. Viết bằng tiếng Việt dễ hiểu, không dán bảng kỹ thuật.
 
-## 8. Không làm
+## 10. Không làm
 
 - Không sửa kịch bản thay người viết trong `duyet.md`: ghi lỗi và cách sửa, để người viết sửa rồi duyệt lại.
 - Không chấm ĐẠT vì `check.py` sạch. Máy sạch chỉ nghĩa là kỹ thuật đúng.
-- Không thêm luật máy kiểm mới từ một lỗi duy nhất: ghi lỗi vào bảng mục 3 trước, gặp lại mới bàn.
+- Không thêm luật máy kiểm mới từ một lỗi duy nhất: ghi lỗi vào bảng mục 5 trước, gặp lại mới bàn.
+- Không bịa số liệu trang, không lấy số từ trí nhớ: chỉ từ `references/so-lieu-trang.md` hoặc ảnh chủ gửi, kèm ngày.
+- Không viết kịch bản khi `de-tai.md` chưa ĐẠT.

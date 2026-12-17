@@ -36,6 +36,9 @@ cầm). Không làm cảnh báo lừa đảo, hacker, mẹo bảo mật chung, t
    (`vn`). Ghi vào `conf(topic_why={...})`.
 3. Có **hình thật của chính đề tài** (ảnh báo chí của hãng, Commons, video demo chính thức). Không có thì bỏ đề tài.
 
+**Duyệt đề tài trước khi viết** (skill `duyet-kich-ban` mục 0): ra `de-tai.md` có "Kết luận đề tài: ĐẠT". Đề tài không qua
+thì không viết; `check.py` và `run.py` chặn nếu thiếu.
+
 ## 2. Viết kịch bản — việc quan trọng nhất
 
 Đọc **`references/kich-ban-ngan.md`** trước khi viết một chữ. Tóm tắt:
@@ -51,7 +54,8 @@ Ra ba tệp: `kich-ban.md` (bảng câu + giọng), `script.py`, `title.txt` (ti
 
 ## 3. Duyệt trước khi tốn credit
 
-Dùng skill **`duyet-kich-ban`**. Người duyệt không phải người vừa viết trong cùng lượt. Ra `duyet.md` với **mã kịch bản** do
+Dùng skill **`duyet-kich-ban`**: đọc cả bài, kiểm riêng **3 giây đầu**, **so với số liệu thật của trang**
+(`duyet-kich-ban/references/so-lieu-trang.md`), rồi bắt lỗi mơ hồ từng câu. Người duyệt không phải người vừa viết trong cùng lượt. Ra `duyet.md` với **mã kịch bản** do
 `check.py` in, **Kết luận: ĐẠT/SỬA**, và dòng **Chủ duyệt:** (chỉ điền khi chủ đã đồng ý, ghi ngày và lời chủ). Gửi chủ một lần:
 lời đọc đánh số, cột giọng, tiêu đề, credit ước tính.
 
@@ -136,6 +140,7 @@ mở từng bài; Claude không đọc được, xin chủ chụp màn hình):
 - kiểu móc câu đã dùng (câu hỏi / trái niềm tin / con số bất ngờ).
 
 Lô sau **giữ kiểu móc câu của 2 reel tốt nhất** lô trước. Chưa có số liệu thì nói thẳng là đang đoán.
+Chép số mới vào `duyet-kich-ban/references/so-lieu-trang.md` theo mục "Cách cập nhật" ở cuối tệp đó, để bước duyệt so với số mới.
 
 
 ## 9. Còn hạn chế — phải nói thẳng mỗi lần

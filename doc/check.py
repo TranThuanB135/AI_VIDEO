@@ -633,6 +633,18 @@ def kich_ban_ma(S):
     return hashlib.sha256(raw.encode('utf-8')).hexdigest()[:10]
 
 
+def de_tai_rules(topic):
+    """Duyệt đề tài trước khi viết (skill duyet-kich-ban mục 0). check.py và run.py chặn nếu chưa đạt."""
+    path = os.path.join(topic, 'de-tai.md')
+    label = 'đề tài đã duyệt trước khi viết (de-tai.md: "Kết luận đề tài: ĐẠT")'
+    if not os.path.exists(path):
+        return [(False, label, 'thiếu de-tai.md (skill duyet-kich-ban, mục 0)')]
+    with io.open(path, encoding='utf-8-sig') as f:
+        t = f.read()
+    ok = bool(re.search(r'Kết luận đề tài:\s*\**\s*ĐẠT', t))
+    return [(ok, label, '' if ok else 'chưa có dòng "Kết luận đề tài: ĐẠT"')]
+
+
 def duyet_rules(topic, S):
     """Trả về danh sách (đạt?, nhãn, chi tiết). run.py chặn bước giọng nếu chưa đạt; check.py chỉ nhắc."""
     path = os.path.join(topic, 'duyet.md')
@@ -642,13 +654,15 @@ def duyet_rules(topic, S):
     with io.open(path, encoding='utf-8-sig') as f:
         t = f.read()
     m = re.search(r'Mã kịch bản:\s*`?([0-9a-f]{6,})', t)
-    ok_review = bool(re.search(r'Kết luận:\s*\**\s*ĐẠT', t))
+    ok_review = bool(re.search(r'^Kết luận:\s*\**\s*ĐẠT', t, re.M))
+    thieu = [h for h in ('3 giây đầu', 'So với số liệu') if not re.search(r'^#+\s*' + h, t, re.M)]
     chu = re.search(r'Chủ duyệt:\s*(.+)', t)
     chu_ok = bool(chu) and len(re.findall(r'\w+', re.sub(r'(chưa|\.\.\.|…)', '', chu.group(1), flags=re.I))) >= 3
     return [
         (bool(m) and m.group(1) == ma, 'duyet.md đúng với lời đọc hiện tại (mã kịch bản)',
          'duyet.md: %s, hiện tại: %s' % (m.group(1) if m else 'không có mã', ma)),
         (ok_review, 'người duyệt kết luận ĐẠT (duyet.md)', '' if ok_review else 'chưa có dòng "Kết luận: ĐẠT"'),
+        (not thieu, 'duyet.md có mục "3 giây đầu" và "So với số liệu"', ('thiếu mục: ' + ', '.join(thieu)) if thieu else ''),
         (chu_ok, 'chủ đã duyệt kịch bản (dòng "Chủ duyệt:" có ngày và lời chủ)', chu.group(1).strip() if chu else 'thiếu dòng "Chủ duyệt:"'),
     ]
 
@@ -722,6 +736,8 @@ def check_script(topic):
         for good, label, detail in goi_y_rules(S, CONF):
             warn(good, label, detail)
         print('\n== GIỌNG VÀ DUYỆT (17/12/2026) ==')
+        for good, label, detail in de_tai_rules(topic):
+            ck(good, label, detail)
         for good, label, detail in giong_rules(topic, S, CONF):
             ck(good, label, detail)
         for good, label, detail in duyet_rules(topic, S):
