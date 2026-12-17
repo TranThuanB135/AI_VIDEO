@@ -45,6 +45,7 @@ và hai mép sáng hơn 24 (ngưỡng dò viền của `fbcheck.py`).
 python tao_hinh.py ../keyboard c3_chip "a glowing silicon chip on a dark desk, macro"
 python tao_hinh.py ../keyboard --file ../keyboard/hinh_ai.json   # {"khoa": "mô tả", ...}
 python tao_hinh.py ../keyboard c3_chip "..." --nhap --lai         # nháp rẻ, làm lại
+python tao_hinh.py ../keyboard --file ../keyboard/hinh_ai.json --batch   # nửa giá, chờ tới 24 giờ
 ```
 
 Ảnh ra `assets/<khóa>.jpg`, nguồn ghi vào `credits.json` là ảnh AI. Không cho AI viết chữ trong ảnh.
