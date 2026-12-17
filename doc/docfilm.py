@@ -137,7 +137,7 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None, cam=''):
 
     beats = dạng NÊN DÙNG: ảnh thật + hoạt hình + chữ HTML (reel.js), mỗi câu một beat.
             Nguồn của mỗi hình khai trong tai-nguyen.json (17/12/2026, chọn đề tài theo hình, xem nguon_hinh.py):
-            ảnh Commons, hình vẽ bằng code (sơ đồ, chữ chạy, mô phỏng, biểu đồ), ảnh Gemini chỉ minh họa,
+            ảnh Commons, hình vẽ bằng code (sơ đồ, chữ chạy, mô phỏng, biểu đồ), hình AI (minh họa, không làm bằng chứng),
             clip kho chỉ phụ. `own=True` chỉ còn cho cảnh scene.js tự vẽ không có khóa hình.
             Beat có `archive=True` là ảnh tư liệu phủ kín khung, bắt buộc ở câu nhắc chuyện cũ.
             Beat có `shots=n` khi scene.js tự cắt n cảnh trong câu đó (check.py chia thời lượng cho n).

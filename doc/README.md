@@ -44,8 +44,8 @@ python run.py ..\an-danh-reel               # giọng + phụ đề + dựng + k
 
 Hình của reel khai trong `<chu-de>\tai-nguyen.json` (mẫu `mau-tai-nguyen.json`; luật ở `nguon_hinh.py`). Từ 17/12/2026
 chỉ còn một hướng: chọn đề tài theo hình. `"cau"` là kế hoạch hình từng câu; hình chính là ảnh Commons đúng tệp
-(`"file"`), hình vẽ bằng code (`"nguon": "code"`, `mockup.py`) hoặc ảnh chủ tạo bằng app Gemini (chỉ minh họa, reel có ảnh
-này thì bật nhãn AI khi đăng). Clip Pixabay/Pexels chỉ làm phụ. Clip Pexels/Pixabay cần khóa
+(`"file"`), hình vẽ bằng code (`"nguon": "code"`, `mockup.py`) hoặc hình AI (`hinh_ai.py`, `tao_hinh.py`; nguồn chính cho minh họa, không làm bằng chứng; chỉ khi hình AI
+trông như ảnh thật thì nhắc bật nhãn AI khi đăng, xem QUY-TRINH.md). Clip Pixabay/Pexels chỉ làm phụ. Clip Pexels/Pixabay cần khóa
 API miễn phí trong `Keys\pexels.txt`, `Keys\pixabay.txt` (thiếu thì chỉ tìm ở Commons). `preview.py` và
 `run.py` tự gọi bước này và dừng trước khi tốn credit nếu còn thiếu hình. Clip nằm ở
 `<chu-de>\assets\clips\` (không theo git); `render.py` tự tách khung bằng FFmpeg (`clips.py`).
@@ -100,7 +100,7 @@ python tao_hinh.py ../keyboard --file ../keyboard/hinh_ai.json --batch   # nửa
 ```
 
 Ảnh ra `assets/<khóa>.jpg`, nguồn ghi vào `credits.json` là ảnh AI. Không cho AI viết chữ trong ảnh.
-Reel có ảnh AI thì bật nhãn nội dung AI khi đăng.
+Ảnh AI trông như ảnh thật thì bật nhãn nội dung AI khi đăng (QUY-TRINH.md mục "Hình AI"); ảnh kiểu tranh phẳng không bắt buộc.
 
 Từng bước chạy riêng được:
 

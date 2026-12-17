@@ -25,8 +25,8 @@ phụ đề, logo Dealy (không còn thanh tiến độ). Chuẩn:
 - Hoạt hình **dính vào vật thật trong ảnh**: vẽ lên màn hình điện thoại, dán vào tấm ảnh in. Đo tọa độ
   bằng ảnh kẻ lưới, ghi theo tỉ lệ 0..1.
 - **Từ 17/12/2026 hình chính có ba nguồn** (khối "Chủ chốt 17/12/2026" trong SKILL.md): ảnh/clip thật trên Commons,
-  hình vẽ bằng code (sơ đồ, chữ chạy, mô phỏng, biểu đồ; không vẽ người, không vẽ lại giao diện thật), ảnh Gemini
-  chủ tạo chỉ để minh họa. Các layout dưới đây dùng với ảnh thật.
+  hình vẽ bằng code (sơ đồ, chữ chạy, mô phỏng, biểu đồ; không vẽ người, không vẽ lại giao diện thật), hình AI
+  (`hinh_ai.py`, `tao_hinh.py`) cho minh họa, không làm bằng chứng. Các layout dưới đây dùng với ảnh thật.
 - **Ảnh kho chỉ làm nền.** Mẹo cũ "thêm chữ Unsplash vào từ khóa Commons" cho ra ảnh chung chung
   (cái giường, cái gối, đồng hồ báo thức ở reel sạc pin). Ảnh kho phủ chữ là đúng thứ Meta gọi là
   thiếu độc đáo và đề xuất ít đi. Cần ảnh thật thì ưu tiên ảnh **chụp đúng vật, đúng nơi** (máy bay
