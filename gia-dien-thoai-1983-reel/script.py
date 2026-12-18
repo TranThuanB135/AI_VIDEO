@@ -2,7 +2,7 @@
 """Video ngắn: "Chiếc di động đầu tiên, Motorola DynaTAC, đắt hơn cả ô tô rẻ nhất nước Mỹ năm 1985" (khoảng 55 giây, dọc 9:16).
 Loạt "Giá ngày ấy". Kịch bản Claude mây 18/12/2026, tự duyệt hai vòng. Tiêu đề cũ "đắt ngang một chiếc ô tô" đã sửa vì chỉ đúng với ô tô rẻ nhất Mỹ (Yugo 1985).
 Hình: ảnh thật Commons (cm_*: 1 ảnh VOA PD cắt 3 khung, 2 ảnh Yugo Koral), 2 hình code (cd_*), clip AI Flow (aiv_*), 1 ảnh AI (ai_*), Pixabay (st_*).
-BẢN LƯU CHỜ DỰNG (19/12/2026): chép nguyên văn từ phiên bên kênh, CHƯA kiểm nguồn, chưa chạy check.py.
+Dựng 19/12/2026. Khác bản kênh: "khoảng 13.000" thành "hơn 12.000 đô la" (xem duyet.md).
 """
 from docfilm import conf, shot, outro
 
@@ -34,14 +34,14 @@ SAY = ('Chào các bạn, <#0.2#> chiếc điện thoại di động đầu tiê
        '<#0.4#> giá lên kệ ở Mỹ là ba nghìn chín trăm chín mươi lăm đô la. '
        'Chiếc ô tô rẻ nhất nước Mỹ năm một chín tám lăm là Yugo, <#0.2#> giá ba nghìn chín trăm chín mươi đô la, '
        '<#0.4#> rẻ hơn chiếc điện thoại DynaTAC đúng năm đô. '
-       'Tính cả trượt giá tới hôm nay, <#0.2#> giá chiếc điện thoại DynaTAC là khoảng mười ba nghìn đô la, <#0.3#> đủ mua mười chiếc iPhone mười tám Pro. '
+       'Tính cả trượt giá tới hôm nay, <#0.2#> giá chiếc điện thoại DynaTAC là hơn mười hai nghìn đô la, <#0.3#> đủ mua mười chiếc iPhone mười tám Pro. '
        'Vậy mà chiếc điện thoại DynaTAC nặng gần tám lạng, <#0.2#> gọi ba mươi phút là hết pin, <#0.3#> sạc đầy mất khoảng mười tiếng.')
 
 SHOW = ('Chào các bạn, chiếc điện thoại di động đầu tiên được bán ra có đắt hơn một chiếc ô tô không? '
         'Chiếc điện thoại di động đầu tiên, Motorola DynaTAC, còn đắt hơn chiếc ô tô rẻ nhất nước Mỹ năm 1985: '
         'giá lên kệ ở Mỹ là 3.995 đô la. '
         'Chiếc ô tô rẻ nhất nước Mỹ năm 1985 là Yugo, giá 3.990 đô la, rẻ hơn chiếc điện thoại DynaTAC đúng 5 đô. '
-        'Tính cả trượt giá tới hôm nay, giá chiếc điện thoại DynaTAC là khoảng 13.000 đô la, đủ mua 10 chiếc iPhone 18 Pro. '
+        'Tính cả trượt giá tới hôm nay, giá chiếc điện thoại DynaTAC là hơn 12.000 đô la, đủ mua 10 chiếc iPhone 18 Pro. '
         'Vậy mà chiếc điện thoại DynaTAC nặng gần 8 lạng, gọi 30 phút là hết pin, sạc đầy mất khoảng 10 tiếng.')
 
 shot(SAY, show=SHOW,
