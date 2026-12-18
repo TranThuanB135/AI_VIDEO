@@ -1,0 +1,398 @@
+{
+ "ghi_chu": "Kế hoạch hình reel remote-camera-hong-ngoai (18/12/2026): ảnh chụp trang chính thức Samsung (VN, DE) và Wikipedia làm bằng chứng, clip kho Pixabay (tối đa 1/3), ảnh AI giống thật cho cảnh chung, hình vẽ bằng code chỉ 2 cảnh.",
+ "cau": [
+  {
+   "y": "Câu 1: mỗi lần bấm remote TV phát ánh sáng mắt không thấy",
+   "hinh": [
+    "ai_remote_toi",
+    "st_remote_bam",
+    "chup_vn_c4"
+   ]
+  },
+  {
+   "y": "Câu 2: mở camera selfie, chĩa đầu remote vào ống kính, giữ một nút",
+   "hinh": [
+    "st_selfie",
+    "ai_tay_chi",
+    "chup_vn_c4g"
+   ]
+  },
+  {
+   "y": "Câu 3: màn hình hiện đốm sáng tím hoặc trắng nhấp nháy, đó là tia hồng ngoại",
+   "hinh": [
+    "cd_dom_sang",
+    "st_phone_toi"
+   ]
+  },
+  {
+   "y": "Câu 4: mắt không thấy nhưng cảm biến camera thấy được",
+   "hinh": [
+    "st_mat",
+    "chup_wiki_c4"
+   ]
+  },
+  {
+   "y": "Câu 5: một số điện thoại có kính lọc hồng ngoại ở camera sau nên không thấy gì",
+   "hinh": [
+    "st_phone_sau",
+    "cd_loc_hong_ngoai",
+    "chup_de_tip"
+   ]
+  },
+  {
+   "y": "Câu 6: thấy đèn nháy là remote vẫn phát tín hiệu, kiểm tra xem có vật che đầu thu trên TV",
+   "hinh": [
+    "ai_tv",
+    "chup_vn_c3",
+    "ai_tv_cam_bien",
+    "chup_vn_c3b"
+   ]
+  },
+  {
+   "y": "Câu 7: camera selfie không thấy đèn nháy dù pin đã thay mới thì nhiều khả năng remote có vấn đề",
+   "hinh": [
+    "chup_vn_c4b",
+    "ai_remote_pin",
+    "ai_selfie_toi",
+    "chup_vn_c4v"
+   ]
+  },
+  {
+   "y": "Câu 8: lưu video, lần sau remote không ăn thì soi bằng camera selfie trước khi mua cái mới",
+   "hinh": [
+    "st_luu",
+    "ai_remote_ban",
+    "st_soi",
+    "ai_remote_moi"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "ai_remote_toi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a hand pressing a button on a plain black TV remote control in a dim living room at night, television glow in the background, shallow depth of field, vertical composition",
+   "minh_hoa": "tay bấm remote TV trong phòng tối (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "st_remote_bam",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "watching television couch",
+    "man watching tv living room",
+    "television living room evening"
+   ],
+   "can": "người xem TV trên ghế, cảnh chung cho câu 1"
+  },
+  {
+   "key": "chup_vn_c4",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+   "anh": "vn_full",
+   "ngon_ngu": "vi-VN",
+   "khung": [
+    70,
+    4580,
+    930
+   ],
+   "khung_den": [
+    90,
+    4600,
+    880
+   ],
+   "giay": 2.4,
+   "can": "trang hỗ trợ Samsung Việt Nam: Cách 4. Kiểm tra tín hiệu hồng ngoại bằng mắt thường"
+  },
+  {
+   "key": "st_selfie",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "selfie smartphone front camera",
+    "woman holding phone selfie",
+    "man selfie phone"
+   ],
+   "can": "người cầm điện thoại nhìn camera trước, cảnh chung cho câu 2"
+  },
+  {
+   "key": "ai_tay_chi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "close up of one hand holding a plain black TV remote control pointing its tip toward a smartphone front camera held in the other hand, dim room, shallow depth of field, vertical composition",
+   "minh_hoa": "chĩa đầu remote vào camera trước (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "chup_vn_c4g",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+   "anh": "vn_full",
+   "ngon_ngu": "vi-VN",
+   "khung": [
+    70,
+    4800,
+    930
+   ],
+   "khung_den": [
+    90,
+    4850,
+    880
+   ],
+   "giay": 3.0,
+   "can": "trang Samsung Việt Nam: bật máy ảnh, hướng đầu trước điều khiển vào ống kính, nhấn và giữ nút nguồn"
+  },
+  {
+   "key": "cd_dom_sang",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "canh": "dom_sang_remote",
+   "giay": 3.0,
+   "can": "đốm sáng tím trắng nháy trên khung ngắm camera (minh họa điều người xem sẽ thấy)"
+  },
+  {
+   "key": "st_phone_toi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand holding smartphone dark room",
+    "smartphone screen glowing dark room",
+    "phone camera screen night"
+   ],
+   "can": "tay cầm điện thoại trong phòng tối, cảnh chung cho câu 3"
+  },
+  {
+   "key": "st_mat",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "eye close up iris",
+    "woman eye macro",
+    "eyeball macro"
+   ],
+   "can": "mắt người cận cảnh, cảnh chung cho câu 4"
+  },
+  {
+   "key": "chup_wiki_c4",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://en.wikipedia.org/wiki/Infrared_cut-off_filter",
+   "anh": "wiki_full",
+   "ngon_ngu": "en-US",
+   "khung": [
+    20,
+    4400,
+    1040
+   ],
+   "khung_den": [
+    40,
+    4430,
+    990
+   ],
+   "giay": 2.0,
+   "can": "Wikipedia: cảm biến silicon (CCD, CMOS) nhạy tới vùng cận hồng ngoại, khác mắt người"
+  },
+  {
+   "key": "st_phone_sau",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone camera lens macro",
+    "phone rear camera",
+    "mobile phone back camera"
+   ],
+   "can": "mặt sau điện thoại có cụm camera, cảnh chung cho câu 5"
+  },
+  {
+   "key": "cd_loc_hong_ngoai",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "so-do",
+   "canh": "loc_hong_ngoai",
+   "giay": 3.6,
+   "can": "camera sau có kính lọc chặn tia, camera trước cho tia qua (sơ đồ minh họa)"
+  },
+  {
+   "key": "chup_de_tip",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.samsung.com/de/support/problembehebung-tv-fernbedienung/samsung-fernbedienung-ir-signal-pruefen",
+   "anh": "de_full",
+   "ngon_ngu": "de-DE",
+   "khung": [
+    20,
+    5520,
+    1040
+   ],
+   "khung_den": [
+    40,
+    5560,
+    990
+   ],
+   "giay": 2.0,
+   "can": "trang Samsung Đức: Profi-Tipp, camera chính có thể có bộ lọc hồng ngoại mạnh, dùng camera selfie"
+  },
+  {
+   "key": "ai_tv",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a living room in the evening with a flat screen television turned on and a TV remote control lying on a sofa armrest, warm lamp light, shallow depth of field, vertical composition",
+   "minh_hoa": "phòng khách có TV và remote (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "chup_vn_c3",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+   "anh": "vn_full",
+   "ngon_ngu": "vi-VN",
+   "khung": [
+    70,
+    3600,
+    930
+   ],
+   "khung_den": [
+    90,
+    3650,
+    880
+   ],
+   "giay": 2.4,
+   "can": "trang Samsung Việt Nam: Cách 3. Kiểm tra vật cản giữa remote và đầu thu trên TV"
+  },
+  {
+   "key": "ai_tv_cam_bien",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "close up of the bottom edge of a black flat screen television showing a tiny dark sensor window and a small standby light, no text, shallow depth of field, vertical composition",
+   "minh_hoa": "mép dưới TV có cửa sổ cảm biến nhỏ (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "ai_selfie_toi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "close up of the front camera lens of a smartphone with a dark screen, tiny reflection of light, shallow depth of field, vertical composition",
+   "minh_hoa": "camera trước điện thoại, màn hình tối (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "chup_vn_c4b",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+   "anh": "vn_full",
+   "ngon_ngu": "vi-VN",
+   "khung": [
+    70,
+    5180,
+    930
+   ],
+   "khung_den": [
+    90,
+    5230,
+    880
+   ],
+   "giay": 2.0,
+   "can": "trang Samsung Việt Nam: không thấy ánh sáng và đã thay pin thì điều khiển có vấn đề"
+  },
+  {
+   "key": "st_luu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "thumb scrolling smartphone",
+    "hand holding smartphone vertical",
+    "finger tapping phone screen"
+   ],
+   "can": "tay cầm điện thoại, cảnh chung cho câu 8"
+  },
+  {
+   "key": "ai_remote_ban",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a plain black TV remote control and a smartphone lying side by side on a wooden coffee table, soft daylight, shallow depth of field, vertical composition",
+   "minh_hoa": "remote và điện thoại cạnh nhau (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "ai_remote_pin",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a plain black TV remote control with its back battery cover removed and two AA batteries lying beside it on a wooden table, shallow depth of field, vertical composition",
+   "minh_hoa": "remote mở nắp pin cùng hai viên pin (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "ai_remote_moi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a new plain black TV remote control lying on a clean shelf in a small electronics shop, soft light, shallow depth of field, vertical composition",
+   "minh_hoa": "remote mới trên kệ cửa hàng (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "chup_vn_c3b",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+   "anh": "vn_full",
+   "ngon_ngu": "vi-VN",
+   "khung": [
+    70,
+    3860,
+    930
+   ],
+   "khung_den": [
+    90,
+    3900,
+    880
+   ],
+   "giay": 2.0,
+   "can": "trang Samsung Việt Nam Cách 3: vật thể giữa điều khiển và đầu thu trên TV có thể chặn tín hiệu hồng ngoại"
+  },
+  {
+   "key": "st_soi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand holding smartphone close up",
+    "person holding smartphone camera",
+    "finger tapping phone screen"
+   ],
+   "can": "tay cầm điện thoại, cảnh chung cho câu 8"
+  },
+  {
+   "key": "chup_vn_c4v",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+   "anh": "vn_full",
+   "ngon_ngu": "vi-VN",
+   "khung": [
+    70,
+    5560,
+    930
+   ],
+   "khung_den": [
+    90,
+    5620,
+    880
+   ],
+   "giay": 2.2,
+   "can": "trang Samsung Việt Nam: Lưu ý, nếu điều khiển vẫn không hoạt động sau các giải pháp trên, hãy Yêu cầu dịch vụ"
+  }
+ ]
+}
