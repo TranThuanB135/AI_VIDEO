@@ -231,6 +231,6 @@ không dán bảng kỹ thuật.
 - Không thêm luật máy kiểm mới từ một lỗi duy nhất: ghi lỗi vào bảng mục 5 trước, gặp lại mới bàn.
 - Không bịa số liệu trang, không lấy số từ trí nhớ: chỉ từ `references/so-lieu-trang.md` hoặc ảnh chủ gửi, kèm ngày.
 - Không viết kịch bản khi `de-tai.md` chưa ĐẠT.
-- Không chấp nhận hình AI làm bằng chứng cho sản phẩm, sự kiện, giao diện app có thật (chủ chốt 17/12/2026). Mỗi hình AI
+- Không chấp nhận hình AI giả làm sản phẩm, sự kiện, giao diện app có thật (chủ chốt 17/12/2026). Không chấp nhận hình là ảnh chụp trang web hay tài liệu toàn chữ (chủ chốt 18/12/2026); mỗi câu phải có hình minh họa đúng nội dung. Mỗi hình AI
   `check.py` liệt kê (LƯU Ý "có hình AI"), người duyệt xem từng hình và ghi vào `duyet.md`.
 - Không bao giờ đề nghị chủ quay hay chụp hình cho video.

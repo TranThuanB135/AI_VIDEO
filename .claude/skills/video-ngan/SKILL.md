@@ -42,8 +42,8 @@ cầm). Không làm cảnh báo lừa đảo, hacker, mẹo bảo mật chung, t
 4. **Tìm hình trước khi chốt đề tài** (nhánh hình-trước, 17/12/2026): lập kế hoạch hình từng câu trong `tai-nguyen.json` mục
    `"cau"` (`{"y": ..., "hinh": [khóa...]}`, mọi khóa khai trong `"muc"`) rồi chạy `python tai_nguyen.py ../<ten> --du-hinh`.
    **THIẾU HÌNH thì đổi đề tài**, không lấp bằng clip kho chung chung. Máy kiểm (`doc/nguon_hinh.py`): mỗi câu có ít nhất một
-   hình chính (ảnh Commons đúng tệp, hình vẽ bằng code, hình AI); câu nêu dữ kiện có hình làm bằng chứng (ảnh thật hoặc hình vẽ
-   bằng code, **hình AI không làm bằng chứng**); hình đầu của câu 1 không phải clip kho; từ 15 hình khác nhau; clip kho chỉ phụ,
+   hình chính (ảnh Commons đúng tệp, ảnh sản phẩm thật của hãng, hình AI giống thật); **không ảnh chụp trang chữ làm hình chính** (HỎNG, 18/12/2026); 
+   nguồn kiểm chứng ghi ở `research.md`, không đưa lên hình; hình đầu của câu 1 không phải clip kho; từ 15 hình khác nhau; clip kho chỉ phụ,
    tối đa 1/3. Kết quả ghi vào `de-tai.md` khi duyệt đề tài; luật hình AI vẫn theo `QUY-TRINH.md` (được dùng cả ở 3 giây đầu).
 
 **Duyệt đề tài trước khi viết** (skill `duyet-kich-ban` mục 0): ra `de-tai.md` có "Kết luận đề tài: ĐẠT". Đề tài không qua
@@ -74,9 +74,9 @@ nữa (chủ chốt 17/12/2026): chỉ ghi số credit chính xác vào báo cá
 1. **Không bịa.** Mỗi câu lời đọc có dòng trong bảng `research.md`, cột **Mức**: chỉ **T** (đã tự đọc nguồn chính) và **K** (câu
    không nêu dữ kiện, tối đa một phần ba) được dùng. Còn D hay S thì `run.py` chặn (luật 11).
 2. **Hình theo loại cảnh** (chủ chốt 17/12/2026, `QUY-TRINH.md` mục "Hình"). Sản phẩm, sự kiện có thật thì dùng hình chính thức,
-   **không** dùng hình AI làm bằng chứng, không dùng hình của sự kiện khác. Giao diện app đúng từng bước thì ảnh trang trợ giúp
-   chính thức hoặc mockup vẽ bằng code. Còn lại hình AI là nguồn chính, kể cả 3 giây đầu. Không ghi nguồn trên video, không ảnh
-   CC BY/BY-SA. Mỗi câu có **hình** cho thấy điều nó nói (`research.md`).
+   **không** dùng hình AI giả làm vật thật, không dùng hình của sự kiện khác. **Không dùng ảnh chụp trang web, tài liệu toàn chữ làm hình** (chủ chốt 18/12/2026,
+   `check.py` báo HỎNG); nguồn kiểm chứng ghi ở `research.md` và chú thích. Giao diện app đúng từng bước thì mockup vẽ bằng code. Còn lại hình AI là nguồn chính, kể cả 3 giây đầu. Không ghi nguồn trên video, không ảnh
+   CC BY/BY-SA. Mỗi câu có **hình minh họa đúng nội dung câu** (clip kho, ảnh thật của hãng về sản phẩm, hoặc ảnh AI giống thật); nguồn kiểm chứng của câu ghi ở `research.md`.
 3. **Credit**: báo con số chính xác cả thẻ cuối (chỉ báo, không chờ chủ), đặt `TTS11MAX_BUDGET` đúng mức làm trần. Chốt lời đọc xong
    mới gen giọng: sửa một chữ là đọc lại cả mục (luật 12).
 4. **Chú thích `title.txt`** 10–380 ký tự, tối đa 5 hashtag, không link, không câu mồi, không dòng nguồn (luật 9, `doc/quydinh.py`).
@@ -86,7 +86,7 @@ nữa (chủ chốt 17/12/2026): chỉ ghi số credit chính xác vào báo cá
 
 ## 5. Hình
 
-**Thứ tự chọn hình (chủ chốt 17/12/2026 chiều):** ảnh/clip chính thức hoặc **ảnh chụp trang công khai chính thức** (`"nguon": "chup"`) → clip kho (cảnh chung) →
+**Thứ tự chọn hình (chủ chốt 17/12/2026 chiều):** ảnh/clip chính thức của sản phẩm (không ảnh chụp trang chữ, chủ chốt 18/12/2026) → clip kho (cảnh chung) →
 hình AI giống thật (cảnh chung kho không có; khi đăng bật nhãn AI) → **hình vẽ bằng code chỉ là đường cuối, tối đa 1–2 cảnh mỗi video**. Đừng vẽ khung chat,
 giao diện hay thẻ chữ bằng code cho cả bài: reel ChatGPT 17/12 làm 15 cảnh vẽ code bị chê "máy làm" và phải làm lại.
 

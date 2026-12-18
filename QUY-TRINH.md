@@ -71,12 +71,12 @@ hoặc tạo. Chọn nguồn theo loại cảnh:
 | Loại cảnh | Nguồn | Vì sao |
 |---|---|---|
 | Sản phẩm, sự kiện, người có thật | ảnh, video chính thức tải từ nguồn chính (trang báo chí của hãng, Commons, video demo) khi có | hình AI không được làm bằng chứng cho điều có thật |
-| Tin về trang trạng thái, bài đăng, thông báo của hãng (ví dụ status.openai.com) | **ảnh chụp trang công khai chính thức** (`"nguon": "chup"` trong `tai-nguyen.json`, `tai_nguyen.py` tự chụp bằng Playwright ở khổ điện thoại rồi dựng clip zoom/lia); trang bị chặn bằng thử thách chống bot (Cloudflare) thì không vượt, đổi sang nguồn khác | chính trang đó là bằng chứng; chủ không phải chụp |
-| Giao diện app đúng từng bước (ví dụ menu Facebook) | ảnh chụp trên trang trợ giúp chính thức nếu có, hoặc **mockup vẽ bằng code** (`doc/mockup.py`, `own=True`), chữ do bộ dựng chèn | AI hay viết sai chữ trên giao diện |
+| Tin về trang trạng thái, bài đăng, thông báo của hãng (ví dụ status.openai.com) | **không đưa ảnh chụp trang lên hình** (chủ chốt 18/12/2026: trang web, tài liệu chủ yếu là chữ trông như đọc tài liệu, không phải video). Minh họa bằng clip kho, ảnh sản phẩm thật của hãng hoặc ảnh AI giống thật; nguồn kiểm chứng ghi ở `research.md` và chú thích, không đưa lên hình. `"nguon": "chup"` chỉ còn dùng để cắt **ảnh sản phẩm** của hãng, khung không có chữ, khai `"co_chu": false`; thiếu khai báo thì `check.py` báo HỎNG | người xem cần thấy cảnh đúng nội dung câu, không cần thấy nguồn |
+| Giao diện app đúng từng bước (ví dụ menu Facebook) | **mockup vẽ bằng code** (`doc/mockup.py`, `own=True`), chữ do bộ dựng chèn | AI hay viết sai chữ trên giao diện |
 | Mọi cảnh còn lại: minh họa, so sánh, cảnh mở đầu, cảnh tưởng tượng | **hình AI là nguồn chính** (`doc/hinh_ai.py`), **giống ảnh thật**, chỉ cho **cảnh chung** (tay cầm điện thoại, người ngồi làm việc, phòng máy chủ...); được dùng cả ở 3 giây đầu; clip kho miễn phí khi hợp | cảnh chung thì ảnh AI như thật không sai sự thật; vật, sự kiện, người có thật thì không |
 
 **Hình vẽ bằng code là đường cuối, tối đa 1–2 cảnh mỗi video** (chủ chốt 17/12/2026 chiều, sau reel ChatGPT làm 15 cảnh vẽ code trông "máy làm"): chỉ khi
-không có cách nào khác (biểu đồ số tự tính, sơ đồ nguyên lý). Thứ tự ưu tiên: ảnh/clip chính thức hoặc ảnh chụp trang chính thức, clip kho (cảnh chung),
+không có cách nào khác (biểu đồ số tự tính, sơ đồ nguyên lý). Thứ tự ưu tiên: ảnh/clip chính thức của sản phẩm, clip kho (cảnh chung),
 hình AI giống thật (cảnh chung kho không có), rồi mới tới hình vẽ bằng code. Không vẽ lại giao diện sản phẩm thật. `nguon_hinh.py` nhắc (LƯU Ý) khi quá 2 cảnh.
 
 Hình AI: ghi `ai: true` trong `credits.json` (tự động), mặc định **giống ảnh thật** (photorealistic, chủ chốt 17/12/2026 chiều), không để chữ trong hình AI (chữ do bộ dựng
@@ -101,7 +101,7 @@ miễn phí tạo được khoảng 20 hình (theo lời chủ, chưa kiểm). *
 đòi đăng nhập hoặc hết lượt thì dừng và báo; kiểm dấu nước nhìn thấy, có thì cắt/zoom tránh hoặc ghi chú, không xóa; (3) Gemini API
 (`tao_hinh.py`) chỉ khi chủ bật thanh toán Google.
 
-**Luật dùng:** xem mục "Hình" ở trên. Hình AI không làm bằng chứng cho sản phẩm hay sự kiện có thật; còn lại dùng thoải mái,
+**Luật dùng:** xem mục "Hình" ở trên. Hình AI không giả làm sản phẩm hay sự kiện có thật; còn lại dùng thoải mái,
 kể cả 3 giây đầu.
 
 - **Mặc định giống ảnh thật** (`hinh_ai.py` tự thêm "photorealistic photograph..." vào mô tả; `tao_hinh.py` cũng vậy). Kiểu tranh phẳng chỉ còn là ngoại lệ (`--tranh`).

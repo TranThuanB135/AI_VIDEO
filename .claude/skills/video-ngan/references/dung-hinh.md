@@ -9,7 +9,8 @@ clip người, chuyển cảnh, bẫy đã gặp. Vẫn đúng, trừ chỗ ghi 
   phần ba**, **sau đáp án 1–3 câu**, **số lớn quy ra vật quen**, **không lời chào** không còn là luật chặn. `check.py` in chúng ở
   mục "GỢI Ý". Giây 0 nên là **chính vật của câu 1** (đánh `vat=True` trên cut đầu) hoặc người thật đang làm (`nguoi=True`).
 - Luật payoff 2 giây đầu vẫn là gợi ý như cũ. Luật "mời thử" đã bỏ.
-- Hình AI: xem `QUY-TRINH.md` mục "Hình AI" (chỉ minh họa khái niệm, không làm bằng chứng).
+- Hình AI: xem `QUY-TRINH.md` mục "Hình AI" (chỉ minh họa, không giả làm vật thật).
+- **Không ảnh chụp trang web, tài liệu toàn chữ làm hình** (chủ chốt 18/12/2026): người xem phải thấy cảnh đúng nội dung câu (clip kho, ảnh sản phẩm thật của hãng, ảnh AI giống thật). Nguồn kiểm chứng ghi ở `research.md` và chú thích, không đưa lên hình.
 
 ### 3 giây đầu: người xem cần gì để dừng lướt (13/12/2026, `check.py` và `run.py` chặn)
 

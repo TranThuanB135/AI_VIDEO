@@ -6,7 +6,8 @@ Trước khi viết lời đọc, lập kế hoạch hình cho từng câu trong
 Đủ hình thì mới viết lời; thiếu thì ĐỔI ĐỀ TÀI, không ghép clip kho chung chung cho đủ.
 
 Bốn loại hình (suy từ "nguon" của mỗi mục trong tai-nguyen.json):
-  that  ảnh/clip thật từ Wikimedia Commons, chỉ đúng tệp ("file": "File:...").  -> hình chính, làm được bằng chứng
+  that  ảnh/clip thật từ Wikimedia Commons, chỉ đúng tệp ("file": "File:..."), hoặc ảnh sản phẩm của hãng cắt từ trang chính thức
+        ("nguon": "chup" kèm "co_chu": false). Ảnh chụp trang chủ yếu là chữ KHÔNG được làm hình chính (chủ chốt 18/12/2026)
   code  hình vẽ bằng code: sơ đồ, chữ chạy, mô phỏng, biểu đồ ("nguon": "code", "canh", "ve"). -> hình chính
   ai    ảnh AI tạo bằng doc/hinh_ai.py (Cloudflare) hoặc app Gemini ("nguon": "ai" hoặc "gemini", "prompt", "minh_hoa").
         -> nguồn chính cho minh họa, được dùng cả ở 3 giây đầu (chủ chốt 17/12/2026); KHÔNG làm bằng chứng cho sản phẩm,
@@ -110,6 +111,12 @@ def muc_rules(m):
     if lo == 'that' and 'chup' in nguon_ds(m):
         if not str(m.get('url', '')).startswith('https://') or not m.get('anh'):
             out.append((True, '%s: ảnh chụp trang công khai phải có "url" (https) và "anh" (tên tệp trong assets/chup/)' % k))
+        if m.get('co_chu') is not False:
+            # 18/12/2026 (chủ chốt): trang web, tài liệu chủ yếu là chữ không làm hình chính. Chỉ cho khung cắt vào ẢNH sản phẩm
+            # của hãng, không có đoạn chữ nào trong khung; khai "co_chu": false để xác nhận đã xem khung.
+            out.append((True, '%s: ảnh chụp trang chủ yếu là chữ không được làm hình chính (chủ chốt 18/12/2026): dùng clip kho, ảnh thật '
+                              'của hãng về sản phẩm hoặc ảnh AI giống thật; nguồn kiểm chứng ghi ở research.md và chú thích, không đưa lên hình. '
+                              'Khung cắt chỉ chứa ảnh sản phẩm, không có chữ thì khai "co_chu": false' % k))
     elif lo == 'that':
         if not str(m.get('file', '')).startswith('File:'):
             out.append((True, '%s: ảnh Commons phải chỉ đúng tệp ("file": "File:...") đã mở xem, không tìm theo từ khóa' % k))
@@ -162,8 +169,8 @@ def ke_hoach_rules(topic):
         if lo and not any(x in CHINH for x in lo):
             hong.append('câu %d chỉ có clip kho: cần ít nhất một hình chính (Commons, vẽ bằng code hoặc ảnh Gemini)' % i)
         elif lo and not c.get('k') and not any(x in BANG_CHUNG for x in lo):
-            hong.append('câu %d chỉ có ảnh AI: câu nêu dữ kiện cần ảnh thật hoặc hình vẽ bằng code '
-                        '(đánh "k": true nếu là câu dẫn/câu chốt không nêu dữ kiện)' % i)
+            luu.append('câu %d chỉ có ảnh AI/clip kho: đúng luật 18/12/2026 (hình chỉ minh họa, nguồn kiểm chứng ghi ở research.md), '
+                       'nhưng người duyệt xem hình không được giả làm vật, sự kiện, giao diện thật' % i)
         dung += ks
     if cau and cau[0].get('hinh') and cau[0]['hinh'][0] in muc and loai(muc[cau[0]['hinh'][0]]) == 'kho':
         hong.append('hình mở đầu (giây 0) là clip kho: giây 0 phải là chính vật hoặc chính hiện tượng của câu 1')
@@ -238,8 +245,8 @@ def kich_ban_rules(topic, S):
         elif not any(x in BANG_CHUNG for x in ls):
             lv = rows[i - 1][1] if i - 1 < len(rows) else '?'
             if lv != 'K':
-                hong.append('câu %d (mức %s) chỉ có ảnh AI: ảnh AI không làm bằng chứng, câu nêu dữ kiện cần ảnh thật '
-                            'hoặc hình vẽ bằng code' % (i, lv))
+                luu.append('câu %d (mức %s) chỉ có ảnh AI/clip kho: hình chỉ minh họa (luật 18/12/2026), nguồn kiểm chứng '
+                           'đã ghi ở research.md; hình không được giả làm vật, sự kiện, giao diện thật' % (i, lv))
     cau = d.get('cau') or []
     n_cau = len([x for x in sentences_full(S) if not x[2]])
     if cau and len(cau) != n_cau:
