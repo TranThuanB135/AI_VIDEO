@@ -621,6 +621,40 @@ def gemini(topic, m):
     return dst
 
 
+def gemini_video(topic, m, again=False):
+    """Video Gemini -> clip dọc 1080x1920 trong assets/clips/<khóa>.mp4, theo luật bỏ logo 18/12/2026:
+    CHỈ cắt khung (GEMINI_CAT: x 0,07-0,93, y 0-0,86, đúng 9:16) rồi phóng lại 1080x1920; TẮT TIẾNG; không tô đè, không dùng AI xóa.
+    Mục tai-nguyen.json: "loai": "clip", "nguon": "gemini", "video": {"tep": "gv1.mp4", "tu": 0, "den": 4}
+    (tệp đặt ở assets/gemini/; tu-den là đoạn dùng, tính bằng giây). Ghi cat_logo=True vào credits.json.
+    Phải MỞ XEM clip đã cắt (khung giữa và cuối) trước khi dựng: còn logo không, có mất nội dung chính không."""
+    from render import ff
+    v = m.get('video') or {}
+    src = os.path.join(topic, 'assets', 'gemini', v.get('tep', ''))
+    dst = os.path.join(topic, 'assets', 'clips', m['key'] + '.mp4')
+    if not v.get('tep') or not os.path.exists(src):
+        print('  CHỜ VIDEO GEMINI: %s (cần assets/gemini/%s)' % (m['key'], v.get('tep', '?')))
+        return ''
+    if os.path.exists(dst) and not again and os.path.getmtime(dst) >= os.path.getmtime(src):
+        return dst
+    x0, y0, x1, y1 = GEMINI_CAT
+    vf = ('crop=trunc(iw*%.4f/2)*2:trunc(ih*%.4f/2)*2:round(iw*%.4f):round(ih*%.4f),'
+          'scale=1080:1920:flags=lanczos,setsar=1,fps=24') % (x1 - x0, y1 - y0, x0, y0)
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    tu, den = float(v.get('tu', 0)), float(v.get('den', 0))
+    cmd = [ff('ffmpeg'), '-v', 'error', '-y', '-ss', '%.3f' % tu] + (['-to', '%.3f' % den] if den > tu else []) + \
+          ['-i', src, '-an', '-vf', vf, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'veryfast', dst]
+    if subprocess.call(cmd) != 0:
+        raise SystemExit('FFmpeg không cắt được %s' % src)
+    cf = os.path.join(topic, 'assets', 'credits.json')
+    creds = _json(cf)
+    creds[m['key']] = dict(title='Gemini (video): ' + m.get('minh_hoa', ''), src='Gemini app',
+                           lic='Ảnh AI tự tạo', ai=True, cat_logo=True, trong_nhu_that=True, prompt=m.get('prompt', ''),
+                           artist='', page='', url='')
+    _save(cf, creds)
+    print('  clip AI : %-16s <- %s %.0f-%.0f s (đã cắt bỏ logo Gemini, tắt tiếng)' % (m['key'], v['tep'], tu, den))
+    return dst
+
+
 def gemini_can_tao(topic, items):
     """Danh sách ảnh Gemini còn phải tạo: [(mục, đường dẫn cần đặt)]."""
     import nguon_hinh
@@ -751,6 +785,10 @@ def ensure(topic, verbose=True):
     left, ai_thieu = [], []
     for m in items:
         lo = nguon_hinh.loai(m)
+        if lo == 'ai' and m.get('video'):    # video Gemini: cắt khung bỏ logo, tắt tiếng
+            if not gemini_video(topic, m):
+                ai_thieu.append(m['key'])
+            continue
         if lo == 'ai':                       # luôn gọi: ảnh Gemini có thể vừa được thay mới
             if not gemini(topic, m):
                 ai_thieu.append(m['key'])
@@ -817,6 +855,8 @@ def main():
                 make_chup(topic, m, again='--lam' in flags)
             elif nguon_hinh.loai(m) == 'code':
                 make(topic, m, again='--lam' in flags)
+            elif nguon_hinh.loai(m) == 'ai' and m.get('video'):
+                gemini_video(topic, m, again='--lam' in flags)
             elif nguon_hinh.loai(m) == 'ai' and m.get('dong'):
                 make_ai_dong(topic, m, again='--lam' in flags)
             elif nguon_hinh.loai(m) == 'ai':

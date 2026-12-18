@@ -129,9 +129,9 @@ def muc_rules(m):
         elif not _canh_co(m['canh']):
             out.append((False, '%s: cảnh "%s" chưa có, cần viết vào doc/canh/<reel>.py trước khi dựng' % (k, m['canh'])))
     if lo == 'ai':
-        if m.get('dong'):
+        if m.get('dong') or m.get('video'):
             if m.get('loai') != 'clip':
-                out.append((True, '%s: ảnh AI chuyển động (có "dong") phải khai "loai": "clip"' % k))
+                out.append((True, '%s: ảnh AI chuyển động (có "dong" hoặc "video") phải khai "loai": "clip"' % k))
         elif m.get('loai') != 'anh':
             out.append((True, '%s: ảnh Gemini là ảnh tĩnh, "loai" phải là "anh" (hoặc thêm "dong" để dựng clip chuyển động)' % k))
         for f in ('prompt', 'minh_hoa'):

@@ -1,59 +1,58 @@
-# Duyệt kịch bản: usb-16tb-reel
+# Duyệt kịch bản: usb-16tb-reel (bản dựng lại 18/12/2026 theo kịch bản mới của Claude bên kênh)
 
-Mã kịch bản: 6c9134e93c
+Mã kịch bản: ec5039f6c9
 Ngày duyệt: 18/12/2026
-Người duyệt: Claude mây (không có phiên mây riêng: Claude Code ở máy dựng duyệt lại bản của Claude bên kênh, theo chỉ thị của chủ ngày 18/12/2026 "tự duyệt nội dung 2 vòng theo skill, đạt thì dựng luôn")
+Người duyệt: Claude mây (không có phiên mây riêng: Claude Code ở máy dựng duyệt lại bản của Claude bên kênh, theo chỉ thị của chủ 18/12/2026 "Gửi máy dựng"; bản kênh đã tự duyệt thêm hai vòng)
 
-Mức độc lập thấp hơn một phiên khác: người viết (Claude bên kênh) và người duyệt lại (Claude Code) đều là Claude; nhưng người duyệt lại tự đọc lại nguồn trước khi duyệt. Chủ nên nghe và xem bản giao.
+Mức độc lập thấp hơn một phiên khác: người viết và người duyệt lại đều là Claude; người duyệt lại tự đọc lại nguồn N1 đến N5 (`research.md`) trước khi duyệt. Chủ nên nghe và xem bản giao.
 
-**Bản gốc của Claude bên kênh (mã 450c637a01, kết luận ĐẠT) giữ ở commit `df80195`.** Bản này khác bản gốc ở các chỗ sau:
-- **"chép đầy thử" thành "chép thử"** ở câu 2 và tiêu đề: bài simfree-life nói tác giả bỏ lượt thử 64 TB (ước 1770 giờ) rồi thử mức 16 TB, không rõ đã chép đầy hay chưa.
-- **Con số giữ 57,9 GB, đúng bản gốc.** Bản dựng 1 (mã 647c394125, đã tạo giọng) đã đổi nhầm sang 57,6 GB vì phiên dựng không tìm được trang simfree-life và lấy bài AKIBA (ổ SSD di động, không phải USB). Claude bên kênh gửi lại đường dẫn; tôi mở và đọc trang (`research.md` N1: USB quảng cáo 16 TB, H2testW, "57.9GB"). Chủ chốt "Sửa lại", nguồn AKIBA bỏ.
-- Thêm `research.md`, `de-tai.md`; bổ sung `tai-nguyen.json` (mô tả hình, "can", "dong") cho đúng định dạng máy kiểm; hai cảnh vẽ code ở `doc/canh/usb_16tb.py`; hình AI lấy từ bộ đã chuẩn bị vì Cloudflare hết hạn mức trong ngày; `ai_so_bia` là ảnh Commons CC0, `aiv_lat_so` là clip kho (khóa giữ tên cũ).
-Lời đọc các câu còn lại (3 đến 8) **giữ nguyên chữ của bản gốc**.
+Kết luận: ĐẠT
 
-Vòng 1: đọc từng câu so với nguồn đã tự đọc (simfree-life, VnReview, SlashGear, heise). Sửa "chép đầy thử". Câu 3 ("Ở Việt Nam, bài thử trên VnReview") giữ: VnReview không nêu sàn nào nên không nói "mua ở Việt Nam". Câu 4 "con chip ... bị sửa": simfree-life suy luận bộ điều khiển bị chỉnh (không mở ổ ra), VnReview và SlashGear nói firmware/controller; lời nói gọn "con chip", chấp nhận (ghi ở `research.md`, giới hạn 3). "Một trang công nghệ Nhật Bản" hơi cao hơn sự thật: nguồn là blog cá nhân về SIM, thiết bị; giữ vì ngắn, ghi ở đây.
-Vòng 2: đọc lại cả bài như người lạ, xem khung bản nháp không tiếng và hình hai cảnh code. Không còn chỗ sai nghĩa hay mơ hồ phải sửa.
+**Bản của Claude bên kênh giữ trong tin nhắn chuyển sang; bản dựng trước (mã 6c9134e93c, đã giao ở `output/usb-16tb-reel-20261218-2`) giữ ở commit `6057b53`.** Bản này khác bản kênh ở hai chỗ:
+1. **Câu 2: "chép thử" thay cho "chép đầy thử"** (và tiêu đề giữ "chép thử"). Lý do: bài nguồn N1 (simfree-life) nói tác giả thử mức 16 TB nhưng không nói rõ đã chép đầy 16 TB hay chưa (`research.md`, giới hạn 2). Câu 7 và câu kết "chép đầy" là cách dùng H2testw (N4), giữ nguyên chữ của kênh. Nếu chủ muốn đúng chữ "chép đầy thử" của kênh thì phải đọc lại giọng (khoảng 1000 credit).
+2. **Câu 1: clip AI cắm USB đứng đầu, clip kho người lướt mua hàng đứng thứ hai** (từ "mua USB", khoảng giây 1,7), đảo thứ tự so với bản kênh. Lý do: `check.py` chặn (HỎNG) khi hình giây 0 là clip kho. Cả hai hình vẫn nằm trong 3 giây đầu.
+Còn lại giữ nguyên chữ lời đọc của kênh (câu 1 đến 8 và câu kết); `aiv_usb_ban` dùng giây 4 đến 10 của video Gemini thay vì 0 đến 10 để khúc cắt (khoảng 3 giây) thấy tay gạt USB.
+
+Vòng 1: đọc từng câu so với nguồn (N1 đến N5). Câu 2 con số 57,9 GB đúng N1, "một trang công nghệ Nhật Bản" hơi cao hơn sự thật (blog cá nhân về SIM, thiết bị; `research.md`, giới hạn 1), giữ vì ngắn. Câu 3 "ở Việt Nam, bài thử trên VnReview" chỉ nơi đăng bài, N2 không nêu sàn nào. Câu 4 "con chip bị sửa" đúng độ chắc (N1 suy luận, N2 và N3 nói firmware/controller).
+Vòng 2: đọc lại cả bài như người lạ, xem khung bản nháp; xem 5 khung của từng clip Gemini sau khi cắt. Không còn chỗ sai nghĩa phải sửa.
 
 ## Cả bài
 
-1. **Câu hỏi của người xem:** "USB 16 TB giá rẻ trên sàn, cắm vào máy vẫn báo đủ 16 TB, vậy có phải hàng thật không?" Câu 1 hỏi đúng, câu 2 trả lời ngay ("thường là không") rồi đưa con số.
-2. **Bất ngờ:** (a) câu 2, 16 TB mà chép thử chỉ giữ được 57,9 GB; (b) câu 6, máy vẫn báo chép xong dù tệp không được lưu. Ví von cuốn sổ 16.000 trang / 58 trang (câu 5) là hình ảnh so sánh.
-3. **Đặc thù:** con số thật (57,9 GB, 10 chiếc một nửa), tên công cụ (H2testw), việc làm cụ thể (chép đầy rồi đọc lại). Đề tài khác không dùng lại được.
-4. **Một mạch:** hỏi, trả lời kèm số, góc Việt Nam, cơ chế, ví von, hậu quả, cách kiểm, kết lưu. Không câu thừa.
-5. **Kết:** `ket='luu'`, câu 8 chứa "lưu", không hỏi, không xin thích hay chia sẻ.
-6. **Tiêu đề khớp:** "USB 16 TB giá rẻ: chép thử, chỉ giữ được 57,9 GB" khớp câu 2; thân bài nói chip khai dung lượng giả (câu 4), máy vẫn báo xong (câu 6), Mac dùng F3.
-7. **Nói đúng độ chắc:** "thường là không" (một bài thử); không nêu giá tiền, sàn, hãng, người bán; không dọa.
-8. **Điểm yếu nói thẳng:** đề tài gần "cảnh báo lừa đảo" và "đồ gia dụng" (`de-tai.md`); bài thử 57,9 GB chỉ là một chiếc USB trên một blog (2024), tác giả không mở ổ ra, số trong bài không khớp hẳn nhau.
+1. **Câu hỏi của người xem:** "Có nên mua USB 16 TB giá rẻ trên sàn không, nó chứa được thật bao nhiêu?" Câu 1 hỏi đúng, câu 2 trả lời ngay bằng con số.
+2. **Bất ngờ:** (a) câu 2, USB ghi 16 TB chép thử chỉ giữ được 57,9 GB; (b) câu 6, máy vẫn báo xong dù tệp không được lưu. Ví von cuốn sổ 16.000 trang / 58 trang (câu 5).
+3. **Đặc thù:** con số thật (57,9 GB, mười chiếc một nửa), tên công cụ (H2testw), việc làm cụ thể (chép đầy rồi đọc lại).
+4. **Một mạch:** chào và hỏi, trả lời kèm số, góc Việt Nam, cơ chế, ví von, hậu quả, cách kiểm, kết lưu. Không câu thừa.
+5. **Kết:** `ket='luu'`, câu kết chứa "lưu", không hỏi, không xin thích hay chia sẻ.
+6. **Tiêu đề khớp:** "USB 16 TB giá rẻ: chép thử, chỉ giữ được 57,9 GB" khớp câu 2; thân bài nói chip khai dung lượng giả (câu 4), máy vẫn báo xong (câu 6), Mac dùng F3 (N3, N5).
+7. **Nói đúng độ chắc:** bài thử một chiếc, một blog (2024); không nói mọi USB 16 TB đều thế; không nêu giá, sàn, hãng.
+8. **Điểm yếu nói thẳng:** đề tài gần "cảnh báo lừa đảo" và "đồ gia dụng" (`de-tai.md`); hình AI chỉ minh họa, không phải chiếc USB bị thử.
 
 ## 3 giây đầu
 
-- **Nói gì:** câu 1 (11 từ, khoảng 3,3 giây): "USB 16 TB giá rẻ, máy báo đủ, có thật không?" Không chào.
-- **Chữ trên hình:** chỉ phụ đề và logo; không tiêu đề đè.
-- **Hình ở các mốc** (đã xem khung bản nháp): 0 đến 1,8 giây clip AI tay cắm chiếc USB vào laptop (cận cảnh, chuyển động); từ 1,8 giây clip kho cổng USB (tối, hơi mờ); khoảng 3,4 giây chuyển sang câu 2 với clip AI chép file rồi ảnh USB.
-- **Điểm yếu nói thẳng:** clip kho cổng USB khá tối và mờ ở khung xem thử; hình đầu (tay cắm USB) đúng vật câu 1 hỏi.
+1. Câu 1 nói: "Chào các bạn, bạn có định mua USB 16 TB giá rẻ trên sàn không?" (khoảng 4 giây). Có lời chào ngắn rồi vào ngay câu hỏi.
+2. Chữ trên hình: chỉ phụ đề, không tiêu đề lớn.
+3. Hình 0,1s / 1,5s / 3s: clip AI tay cắm USB vào laptop / cùng clip, USB vào cổng / clip kho người lướt mua hàng trên điện thoại (từ khoảng 1,9 giây). Đã xem khung thật (`preview.py`).
+4. Nghe và nhìn cùng một ý: câu 1 nói USB và mua trên sàn; hình có chiếc USB rồi người mua trên điện thoại.
+5. Câu 1 bắt đầu bằng lời chào người xem: "Chào các bạn, bạn có định mua USB 16 TB giá rẻ trên sàn không?"
 
-## So với số liệu
+## Đọc như người chỉ nghe (mục 5A)
 
-Số liệu ở `duyet-kich-ban/references/so-lieu-trang.md`, đọc theo bản mới nhất trong repo (cỡ mẫu nhỏ, chỉ là xu hướng); không tra lại trong phiên này.
+Đã che hình, đọc riêng từng câu (8 câu và câu kết): không câu nào phải nhìn hình mới hiểu; không từ chỉ trỏ mơ hồ ("thế này", "cái này", "như vậy"; `check.py` không báo). Một lưu ý nhỏ, không HỎNG: câu 4 "khai con số giả" chỉ nói rõ là dung lượng nhờ các câu 2 và 3 liền trước, không nhờ hình; kênh đã thêm chữ "USB" vào các câu 5, 6, 7 cho nghe riêng vẫn hiểu.
 
-1. **Mở đầu giống bài nào:** hình mở là tay cầm USB cắm vào máy (cảnh đúng đề tài, có chuyển động), không phải khung tối đứng yên.
-2. **Độ dài:** 8 câu, 168 từ, khoảng 53 giây: **dài hơn** gợi ý 35–45 giây, dưới trần 60 giây. Không cắt vì câu 3 (góc Việt Nam) và câu 7 (cách kiểm) là phần có giá trị làm theo được; ghi vào báo cáo.
-3. **Chỗ bất ngờ:** con số 57,9 GB ở giây 4 đến 8, sớm (mốc 8–12 giây của bộ B).
-4. **Dạng:** giải thích kèm mẹo làm ngay, kết mời lưu. Không xin chia sẻ hay bình luận.
+## So với số liệu của trang
+
+Số lấy từ `so-lieu-trang.md` (bộ A, đọc 16/12/2026, 2 ngày; cỡ mẫu 200 đến 400 lượt xem mỗi reel, chỉ thấy xu hướng).
+- Bài giữ tốt nhất (44% giữ 3 giây) mở bằng tay thật cầm điện thoại. Reel này mở bằng ảnh AI tay cắm USB vào laptop, có chuyển động, hình đổi trong 2 giây đầu.
+- Hai bài thấp nhất (17%, 21%) mở bằng hình vẽ phẳng hoặc cận không thấy vật; reel này không mở bằng hình vẽ code.
+- Câu 1 dài 15 từ (máy gợi ý dưới 16 từ, đạt); video dài khoảng 55 giây, bài dài 55 giây bị bỏ nhiều ở giây 3 đến 4: chưa có số cho dạng "cảnh báo hàng giả" trên trang, nói thẳng là đang đoán.
 
 ## Từng câu
 
-| Câu | Kết luận | Ghi chú |
+| Câu | Lỗi | Sửa |
 |---|---|---|
-| 1 | đạt | mở bằng câu hỏi của người mua, 11 từ, không chào |
-| 2 | đạt | có nguồn N1 (simfree-life, USB 16 TB); "thường là không" đúng độ chắc; số đọc "năm mươi bảy phẩy sáu gigabyte" |
-| 3 | đạt | nguồn N2; không nói sàn nào |
-| 4 | đạt | nguồn N2, N3; gọn "con chip" (đã ghi giới hạn) |
-| 5 | đạt | ví von, số từ N1 |
-| 6 | đạt | nguồn N2 (không lưu, máy vẫn báo xong), N3 (ghi đè) |
-| 7 | đạt | nguồn N4 (miễn phí, ghi đầy rồi đọc lại), N1 |
-| 8 | đạt | lời kêu gọi lưu, dặn thử trước |
+| 2 | "chép đầy thử" không có trong N1 | đã sửa thành "chép thử" (xem trên) |
+| 4 | "con số giả" chỉ rõ nhờ câu liền trước | lưu ý, không HỎNG; nếu viết lại có thể nói "dung lượng giả" |
 
-Kết luận: ĐẠT
-Người duyệt: Claude mây
+## Hình
+
+24 hình khác nhau (xem `research.md`). Hình Gemini (11 clip, 2 ảnh): đã cắt bỏ logo bằng cắt khung, tắt tiếng clip, mở xem từng hình và 5 khung mỗi clip: không sót logo, không chữ đọc được, không mất nội dung chính. Hình AI chỉ minh họa, không làm bằng chứng. Khi đăng phải bật nhãn "Thông tin về AI".

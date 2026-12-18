@@ -1,12 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Video ngắn: "USB 16 TB giá rẻ: chép thử, chỉ giữ được 57,9 GB" (khoảng 45 giây, dọc 9:16).
+"""Reel USB 16 TB (dựng lại 18/12/2026 theo kịch bản mới của Claude bên kênh: câu 1 có lời chào, cách mở 3).
 
-Kịch bản do Claude mây viết 18/12/2026, tự duyệt hai vòng (duyet.md). Nguồn từng câu: research.md. Giọng từng câu: kich-ban.md.
-
-Hình (theo luật mới trên máy chủ, 18/12/2026): clip kho Pixabay (≤ 1/3 thời lượng), clip AI chuyển động (aiv_*), ảnh AI tĩnh
-(ai_*, ≤ 1/4 thời lượng, mỗi ảnh ≤ 1,5 giây), ảnh thật Commons (cm_*, máy chọn tệp CC0/phạm vi công cộng), đúng 2 hình vẽ
-bằng code (cd_*). Không dùng ảnh chụp màn hình chữ làm hình chính. Hình AI không chữ, không logo, không tên hãng.
-Câu cuối nằm trong outro() (thẻ cuối, kiểu kết 'luu').
+Khác bản của kênh ở HAI chỗ (lý do ở duyet.md):
+1. Câu 2 nói "chép thử", không nói "chép đầy thử", vì bài nguồn N1 (simfree-life) không nói rõ tác giả đã chép đầy 16 TB hay chưa.
+   Câu 7 và câu kết "chép đầy" là cách dùng H2testw (N4), giữ nguyên.
+2. Câu 1: clip AI cắm USB đứng đầu, clip kho người lướt mua hàng đứng thứ hai (từ "mua USB"), vì máy kiểm chặn khi hình giây 0 là clip kho.
 """
 from docfilm import conf, shot, outro
 
@@ -20,57 +18,53 @@ conf(kind='short',
      logo='',
      cta=[],
      follow='',
-     # Giọng: mặc định Cừu Ngộ Đạo qua 11max, không đặt voice ở đây.
      topic_why={
          'sai': 'Người xem tin con số máy tính báo khi cắm USB, rồi chép ảnh quan trọng vào; máy vẫn báo chép xong dù tệp '
                 'không được lưu (VnReview 10/7/2026; Notebookcheck 8/9/2025; SlashGear 4/9/2026).',
          'vn': 'VnReview (10/7/2026): mua ngẫu nhiên 10 USB giá rẻ trên các nền tảng thương mại điện tử, '
                'một nửa khai khống dung lượng.',
      },
-     hook_q='USB 16 TB giá rẻ trên sàn, cắm vào máy vẫn báo đủ 16 TB, vậy có phải hàng thật không?',
+     hook_q='Có nên mua USB 16 TB giá rẻ trên sàn không, nó chứa được thật bao nhiêu?',
      ket='luu',
      mo_dau='dang-xay-ra',
-     mo_dau_canh='giây 0: clip AI tay cắm một chiếc USB vỏ nhôm không nhãn vào laptop; giây 1,8: clip kho cận cảnh cổng USB; '
-                 'giây 3: biểu đồ cột 16 TB khổng lồ cạnh cột 57,9 GB nhỏ xíu bắt đầu mọc lên.',
-     payoff_2s='giây 0-2: chính chiếc USB rẻ được cắm vào máy, đúng vật mà câu 1 hỏi')
+     mo_dau_canh='giây 0: clip AI tay cắm chiếc USB vỏ nhôm không nhãn vào laptop (đúng vật câu 1 hỏi); từ "mua USB" (khoảng giây 1,7): '
+                 'clip kho người lướt mua hàng trên điện thoại ("trên sàn"); "Khoan đã": ảnh AI tay giơ chiếc USB trơn lên, ngắt nhịp; '
+                 'sau đó biểu đồ cột 16 TB khổng lồ cạnh cột 57,9 GB nhỏ xíu.',
+     payoff_2s='giây 0-2: chính chiếc USB được cắm vào máy, đúng vật mà câu 1 hỏi; ngay sau đó là người lướt mua hàng trên sàn')
 
-SAY = ('USB mười sáu terabyte giá rẻ, <#0.2#> máy báo đủ, <#0.3#> có thật không? '
-       'Thường là không: <#0.4#> một trang công nghệ Nhật Bản chép thử một chiếc, <#0.3#> chỉ giữ được năm mươi bảy phẩy chín gigabyte. '
+SAY = ('Chào các bạn, <#0.2#> bạn có định mua USB mười sáu terabyte giá rẻ trên sàn không? <#0.3#> '
+       'Khoan đã: <#0.4#> một trang công nghệ Nhật Bản chép thử một chiếc USB ghi mười sáu terabyte, <#0.3#> chỉ giữ được năm mươi bảy phẩy chín gigabyte. '
        'Ở Việt Nam, <#0.2#> bài thử trên VnReview: <#0.3#> mười chiếc USB giá rẻ mua trên sàn, <#0.2#> một nửa khai khống dung lượng. '
        'Máy tính không đo sai: <#0.4#> con chip trong USB đã bị sửa để khai con số giả. '
-       'Giống cuốn sổ bìa ghi mười sáu nghìn trang, <#0.3#> ruột chỉ có năm mươi tám trang. '
-       'Chép quá phần thật, <#0.2#> máy vẫn báo xong, <#0.3#> nhưng tệp không được lưu, <#0.2#> có loại còn ghi đè lên tệp cũ. '
-       'Muốn kiểm, <#0.2#> chạy phần mềm miễn phí hát hai tét vê kép: <#0.3#> chép đầy rồi đọc lại, '
+       'USB khai khống giống cuốn sổ bìa ghi mười sáu nghìn trang, <#0.3#> ruột chỉ có năm mươi tám trang. '
+       'Chép quá dung lượng thật của USB, <#0.2#> máy vẫn báo xong, <#0.3#> nhưng tệp không được lưu, <#0.2#> có loại còn ghi đè lên tệp cũ. '
+       'Muốn kiểm USB, <#0.2#> chạy phần mềm miễn phí hát hai tét vê kép: <#0.3#> chép đầy rồi đọc lại, '
        '<#0.3#> phần đọc đúng mới là dung lượng thật.')
 
-SHOW = ('USB 16 TB giá rẻ, máy báo đủ, có thật không? '
-        'Thường là không: một trang công nghệ Nhật Bản chép thử một chiếc, chỉ giữ được 57,9 GB. '
+SHOW = ('Chào các bạn, bạn có định mua USB 16 TB giá rẻ trên sàn không? '
+        'Khoan đã: một trang công nghệ Nhật Bản chép thử một chiếc USB ghi 16 TB, chỉ giữ được 57,9 GB. '
         'Ở Việt Nam, bài thử trên VnReview: 10 chiếc USB giá rẻ mua trên sàn, một nửa khai khống dung lượng. '
         'Máy tính không đo sai: con chip trong USB đã bị sửa để khai con số giả. '
-        'Giống cuốn sổ bìa ghi 16.000 trang, ruột chỉ có 58 trang. '
-        'Chép quá phần thật, máy vẫn báo xong, nhưng tệp không được lưu, có loại còn ghi đè lên tệp cũ. '
-        'Muốn kiểm, chạy phần mềm miễn phí H2testw: chép đầy rồi đọc lại, phần đọc đúng mới là dung lượng thật.')
+        'USB khai khống giống cuốn sổ bìa ghi 16.000 trang, ruột chỉ có 58 trang. '
+        'Chép quá dung lượng thật của USB, máy vẫn báo xong, nhưng tệp không được lưu, có loại còn ghi đè lên tệp cũ. '
+        'Muốn kiểm USB, chạy phần mềm miễn phí H2testw: chép đầy rồi đọc lại, phần đọc đúng mới là dung lượng thật.')
 
-# Mỗi câu một beat; cuts = các hình cắt nhau trong câu, `at` = cụm từ (trong show) mà hình đó bắt đầu.
-# aiv_* = clip AI chuyển động (~3 giây, cảnh chung, không chữ, cần nhãn AI khi đăng); ai_* = ảnh AI tĩnh giống thật (≤ 1,5 giây);
-# st_* = clip kho Pixabay (cảnh chung); cm_* = ảnh thật Commons (CC0/phạm vi công cộng, máy chọn đúng tệp, không chữ);
-# cd_* = hình vẽ bằng code (đúng 2 cảnh: biểu đồ dung lượng, mô phỏng chép quá dung lượng).
 shot(SAY, show=SHOW,
      year_pos=2026,
      beats=[
          dict(k='mo', cuts=[dict(clip='aiv_cam_usb', vat=True),
-                            dict(clip='st_cong_usb', at='máy báo')]),
-         dict(k='khong', cuts=[dict(clip='aiv_chep_file'),
-                               dict(img='ai_usb_tay', at='thử một chiếc'),
+                            dict(clip='st_luot_dien_thoai', at='mua USB', nguoi=True)]),
+         dict(k='khong', cuts=[dict(img='ai_usb_tay'),
+                               dict(clip='aiv_chep_file', at='một trang'),
                                dict(clip='cd_cot_dung_luong', at='chỉ giữ')]),
-         dict(k='vn', cuts=[dict(clip='st_luot_dien_thoai'),
+         dict(k='vn', cuts=[dict(clip='st_cong_usb'),
                             dict(img='cm_nhieu_usb', at='mua trên'),
                             dict(clip='aiv_usb_ban', at='một nửa')]),
          dict(k='chip', cuts=[dict(clip='aiv_thao_usb'),
                               dict(img='cm_mach_usb', at='con chip'),
                               dict(clip='aiv_chip_zoom', at='đã bị')]),
          dict(k='so', cuts=[dict(img='ai_so_bia'),
-                            dict(clip='aiv_lat_so', at='ghi 16.000'),
+                            dict(clip='aiv_lat_so', at='cuốn sổ'),
                             dict(clip='aiv_so_mong', at='ruột')]),
          dict(k='de', cuts=[dict(clip='st_chep_laptop'),
                             dict(clip='st_bao_loi', at='nhưng tệp'),

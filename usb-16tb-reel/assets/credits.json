@@ -1,14 +1,15 @@
 {
  "aiv_cam_usb": {
-  "title": "hand plugging a USB flash drive into a laptop, close up of the port, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): tay cắm một chiếc USB vỏ nhôm không nhãn vào cổng laptop: chính vật mà câu 1 hỏi",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "hand plugging a USB flash drive into a laptop, close up of the port, shallow depth of field",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "st_cong_usb": {
   "title": "computer, computer case, front panel, USB port, USB cable, audio jack, headphone jack, microphone jack, hardware, connection, plugged-in cable, LED light, blue light, indicator light, close-up, technology, desktop computer, data transfer, USB two point zero, USB three point zero, dim lighting",
@@ -21,25 +22,27 @@
   "full": "https://cdn.pixabay.com/video/2020/03/01/33094-396036869_large.mp4"
  },
  "aiv_chep_file": {
-  "title": "laptop on a desk with a USB flash drive plugged into its side, the screen softly glowing, close up of the port, dim room, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): laptop cắm USB, màn hình sáng nhẹ: cảnh máy đang làm việc với USB (câu 2 chép thử)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "laptop on a desk with a USB flash drive plugged into its side, the screen softly glowing, close up of the port, dim room",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "ai_usb_tay": {
-  "title": "close up of a hand holding a plain silver metal USB flash drive, shiny, dramatic light, dark background, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini: bàn tay giơ chiếc USB vỏ kim loại trơn trước nền xám (câu 2; ảnh Gemini)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
-  "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+  "cat_logo": true,
+  "prompt": "close up of a hand holding a plain silver metal USB flash drive, shiny, dramatic light, dark background, vertical composition",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "st_luot_dien_thoai": {
   "title": "smartphone, mobile phone, cellphone, touchscreen, typing, texting, messaging, hand, finger, tapping, communication, technology, digital device, portable, close-up, person, sleeve, interaction, phone use, brown background",
@@ -52,37 +55,40 @@
   "full": "https://cdn.pixabay.com/video/2015/09/09/736-138808023_large.mp4"
  },
  "aiv_usb_ban": {
-  "title": "twelve identical silver USB flash drives lined up in a row on a desk, top view, soft light, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): một dãy USB giá rẻ không nhãn xếp hàng: mười chiếc mua ngẫu nhiên (câu 3, minh họa chung)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "twelve identical silver USB flash drives lined up in a row on a desk, top view, soft light",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "aiv_thao_usb": {
-  "title": "close up of hands opening the plastic case of a small USB flash drive on a desk, exposing a small circuit board, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): tay mở vỏ nhựa một chiếc USB lộ bảng mạch: nhìn vào bên trong (câu 4, minh họa chung)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "close up of hands opening the plastic case of a small USB flash drive on a desk, exposing a small circuit board, shallow depth of field",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "aiv_chip_zoom": {
-  "title": "macro close up of a tiny micro SD memory card on a small green circuit board, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): thẻ nhớ nhỏ trên mạch xanh: phần ruột thật của USB giả dung lượng (câu 4, minh họa chung)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "macro close up of a tiny micro SD memory card on a small green circuit board, shallow depth of field",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "st_chep_laptop": {
   "title": "business, office, laptop, technology, network, internet, digital, marketing",
@@ -115,15 +121,16 @@
   "full": "https://cdn.pixabay.com/video/2022/10/24/136273-764387705_large.mp4"
  },
  "aiv_tien_do": {
-  "title": "close up of a laptop screen with a horizontal progress bar filling up, dim room, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): màn hình laptop có thanh tiến độ chạy: chép đầy rồi đọc lại (câu 7, minh họa chung)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "close up of a laptop screen with a horizontal progress bar filling up, dim room, shallow depth of field",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "st_cat_anh": {
   "title": "woman, laptop, computer, headphones, typing, working, office, home-office, desk, workspace, technology, internet, communication, remote-work, business, businesswoman, sitting, keyboard, computer-mouse, screen, window, daylight, coffee, focus, indoors",
@@ -136,48 +143,52 @@
   "full": "https://cdn.pixabay.com/video/2022/02/11/107425-678258632_large.mp4"
  },
  "aiv_o_dia_day": {
-  "title": "hands on a laptop keyboard with a USB flash drive plugged into the side, soft screen glow, dim room, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): USB cắm vào laptop, màn hình sáng: phần đọc lại để kiểm (câu 7, minh họa chung)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "hands on a laptop keyboard with a USB flash drive plugged into the side, soft screen glow, dim room, shallow depth of field",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "aiv_tay_usb": {
-  "title": "a plain USB flash drive lying on a wooden desk beside a laptop, soft daylight, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): chiếc USB đặt cạnh laptop, sắp cắm vào: USB mới mua (câu 8, minh họa chung)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "a plain USB flash drive lying on a wooden desk beside a laptop, soft daylight, shallow depth of field",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "aiv_cat_anh": {
-  "title": "a laptop and an external hard drive side by side on a desk, warm light, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): laptop và ổ cứng ngoài cạnh nhau: nơi cất ảnh, dữ liệu (câu 8, minh họa chung)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "a laptop and an external hard drive side by side on a desk, warm light, shallow depth of field",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "aiv_so_mong": {
-  "title": "an empty open cardboard box on a wooden table, top view, soft light, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
-  "src": "AI",
-  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "title": "Gemini (video): chiếc hộp rỗng mở ra: vỏ to nhưng ruột trống (câu 5, ví von)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
   "ai": true,
+  "cat_logo": true,
   "trong_nhu_that": true,
-  "seed": null,
-  "steps": 4,
-  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
-  "dong": true
+  "prompt": "an empty open cardboard box on a wooden table, top view, soft light",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "cd_cot_dung_luong": {
   "title": "mockup.py: usb_cot_dung_luong",
@@ -218,24 +229,27 @@
   "full": "https://upload.wikimedia.org/wikipedia/commons/6/6c/USB_3.0_Flash_Drive_PCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "ai_so_bia": {
-  "title": "File:Open thick book (Unsplash).jpg",
-  "src": "Wikimedia Commons",
-  "lic": "CC0",
-  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Jazmin Quaynor jazminantoinette",
-  "page": "https://commons.wikimedia.org/wiki/File:Open_thick_book_(Unsplash).jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Open_thick_book_%28Unsplash%29.jpg/1920px-Open_thick_book_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Open_thick_book_%28Unsplash%29.jpg/1920px-Open_thick_book_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "title": "Gemini: cuốn sổ dày bìa xanh trơn trên bàn gỗ (câu 5, ví von; ảnh Gemini)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "cat_logo": true,
+  "prompt": "ảnh Gemini (xem minh_hoa)",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "aiv_lat_so": {
-  "title": "book, page, leafing, hand, reading, printed-text, literature, novel, paper, paperback, close-up, education, knowledge, study, publication, document, browsing, page-turning, Spanish, typography, reader, book-video",
-  "src": "Pixabay",
-  "lic": "Pixabay Content License",
-  "licurl": "https://pixabay.com/service/license-summary/",
-  "artist": "padrinan",
-  "page": "https://pixabay.com/videos/id-9037/",
-  "url": "https://cdn.pixabay.com/video/2017/05/09/9037-217261005_large.mp4",
-  "full": "https://cdn.pixabay.com/video/2017/05/09/9037-217261005_large.mp4"
+  "title": "Gemini (video): ",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "cat_logo": true,
+  "trong_nhu_that": true,
+  "prompt": "video Gemini (xem minh_hoa)",
+  "artist": "",
+  "page": "",
+  "url": ""
  },
  "cm_usb_laptop": {
   "title": "File:Laptop with a USB stick (Unsplash).jpg",
