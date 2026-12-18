@@ -53,6 +53,11 @@ HOOK_KINDS = {                         # ĐÃ BỎ 17/12/2026 (không còn kiể
     'ban': r'\bbạn\b',                                                    # đặt người xem vào tình huống
 }
 GREETING = re.compile(r'\b(xin chào|chào các bạn|chào mừng|hôm nay mình|mình là|kênh)\b', re.I)
+# 18/12/2026 (chủ đặt): câu 1 luôn BẮT ĐẦU bằng lời chào người xem ("Chào các bạn, ..."), rồi vào ngay câu hỏi gây tò mò.
+OPEN_GREET = re.compile(r'^\W*(xin\s+)?chào\b', re.I)
+# 18/12/2026 (chủ đặt): câu chữ phải rõ khi chỉ nghe hoặc đọc riêng. Từ chỉ trỏ mơ hồ chưa nói rõ là gì thì nhắc người duyệt.
+# Máy chỉ nhắc (LƯU Ý); người duyệt đọc từng câu như người chỉ nghe, câu nào phải nhìn hình mới hiểu thì HỎNG.
+POINTING = re.compile(r'\b(thế này|như thế này|như vậy|cái này|cái đó|cái kia|thế kia|như thế|vậy đó|ở đây|ở đó|việc này|chuyện này)\b', re.I)
 SEC_PER_WORD = 0.296     # đo từ giọng 11max (references/kich-ban-ngan.md)
 # Luật số hình 13/12/2026, đo trên 5 video viral (Phone Repair Guru, Zack, FactTechz):
 # 11–45 cảnh, 1,4–2,4 giây một cảnh, không hình nào đứng yên quá 3 giây, không lặp hình.
@@ -450,6 +455,10 @@ def viral_rules(S, CONF):
     if not full:
         return res
     b0 = full[0][1]
+    first_txt = full[0][0]
+    res.append((bool(OPEN_GREET.search(first_txt)),
+                'câu 1 bắt đầu bằng lời chào người xem ("Chào các bạn, ..."), rồi vào ngay câu hỏi (luật 18/12/2026)',
+                '"%s"' % first_txt))
     # 17/12/2026: bỏ luật "câu 1 theo một trong ba kiểu" (cam / dau-tien / ban): công thức ép câu mở thành câu đố.
     # Câu hỏi đầu và lời chào chuyển thành gợi ý (goi_y_rules). Xem video-ngan/references/kich-ban-ngan.md.
     if b0 is not None:
@@ -558,8 +567,9 @@ def goi_y_rules(S, CONF):
     ask = first.rstrip().endswith('?')
     res.append((not ask or bool(YOU.search(first)), 'câu 1 nếu là câu hỏi thì là câu người xem hay tự hỏi',
                 ('"%s"' % first) if ask else 'câu kể'))
-    res.append((not GREETING.search(first), 'câu 1 không mở bằng lời chào (giọng AI không mặt: lời chào là 1-2 giây trống)',
-                '"%s"' % first))
+    point = [(a, POINTING.search(a).group(0)) for a, _, _ in full if POINTING.search(a)]
+    res.append((not point, 'không có từ chỉ trỏ mơ hồ ("thế này", "cái này", "như vậy"...): câu phải rõ khi chỉ nghe (luật 18/12/2026)',
+                '; '.join('"%s" trong "%s"' % (w, a) for a, w in point) or 'đạt'))
     text = ' '.join(a for a, _, _ in full)
     toks = [m.group(0) for m in NUM.finditer(text)]
     years = [t for t in toks if re.fullmatch(r'1\d{3}|20\d{2}', t)]

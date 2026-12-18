@@ -104,6 +104,9 @@ phần còn lại, rồi trả lời:
    đang chuyển động (ảnh chính thức, hình AI hay mockup đều được). Trượt khi: hình không liên quan câu 1, người lạ không liên
    quan đề tài, ảnh mờ, khung tối đứng yên, hình AI có chữ sai.
 4. **Nghe, nhìn có cùng một ý không?** Câu 1 nói về cái gì thì hình 0–3 giây phải cho thấy chính cái đó.
+5. **Câu 1 có bắt đầu bằng lời chào người xem không?** (luật chủ 18/12/2026, bắt buộc) "Chào các bạn, ..." ngắn, rồi vào ngay câu
+   hỏi gây tò mò, gộp trong cùng một câu. Không có lời chào, hoặc chào đứng riêng một câu, hoặc chào dài dòng thì **HỎNG**.
+   `check.py` cũng chặn việc thiếu lời chào; người duyệt vẫn đọc để chắc câu hỏi sau lời chào đủ rõ (mục 5A).
 
 Có xem được khung hình thật thì xem (`preview.py` ra `xem-thu.jpg`); chưa có thì đọc danh sách cảnh trong `script.py` và ghi rõ
 "chưa xem hình thật". Trượt một điều là SỬA.
@@ -123,6 +126,25 @@ Khác số liệu không tự động là SỬA: ghi rõ khác ở đâu và vì
 người lạ, khung đứng yên (mục 3.3) thì SỬA.
 
 ## 5. Đọc từng câu: bắt lỗi mơ hồ
+
+### 5A. Soát bắt buộc: đọc từng câu như người chỉ nghe (luật chủ 18/12/2026)
+
+Chủ bắt được lỗi này ngay trước khi tạo giọng: nếu chủ không phát hiện thì đã gen video. Vì vậy bước này **bắt buộc** và nằm
+trước bốn câu hỏi dưới đây. Cách làm:
+
+1. **Che hết hình**, chỉ còn chữ của `say`/`show`. Đọc từng câu một mình, như người chỉ nghe hoặc chỉ đọc dòng chữ đó.
+2. Hỏi: nghe riêng câu này có biết **cái gì, ở đâu, làm sao** không? Câu nào **phải nhìn hình mới hiểu** thì đánh **HỎNG** và
+   ghi vào bảng "Từng câu" kèm cách sửa (viết bằng chữ điều mà hình đang chỉ).
+3. Soát từ chỉ trỏ mơ hồ: "thế này", "như thế này", "cái này", "cái đó", "như vậy", "ở đây", "việc này"... Từ nào chưa
+   nói rõ nó là gì ngay trong câu hoặc câu liền trước thì HỎNG. (`check.py` chỉ nhắc LƯU Ý các từ này; máy không biết câu
+   khác nào cũng phụ thuộc hình, nên **việc quyết là của người duyệt**.)
+4. Ví dụ đã gặp: "Chào các bạn, quay TV bằng điện thoại thấy sọc chạy thế này?" HỎNG ("thế này" chỉ vào hình, chỉ nghe thì không
+   biết là sọc nào) → "Chào các bạn, có bao giờ quay TV bằng điện thoại mà thấy vệt đen chạy ngang màn hình không?"
+
+Ghi kết quả vào `duyet.md` mục "Đọc như người chỉ nghe" (khuôn ở mục 8): liệt kê câu nào đã đọc, câu nào HỎNG, hoặc
+"đã đọc cả N câu, không câu nào phải nhìn hình mới hiểu".
+
+### 5B. Bốn câu hỏi cho mọi câu
 
 Với **mọi câu**, hỏi bốn điều. Câu nào trượt một điều thì ghi vào bảng ở `duyet.md` kèm cách sửa.
 
@@ -194,6 +216,10 @@ Người duyệt: <ai, ngày giờ>
 2. Chữ trên hình: ...
 3. Hình 0,1s / 1,5s / 3s: ... / ... / ...   (đã xem hình thật hay chỉ đọc script.py)
 4. Nghe và nhìn cùng một ý: ...
+5. Câu 1 bắt đầu bằng lời chào người xem: ... (trích nguyên câu 1)
+
+## Đọc như người chỉ nghe (mục 5A, bắt buộc)
+Đã che hình, đọc riêng từng câu: ... (câu nào phải nhìn hình mới hiểu thì ghi vào bảng "Từng câu" là HỎNG; từ chỉ trỏ mơ hồ đã soát: ...)
 
 ## So với số liệu (references/so-lieu-trang.md, số đọc ngày ...)
 1. Mở đầu giống bài: ...
@@ -212,7 +238,8 @@ Người duyệt: Claude mây  ← người duyệt nội dung (phiên khác ng�
 ```
 
 - **Kết luận: ĐẠT** chỉ khi `de-tai.md` đã ĐẠT, bảng "Từng câu" không còn lỗi, cả bảy câu ở mục 2 có câu trả lời cụ thể,
-  3 giây đầu (mục 3) không trượt, và mục "So với số liệu" đã ghi đủ (khác số liệu thì có lý do).
+  3 giây đầu (mục 3, gồm lời chào ở câu 1) không trượt, mục "Đọc như người chỉ nghe" (5A) đã ghi và không còn câu nào phải nhìn hình mới hiểu,
+  và mục "So với số liệu" đã ghi đủ (khác số liệu thì có lý do).
 - **Người duyệt: Claude mây:** Claude trên mây duyệt nội dung thay chủ, ở phiên khác người viết. Phiên vừa viết kịch bản không tự duyệt mình.
 - **Credit:** từ 17/12/2026 chủ bỏ luôn bước hỏi credit. Không còn dòng "Credit:" trong `duyet.md`; chỉ ghi số credit ước tính vào báo cáo.
 - Sửa kịch bản xong thì `check.py` in mã mới; mã trong `duyet.md` phải khớp. Sửa một chữ sau khi duyệt là phải duyệt lại.
@@ -228,7 +255,8 @@ không dán bảng kỹ thuật.
 
 - Không sửa kịch bản thay người viết trong `duyet.md`: ghi lỗi và cách sửa, để người viết sửa rồi duyệt lại.
 - Không chấm ĐẠT vì `check.py` sạch. Máy sạch chỉ nghĩa là kỹ thuật đúng.
-- Không thêm luật máy kiểm mới từ một lỗi duy nhất: ghi lỗi vào bảng mục 5 trước, gặp lại mới bàn.
+- Không thêm luật máy kiểm mới từ một lỗi duy nhất: ghi lỗi vào bảng mục 5 trước, gặp lại mới bàn. (Ngoại lệ 18/12/2026: hai luật
+  lời chào và câu chữ rõ do chính chủ đặt nên đã vào `check.py`: lời chào là HỎNG, từ chỉ trỏ là LƯU Ý.)
 - Không bịa số liệu trang, không lấy số từ trí nhớ: chỉ từ `references/so-lieu-trang.md` hoặc ảnh chủ gửi, kèm ngày.
 - Không viết kịch bản khi `de-tai.md` chưa ĐẠT.
 - Không chấp nhận hình AI giả làm sản phẩm, sự kiện, giao diện app có thật (chủ chốt 17/12/2026). Không chấp nhận hình là ảnh chụp trang web hay tài liệu toàn chữ (chủ chốt 18/12/2026); mỗi câu phải có hình minh họa đúng nội dung. Mỗi hình AI

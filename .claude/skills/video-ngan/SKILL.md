@@ -59,6 +59,11 @@ thì không viết; `check.py` và `run.py` chặn nếu thiếu.
 - **Kết** (`ket`): `chot`, `luu` (video mẹo: mời lưu lại để làm theo), `viec`, `hen` (khi phần sau có thật).
 - **Giọng**: `kich-ban.md` có cột Giọng cho mọi câu; ngắt `<#0.4#>` trong `say`, cảm xúc `shot(cam=...)`.
 - **Không mơ hồ**: mỗi câu trả lời được ai/cái gì/ở đâu/bằng cách nào, có nguồn, làm theo được ngay.
+- **Câu mở luôn bắt đầu bằng lời chào người xem** (luật chủ 18/12/2026): "Chào các bạn, ..." ngắn, rồi vào ngay câu hỏi gây tò mò
+  trong cùng một câu. `check.py` chặn nếu thiếu.
+- **Câu chữ rõ khi chỉ nghe hoặc đọc riêng** (luật chủ 18/12/2026), không dựa vào hình mới hiểu. Cấm từ chỉ trỏ mơ hồ ("thế này",
+  "cái này", "như vậy") khi chưa nói rõ là gì. Sai: "Chào các bạn, quay TV bằng điện thoại thấy sọc chạy thế này?" Đúng: "Chào các
+  bạn, có bao giờ quay TV bằng điện thoại mà thấy vệt đen chạy ngang màn hình không?" Viết xong che hình, đọc to từng câu.
 
 Ra ba tệp: `kich-ban.md` (bảng câu + giọng), `script.py`, `title.txt` (tiêu đề qua skill `tieu-de`, phải khớp nội dung).
 

@@ -29,11 +29,22 @@ Ngoài tám kỹ thuật, mẫu này có **giọng nói chuyện**: "các bạn"
 Dealy dùng giọng AI không có mặt người, nên lấy giọng nói chuyện ở **chữ** (câu ngắn, "bạn", hỏi rồi đáp liền), và ghi chú giọng
 cho từng câu (mục 4).
 
-### Về lời chào "Chào các bạn"
+### Hai luật chủ đặt ngày 18/12/2026 (bắt buộc, `check.py` và bước duyệt kiểm)
 
-Mẫu mở bằng lời chào và vẫn giữ người xem, vì người nói là gương mặt quen, hình đầu đã có người thật đang làm việc, và ngay sau
-lời chào là câu hỏi của người xem. Dealy dùng giọng AI không mặt: lời chào là 1–2 giây trống. `check.py` chỉ nhắc (không chặn);
-người duyệt quyết. Muốn chào thì gộp với câu hỏi trong cùng một câu, không để chào đứng riêng.
+**Luật 1: câu mở luôn BẮT ĐẦU bằng lời chào người xem**, ngắn, rồi vào ngay câu hỏi gây tò mò, gộp trong cùng một câu.
+Ví dụ: "Chào các bạn, có bao giờ quay TV bằng điện thoại mà thấy vệt đen chạy ngang màn hình không?" Không để lời chào đứng
+riêng thành một câu, không chào dài ("Xin chào và chào mừng các bạn đến với kênh..."). `check.py` chặn (HỎNG) nếu câu 1 không
+bắt đầu bằng "Chào" hoặc "Xin chào". (Ghi chú cũ: trước 18/12 tệp này khuyên không chào vì giọng AI không mặt; luật mới của chủ thay thế.)
+
+**Luật 2: câu chữ phải rõ khi chỉ nghe hoặc chỉ đọc riêng, không dựa vào hình mới hiểu.** Người xem có thể tắt hình, lướt nhanh
+hoặc chỉ nghe. Mỗi câu phải tự nói được **cái gì, ở đâu, làm sao** bằng chữ. Không dùng từ chỉ trỏ mơ hồ ("thế này", "cái này",
+"cái đó", "như vậy", "ở đây") khi chưa nói rõ nó là gì.
+- Sai (đã gặp 18/12/2026, chủ bắt được ngay trước khi tạo giọng): "Chào các bạn, quay TV bằng điện thoại thấy sọc chạy thế này?"
+  ("thế này" chỉ vào hình sọc; chỉ nghe thì không biết sọc nào).
+- Đúng: "Chào các bạn, có bao giờ quay TV bằng điện thoại mà thấy vệt đen chạy ngang màn hình không?" (nói rõ vệt đen, chạy
+  ngang, ở màn hình).
+- Cách tự kiểm khi viết: che hết hình, đọc to từng câu một mình. Câu nào phải nhìn hình mới hiểu thì viết lại bằng chữ.
+  `check.py` chỉ nhắc (LƯU Ý) khi gặp các từ chỉ trỏ; việc quyết là của người duyệt.
 
 ## 2. Khung reel 30–60 giây
 
@@ -41,7 +52,7 @@ Không phải công thức để điền. Mỗi phần có một việc, ngườ
 
 | Phần | Việc | Kỹ thuật |
 |---|---|---|
-| Mở (câu 1–2, khoảng 5 giây) | Câu hỏi của người xem + gỡ lo ngay. Hình giây 0 là chính vật của câu 1. | 1, 2 |
+| Mở (câu 1–2, khoảng 5 giây) | Lời chào ngắn + câu hỏi của người xem trong cùng câu 1 (luật 18/12/2026), rồi gỡ lo ngay. Hình giây 0 là chính vật của câu 1. | 1, 2 |
 | Gài bất ngờ (1–2 câu) | Điều người xem tưởng, hoặc chỗ họ đã gặp mà không để ý. | 4, 6 |
 | Giải thích (3–6 câu) | Vì sao, chạy thế nào, bằng một hình ảnh so sánh; số từ việc thật. Mỗi câu đẩy thêm một bước. | 3, 5, 7 |
 | Kết (1–2 câu) | Kết theo tình huống (mục 3). | 8 |
