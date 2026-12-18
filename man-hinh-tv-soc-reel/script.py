@@ -22,9 +22,8 @@ conf(kind='short',
      follow='',
      # Giọng: mặc định Cừu Ngộ Đạo qua 11max, không đặt voice ở đây.
      topic_why={
-         'sai': 'Người xem thấy sọc trôi khi quay TV bằng điện thoại thì tưởng TV hỏng; thật ra nhiều màn chớp tắt rất nhanh '
-                'và camera điện thoại đọc hình từng hàng (Samsung Members CamCyclopedia; Gadget Hacks 29/4/2019; '
-                'UCL Slade; Notebookcheck).',
+         'sai': 'Người xem thấy sọc trôi khi quay TV bằng điện thoại thì tưởng TV hỏng; màn hình làm mới hình rất nhanh '
+                'và camera điện thoại đọc hình từng hàng (Samsung Members CamCyclopedia; Samsung Mỹ; Mi; Insta360; BBC Science Focus).',
      },
      hook_q='Quay TV bằng điện thoại sao lại thấy sọc chạy, TV nhà mình hỏng à?',
      ket='luu',
@@ -35,22 +34,22 @@ conf(kind='short',
 
 SAY = ('Chào các bạn, <#0.2#> có bao giờ quay ti vi bằng điện thoại <#0.2#> mà thấy vệt đen chạy ngang màn hình không? '
        'Mắt nhìn ti vi vẫn bình thường thì đừng vội gọi thợ: <#0.3#> sọc chỉ có trong video. '
-       'Nhiều màn hình thật ra chớp tắt liên tục, <#0.2#> nhanh tới mức mắt không thấy. '
+       'Màn hình thật ra làm mới hình liên tục, <#0.2#> hàng chục lần mỗi giây. '
        'Còn camera điện thoại không chụp cả khung một lúc, <#0.3#> mà đọc từng hàng, từ trên xuống dưới. '
        'Hàng nào trúng lúc màn tắt thì thành vệt tối, <#0.3#> mà nhịp màn với nhịp máy lệch nhau nên vệt cứ trôi. '
        'Giống chụp ảnh cả lớp lần lượt từng hàng, <#0.3#> hàng nào trúng lúc chớp mắt thì hỏng. '
-       'Muốn bớt sọc, <#0.2#> tăng độ sáng ti vi lên cao nhất, <#0.3#> hoặc vào chế độ chuyên nghiệp, chỉnh tốc độ chụp chậm lại. '
+       'Muốn bớt sọc, <#0.2#> vào chế độ chuyên nghiệp của camera, <#0.3#> chỉnh tốc độ chụp chậm lại. '
        'Vân gợn như sóng nước thì khác: <#0.4#> lưới điểm ảnh của ti vi chồng lên lưới của camera, '
-       '<#0.3#> nghiêng máy hoặc lùi ra là đỡ.')
+       '<#0.3#> lùi ra xa hơn là đỡ.')
 
 SHOW = ('Chào các bạn, có bao giờ quay TV bằng điện thoại mà thấy vệt đen chạy ngang màn hình không? '
         'Mắt nhìn TV vẫn bình thường thì đừng vội gọi thợ: sọc chỉ có trong video. '
-        'Nhiều màn hình thật ra chớp tắt liên tục, nhanh tới mức mắt không thấy. '
+        'Màn hình thật ra làm mới hình liên tục, hàng chục lần mỗi giây. '
         'Còn camera điện thoại không chụp cả khung một lúc, mà đọc từng hàng, từ trên xuống dưới. '
         'Hàng nào trúng lúc màn tắt thì thành vệt tối, mà nhịp màn với nhịp máy lệch nhau nên vệt cứ trôi. '
         'Giống chụp ảnh cả lớp lần lượt từng hàng, hàng nào trúng lúc chớp mắt thì hỏng. '
-        'Muốn bớt sọc, tăng độ sáng TV lên cao nhất, hoặc vào chế độ chuyên nghiệp, chỉnh tốc độ chụp chậm lại. '
-        'Vân gợn như sóng nước thì khác: lưới điểm ảnh của TV chồng lên lưới của camera, nghiêng máy hoặc lùi ra là đỡ.')
+        'Muốn bớt sọc, vào chế độ chuyên nghiệp của camera, chỉnh tốc độ chụp chậm lại. '
+        'Vân gợn như sóng nước thì khác: lưới điểm ảnh của TV chồng lên lưới của camera, lùi ra xa hơn là đỡ.')
 
 # Mỗi câu một beat; cuts = các hình cắt nhau trong câu, `at` = cụm từ (trong show) mà hình đó bắt đầu.
 shot(SAY, show=SHOW,
@@ -61,7 +60,7 @@ shot(SAY, show=SHOW,
          dict(k='mat', cuts=[dict(clip='st_xem_tv'),
                              dict(clip='aiv_hai_ben', at='sọc chỉ')]),
          dict(k='chop', cuts=[dict(img='cm_den_nen_led'),
-                              dict(clip='aiv_den_chop', at='chớp tắt')]),
+                              dict(clip='aiv_den_chop', at='làm mới')]),
          dict(k='hang', cuts=[dict(img='cm_cam_bien'),
                               dict(clip='aiv_camera_macro', at='một lúc'),
                               dict(clip='aiv_quet_xuong', at='đọc từng')]),
@@ -69,15 +68,15 @@ shot(SAY, show=SHOW,
          dict(k='lop', cuts=[dict(img='ai_lop_anh'),
                              dict(clip='aiv_chup_lop', at='hàng nào')]),
          dict(k='cach', cuts=[dict(clip='st_remote_tv'),
-                              dict(clip='aiv_tang_sang', at='độ sáng'),
-                              dict(clip='aiv_xoay_nut', at='chế độ')]),
+                              dict(clip='aiv_tang_sang', at='chế độ'),
+                              dict(clip='aiv_xoay_nut', at='chỉnh tốc độ')]),
          dict(k='van', cuts=[dict(clip='aiv_van_goi'),
                              dict(clip='cd_hai_luoi', at='lưới điểm'),
-                             dict(clip='aiv_nghieng', at='nghiêng máy')]),
+                             dict(clip='aiv_nghieng', at='lùi ra')]),
      ])
 
-outro('Lưu video này lại: <#0.3#> lần sau quay ti vi thấy sọc, cứ tăng sáng, nghiêng máy trước đã.',
+outro('Lưu video này lại: <#0.3#> lần sau quay ti vi thấy sọc, chỉnh tốc độ chụp chậm lại trước đã.',
       title='', kicker='', sub='',
-      show='Lưu video này lại: lần sau quay TV thấy sọc, cứ tăng sáng, nghiêng máy trước đã.',
+      show='Lưu video này lại: lần sau quay TV thấy sọc, chỉnh tốc độ chụp chậm lại trước đã.',
       beats=[dict(k='luu', cuts=[dict(clip='st_gia_dinh_tv'),
-                                 dict(clip='aiv_quay_sach', at='cứ tăng')])])
+                                 dict(clip='aiv_quay_sach', at='chỉnh tốc độ')])])

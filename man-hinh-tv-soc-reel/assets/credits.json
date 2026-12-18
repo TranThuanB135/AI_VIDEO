@@ -1,0 +1,70 @@
+{
+ "cd_quet_hang": {
+  "title": "mockup.py: tv_quet_hang",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "mo-phong",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_hai_luoi": {
+  "title": "mockup.py: tv_hai_luoi",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "mo-phong",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_xem_tv": {
+  "title": "woman, television, watching, home, evening, darkness, screen, light, thoughtful, solitude, relaxation, sofa, blanket, sweater, portrait, indoors, warm-light, comfort, profile, quiet",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-61702/",
+  "url": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4"
+ },
+ "cm_den_nen_led": {
+  "title": "File:IPS LCD panel.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jack Whittaker (https://jackw01.github.io)",
+  "page": "https://commons.wikimedia.org/wiki/File:IPS_LCD_panel.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/IPS_LCD_panel.jpg/1920px-IPS_LCD_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/IPS_LCD_panel.jpg/1920px-IPS_LCD_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cm_cam_bien": {
+  "title": "File:Sweex USB webcam PCB with without lens close up.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Original uploader was Mike1024 at en.wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweex_USB_webcam_PCB_with_without_lens_close_up.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sweex_USB_webcam_PCB_with_without_lens_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sweex_USB_webcam_PCB_with_without_lens_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "st_remote_tv": {
+  "title": "smartphone, mobile phone, hand, finger, typing, text message, message, messaging, communication, touchscreen, technology, close-up, person, blue shirt, mobile device, digital communication, phone use, typing a message, internet, portable device, screen, wireless technology",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "chayka1270",
+  "page": "https://pixabay.com/videos/id-9490/",
+  "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4"
+ },
+ "st_gia_dinh_tv": {
+  "title": "father, daughter, toddler, child, family, parent, love, affection, embrace, holding, laughing, happiness, winter, cold, outdoors, portrait, coat, beanie, scarf, relationship",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "iddea_photo",
+  "page": "https://pixabay.com/videos/id-253998/",
+  "url": "https://cdn.pixabay.com/video/2025/01/22/253998_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2025/01/22/253998_large.mp4"
+ }
+}
