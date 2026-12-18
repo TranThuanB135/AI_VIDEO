@@ -503,6 +503,77 @@ def make_chup(topic, m, again=False):
     return dst
 
 
+def make_ai_dong(topic, m, again=False):
+    """Ảnh AI -> clip chuyển động thật (chủ chốt 18/12/2026, hướng 1): lấy ảnh assets/<khóa>.jpg do hinh_ai.py tạo, dựng clip 1080x1920
+    có zoom/lia (có rung tay nhẹ) và, nếu khai, đốm sáng nhấp nháy phủ lên một điểm của ảnh (đầu remote, màn hình điện thoại).
+    Mục tai-nguyen.json: "loai": "clip", "nguon": "cloudflare", "prompt", "minh_hoa", và
+      "dong": {"khung": [x, y, rộng], "khung_den": [x, y, rộng], "giay": 3.0,
+               "chop": {"x": .., "y": .., "r": bán kính, "mau": [r, g, b], "nhip": giây một nhịp}, "rung": px}
+    (tọa độ theo ảnh nguồn; khung tự cao theo tỉ lệ 9:16). Vẫn là hình AI: credits.json giữ ai=true, phải bật nhãn AI khi đăng."""
+    import numpy as np
+    from PIL import Image
+    from render import ff
+    import math
+    dst = os.path.join(topic, 'assets', 'clips', m['key'] + '.mp4')
+    if os.path.exists(dst) and not again:
+        return dst
+    src = os.path.join(topic, 'assets', m['key'] + '.jpg')
+    if not os.path.exists(src) or os.path.getsize(src) < 1000:
+        print('  CHỜ ẢNH AI: %s (chạy hinh_ai.py trước)' % m['key'])
+        return ''
+    d = m.get('dong') or {}
+    im = Image.open(src).convert('RGB')
+    k0 = d.get('khung') or [0, 0, min(im.size) * 9 / 16]
+    k1 = d.get('khung_den') or k0
+    giay, fps = float(d.get('giay') or 3.0), 24
+    n = max(2, int(round(giay * fps)))
+    rung = float(d.get('rung', 2.0))
+    chop = d.get('chop')
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    p = subprocess.Popen([ff('ffmpeg'), '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920',
+                          '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18',
+                          '-preset', 'veryfast', dst], stdin=subprocess.PIPE)
+    if chop:
+        yy, xx = np.mgrid[0:1920, 0:1080].astype('float32')
+    for i in range(n):
+        t = i / fps
+        u = i / (n - 1)
+        u = u * u * (3 - 2 * u)
+        x, y, w = [a + (b - a) * u for a, b in zip(k0, k1)]
+        x += rung * math.sin(t * 5.3) + 0.6 * rung * math.sin(t * 11.7)
+        y += rung * math.cos(t * 4.1) + 0.6 * rung * math.sin(t * 9.1)
+        w = min(w, im.width, im.height * 9 / 16)
+        h = w * 1920 / 1080
+        x = max(0, min(x, im.width - w))
+        y = max(0, min(y, im.height - h))
+        fr = im.crop((int(x), int(y), int(x + w), int(y + h))).resize((1080, 1920), Image.LANCZOS)
+        if chop:
+            nhip = float(chop.get('nhip', 0.3))
+            on = 1.0 if int(t / (nhip / 2)) % 2 == 0 else 0.0
+            if on:
+                s = 1080 / w
+                gx, gy = (chop['x'] - x) * s, (chop['y'] - y) * s
+                r = chop.get('r', 30) * s
+                dd = np.sqrt((xx - gx) ** 2 + (yy - gy) ** 2)
+                halo = np.exp(-(dd / r) ** 2)[..., None]
+                core = np.exp(-(dd / (r * 0.25)) ** 2)[..., None]
+                col = np.array(chop.get('mau', [190, 120, 255]), dtype='float32')
+                arr = np.asarray(fr).astype('float32') + halo * col * 0.9 + core * 255 * 0.8
+                fr = Image.fromarray(np.clip(arr, 0, 255).astype('uint8'))
+        p.stdin.write(fr.tobytes())
+    p.stdin.close()
+    if p.wait() != 0:
+        raise SystemExit('FFmpeg không ghi được %s' % dst)
+    cf = os.path.join(topic, 'assets', 'credits.json')
+    creds = _json(cf)
+    c = creds.get(m['key']) or dict(title='AI: ' + m.get('minh_hoa', ''), src='AI', lic='Ảnh AI tự tạo', ai=True, trong_nhu_that=True)
+    c['dong'] = True
+    creds[m['key']] = c
+    _save(cf, creds)
+    print('  dựng    : %-16s <- ảnh AI chuyển động%s' % (m['key'], ' + đốm sáng nháy' if chop else ''))
+    return dst
+
+
 def ai_co_san(topic, m):
     """Ảnh AI đã có sẵn ở assets/<khóa>.jpg do hinh_ai.py (Cloudflare) tạo, credits.json ghi ai=true: dùng luôn.
     Trả về đường dẫn hoặc ''."""
@@ -732,6 +803,8 @@ def main():
                 make_chup(topic, m, again='--lam' in flags)
             elif nguon_hinh.loai(m) == 'code':
                 make(topic, m, again='--lam' in flags)
+            elif nguon_hinh.loai(m) == 'ai' and m.get('dong'):
+                make_ai_dong(topic, m, again='--lam' in flags)
             elif nguon_hinh.loai(m) == 'ai':
                 gemini(topic, m) or print('  CHỜ ẢNH GEMINI: %s (xem --gemini)' % m['key'])
     if '--tai' in flags or allf:

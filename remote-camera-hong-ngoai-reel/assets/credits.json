@@ -250,5 +250,115 @@
   "artist": "",
   "page": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
   "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working"
+ },
+ "ad_dau_remote": {
+  "title": "extreme close up of the front end of a black TV remote control held in a hand in a dark room, the plastic tip pointing toward the camera, soft cool light, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_huong_tv": {
+  "title": "a person sitting on a sofa in a dim living room pointing a black TV remote control toward a large flat screen television that is turned on, seen over the shoulder, warm lamp light, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_dom_sang": {
+  "title": "first person view of two hands holding a smartphone with a dark screen in a dark room, a black TV remote control held up in front of the phone, close up, night, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_cam_bien": {
+  "title": "macro close up of a smartphone front camera lens on a dark phone, a tiny purple reflection in the glass, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_kinh_loc": {
+  "title": "macro close up of the rear camera lenses of a smartphone with a faint amber tinted glass coating, dark background, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_man_den": {
+  "title": "over the shoulder view of a hand holding a smartphone toward a black TV remote control lying on a table, the phone screen is completely black, dim room, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_remote_phat": {
+  "title": "two hands in a dark living room, one holding a smartphone and the other holding a black TV remote control, aimed at each other, side view, dramatic low light, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_che": {
+  "title": "close up of the lower edge of a flat screen television in a living room with a small decorative vase standing in front of it and a hand moving the vase away, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_thay_pin": {
+  "title": "two hands holding the back of a black TV remote control and sliding the plain battery cover closed, the back of the remote is smooth plastic, close up, wooden table, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_remote_hong": {
+  "title": "a frowning man in a living room holding a black TV remote control in one hand and a smartphone in the other, looking at the dark phone screen, evening light, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
  }
 }

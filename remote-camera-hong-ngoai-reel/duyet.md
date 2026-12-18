@@ -23,7 +23,7 @@ Mức độc lập thấp hơn một phiên khác: người viết và người 
 
 - **Nói gì:** câu 1 (16 từ, khoảng 3 giây): "Mỗi lần bạn bấm, remote TV thường phát ra ánh sáng mà mắt bạn không thấy." Một ý, không chào.
 - **Chữ trên hình:** chỉ có phụ đề và logo; không tiêu đề đè lên.
-- **Hình ở các mốc** (đã xem khung): 0 đến 1,2 giây ảnh AI giống thật bàn tay bấm remote hướng về TV, chuyển động zoom nhẹ, tối ấm, có cảnh đúng điều câu 1 nói; 1,2 đến 2,4 giây tiếp tục tay cầm remote; khoảng 2,4 giây clip người xem TV trong phòng tối; sau đó ảnh chụp trang Samsung đúng đoạn nói về ánh sáng hồng ngoại.
+- **Hình ở các mốc** (đã xem khung bản dựng lại 18/12/2026): 0 đến 1,4 giây ảnh AI giống thật bàn tay bấm remote hướng về TV (zoom nhẹ); 1,4 đến 2,6 giây clip người xem TV trong phòng tối; từ khoảng 2,6 giây ảnh AI chuyển động cận cảnh đầu remote trong phòng tối, có đốm sáng nháy. Không còn ảnh chụp trang chữ.
 - **Điểm yếu nói thẳng:** hình giây 0 là ảnh AI cảnh chung, không phải vật thật; kho Pixabay không có clip remote. Câu 1 dài 16 từ, vượt gợi ý gọn dưới 16 từ đúng một từ; giữ vì cắt "thường" hay "mà mắt bạn không thấy" làm mất điều bất ngờ hoặc độ chắc.
 
 ## So với số liệu
@@ -49,12 +49,13 @@ Số liệu ở `duyet-kich-ban/references/so-lieu-trang.md`, đọc theo bản 
 | 7 | không thấy đèn nháy dù pin mới: nhiều khả năng remote có vấn đề | T (N1, N3) | có | đạt; "nhiều khả năng" nói đúng độ chắc |
 | 8 | lưu video, soi bằng camera selfie trước khi mua cái mới | K (kêu gọi lưu) | có | đạt; K là 1 trên 8 |
 
-## Hình
+## Hình (làm lại 18/12/2026 theo chỉ thị của chủ: bỏ hình chữ)
 
-- Câu nêu dữ kiện có ảnh chụp trang chính thức của Samsung hoặc Wikipedia làm bằng chứng (câu 1, 2, 3, 4, 5, 6, 7); ảnh AI chỉ minh họa cảnh chung (remote, TV, tay, selfie), không hình nào đóng vai bằng chứng.
-- Hai cảnh vẽ bằng code, ghi "Hình minh họa": đốm sáng nhấp nháy ở đầu remote và so sánh camera sau có kính lọc, camera trước không lọc. Chữ trong hình khớp với câu 3 và 5.
-- Nhịp cắt trung bình 1,74 giây; ảnh tĩnh chiếm 22%; clip kho 27%.
+- Đã bỏ 8 ảnh chụp trang Samsung, Wikipedia và 2 cảnh vẽ code. Nguồn kiểm chứng ở `research.md`, không đưa lên hình.
+- Còn 25 hình: 7 clip kho, 8 ảnh AI zoom (ảnh tĩnh 22% thời lượng), 10 ảnh AI dựng clip chuyển động (zoom, lia, 4 hình có đốm sáng tím nháy thêm bằng hiệu ứng). Không hình nào đóng vai ảnh chụp thật của vật hay màn hình thật: đốm sáng tím trên điện thoại là hiệu ứng minh họa điều người xem sẽ thấy.
+- Nhịp cắt trung bình 1,74 giây; clip kho 27%.
 - Hình AI trông như ảnh thật: **bật nhãn "Thông tin về AI" khi đăng.**
+- Đã xem khung: chỉ còn chữ rất nhỏ trên nút remote và pin do AI vẽ, không đọc được; ngoài ra chỉ có phụ đề.
 
 ## Giọng
 
@@ -63,6 +64,7 @@ Claude không nghe được âm thanh: chủ nghe lại các chữ "remote", "TV
 
 ## Hạn chế còn lại
 
+- Hình AI chỉ minh họa, không chứng minh gì; mọi dữ kiện dựa vào nguồn ở research.md, người xem không thấy nguồn trên video.
 - Chưa có nguồn chính thức của Apple về kính lọc hồng ngoại ở camera iPhone; kịch bản không nói iPhone.
 - Trang Sony, LG không đọc được (403), mọi hướng dẫn chính thức đều từ Samsung.
 - Wikipedia "Infrared cut-off filter" có thẻ "cần dẫn nguồn".

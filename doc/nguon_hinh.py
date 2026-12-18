@@ -129,8 +129,11 @@ def muc_rules(m):
         elif not _canh_co(m['canh']):
             out.append((False, '%s: cảnh "%s" chưa có, cần viết vào doc/canh/<reel>.py trước khi dựng' % (k, m['canh'])))
     if lo == 'ai':
-        if m.get('loai') != 'anh':
-            out.append((True, '%s: ảnh Gemini là ảnh tĩnh, "loai" phải là "anh"' % k))
+        if m.get('dong'):
+            if m.get('loai') != 'clip':
+                out.append((True, '%s: ảnh AI chuyển động (có "dong") phải khai "loai": "clip"' % k))
+        elif m.get('loai') != 'anh':
+            out.append((True, '%s: ảnh Gemini là ảnh tĩnh, "loai" phải là "anh" (hoặc thêm "dong" để dựng clip chuyển động)' % k))
         for f in ('prompt', 'minh_hoa'):
             if len(str(m.get(f, '')).split()) < 3:
                 out.append((True, '%s: ảnh Gemini thiếu "%s" (%s)' % (
@@ -154,7 +157,7 @@ def ke_hoach_rules(topic):
     if not cau:
         hong.append('tai-nguyen.json chưa có "cau": kế hoạch hình cho từng câu, lập TRƯỚC khi viết lời')
         return hong, luu, ''
-    dung = []
+    dung, minh_hoa = [], []
     for i, c in enumerate(cau, 1):
         ks = list(c.get('hinh') or [])
         if len(str(c.get('y', '')).split()) < 3:
@@ -169,9 +172,11 @@ def ke_hoach_rules(topic):
         if lo and not any(x in CHINH for x in lo):
             hong.append('câu %d chỉ có clip kho: cần ít nhất một hình chính (Commons, vẽ bằng code hoặc ảnh Gemini)' % i)
         elif lo and not c.get('k') and not any(x in BANG_CHUNG for x in lo):
-            luu.append('câu %d chỉ có ảnh AI/clip kho: đúng luật 18/12/2026 (hình chỉ minh họa, nguồn kiểm chứng ghi ở research.md), '
-                       'nhưng người duyệt xem hình không được giả làm vật, sự kiện, giao diện thật' % i)
+            minh_hoa.append(i)
         dung += ks
+    if minh_hoa:
+        luu.append('câu %s chỉ có ảnh AI/clip kho: đúng luật 18/12/2026 (hình chỉ minh họa, nguồn kiểm chứng ghi ở research.md); '
+                   'người duyệt xem hình không được giả làm vật, sự kiện, giao diện thật' % ', '.join(map(str, minh_hoa)))
     if cau and cau[0].get('hinh') and cau[0]['hinh'][0] in muc and loai(muc[cau[0]['hinh'][0]]) == 'kho':
         hong.append('hình mở đầu (giây 0) là clip kho: giây 0 phải là chính vật hoặc chính hiện tượng của câu 1')
     khac = list(dict.fromkeys(k for k in dung if k in muc))
@@ -236,6 +241,7 @@ def kich_ban_rules(topic, S):
     if os.path.exists(p):
         with io.open(p, encoding='utf-8-sig') as f:
             rows = research_hinh(f.read())
+    minh_hoa = []
     for i, _ in enumerate([x for x in sentences_full(S) if not x[2]], 1):
         ls = [lo(v) for v in V if v['sent'] == i]
         if not ls:
@@ -245,8 +251,10 @@ def kich_ban_rules(topic, S):
         elif not any(x in BANG_CHUNG for x in ls):
             lv = rows[i - 1][1] if i - 1 < len(rows) else '?'
             if lv != 'K':
-                luu.append('câu %d (mức %s) chỉ có ảnh AI/clip kho: hình chỉ minh họa (luật 18/12/2026), nguồn kiểm chứng '
-                           'đã ghi ở research.md; hình không được giả làm vật, sự kiện, giao diện thật' % (i, lv))
+                minh_hoa.append(i)
+    if minh_hoa:
+        luu.append('câu %s chỉ có ảnh AI/clip kho: hình chỉ minh họa (luật 18/12/2026), nguồn kiểm chứng đã ghi ở research.md; '
+                   'hình không được giả làm vật, sự kiện, giao diện thật' % ', '.join(map(str, minh_hoa)))
     cau = d.get('cau') or []
     n_cau = len([x for x in sentences_full(S) if not x[2]])
     if cau and len(cau) != n_cau:

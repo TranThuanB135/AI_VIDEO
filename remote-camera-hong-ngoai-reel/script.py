@@ -4,8 +4,8 @@
 Dạng mẹo "thử ngay trên máy bạn" (18/12/2026). Nguồn từng câu: research.md (N1 Samsung Việt Nam, N2 Samsung Đức, N3 Samsung UAE, N4 Wikipedia).
 Giọng từng câu: kich-ban.md. Nói đúng giới hạn: chỉ "một số" điện thoại có kính lọc hồng ngoại ở camera sau (N2), không nêu hãng hay model.
 
-Hình: 8 ảnh chụp trang công khai chính thức (Samsung Việt Nam, Samsung Đức, Wikipedia) làm bằng chứng, 7 clip kho Pixabay (cảnh chung),
-8 ảnh AI giống thật (cảnh chung, cần nhãn AI khi đăng), 2 hình vẽ bằng code (đốm sáng nháy, sơ đồ camera sau/trước).
+Hình (làm lại 18/12/2026, chủ chốt: không hình chữ): 7 clip kho Pixabay (cảnh chung), 8 ảnh AI giống thật dựng cảnh tĩnh có zoom,
+10 ảnh AI giống thật dựng thành clip chuyển động (zoom, lia, một số có đốm sáng nháy); cần nhãn AI khi đăng. Nguồn kiểm chứng ở research.md.
 Câu 8 nằm trong thẻ cuối (hàm outro), kiểu kết 'luu'.
 """
 from docfilm import conf, shot, outro
@@ -31,7 +31,7 @@ conf(kind='short',
      ket='luu',
      mo_dau='canh-la',
      mo_dau_canh='giây 0: ảnh AI giống thật bàn tay bấm remote trong phòng tối có TV sáng, hơi zoom; giây 1,4: clip người xem TV trong phòng tối; '
-                 'giây 2,8: ảnh chụp trang hỗ trợ Samsung Việt Nam, mục Cách 4 kiểm tra tín hiệu hồng ngoại.',
+                 'giây 2,8: cận cảnh đầu remote trong phòng tối, hơi lia.',
      payoff_2s='giây 0-2: bàn tay bấm remote trong phòng tối đúng điều câu 1 nói (remote phát ánh sáng khi bấm), rồi người xem TV')
 
 SAY = ('Mỗi lần bạn bấm, <#0.3#> remote TV thường phát ra ánh sáng mà mắt bạn không thấy. '
@@ -51,32 +51,32 @@ SHOW = ('Mỗi lần bạn bấm, remote TV thường phát ra ánh sáng mà m�
         'Camera selfie không thấy đèn nháy, dù pin đã thay mới: nhiều khả năng remote có vấn đề.')
 
 # Mỗi câu một beat; cuts = các hình cắt nhau trong câu, `at` = cụm từ mà hình đó bắt đầu.
-# chup_* = ảnh chụp trang công khai chính thức (Samsung VN, Samsung DE, Wikipedia), dựng thành clip zoom/lia; st_* = clip kho Pixabay (cảnh chung);
-# ai_* = ảnh AI giống thật (cảnh chung, chỉ minh họa, cần nhãn AI khi đăng); cd_* = hình vẽ bằng code (chỉ 2 cảnh).
+# st_* = clip kho Pixabay (cảnh chung); ai_* = ảnh AI giống thật (cảnh tĩnh, zoom); ad_* = ảnh AI giống thật dựng thành clip chuyển động
+# (tai_nguyen.py make_ai_dong); cả hai chỉ minh họa, cần nhãn AI khi đăng.
 shot(SAY, show=SHOW,
      year_pos=2026,
      beats=[
          dict(k='mo', cuts=[dict(img='ai_remote_toi', vat=True),
                             dict(clip='st_remote_bam', at='remote TV'),
-                            dict(clip='chup_vn_c4', at='mà mắt')]),
+                            dict(clip='ad_dau_remote', at='mà mắt')]),
          dict(k='chon', cuts=[dict(clip='st_selfie'),
                               dict(img='ai_tay_chi', at='chĩa đầu'),
-                              dict(clip='chup_vn_c4g', at='hướng về')]),
-         dict(k='dom', cuts=[dict(clip='cd_dom_sang', own=True),
+                              dict(clip='ad_huong_tv', at='hướng về')]),
+         dict(k='dom', cuts=[dict(clip='ad_dom_sang'),
                              dict(clip='st_phone_toi', at='đó là')]),
          dict(k='mat', cuts=[dict(clip='st_mat', ss=2.4),
-                             dict(clip='chup_wiki_c4', at='nhưng cảm biến')]),
+                             dict(clip='ad_cam_bien', at='nhưng cảm biến')]),
          dict(k='sau', cuts=[dict(clip='st_phone_sau'),
-                             dict(clip='cd_loc_hong_ngoai', at='kính lọc', own=True),
-                             dict(clip='chup_de_tip', at='nên có thể')]),
+                             dict(clip='ad_kinh_loc', at='kính lọc'),
+                             dict(clip='ad_man_den', at='nên có thể')]),
          dict(k='tv', cuts=[dict(img='ai_tv'),
-                            dict(clip='chup_vn_c3', at='vẫn phát'),
+                            dict(clip='ad_remote_phat', at='vẫn phát'),
                             dict(img='ai_tv_cam_bien', at='đừng vội'),
-                            dict(clip='chup_vn_c3b', at='hãy xem')]),
-         dict(k='toi', cuts=[dict(clip='chup_vn_c4b'),
+                            dict(clip='ad_che', at='hãy xem')]),
+         dict(k='toi', cuts=[dict(clip='ad_thay_pin'),
                              dict(img='ai_remote_pin', at='dù pin'),
                              dict(img='ai_selfie_toi', at='thay mới'),
-                             dict(clip='chup_vn_c4v', at='nhiều khả năng')]),
+                             dict(clip='ad_remote_hong', at='nhiều khả năng')]),
      ])
 
 outro('Lưu video này lại, <#0.3#> lần sau remote không ăn thì soi bằng camera selfie trước khi mua cái mới.',
