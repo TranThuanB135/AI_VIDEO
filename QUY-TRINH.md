@@ -56,8 +56,8 @@ Giọng: ghi chú cảm xúc, ngắt, nhấn trong `kich-ban.md`. Truyền vào 
 | Loại | Luật |
 |---|---|
 | **Vẫn chặn** (kỹ thuật, quyết định của chủ) | đề tài có lý do; có câu hỏi người xem (`hook_q`); nhịp cắt 1,5–2 giây, đủ hình khác nhau, không lặp hình, ảnh tĩnh ngắn; giây 0 có chuyển động (clip, hình vẽ động, hoặc ảnh có zoom/lia); khung đầu không chữ tiêu đề; chuyện cũ có ảnh tư liệu; mỗi câu nguồn mức T và hình chứng minh; không câu mồi tương tác; chú thích 10–380 ký tự; giọng 11max; lời đọc không chữ số |
-| **Mới chặn** | `de-tai.md` có "Kết luận đề tài: ĐẠT"; kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, có mục "3 giây đầu" và "So với số liệu", "Người duyệt: Claude mây", mã khớp (chặn bước giọng và dựng) |
-| **Thành gợi ý** (in LƯU Ý, người duyệt quyết) | câu 1 ngắn; câu 1 không chào; câu hỏi đầu là câu người xem hay hỏi; số con số và mốc năm; số lớn quy ra vật quen; giây 0 là chính vật hoặc người thật; payoff 2 giây đầu |
+| **Mới chặn** | **câu 1 bắt đầu bằng lời chào người xem "Chào các bạn, ..." (luật chủ 18/12/2026)**; `de-tai.md` có "Kết luận đề tài: ĐẠT"; kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, có mục "3 giây đầu" và "So với số liệu", "Người duyệt: Claude mây", mã khớp (chặn bước giọng và dựng) |
+| **Thành gợi ý** (in LƯU Ý, người duyệt quyết) | câu 1 ngắn; không có từ chỉ trỏ mơ hồ ("thế này", "cái này", "như vậy"; luật 18/12/2026: câu phải rõ khi chỉ nghe); câu hỏi đầu là câu người xem hay hỏi; số con số và mốc năm; số lớn quy ra vật quen; giây 0 là chính vật hoặc người thật; payoff 2 giây đầu |
 | **Đã bỏ** | không hình tự vẽ (`own=True`) và chặn hình AI ở 3 giây đầu (bỏ 17/12/2026: chủ không quay, mọi hình tự tạo); câu 1 theo ba kiểu (cam / dau-tien / ban); đáp án ở 50–80% lời đọc; đáp án không lộ ở câu 1–2; sau đáp án 1–3 câu; ngoại lệ "mời thử rồi bình luận"; thẻ cuối mặc định "Bạn nghĩ sao?" và dòng mời bình luận |
 
 Lý do bỏ: các luật này ép mọi bài vào một công thức (giấu đáp án, câu đố đầu bài, câu hỏi cuối bài). Kết quả là bài mơ hồ, câu giờ,
