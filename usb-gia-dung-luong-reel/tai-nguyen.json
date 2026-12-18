@@ -1,0 +1,502 @@
+{
+ "ghi_chu": "CHUẨN BỊ hình cho reel USB giả dung lượng (18/12/2026). Kịch bản sẽ do Claude bên kênh viết và duyệt rồi gửi sang; chưa có script.py nên chưa có kế hoạch hình 'cau'. Không ảnh chụp trang chữ (luật 18/12/2026). Bản nháp kịch bản của Claude Code nằm ở _nhap-claude-code/ (chỉ để tham khảo nguồn đã kiểm chứng, KHÔNG dùng làm kịch bản).",
+ "cau": [],
+ "muc": [
+  {
+   "key": "st_usb_tay",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand holding usb flash drive",
+    "usb stick close up hand",
+    "usb flash drive"
+   ],
+   "can": "tay cầm ổ USB, cảnh chung cho câu 1"
+  },
+  {
+   "key": "st_cam_usb",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "plugging usb into laptop",
+    "usb flash drive laptop",
+    "inserting usb stick computer"
+   ],
+   "can": "cắm USB vào laptop, cảnh chung cho câu 2"
+  },
+  {
+   "key": "st_nguoi_dem",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man working laptop night desk",
+    "programmer laptop dark room",
+    "man typing laptop night"
+   ],
+   "can": "người ngồi trước laptop buổi tối, cảnh chung cho câu 4"
+  },
+  {
+   "key": "st_laptop",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "typing laptop dark room night",
+    "laptop screen glowing night"
+   ],
+   "can": "màn hình laptop đang chạy, cảnh chung cho câu 4"
+  },
+  {
+   "key": "st_ghi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hands typing keyboard close up",
+    "computer data screen"
+   ],
+   "can": "máy tính đang ghi dữ liệu, cảnh chung cho câu 5"
+  },
+  {
+   "key": "st_luu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "person using smartphone",
+    "scrolling phone screen"
+   ],
+   "can": "tay cầm điện thoại, cảnh chung cho câu cuối"
+  },
+  {
+   "key": "st_cam_usb2",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman working laptop home",
+    "student laptop"
+   ],
+   "can": "cắm USB, cảnh chung cho câu cuối"
+  },
+  {
+   "key": "ai_usb_ghi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "close up of a hand holding a plain silver metal USB flash drive, shiny, dramatic light, dark background, vertical composition",
+   "minh_hoa": "ổ USB cầm trong tay, cảnh mở đầu (câu 1)"
+  },
+  {
+   "key": "ai_chep_file",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "hands on a laptop keyboard with a USB flash drive plugged into the side, soft screen glow, dim room, shallow depth of field",
+   "minh_hoa": "tay chép file vào USB (câu 2)"
+  },
+  {
+   "key": "ai_tay_lo",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a worried man holding his head in front of a laptop in a dim room, shallow depth of field",
+   "minh_hoa": "người lo lắng khi mất dữ liệu (câu 3)"
+  },
+  {
+   "key": "ai_kiem_tra",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a man in glasses closely inspecting a USB flash drive with a magnifying glass at a desk, laptop beside him",
+   "minh_hoa": "người soi kỹ ổ USB (câu 4)"
+  },
+  {
+   "key": "ai_o_cung",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a laptop and an external hard drive side by side on a desk, warm light, shallow depth of field",
+   "minh_hoa": "laptop và ổ cứng sao lưu (câu 5)"
+  },
+  {
+   "key": "ai_usb_ban",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a plain USB flash drive lying on a wooden desk beside a laptop, soft daylight, shallow depth of field",
+   "minh_hoa": "ổ USB trên bàn (câu cuối)"
+  },
+  {
+   "key": "ad_thao_usb",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "close up of hands opening the plastic case of a small USB flash drive on a desk, exposing a small circuit board, shallow depth of field",
+   "minh_hoa": "tay tháo vỏ ổ USB (câu 1)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_the_nho",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "macro close up of a tiny micro SD memory card on a small green circuit board, shallow depth of field",
+   "minh_hoa": "thẻ nhớ nhỏ trên bo mạch (câu 1)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_man_hinh",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "laptop on a desk with a USB flash drive plugged into its side, the screen softly glowing, close up of the port, dim room",
+   "minh_hoa": "laptop cắm USB (câu 2)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_coc_day",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "macro of a glass of water so full that water is spilling over the rim onto a dark table, dramatic light",
+   "minh_hoa": "cốc nước tràn (câu 3, ẩn dụ phần nhớ thật đầy)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_viet_de",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "a paint roller covering an old colored wall with fresh white paint, close up, new paint over old paint, shallow depth of field",
+   "minh_hoa": "lăn sơn trắng phủ lên màu cũ (câu 3, ẩn dụ ghi đè dữ liệu cũ)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_hop_trong",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "an empty open cardboard box on a wooden table, top view, soft light",
+   "minh_hoa": "hộp rỗng (câu 3, tên file còn mà bên trong trống)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_nhieu_usb",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "twelve identical silver USB flash drives lined up in a row on a desk, top view, soft light",
+   "minh_hoa": "hàng ổ USB giống nhau (câu 4)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_chip",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "macro close up of a tiny plain black memory chip with no markings on a circuit board with gold contacts, shallow depth of field",
+   "minh_hoa": "chip nhớ nhỏ không chữ (câu 4)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_tien_do",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "close up of a laptop screen with a horizontal progress bar filling up, dim room, shallow depth of field",
+   "minh_hoa": "thanh tiến độ ghi dữ liệu (câu 5)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_xoa_phim",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "close up of a finger pressing the delete key on a laptop keyboard, shallow depth of field",
+   "minh_hoa": "ngón tay bấm phím xóa (câu 5)",
+   "dong": {
+    "khung": [
+     350,
+     0,
+     576
+    ],
+    "khung_den": [
+     400,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_usb_laptop",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "hand plugging a USB flash drive into a laptop, close up of the port, shallow depth of field",
+   "minh_hoa": "cắm USB vào laptop (câu cuối)",
+   "dong": {
+    "khung": [
+     100,
+     0,
+     576
+    ],
+    "khung_den": [
+     150,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "st_loi_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "computer error screen",
+    "warning error laptop",
+    "frustrated man computer problem"
+   ],
+   "can": "người bực vì máy tính lỗi, cảnh chung"
+  },
+  {
+   "key": "st_o_cung",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hard drive data storage",
+    "external hard drive",
+    "data storage server"
+   ],
+   "can": "ổ lưu trữ dữ liệu, cảnh chung"
+  },
+  {
+   "key": "st_cam_usb3",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "usb port close up",
+    "plugging cable laptop port",
+    "hand inserting usb"
+   ],
+   "can": "cắm cổng USB, cảnh chung"
+  },
+  {
+   "key": "st_lo_lang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "worried man laptop",
+    "stressed woman computer",
+    "man shocked laptop screen"
+   ],
+   "can": "người lo lắng trước máy tính, cảnh chung"
+  },
+  {
+   "key": "ai_laptop_dung_luong",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a laptop screen showing a nearly full storage bar warning, dim room, shallow depth of field, blurred interface without readable text",
+   "minh_hoa": "laptop báo dung lượng gần đầy"
+  },
+  {
+   "key": "ai_nguoi_cam_usb",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "over the shoulder view of a person plugging a USB flash drive into a laptop at a desk, shallow depth of field",
+   "minh_hoa": "người cắm USB vào laptop"
+  },
+  {
+   "key": "ai_file_loi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a laptop screen showing a corrupted glitchy blank document window with a red warning color tone, no readable text, dim room",
+   "minh_hoa": "file bị lỗi, màn hình nhiễu"
+  },
+  {
+   "key": "ai_mat_du_lieu",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a shocked man staring at an empty folder window on a laptop screen, dim room, shallow depth of field",
+   "minh_hoa": "người sốc vì mất dữ liệu"
+  },
+  {
+   "key": "ai_usb_quay",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a rack of cheap generic unbranded USB flash drives hanging on a display in a small electronics shop, shallow depth of field, no text",
+   "minh_hoa": "kệ ổ USB giá rẻ trong cửa hàng nhỏ"
+  },
+  {
+   "key": "ai_usb_dien_thoai",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a hand holding a USB flash drive in front of a laptop that shows a large storage drive icon, close up, dim room, no readable text",
+   "minh_hoa": "ổ USB trước màn hình laptop"
+  },
+  {
+   "key": "ad_file_loi",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "close up of a laptop screen flickering with glitch distortion and red color tint, no readable text, dim room",
+   "minh_hoa": "màn hình nhiễu lỗi",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_cam_nhieu",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "a hand plugging a USB flash drive into the port of a laptop on a wooden desk, dim warm light, close up, shallow depth of field",
+   "minh_hoa": "tay cắm ổ USB vào cổng laptop",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     300,
+     150,
+     420
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  }
+ ]
+}
