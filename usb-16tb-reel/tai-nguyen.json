@@ -10,7 +10,7 @@
    "k": true
   },
   {
-   "y": "Câu 2: một trang công nghệ Nhật Bản chép thử vào chiếc ổ 16 TB giá rẻ, chỉ giữ được 57,6 GB",
+   "y": "Câu 2: một trang công nghệ Nhật Bản chép thử vào chiếc ổ 16 TB giá rẻ, chỉ giữ được 57,9 GB",
    "hinh": [
     "aiv_chep_file",
     "ai_usb_tay",
@@ -144,7 +144,7 @@
    "nguon": "code",
    "canh": "usb_cot_dung_luong",
    "ve": "bieu-do",
-   "minh_hoa": "hai cột cùng thang: \"Trên vỏ: 16 TB\" (16.000 GB) cao kín khung và \"Chép được thật: 57,6 GB\" mỏng gần như không thấy; số 57,6 GB nhảy lên; nhãn nhỏ \"thử bằng H2testW\". Tỉ lệ 0,36%."
+   "minh_hoa": "hai cột cùng thang: \"Trên vỏ: 16 TB\" (16.000 GB) cao kín khung và \"Chép được thật: 57,9 GB\" mỏng gần như không thấy; số 57,9 GB nhảy lên; nhãn nhỏ \"thử bằng H2testW\". Tỉ lệ 0,36%."
   },
   {
    "key": "st_luot_dien_thoai",

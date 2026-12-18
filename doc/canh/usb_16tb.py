@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 """Cảnh của reel usb-16tb (18/12/2026): HAI cảnh vẽ bằng code, dạng chung (không logo, không hãng).
 
-  usb_cot_dung_luong  hai cột cùng thang: dung lượng ghi trên vỏ (16 TB) và dung lượng chép được thật (57,6 GB)
+  usb_cot_dung_luong  hai cột cùng thang: dung lượng ghi trên vỏ (16 TB) và dung lượng chép được thật (57,9 GB)
   usb_ghi_de          lưới 58 ô nhận tệp; chép quá 58 ô thì tệp mới đè lên tệp cũ, mà góc trên vẫn báo "Đã chép xong"
 
-Số liệu: bài thử của AKIBA PC Hotline! (24/5/2023): ổ ghi 16 TB, chép đúng chỉ tới 57,6 GB, phần quá bị hỏng; SlashGear 4/9/2026:
+Số liệu: bài thử trên simfree-life (16/11/2024, sửa 24/8/2026): USB ghi 16 TB, H2testW cho thấy chỉ lưu đúng 57,9 GB; SlashGear 4/9/2026:
 vượt dung lượng thật thì dữ liệu cũ nhất bị ghi đè. Cả hai cảnh có nhãn "Hình minh họa". mockup.py exec file này.
 """
 
@@ -22,7 +22,7 @@ def usb_cot_dung_luong(t, dur):
     ink, mute = (15, 23, 42), (100, 116, 139)
     base, top = 1100, 500                      # đáy và đỉnh cột (cùng thang)
     full = base - top
-    cols = ((290, 'Ghi trên vỏ', '16 TB', (37, 99, 235)), (790, 'Chép được thật', '57,6 GB', (220, 38, 38)))
+    cols = ((290, 'Ghi trên vỏ', '16 TB', (37, 99, 235)), (790, 'Chép được thật', '57,9 GB', (220, 38, 38)))
     d.line((120, base, W - 120, base), fill=(148, 163, 184, 255), width=4)
     for i, (cx, name, val, col) in enumerate(cols):
         k = _ud_ease((t - 0.15 - i * 0.55) / 0.7)

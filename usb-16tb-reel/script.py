@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Video ngắn: "USB 16 TB giá rẻ: chép thử, chỉ giữ được 57,6 GB" (khoảng 45 giây, dọc 9:16).
+"""Video ngắn: "USB 16 TB giá rẻ: chép thử, chỉ giữ được 57,9 GB" (khoảng 45 giây, dọc 9:16).
 
 Kịch bản do Claude mây viết 18/12/2026, tự duyệt hai vòng (duyet.md). Nguồn từng câu: research.md. Giọng từng câu: kich-ban.md.
 
@@ -11,7 +11,7 @@ Câu cuối nằm trong outro() (thẻ cuối, kiểu kết 'luu').
 from docfilm import conf, shot, outro
 
 conf(kind='short',
-     title='USB 16 TB giá rẻ: chép thử, chỉ giữ được 57,6 GB',
+     title='USB 16 TB giá rẻ: chép thử, chỉ giữ được 57,9 GB',
      slug='usb-16tb',
      era=(2026, 2026),
      marks=[],
@@ -31,11 +31,11 @@ conf(kind='short',
      ket='luu',
      mo_dau='dang-xay-ra',
      mo_dau_canh='giây 0: clip AI tay cắm một chiếc USB vỏ nhôm không nhãn vào laptop; giây 1,8: clip kho cận cảnh cổng USB; '
-                 'giây 3: biểu đồ cột 16 TB khổng lồ cạnh cột 57,6 GB nhỏ xíu bắt đầu mọc lên.',
+                 'giây 3: biểu đồ cột 16 TB khổng lồ cạnh cột 57,9 GB nhỏ xíu bắt đầu mọc lên.',
      payoff_2s='giây 0-2: chính chiếc USB rẻ được cắm vào máy, đúng vật mà câu 1 hỏi')
 
 SAY = ('USB mười sáu terabyte giá rẻ, <#0.2#> máy báo đủ, <#0.3#> có thật không? '
-       'Thường là không: <#0.4#> một trang công nghệ Nhật Bản chép thử một chiếc, <#0.3#> chỉ giữ được năm mươi bảy phẩy sáu gigabyte. '
+       'Thường là không: <#0.4#> một trang công nghệ Nhật Bản chép thử một chiếc, <#0.3#> chỉ giữ được năm mươi bảy phẩy chín gigabyte. '
        'Ở Việt Nam, <#0.2#> bài thử trên VnReview: <#0.3#> mười chiếc USB giá rẻ mua trên sàn, <#0.2#> một nửa khai khống dung lượng. '
        'Máy tính không đo sai: <#0.4#> con chip trong USB đã bị sửa để khai con số giả. '
        'Giống cuốn sổ bìa ghi mười sáu nghìn trang, <#0.3#> ruột chỉ có năm mươi tám trang. '
@@ -44,7 +44,7 @@ SAY = ('USB mười sáu terabyte giá rẻ, <#0.2#> máy báo đủ, <#0.3#> c�
        '<#0.3#> phần đọc đúng mới là dung lượng thật.')
 
 SHOW = ('USB 16 TB giá rẻ, máy báo đủ, có thật không? '
-        'Thường là không: một trang công nghệ Nhật Bản chép thử một chiếc, chỉ giữ được 57,6 GB. '
+        'Thường là không: một trang công nghệ Nhật Bản chép thử một chiếc, chỉ giữ được 57,9 GB. '
         'Ở Việt Nam, bài thử trên VnReview: 10 chiếc USB giá rẻ mua trên sàn, một nửa khai khống dung lượng. '
         'Máy tính không đo sai: con chip trong USB đã bị sửa để khai con số giả. '
         'Giống cuốn sổ bìa ghi 16.000 trang, ruột chỉ có 58 trang. '
