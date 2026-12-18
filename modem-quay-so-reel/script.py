@@ -23,6 +23,7 @@ conf(kind='short',
      },
      hook_q='Ngày xưa mỗi lần lên mạng, sao máy tính cứ rít lên inh ỏi?',
      ket='chot',
+     am_thanh=[dict(tep='modem_ngan.wav', sau_cau=1, tre=0.10, vol=0.9)],   # tiếng modem tự tạo, chèn vào dấu ngắt <#2.6#> sau câu 1
      mo_dau='doan',
      mo_dau_canh='giây 0: clip AI cận cảnh modem rời màu be, đèn nhấp nháy, dây điện thoại cắm sau lưng (đúng vật câu 1 nói); '
                  'từ "nhận ra" (khoảng 1,6 giây): clip AI người đàn ông ngoài 40 ngồi trước máy tính màn hình lồi, quay đầu về phía tiếng kêu; '

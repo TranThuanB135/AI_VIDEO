@@ -245,6 +245,28 @@ def main(topic, work):
         buf[a:end] += arr[:end - a]
 
     wh = whoosh()
+    am = np.zeros(n, dtype=np.float32)       # âm thanh tự tạo chèn vào lời (conf am_thanh), không bị nhạc nền làm nhỏ
+    for spec in CONF.get('am_thanh') or []:
+        wav = load_mono(os.path.join(docfilm.assets_dir(topic), 'am_thanh', spec['tep']))
+        for it in items:
+            if not it.get('beats') or not it.get('words'):
+                continue
+            ws, at = it['words'], None
+            if spec.get('tu'):
+                at = next((a for a, _, w in ws if w == spec['tu']), None)
+            elif spec.get('sau_cau'):
+                dem = 0
+                for a, e, w in ws:
+                    if w[-1] in '.?!':
+                        dem += 1
+                        if dem == spec['sau_cau']:
+                            at = e
+                            break
+            if at is not None:
+                put(am, wav * float(spec.get('vol', 1.0)), it['start'] + it['vo_start'] + at + float(spec.get('tre', 0.0)))
+                break
+        else:
+            print('CẢNH BÁO: không tìm được chỗ chèn âm thanh %s' % spec['tep'])
     for it in items:
         if it.get('beats'):
             head = True
@@ -275,7 +297,7 @@ def main(topic, work):
     hi = np.minimum(np.arange(n) + k // 2, n)
     duck = ((cs[hi] - cs[lo]) / np.maximum(hi - lo, 1)).astype(np.float32)
 
-    mix = vo + sfx + mus * duck
+    mix = vo + sfx + am + mus * duck
     mix *= 0.88 / (np.max(np.abs(mix)) + 1e-6)
     pcm = (np.clip(mix, -1, 1) * 32767).astype(np.int16)
     with wave.open(os.path.join(work, 'audio_mix.wav'), 'wb') as w:

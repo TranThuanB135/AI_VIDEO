@@ -58,6 +58,10 @@ CONF = dict(
     # Vì sao đề tài này đáng làm: ít nhất một khóa, mỗi khóa một câu.
     #   sai = người xem đang làm sai gì với máy của họ; tin = tin tức tuần này nhắc tới;
     #   vn  = chuyện đang xảy ra ở Việt Nam.
+    # Âm thanh tự tạo chèn vào lời đọc (19/12/2026, reel modem): [{'tep': 'modem_ngan.wav' (trong assets/am_thanh/),
+    #   'sau_cau': 1 (chèn ngay sau câu thứ 1 của lời đọc, dấu ngắt <#x#> chừa chỗ) HOẶC 'tu': 'nhau,' (từ hiện đầu tiên khớp),
+    #   'tre': 0.1 (giây dời), 'vol': 1.0}]
+    am_thanh=[],
     topic_why={},
     hook_q='',                     # câu hỏi của người xem mà video trả lời (nói bằng lời người xem)
     answer_at=0,                   # ĐÃ BỎ 17/12/2026 (không còn kiểm), giữ để reel cũ chạy được

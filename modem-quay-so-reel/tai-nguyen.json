@@ -1,0 +1,373 @@
+{
+ "ghi_chu": "Kế hoạch hình reel modem-quay-so (19/12/2026): 16 clip Google Flow (aiv_*, cắt khung bỏ dấu sao, tắt tiếng), 4 clip Pixabay (st_*, ≤ 1/3), 4 ảnh Commons CC0/phạm vi công cộng (cm_*, cắt dọc), 2 hình code (cd_*). Mỗi clip Flow 3 giây.",
+ "cau": [
+  {
+   "y": "Câu 1: chào các bạn, nếu bạn nhận ra tiếng rít của modem quay số thì bạn đã ngoài 30 (cận chiếc modem, người quay đầu nghe, sóng âm)",
+   "hinh": [
+    "aiv_modem_den",
+    "aiv_nguoi_nghe_crt",
+    "cd_song_am"
+   ],
+   "k": true
+  },
+  {
+   "y": "Câu 2: tiếng rít chính là dữ liệu được biến thành âm thanh để chạy qua dây điện thoại",
+   "hinh": [
+    "st_day_dien_thoai",
+    "aiv_song_tren_day",
+    "cm_o_cam_dien_thoai",
+    "aiv_may_tinh_cu"
+   ]
+  },
+  {
+   "y": "Câu 3: hai modem bắt tay làm quen như hai người lạ: chào nhau, thử đường dây, chốt tốc độ",
+   "hinh": [
+    "aiv_modem_nha",
+    "aiv_tu_modem_nha_mang",
+    "aiv_bat_tay",
+    "aiv_den_modem_nhay"
+   ]
+  },
+  {
+   "y": "Câu 4: modem cố ý bật loa để người dùng biết đường dây bận, có người nhấc máy hay modem trả lời",
+   "hinh": [
+    "aiv_loa_modem",
+    "cm_modem_ngoai",
+    "st_nhac_dien_thoai",
+    "aiv_modem_tra_loi"
+   ]
+  },
+  {
+   "y": "Câu 5: ở Việt Nam quay số 1260 hoặc 1269 lên mạng thì điện thoại bàn không gọi được",
+   "hinh": [
+    "aiv_quay_so",
+    "cm_dien_thoai_ban",
+    "aiv_teen_may_tinh",
+    "aiv_me_nhac_may"
+   ]
+  },
+  {
+   "y": "Câu 6: đầu năm 2000 một giờ lên mạng quay số ban ngày mất 17.400 đồng, chưa kể thuế và tiền điện thoại",
+   "hinh": [
+    "st_dong_ho",
+    "cm_may_tinh_crt",
+    "cd_dong_ho_cuoc",
+    "aiv_hoa_don"
+   ]
+  },
+  {
+   "y": "Câu 7: nên nhớ, tiếng rít của modem là tiếng của dữ liệu, thời Internet còn nghe được bằng tai",
+   "hinh": [
+    "aiv_quan_net",
+    "st_router_wifi",
+    "aiv_modem_tat"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "aiv_modem_den",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Modem on desk",
+   "minh_hoa": "chiếc modem quay số màu be đặt trên bàn, đèn nhấp nháy, dây điện thoại cắm sau lưng",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_modem_den.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_nguoi_nghe_crt",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Man turning at computer",
+   "minh_hoa": "người đàn ông ngoài 40 ngồi trước máy tính màn hình lồi, quay đầu về phía tiếng kêu",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_nguoi_nghe_crt.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_song_tren_day",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Light traveling along telephone cable",
+   "minh_hoa": "ánh sáng chạy dọc dây điện thoại (ẩn dụ dữ liệu đi trên dây)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_song_tren_day.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_tu_modem_nha_mang",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Technician walking past server room",
+   "minh_hoa": "kỹ thuật viên đi qua phòng máy của nhà mạng, tủ modem nhấp nháy",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_tu_modem_nha_mang.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_bat_tay",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Two strangers shaking hands",
+   "minh_hoa": "hai người lạ bắt tay làm quen (ẩn dụ hai modem bắt tay)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_bat_tay.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_loa_modem",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Modem speaker grille vibrating",
+   "minh_hoa": "lưới loa của modem rung theo tiếng rít",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_loa_modem.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_quay_so",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger pressing telephone keypad",
+   "minh_hoa": "ngón tay bấm số trên bàn phím điện thoại (chữ số trên phím, chữ nhỏ Ctrl trên bàn phím: chi tiết tự nhiên của cảnh, chủ cho giữ 18/12/2026)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_quay_so.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_me_nhac_may",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Woman reacting to telephone screech",
+   "minh_hoa": "người phụ nữ nghe điện thoại bàn bận tiếng rít (tờ lịch đỏ có chữ Phúc trên tường: chi tiết tự nhiên, chủ cho giữ 18/12/2026)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_me_nhac_may.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_quan_net",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Teenagers using computers in cafe",
+   "minh_hoa": "các bạn trẻ ngồi máy tính trong quán net",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_quan_net.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_modem_tat",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Modem lights turning off",
+   "minh_hoa": "đèn modem tắt dần",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_modem_tat.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_may_tinh_cu",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Desktop computer on desk",
+   "minh_hoa": "máy tính để bàn màn hình lồi trên bàn",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_may_tinh_cu.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_modem_nha",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Dial-up modem on desk",
+   "minh_hoa": "modem quay số ở nhà trên bàn",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_modem_nha.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_modem_tra_loi",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Modem status light turns steady",
+   "minh_hoa": "đèn trạng thái modem chuyển sang sáng đều (modem nhà mạng đã trả lời)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_modem_tra_loi.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_teen_may_tinh",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Teenager typing at CRT computer",
+   "minh_hoa": "cậu bé gõ máy tính màn hình lồi",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_teen_may_tinh.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_hoa_don",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand holding paper near tea",
+   "minh_hoa": "tay cầm tờ giấy (hóa đơn) cạnh tách trà",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_hoa_don.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_den_modem_nhay",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Modem indicator lights flickering",
+   "minh_hoa": "đèn modem nhấp nháy",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải về 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_den_modem_nhay.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "st_day_dien_thoai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "coiled telephone cord",
+    "telephone cord close up",
+    "retro telephone"
+   ],
+   "can": "dây hoặc ổ cắm điện thoại bàn cận cảnh, chung"
+  },
+  {
+   "key": "st_nhac_dien_thoai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "old rotary telephone",
+    "vintage telephone handset",
+    "retro phone receiver"
+   ],
+   "can": "tay nhấc ống nghe điện thoại bàn"
+  },
+  {
+   "key": "st_dong_ho",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "clock ticking close up",
+    "wall clock second hand"
+   ],
+   "can": "kim đồng hồ chạy"
+  },
+  {
+   "key": "st_router_wifi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "wifi router",
+    "internet router",
+    "ethernet network switch"
+   ],
+   "can": "router wifi hiện đại, không thấy hãng"
+  },
+  {
+   "key": "cm_o_cam_dien_thoai",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Keystone wall plate.jpg",
+   "minh_hoa": "ổ cắm tường có cổng điện thoại RJ11 ở giữa (cắt bỏ thước)"
+  },
+  {
+   "key": "cm_modem_ngoai",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:External 33.6k serial dial-up modem.jpg",
+   "minh_hoa": "modem quay số rời 33.6k"
+  },
+  {
+   "key": "cm_dien_thoai_ban",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Western Electric 2500.jpg",
+   "minh_hoa": "điện thoại bàn bấm phím kiểu cũ (cắt một máy, bỏ ngày chụp)"
+  },
+  {
+   "key": "cm_may_tinh_crt",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Compaq Presario 425 (31404884663).jpg",
+   "minh_hoa": "máy tính để bàn màn hình lồi thập niên 1990 (cắt gọn màn hình và bàn phím)"
+  },
+  {
+   "key": "cd_song_am",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "modem_song_am",
+   "ve": "bieu-do",
+   "minh_hoa": "phổ âm của chính tiếng modem tự tạo: bốn đoạn màu quay số, âm trả lời, trao đổi dữ liệu, tiếng xì; chạy theo đúng âm thanh phát sau câu 1"
+  },
+  {
+   "key": "cd_dong_ho_cuoc",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "modem_dong_ho_cuoc",
+   "ve": "chu-chay",
+   "minh_hoa": "đồng hồ online 0:00 tới 60:00 chạy nhanh, tiền nhảy 0 tới 17.400 đồng (290 đồng/phút, QĐ 56/2000/QĐ-TCBĐ); nhãn nhỏ \"đầu năm 2000\""
+  }
+ ]
+}

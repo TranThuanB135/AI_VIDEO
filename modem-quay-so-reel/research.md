@@ -1,7 +1,5 @@
 # Nguồn đã đọc trực tiếp (Claude, 19/12/2026) — reel modem-quay-so
 
-Chưa hoàn tất: bảng "Mức" từng câu và bảng Hình chưa lập (chờ clip Flow về máy, xem ghi chú cuối).
-
 | Nguồn | Đã đọc | Nội dung dùng |
 |---|---|---|
 | N1 HowToGeek, "Why Did Dial-Up Modems Screech and Make Funny Noises?" (9/5/2020), lời Dale Heatherington, đồng sáng lập Hayes. Đọc bản lưu web.archive.org (trang gốc chặn máy): https://www.howtogeek.com/670455/why-did-dial-up-modems-screech-and-make-funny-noises/ | Đọc toàn bài | "That is the actual sound of the data being sent and received"; modem đổi dữ liệu số thành tần số âm thanh đi qua mạng điện thoại; hai modem "handshaking" = "testing the waters, and negotiating settings, such as which speed"; loa để "the user would know if the line was busy, a person answered, or a modem answered". |
@@ -15,5 +13,37 @@ Chưa hoàn tất: bảng "Mức" từng câu và bảng Hình chưa lập (ch�
 2. Mô tả trong `title.txt`: bỏ "chuẩn 56k cho tải về tối đa 56 kilobit" (không nguồn nào nêu "tải về tối đa"); thay bằng "tốc độ thường chỉ 56 kilobit mỗi giây" (N3).
 3. N1 không nói "modem nhà mạng" mà nói "a modem answered"; lời đọc "modem nhà mạng đã trả lời" là cách nói cho dễ hiểu, người duyệt cân nhắc.
 
-## Ghi chú bàn giao (19/12/2026)
-Chưa có clip Flow nào ngoài `Modem_on_desk_9afd9b71_720p.mp4` và `Modem_indicator_lights_flickering_6a49608e_720p.mp4` trong `C:\Users\trant\Downloads` của máy này; chưa có ảnh DynaTAC. Chưa tạo giọng.
+## Giới hạn và điều không được nói
+
+1. **"Modem bên nhà mạng"** (câu 3, 4): N1 nói "another modem (and computer) at the other end of the line" và "a modem answered"; N3 và N2 cho biết người dùng quay số vào máy chủ nhà mạng (VNN 1260, 1268, 1269). Lời đọc nói "modem bên nhà mạng" là cách nói cho dễ hiểu, không có nguồn nào nói đúng cụm đó.
+2. **"Chào nhau, thử đường dây, rồi chốt tốc độ"**: N1 nói "testing the waters, and negotiating settings, such as which speed and compression methods"; N5 mô tả modem đầu kia trả lời bằng âm trả lời, trao đổi chùm dữ liệu, thử đường dây (bộ cân bằng, khử vang). "Chào nhau" là cách nói hình tượng cho bước đó. Không nói cụ thể từng bước.
+3. **"Modem quay số cố ý bật loa"**: nguồn là N1 (Heatherington thiết kế modem trực tiếp đầu tiên có loa, lý do "so the user would know if the line was busy, a person answered, or a modem answered"; tính năng được các hãng khác chép lại). Lời đọc không nói mọi modem đều có loa.
+4. **"Thường quay số 1260 hoặc 1269"**: N3 nêu VNN 1260, 1268 hoặc 1269; lời đọc chọn hai số, nói "thường". Không nói số nào là của nhà mạng nào.
+5. **"Điện thoại bàn không gọi được"**: N2 ("khi kết nối Internet sẽ không thể nghe, gọi điện") nói về dial-up ở Việt Nam, đúng.
+6. **Giá (câu 6)**: N4 chỉ có hiệu lực từ 1/2/2000 đến 30/9/2000, nên lời đọc nói "Đầu năm 2000". Mức 290 đồng/phút áp dụng cho "thuê bao thuộc đối tượng khác" trong khung 7–19 giờ ngày thường; cơ quan hành chính sự nghiệp có mức khác (250). Không nói giá ở nhà mạng cụ thể; cước thuê bao hàng tháng và cước cài đặt (N4) không tính trong 17.400 đồng, lời đọc nói "chưa kể thuế và tiền điện thoại" (đúng mục 3 và 4 của N4). 290 × 60 = 17.400. "Một giờ lên mạng" là phép nhân, không phải mức cước giờ ghi trong văn bản.
+7. **Tiếng modem trong video do máy tự tạo** (`am_thanh_modem.py`), mô phỏng các đoạn quay số, âm trả lời, trao đổi dữ liệu, tiếng xì; không phải bản ghi thật của một chiếc modem 56k. Hình phổ âm là của chính tiếng tự tạo đó.
+8. **"Bạn đã ngoài 30"**: câu mở có tính đùa, không phải số liệu; người dùng Internet quay số từ 1997 sinh khoảng trước 1995 nay trên 30. Không nói là thống kê.
+9. **Hình chung, không phải thiết bị thật của Việt Nam thời đó**: 16 clip do Google Flow tạo, 4 ảnh Commons CC0 / phạm vi công cộng (Mỹ, Nga, Đức...), 4 clip kho. Ảnh Commons điện thoại bàn (Western Electric 2500) và máy tính Compaq là hàng Mỹ, không nói là hàng Việt Nam.
+
+## Mục "Hình" (chủ không quay, không chụp)
+
+| Hình (khóa) | Nguồn | Trạng thái |
+|---|---|---|
+| aiv_* (16 clip AI) | **video do Google Flow (Omni 1.2 Flash) tạo trong Chrome của chủ**, tải 720p (720×1280), mỗi clip 3 giây; tên tệp gốc ghi trong `assets/gemini/_nguon_tep.json`. **Bỏ dấu sao Flow bằng cắt khung** (giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng lại 1080x1920, `tai_nguyen.gemini_video`), **tắt tiếng**, không tô đè, không dùng AI xóa | đã xem 2 khung mỗi clip sau khi cắt: không còn dấu sao. Chủ cho giữ 2 clip có chữ nhỏ (18/12/2026): aiv_quay_so (số trên phím, chữ nhỏ "Ctrl"), aiv_me_nhac_may (tờ lịch đỏ có chữ) |
+| st_day_dien_thoai (coiled telephone cord), st_nhac_dien_thoai (old rotary telephone), st_dong_ho, st_router_wifi | clip kho Pixabay, cảnh chung. Bản đầu của 3 clip (dây có giày treo, người cầm điện thoại thông minh, biển) lệch đề, đã thay bằng truy vấn khác. Điện thoại quay số (xoay đĩa) là kiểu cũ hơn thời modem, chỉ minh họa "điện thoại bàn". st_router_wifi có logo nhà sản xuất khắc rất mờ trên vỏ, mờ do xa nét, không đọc được | đã xem |
+| cm_o_cam_dien_thoai (File:Keystone wall plate.jpg, phạm vi công cộng, Dmeranda), cm_modem_ngoai (File:External 33.6k serial dial-up modem.jpg, CC0, Frunze103), cm_dien_thoai_ban (File:Western Electric 2500.jpg, phạm vi công cộng, Изогиз), cm_may_tinh_crt (File:Compaq Presario 425 (31404884663).jpg, CC0, phreakindee) | Wikimedia Commons; cắt dọc 9:16 (bỏ thước đo, bỏ ngày chụp) | đã xem; tác giả chỉ ghi trong credits.json |
+| cd_song_am, cd_dong_ho_cuoc | hình vẽ bằng code (`doc/canh/modem.py`), nhãn "Hình minh họa"; phổ âm tính từ chính `modem_ngan.wav` | đã dựng, đã xem khung |
+
+## Bảng từng câu
+
+Mức: T = đã tự đọc nguồn chính (N1–N5); K = câu không nêu dữ kiện.
+
+| Câu | Lời đọc (show) | Mức | Nguồn chính | Hình chứng minh điều gì | Kết luận hình |
+|---|---|---|---|---|---|
+| 1 | Chào các bạn, nếu bạn nhận ra tiếng rít của modem quay số, bạn đã ngoài 30. | K | câu chào và câu mở nói về tiếng modem quay số (chủ đề từ N1) | aiv_modem_den (clip AI, chiếc modem rời, đèn nhấp nháy, dây điện thoại); aiv_nguoi_nghe_crt (clip AI, người quay đầu nghe); cd_song_am (hình vẽ code, phổ âm của chính tiếng modem tự tạo) | chung (minh họa) |
+| 2 | Tiếng rít của modem quay số chính là dữ liệu, được biến thành âm thanh để chạy qua dây điện thoại. | T | N1: "That is the actual sound of the data being sent and received"; modem "convert (modulate) [digital data] into audio frequencies that can be transmitted over the analog voice phone network" | st_day_dien_thoai (clip kho, dây điện thoại); aiv_song_tren_day (clip AI, ánh sáng chạy dọc dây); cm_o_cam_dien_thoai (ảnh Commons, ổ cắm có cổng điện thoại); aiv_may_tinh_cu (clip AI, máy tính) | một phần (ảnh thật ổ cắm điện thoại; ánh sáng dọc dây là ẩn dụ của hình AI) |
+| 3 | Lúc mới quay số, modem ở nhà bạn và modem bên nhà mạng bắt tay làm quen như hai người lạ: chào nhau, thử đường dây, rồi chốt tốc độ. | T | N1: "the two modems 'handshaking' ... testing the waters, and negotiating settings, such as which speed"; N5: quay số, modem kia trả lời bằng âm trả lời, trao đổi chùm dữ liệu | aiv_modem_nha (clip AI, modem ở nhà); aiv_tu_modem_nha_mang (clip AI, tủ modem nhà mạng); aiv_bat_tay (clip AI, hai người lạ bắt tay: ẩn dụ); aiv_den_modem_nhay (clip AI, đèn nhấp nháy) | chung (minh họa, ẩn dụ bắt tay) |
+| 4 | Modem quay số cố ý bật loa, để bạn biết đường dây bận, có người nhấc máy, hay modem nhà mạng đã trả lời. | T | N1: Heatherington: "So the user would know if the line was busy, a person answered, or a modem answered" | aiv_loa_modem (clip AI, lưới loa modem); cm_modem_ngoai (ảnh Commons CC0, modem quay số rời); st_nhac_dien_thoai (clip kho, điện thoại quay số cũ); aiv_modem_tra_loi (clip AI, đèn sáng đều) | một phần (ảnh thật modem rời; không phải modem Hayes) |
+| 5 | Ngày xưa ở Việt Nam, muốn lên mạng thường quay số 1260 hoặc 1269, và lúc đó điện thoại bàn không gọi được. | T | N3: "VNN 1260, 1268 hay 1269"; N2: dial-up "đồng nghĩa khi kết nối Internet sẽ không thể nghe, gọi điện" | aiv_quay_so (clip AI, ngón tay bấm số trên điện thoại bàn); cm_dien_thoai_ban (ảnh Commons phạm vi công cộng, điện thoại bàn bấm phím); aiv_teen_may_tinh (clip AI, cậu bé gõ máy tính); aiv_me_nhac_may (clip AI, mẹ nghe điện thoại bàn) | một phần (ảnh thật điện thoại bàn kiểu Mỹ; cảnh Việt Nam do AI tạo, minh họa) |
+| 6 | Đầu năm 2000, một giờ lên mạng quay số ban ngày mất 17.400 đồng, chưa kể thuế và tiền điện thoại. | T | N4: mục 2.3, 290 đồng/phút, 7–19 giờ ngày thường; mục 3: chưa gồm cước viễn thông; mục 4: chưa gồm 10% VAT; 290 × 60 = 17.400 | st_dong_ho (clip kho, đồng hồ); cm_may_tinh_crt (ảnh Commons CC0, máy tính màn hình lồi); cd_dong_ho_cuoc (hình vẽ code: giờ 0 đến 60 phút, tiền 0 đến 17.400 đồng, đúng số N4); aiv_hoa_don (clip AI, tay cầm tờ giấy) | chứng minh (hình vẽ code thể hiện đúng phép tính N4; còn lại minh họa) |
+| 7 | Nên nhớ: tiếng rít của modem quay số là tiếng của dữ liệu, thời Internet còn nghe được bằng tai. | T | N1 (tiếng rít là dữ liệu); vế "thời Internet còn nghe được bằng tai" là cách nói hình tượng | aiv_quan_net (clip AI, quán net); st_router_wifi (clip kho, router đèn xanh hiện đại: đối chiếu hôm nay); aiv_modem_tat (clip AI, đèn modem tắt dần) | chung (minh họa) |
