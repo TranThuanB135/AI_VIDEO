@@ -355,10 +355,12 @@ function rlBuild(x) {
   });
 }
 
-/* Không vẽ dòng ghi nguồn lên hình (chủ chốt 16/12/2026: nguồn đã được phép dùng, chỉ giữ ở
-   credits.json và research.md làm hồ sơ nội bộ). Giữ hàm để các chỗ gọi cũ không vỡ. */
+/* Tên tác giả (chủ chốt 18/12/2026, thay luật 16/12/2026 "không hiện tên tác giả"): CHỈ ảnh có trường "hien"
+   trong credits.json (ảnh CC BY chủ cho phép kèm tên tác giả) mới hiện dòng nhỏ dưới chân hình khi ảnh đó đang
+   trên màn hình. Ảnh không có "hien" thì không vẽ gì như cũ; nguồn vẫn ghi ở credits.json và research.md. */
 function rlCredit(x) {
-  $('rlcredit').textContent = '';
+  const k = x.v && x.v.img, c = k && CFG.credits && CFG.credits[k];
+  $('rlcredit').textContent = (c && c.hien) || '';
 }
 
 /* hiện: trồi lên + mờ dần vào */

@@ -253,10 +253,15 @@ FINDERS = dict(pexels=find_pexels, pixabay=find_pixabay, commons=find_commons)
 CAN_TEN = re.compile(r'(?<![a-z])cc(?![a-z0-9])[^a-z]*by(?![a-z])')     # CC BY, CC BY-SA: bắt buộc ghi tên
 
 
-def lic_ok(lic):
-    """Giấy phép dùng được cho reel: không NC/ND/fair use, và không bắt ghi tên (video không ghi nguồn)."""
+def lic_ok(lic, hien=False):
+    """Giấy phép dùng được cho reel: không NC/ND/fair use, và không bắt ghi tên. Ngoại lệ (chủ cho phép 18/12/2026):
+    CC BY (không SA) khi mục khai "hien" = dòng tên tác giả sẽ hiện trên hình lúc ảnh đó lên màn hình."""
     lo = (lic or '').lower()
-    return bool(lo) and not any(b in lo for b in BAD_LIC) and not CAN_TEN.search(lo)
+    if not lo or any(b in lo for b in BAD_LIC):
+        return False
+    if CAN_TEN.search(lo):
+        return bool(hien) and not re.search(r'sa\b|share', lo)
+    return True
 
 
 def find_commons_file(title):
@@ -284,7 +289,7 @@ def candidates(m, loi=None):
     clip = m['loai'] == 'clip'
     if m.get('file'):                              # Commons đúng tệp đã chọn (hướng 17/12/2026)
         try:
-            return [dict(c, tim=m['file']) for c in find_commons_file(m['file']) if lic_ok(c.get('lic'))]
+            return [dict(c, tim=m['file']) for c in find_commons_file(m['file']) if lic_ok(c.get('lic'), m.get('hien'))]
         except Exception as e:
             print('  commons "%s": %s' % (m['file'], _sach(e)))
             if loi is not None:
@@ -339,6 +344,8 @@ def credit(topic, m, c):
     creds = _json(cf)
     creds[m['key']] = {k: c.get(k, '') for k in ('title', 'src', 'lic', 'licurl', 'artist', 'page', 'url')}
     creds[m['key']]['full'] = c.get('url', '')
+    if m.get('hien'):        # dòng tên tác giả hiện trên hình khi ảnh này lên màn hình (CC BY, chủ cho phép 18/12/2026)
+        creds[m['key']]['hien'] = m['hien']
     _save(cf, creds)
 
 
@@ -699,7 +706,7 @@ def du_hinh(topic, items):
             hong.append('%s: không có tệp %s trên Commons' % (m['key'], m['file']))
             continue
         c = found[0]
-        if not lic_ok(c.get('lic')):
+        if not lic_ok(c.get('lic'), m.get('hien')):
             hong.append('%s: giấy phép "%s" không dùng được (cần CC0/phạm vi công cộng; CC BY phải ghi tên mà video'
                         ' không ghi nguồn)' % (m['key'], c.get('lic') or '?'))
         elif m['loai'] == 'anh' and min(c.get('w') or 0, c.get('h') or 0) < 720:

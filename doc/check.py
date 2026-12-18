@@ -864,11 +864,14 @@ def check_script(topic):
            any(b in (creds[k].get('lic') or '').lower()
                for b in ('non-commercial', 'nc-', 'nd-', 'fair use', 'non-free'))]
     ck(not bad, 'không dùng giấy phép cấm dùng lại', '' if not bad else ', '.join(bad))
-    # Video không hiện tên tác giả (chủ chốt 16/12/2026), nên không dùng ảnh mà giấy phép bắt buộc ghi tên.
+    # Ảnh bắt buộc ghi tên: chỉ CC BY (không SA) và chỉ khi credits.json có "hien" (dòng tên tác giả hiện trên hình
+    # khi ảnh đó lên màn hình, chủ cho phép 18/12/2026). BY-SA vẫn chặn (chủ chưa cho phép).
     needby = [k for k in used if k in creds and re.search(
-        r'(?<![a-z])cc(?![a-z0-9])[^a-z]*by(?![a-z])', (creds[k].get('lic') or '').lower())]
-    ck(not needby, 'không dùng ảnh bắt buộc ghi tên tác giả (CC BY, BY-SA)',
-       '' if not needby else ', '.join(needby) + ' (đổi ảnh khác: video không ghi nguồn)')
+        r'(?<![a-z])cc(?![a-z0-9])[^a-z]*by(?![a-z])', (creds[k].get('lic') or '').lower())
+        and not (re.search(r'by[\s-]*nc|sa\b|share', (creds[k].get('lic') or '').lower()) is None
+                 and (creds[k].get('hien') or '').strip())]
+    ck(not needby, 'ảnh bắt buộc ghi tên chỉ dùng khi là CC BY và có dòng tên tác giả hiện trên hình (BY-SA không dùng)',
+       '' if not needby else ', '.join(needby) + ' (CC BY thì thêm "hien" vào credits.json; BY-SA thì đổi ảnh khác)')
     # Bảng ảnh chỉ có nghĩa khi phim có dùng ảnh tư liệu; phim toàn hình động thì không có gì để xem.
     if used:
         sheet = os.path.join(adir, '_sheet.jpg')
