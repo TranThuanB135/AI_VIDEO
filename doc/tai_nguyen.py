@@ -583,9 +583,23 @@ def ai_co_san(topic, m):
     return ''
 
 
+# Gemini gắn logo ngôi sao 4 cánh ở góc dưới bên phải mỗi hình. Luật chủ 18/12/2026: bỏ logo CHỈ bằng cách cắt khung, không tô đè,
+# không dùng AI xóa. Giữ x 0,07 đến 0,93 và y 0 đến 0,86 (đúng 9:16 với ảnh dọc 9:16), rồi phóng lại về cỡ gốc.
+GEMINI_CAT = (0.07, 0.0, 0.93, 0.86)
+
+
+def cat_logo_gemini(im):
+    """Cắt khung bỏ logo Gemini rồi phóng lại cỡ cũ (LANCZOS). Chỉ dùng cho ảnh dọc 9:16 của Gemini."""
+    from PIL import Image
+    w, h = im.size
+    x0, y0, x1, y1 = GEMINI_CAT
+    return im.crop((round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h))).resize((w, h), Image.LANCZOS)
+
+
 def gemini(topic, m):
     """Ảnh Gemini app: assets/gemini/<khóa>.png|jpg|webp -> assets/<khóa>.jpg, ghi là ảnh AI.
-    Giữ nguyên ảnh (không xóa dấu Gemini), chỉ thu nhỏ. '' nếu chưa có ảnh trong assets/gemini/."""
+    TỰ CẮT KHUNG BỎ LOGO GEMINI (GEMINI_CAT) rồi phóng lại cỡ gốc, ghi cat_logo=True vào credits.json (check.py chặn nếu thiếu).
+    '' nếu chưa có ảnh trong assets/gemini/. PHẢI MỞ XEM từng ảnh đã cắt (assets/<khóa>.jpg) trước khi dựng: chân người, mép vật có bị cụt không."""
     import nguon_hinh
     src = nguon_hinh.gemini_goc(topic, m['key'])
     if not src:
@@ -594,15 +608,15 @@ def gemini(topic, m):
     dst = path_of(topic, m)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
-        im = Image.open(src).convert('RGB')
+        im = cat_logo_gemini(Image.open(src).convert('RGB'))
         if max(im.size) > 2400:
             im.thumbnail((2400, 2400))
         im.save(dst, quality=92)
-        print('  ảnh AI  : %-16s <- %s' % (m['key'], os.path.relpath(src, topic)))
+        print('  ảnh AI  : %-16s <- %s (đã cắt bỏ logo Gemini)' % (m['key'], os.path.relpath(src, topic)))
     cf = os.path.join(topic, 'assets', 'credits.json')
     creds = _json(cf)
     creds[m['key']] = dict(title='Gemini: ' + m.get('minh_hoa', ''), src='Gemini app',
-                           lic='Ảnh AI tự tạo', ai=True, prompt=m.get('prompt', ''), artist='', page='', url='')
+                           lic='Ảnh AI tự tạo', ai=True, cat_logo=True, prompt=m.get('prompt', ''), artist='', page='', url='')
     _save(cf, creds)
     return dst
 
@@ -622,7 +636,7 @@ def in_gemini(topic, items):
     print('\n== ẢNH GEMINI CẦN TẠO (%d) ==' % len(can))
     print('Claude Code TỰ LÀM, không nhờ chủ: dùng Claude in Chrome mở https://gemini.google.com/app (Chrome của chủ đã đăng nhập Google), '
           'gõ từng câu lệnh, tải ảnh về và lưu đúng tên tệp. Chỉ tạo ảnh, không làm gì khác trong tài khoản; hết lượt hoặc đòi đăng nhập thì dừng và báo. '
-          'Ảnh chỉ để MINH HỌA; xem ảnh có dấu nước nhìn thấy không, có thì cắt/zoom tránh góc đó hoặc ghi chú. '
+          'Ảnh chỉ để MINH HỌA; --tat-ca tự cắt bỏ logo ngôi sao Gemini (x 0,07-0,93, y 0-0,86, phóng lại 9:16): MỞ XEM từng ảnh đã cắt trước khi dựng. '
           'Hình AI trông như ảnh thật thì khi đăng bật nhãn AI.')
     for m, p in can:
         print('\n- %s  (minh họa: %s)' % (m['key'], m.get('minh_hoa', '')))

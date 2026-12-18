@@ -75,7 +75,8 @@
   "prompt": "over-the-shoulder shot in a Vietnamese-style living room, a man's hand holds a smartphone up recording a large flat TV showing a football match; on the phone's screen the TV image has dark horizontal bands slowly rolling downward while the real TV behind looks perfectly normal, slow push-in, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_soc_can": {
   "title": "Gemini: câu 1, từ chữ \"vệt đen\" (khoảng giây 4): cận vệt đen trôi ngang",
@@ -85,7 +86,8 @@
   "prompt": "extreme close-up of a smartphone screen displaying a recorded TV picture with soft dark horizontal bands drifting slowly from top to bottom, shallow depth of field, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_hai_ben": {
   "title": "Gemini: câu 2: cùng một TV, mắt thấy sạch, điện thoại thấy sọc",
@@ -95,7 +97,8 @@
   "prompt": "smartphone held in the foreground recording a TV; the TV in the background looks clean and normal, but the phone screen shows dark rolling bands, rack focus from TV to phone screen, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_den_chop": {
   "title": "Gemini: câu 3 (đã đổi ý: màn hình làm mới liên tục): dải đèn nền nhấp nháy, quay chậm (minh họa)",
@@ -105,7 +108,8 @@
   "prompt": "macro slow-motion shot of a row of small white LEDs behind a disassembled TV panel blinking on and off very rapidly in a regular rhythm, dark workshop, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_camera_macro": {
   "title": "Gemini: câu 4: camera điện thoại",
@@ -115,7 +119,8 @@
   "prompt": "macro shot of the rear camera lens of an unbranded smartphone, slow orbit, glints of light on the glass, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_quet_xuong": {
   "title": "Gemini: câu 4: đọc từng hàng từ trên xuống (minh họa)",
@@ -125,7 +130,8 @@
   "prompt": "abstract close-up of a glowing image sensor surface, a thin bright line sweeps steadily from the top edge to the bottom edge, row by row, repeated, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "ai_lop_anh": {
   "title": "Gemini: câu 6: ảnh cả lớp xếp hàng (≤ 1,5 giây)",
@@ -135,7 +141,8 @@
   "prompt": "a school class lined up in four rows on steps for a group photo in a Vietnamese schoolyard, smiling, daylight, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_chup_lop": {
   "title": "Gemini: câu 6: chụp từng hàng, hàng trúng lúc chớp mắt thì hỏng (ví von)",
@@ -145,7 +152,8 @@
   "prompt": "a school class group photo on steps, a bright scanning line passes over the rows from top to bottom, and the students in the third row blink exactly as the line passes over them, playful mood, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_tang_sang": {
   "title": "Gemini: câu 7: bật chế độ chuyên nghiệp của camera khi quay TV (giao diện không chữ)",
@@ -155,7 +163,8 @@
   "prompt": "close-up of a thumb tapping a mode switch on a smartphone camera screen filming a TV in a living room, no words or numbers shown on the screen, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_xoay_nut": {
   "title": "Gemini: câu 7: chỉnh tốc độ chụp chậm lại, vệt mờ đi (giao diện không chữ)",
@@ -165,7 +174,8 @@
   "prompt": "close-up of a thumb sliding along an abstract wheel on a smartphone camera screen with no words or numbers, the dark bands on the recorded TV image fade away, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_van_goi": {
   "title": "Gemini: câu 8: vân gợn sóng nước (minh họa)",
@@ -175,7 +185,8 @@
   "prompt": "smartphone screen recording a TV, the image on the phone shows rainbow-colored wavy moire ripples like water over the TV picture, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_nghieng": {
   "title": "Gemini: câu 8: lùi ra xa TV, vân bớt (minh họa)",
@@ -185,7 +196,8 @@
   "prompt": "person holding a smartphone recording a TV, slowly stepping backward away from the TV, the rainbow moire ripples on the phone screen fade as they move back, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "aiv_quay_sach": {
   "title": "Gemini: câu kết: quay TV, màn điện thoại sạch sọc",
@@ -195,7 +207,8 @@
   "prompt": "a hand holds a smartphone recording a TV showing a football match, the phone screen shows a clean picture with no bands, warm living room light, photorealistic, no text, no on-screen menus, no logo, no brand marks",
   "artist": "",
   "page": "",
-  "url": ""
+  "url": "",
+  "cat_logo": true
  },
  "cm_chop_flash": {
   "title": "File:Capturing another camera in mid-flash - rolling shutter effect shows only half of the flash.jpg",

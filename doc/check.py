@@ -654,6 +654,11 @@ def ai_rules(topic, S):
     if dung:
         luu.append(('có hình AI: người duyệt xác nhận không hình nào làm bằng chứng cho sản phẩm, sự kiện, giao diện thật',
                     ', '.join(sorted(set(dung)))))
+        # 18/12/2026 (chủ đặt): hình và clip tạo bằng Gemini phải bỏ logo ngôi sao (chỉ bằng cắt khung); credits.json ghi cat_logo=true
+        chua_cat = sorted({k for k in dung if 'gemini' in (creds[k].get('src') or '').lower() and not creds[k].get('cat_logo')})
+        if chua_cat:
+            hong.append(('hình Gemini phải được cắt bỏ logo (x 0,07 đến 0,93, y 0 đến 0,86, rồi phóng lại 9:16), credits.json ghi cat_logo',
+                         'chưa ghi đã cắt: ' + ', '.join(chua_cat)))
         that = sorted({k for k in dung if creds[k].get('trong_nhu_that')})
         if that:
             luu.append(('hình AI trông như ảnh thật: khi đăng bật nhãn "Thông tin về AI" (luật Meta 12/2026)', ', '.join(that)))

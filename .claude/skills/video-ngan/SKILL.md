@@ -107,8 +107,13 @@ Anh>"` (chưa chạy thử thật), mặc định giống ảnh thật (chỉ c�
    dùng extension Claude in Chrome mở `https://gemini.google.com/app` (Chrome của chủ đã đăng nhập Google), gõ mô tả (lấy từ
    `python tai_nguyen.py ../<ten> --gemini`), tải ảnh về `assets/gemini/<khóa>.png`, chạy `--tat-ca` để nhập; credits.json ghi
    `ai: true`, nguồn "Gemini app". Chủ nói gói miễn phí tạo được **khoảng 20 hình** (theo lời chủ, chưa kiểm). Chỉ tạo ảnh, không làm gì khác
-   trong tài khoản Google. **Gemini đòi đăng nhập hoặc báo hết lượt thì dừng và báo.** Kiểm ảnh có **dấu nước nhìn thấy** không: có thì cắt hoặc
-   zoom tránh góc đó, hoặc ghi chú trong báo cáo; không xóa dấu nước. Chưa chạy thử thật cách này (máy chưa có extension sẵn sàng khi viết).
+   trong tài khoản Google. **Gemini đòi đăng nhập hoặc báo hết lượt thì dừng và báo.** Mục video của Gemini có thể bị khoá: khi đó ảnh tĩnh dọc 9:16 và
+   phải thêm chuyển động máy (zoom/lia, `dong` trong `tai-nguyen.json`). Đã chạy thật 18/12/2026 (reel `man-hinh-tv-soc`, 13 ảnh).
+   **Luật bỏ logo Gemini (chủ đặt 18/12/2026, bắt buộc):** Gemini gắn logo ngôi sao 4 cánh ở góc dưới bên phải mỗi hình. Chỉ bỏ bằng cách **cắt khung**:
+   giữ x từ 0,07 đến 0,93 và y từ 0 đến 0,86 (vẫn 9:16), rồi phóng lại về cỡ gốc. **Không tô đè lên logo, không dùng AI để xóa.** `tai_nguyen.py`
+   (`--tat-ca`, hàm `cat_logo_gemini`) tự cắt khi nhập ảnh từ `assets/gemini/` và ghi `cat_logo` vào `credits.json`; `check.py` chặn (HỎNG)
+   hình Gemini chưa ghi đã cắt. **Trước khi dựng, mở xem từng hình đã cắt** (`assets/<khóa>.jpg`, và từng clip nếu có) để chắc không còn sót logo
+   và không mất nội dung chính (chân người, mép vật thể bị cụt thì báo hoặc chọn khung khác). Khung cận cắt thêm từ ảnh đã cắt thì không cần cắt lại.
 3. **Gemini API, `tao_hinh.py`** chỉ khi chủ bật thanh toán Google (tháng 12/2026 khóa hiện có bị 429, hạn mức miễn phí của model ảnh bằng 0).
 Những chỗ `references/dung-hinh.md` và `luat-chu-chot.md` đòi "hình thật, không hình tự vẽ" đã được thay bằng bảng chọn nguồn này.
 

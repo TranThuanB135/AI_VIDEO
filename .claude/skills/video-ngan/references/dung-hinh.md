@@ -216,6 +216,22 @@ Không chớp trắng, không giật zoom. Không phải khai gì trong `script.
 điểm cắt vẫn ở cụm `at`, mỗi hình 1,5–2 giây. Đừng tăng `RL_MO` quá 0,4 giây, hình ngắn sẽ thành nhòe.
 
 
+## 4B. Hình và clip tạo bằng Gemini: bỏ logo bằng cắt khung (chủ đặt 18/12/2026)
+
+Gemini gắn logo ngôi sao 4 cánh ở **góc dưới bên phải** mỗi hình và clip. Bỏ logo như sau, và **chỉ** như sau:
+
+1. **Cắt khung**: giữ từ 0 đến 0,86 theo chiều dọc và từ 0,07 đến 0,93 theo chiều ngang (ảnh dọc 9:16 vẫn ra đúng 9:16:
+   0,86 x 756 ngang thành 650 x 1156), rồi **phóng lại** về cỡ gốc (756 x 1344 với ảnh Gemini dọc). Làm bằng `tai_nguyen.py` (hàm
+   `cat_logo_gemini`, chạy khi `--tat-ca` nhập ảnh từ `assets/gemini/`).
+2. **Không tô đè** lên logo, **không dùng AI để xóa** (tránh vẽ lại hình, biến dạng chi tiết).
+3. **Mở xem từng hình hoặc clip đã cắt** trước khi dựng: còn sót logo không; mất nội dung chính không (cắt 14% đáy dễ làm cụt chân
+   người, mép dưới vật thể: reel TV 18/12 mất chân hàng học sinh dưới cùng và chân người lùi ra xa TV; mất nội dung chính thì báo
+   hoặc chọn khung/bố cục khác khi tạo hình, ví dụ yêu cầu chủ thể nằm trong 80% phía trên).
+4. Clip Gemini (khi mục video mở lại) cũng cắt khung như vậy trên từng khung hình rồi phóng lại; không có cách khác.
+5. `credits.json` ghi `cat_logo: true` cho mọi hình Gemini; `check.py` chặn (HỎNG) nếu thiếu, và `run.py` chặn giọng và dựng.
+
+Khung cận cắt thêm từ ảnh Gemini đã cắt logo (hậu tố `_cu` ở reel TV) không cần cắt lại.
+
 ## 5. Danh sách soát trước khi đưa chủ duyệt
 
 Mở bảng khung xem thử và trả lời từng câu. Máy không đọc được chữ bị đè.

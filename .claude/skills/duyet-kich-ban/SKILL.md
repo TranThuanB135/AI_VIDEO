@@ -262,3 +262,4 @@ không dán bảng kỹ thuật.
 - Không chấp nhận hình AI giả làm sản phẩm, sự kiện, giao diện app có thật (chủ chốt 17/12/2026). Không chấp nhận hình là ảnh chụp trang web hay tài liệu toàn chữ (chủ chốt 18/12/2026); mỗi câu phải có hình minh họa đúng nội dung. Mỗi hình AI
   `check.py` liệt kê (LƯU Ý "có hình AI"), người duyệt xem từng hình và ghi vào `duyet.md`.
 - Không bao giờ đề nghị chủ quay hay chụp hình cho video.
+- Không chấp nhận hình hoặc clip Gemini còn logo ngôi sao ở góc dưới phải, hoặc bỏ logo bằng tô đè hay AI (chủ đặt 18/12/2026: chỉ cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86 rồi phóng lại 9:16; `video-ngan/references/dung-hinh.md` mục 4B). Người duyệt mở xem từng hình Gemini đã cắt, ghi vào mục hình của `duyet.md` (không sót logo, không mất nội dung chính); `check.py` chặn nếu credits.json thiếu `cat_logo`.

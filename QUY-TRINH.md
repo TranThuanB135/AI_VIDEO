@@ -98,7 +98,7 @@ Chủ hỏi: AI nào làm hình tốt, rẻ, Claude Code gọi được. Đề x
 được: Claude Code trên máy mở `https://gemini.google.com/app` bằng extension Claude in Chrome (Chrome của chủ đã đăng nhập Google), gõ
 mô tả, tải ảnh về `assets/gemini/`, chạy `python tai_nguyen.py ../<chu-de> --tat-ca` để nhập (ghi `ai: true`, nguồn "Gemini app"). Chủ nói gói
 miễn phí tạo được khoảng 20 hình (theo lời chủ, chưa kiểm). **Không nhờ chủ thao tác tay.** Chỉ tạo ảnh, không làm gì khác trong tài khoản Google;
-đòi đăng nhập hoặc hết lượt thì dừng và báo; kiểm dấu nước nhìn thấy, có thì cắt/zoom tránh hoặc ghi chú, không xóa; (3) Gemini API
+đòi đăng nhập hoặc hết lượt thì dừng và báo; **bỏ logo ngôi sao Gemini ở góc dưới phải bằng cắt khung** (giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng lại 9:16; không tô đè, không dùng AI xóa; `tai_nguyen.py` tự cắt, `check.py` chặn nếu thiếu `cat_logo`; mở xem từng hình đã cắt trước khi dựng); (3) Gemini API
 (`tao_hinh.py`) chỉ khi chủ bật thanh toán Google.
 
 **Luật dùng:** xem mục "Hình" ở trên. Hình AI không giả làm sản phẩm hay sự kiện có thật; còn lại dùng thoải mái,
