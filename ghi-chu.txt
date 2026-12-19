@@ -1,0 +1,43 @@
+ĐOẠN KẾT MỚI CHO REEL DynaTAC (gia-dien-thoai-1983-reel) - BẢN NGHE/XEM THỬ
+Làm ngày 19/12/2026. Không sửa video gốc, không đụng lịch Facebook.
+
+LỜI ĐỌC MỚI (đúng chữ chủ yêu cầu)
+"Trên đây là chút thông tin thú vị về chiếc điện thoại di động đầu tiên mà Dealy muốn gửi đến các bạn. Cảm ơn các bạn đã xem, hẹn gặp lại nhé."
+(Chỉ chèn dấu ngắt gửi cho giọng: <0,3> giữa hai câu, <0,2> sau "đã xem,". Chữ không đổi.)
+
+FILE TRÊN NHÁNH NÀY
+gia-dien-thoai-1983-ket.mp4 - video gốc + đoạn kết, 63,5 giây (gốc 53,83 giây + kết 9,67 giây), 1080x1920, 24 fps.
+giong-cau-moi.mp3 - giọng riêng câu mới, 9,63 giây, MP3 192 kbps mono, 0,5 giây lặng đầu, 1,2 giây lặng sau chữ cuối, -14,0 LUFS, đỉnh -1,5 dBTP.
+
+CÁCH LÀM
+- Phần gốc giữ nguyên từng khung hình và từng gói âm thanh (ghép bằng sao chép luồng, không mã hóa lại). Đã so từng byte: file gốc không bị đổi.
+- Đoạn kết dựng bằng chính bộ render của engine (cùng phụ đề: chữ trắng, từ đang đọc nền vàng, logo Dealy góc phải, cùng vị trí), cùng độ phân giải 1080x1920, 24 fps, h264 High, AAC 160 kbps mono 44,1 kHz như bản gốc.
+- Hình dùng lại có sẵn của reel (5 clip): aiv_hop_dien_thoai, aiv_goi_dien_pho, st_luot_smartphone, st_sac_dien_thoai, aiv_bao_tang. Kết ở cảnh tủ kính bảo tàng giống cảnh cuối của video gốc, mờ dần về đen 0,5 giây ở cuối.
+- Giọng đoạn kết: 0,5 giây lặng đầu, chữ cuối đọc xong thì còn 1,2 giây lặng giọng (nhạc nền tự tạo của engine vẫn rất nhỏ, như video gốc). Âm lượng đoạn kết chỉnh về -14,1 LUFS; cả video ghép đo được -14,0 LUFS (gốc cũng -14,0), đỉnh thật -1,1 dBTP.
+- Dùng bản sao build_audio.py chỉ đổi khoảng lặng đầu/đuôi của đoạn kết; không sửa file nào trong engine.
+
+THỜI LƯỢNG
+Đoạn kết 9,67 giây (giọng thô 8,07 giây). Video ghép 63,52 giây (gốc 53,83 giây).
+
+CREDIT
+Giọng cũ: không gửi lại, không tốn thêm.
+Câu mới: 157 ký tự (tính cả dấu ngắt) x 1,15 = 181 credit (11max báo trừ 181). Trần TTS11MAX_BUDGET=500.
+Số dư: 869.283 -> 869.102 credit.
+Cùng giọng 11max "Cừu Ngộ Đạo" (11max:minimax:4a8dd237-7f2d-4419-a48a-cfd6bfd1f914), speech-2.8-hd, tốc độ 1.0 như bản gốc.
+
+ĐƯỜNG DẪN TRÊN MÁY (không theo git, cần thì lấy ở đó)
+D:\AI_VIDEO\output\gia-dien-thoai-1983-reel-20261219-ket\
+  gia-dien-thoai-1983-ket.mp4   video ghép
+  gia-dien-thoai-1983-ket.srt   phụ đề gốc + 5 dòng của đoạn kết (đã dời mốc thời gian)
+  doan-ket.mp4                  riêng đoạn kết (9,67 giây)
+  giong-cau-moi.mp3             giọng câu mới
+  title.txt                     chép từ bản gốc, chưa sửa
+Bản gốc (không đổi): D:\AI_VIDEO\output\gia-dien-thoai-1983-reel-20261219\gia-dien-thoai-1983.mp4
+Bản giọng thô của 11max (bộ nhớ engine): xem thư mục tạm của lần dựng; mp3 trên nhánh này là bản đã chỉnh.
+
+CHỖ CÒN NGHI, CẦN NGHE/XEM
+- Tôi không nghe được. Whisper small nghe lại ra đúng chữ, riêng "Dealy" nghe ra "Dilly", tức đọc kiểu "đi-li". Nếu chủ muốn đọc khác (ví dụ "Đi-li" hay "Điu-li") thì phải thu lại câu 1, khoảng 125 credit, vẫn trong trần.
+- Khung đầu đoạn kết là hình sáng, ngay sau khung cuối của video gốc đã mờ về đen: chỗ nối là cắt thẳng từ đen sang hình. Chưa làm mờ dần vào.
+- Âm thanh chỗ nối lệch khoảng 0,02 giây do ghép luồng AAC; đang nằm trong khoảng lặng nên không nghe ra.
+- Hình đoạn kết có 3 clip AI (aiv_*), cùng loại với video gốc: khi đăng vẫn phải bật nhãn "Thông tin về AI".
+- Chưa chạy check.py/fbcheck.py cho bản ghép (engine chỉ kiểm cả một chủ đề dựng liền).
