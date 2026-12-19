@@ -41,3 +41,10 @@ CHỖ CÒN NGHI, CẦN NGHE/XEM
 - Âm thanh chỗ nối lệch khoảng 0,02 giây do ghép luồng AAC; đang nằm trong khoảng lặng nên không nghe ra.
 - Hình đoạn kết có 3 clip AI (aiv_*), cùng loại với video gốc: khi đăng vẫn phải bật nhãn "Thông tin về AI".
 - Chưa chạy check.py/fbcheck.py cho bản ghép (engine chỉ kiểm cả một chủ đề dựng liền).
+
+BẢN CÓ FADE IN Ở CHỖ NỐI (19/12/2026, thêm sau)
+File mới: gia-dien-thoai-1983-ket-mo.mp4 (63,52 giây). Bản gia-dien-thoai-1983-ket.mp4 giữ nguyên để so.
+Chỉ đổi một việc: 12 khung đầu của đoạn kết (0,5 giây) mờ dần từ đen lên hình sáng, nối với khung đen cuối video gốc. Đo độ sáng: khung nối = 0, tăng đều tới mức bình thường sau 12 khung.
+Không đổi: giọng (không thu lại, không tốn credit, số dư vẫn 869.102), âm thanh (so từng byte với bản trước: y hệt), 1.292 khung hình của video gốc (y hệt), phụ đề, độ dài, âm lượng -14,0 LUFS, đỉnh -1,1 dBTP.
+Cách làm: dựng lại đoạn kết từ chính các khung JPG đã render, thêm fade in 0,5 giây, cùng lệnh mã hóa (h264 CRF 24, yuvj420p), ghép lại với video gốc bằng sao chép luồng.
+Đường dẫn trên máy: D:\AI_VIDEO\output\gia-dien-thoai-1983-reel-20261219-ket\gia-dien-thoai-1983-ket-mo.mp4
