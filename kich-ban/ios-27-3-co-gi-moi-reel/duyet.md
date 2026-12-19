@@ -1,0 +1,74 @@
+# Duyệt kịch bản: ios-27-3-co-gi-moi-reel (viết và tự duyệt 19/12/2026; hai vòng)
+
+Mã kịch bản: bb384fb317
+Ngày: 19/12/2026
+Người duyệt: chưa có phiên duyệt độc lập. Hai vòng dưới đây do phiên viết tự đọc lại (nghỉ rồi đọc như người lạ); skill duyet-kich-ban đòi người duyệt khác người viết, nên bước giọng của `run.py` vẫn bị chặn cho tới khi phiên khác duyệt và ghi dòng người duyệt của họ.
+Kết luận: ĐẠT theo người viết sau hai vòng sửa (mọi lỗi trong bảng "Từng câu" đã sửa; còn các điều kiện ở cuối tệp). Chưa phải kết luận của người duyệt độc lập.
+
+Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎNG; còn đúng ba mục chờ hình (chưa có clip, chưa có nguồn và giấy phép, chưa ghép bảng ảnh) vì chưa tạo hình theo chỉ thị. LƯU Ý còn lại: 5 con số (27.3, 15, 15, 11, 27.3; mỗi số là số Apple nêu và hiện chữ trên hình), câu 2 đến 7 chỉ có hình chung (hình AI minh họa), kế hoạch hình 17 (nên ~18).
+
+## Vòng 1: tự duyệt nguồn, độ dài, hình (bản nháp 1, 105 từ, ước 34,1–36,6 giây)
+
+| Câu | Lỗi | Sửa |
+|---|---|---|
+| cả bài | 105 từ, ước 34,1–36,6 giây (`est.py`): có thể vượt 35 giây (reel hướng dẫn pin: ước 34,7–37,2, đo thật 35,3 giây) | bỏ "và" (câu 3), "mới" (câu 4), "iPhone" thứ hai (câu 4), "có", "đồng hồ" (câu 6), "đều" (câu 7): còn 99 từ, ước 32,3–34,7 |
+| 1 | bản đầu "Siri trên iPhone nói được tiếng Việt chưa?" sai: Siri bản cũ đã có tiếng Việt từ iOS 18.4 (theo nghiên cứu nội bộ cũ, mục N8 ở `research.md`: ghi VnExpress 4/2025; tôi chưa đọc lại nguồn này) | "Siri AI mới của iPhone dùng được tiếng Việt chưa?" |
+| 4 | ghi chú của phiên gửi nói "tuổi sức khỏe (iPhone 15 Pro trở lên)" mà thiếu "cần Apple Watch"; bản tin Apple 9/2026: "Health Age requires Apple Watch" | thêm "cần Apple Watch" vào lời đọc; ghi giới hạn 6 ở `research.md` |
+| 4 | app Sức khỏe thiết kế lại "bắt đầu từ tiếng Anh Mỹ" (Apple 9/2026): chưa biết iPhone tiếng Việt có hiện không | lời đọc chỉ nói "iOS 27.3 có", không nói "đã có tiếng Việt"; ghi vào danh sách đối chiếu máy thật |
+| (bỏ) | ghi chú phiên gửi có "Safari tab dọc": không trang Apple nào kèm giới hạn máy, 9to5Mac nói iPhone Duo thêm tab dọc trên màn hình trong, không hướng dẫn bật trên iPhone thường | bỏ khỏi lời đọc; ghi `research.md` giới hạn 3 |
+| 3, 4 | "từ iPhone 15 Pro trở lên" gọn nhưng danh sách Apple là 15 Pro, 15 Pro Max, mọi 16 trở lên, Air, Duo; iPhone 15 thường không có | giữ cách nói gọn (đúng danh sách), ghi giới hạn 5 |
+| 7 | mức ban đầu S (nguồn MacRumors) | đọc thêm trang Apple "iPhone models compatible with iOS 27": nâng lên T- (chỉ có bản tóm tắt danh sách) |
+| 2 | hai trang Apple cùng ngày 14/12 mâu thuẫn về tiếng Việt (149076 có, 127893 liệt kê sáu ngôn ngữ không có) | theo 149076 (trang phát hành bản 27.3, khớp báo Việt 15/12 và MacRumors), ghi giới hạn 1 |
+| check.py | HỎNG "tiêu đề beat tối đa 4 tiếng": `Chế độ chờ / mặt mới` 5 tiếng | `Chế độ chờ / mới` |
+
+## Vòng 2: nghe lần đầu như người xem 35 tuổi trở lên (che hình, đọc từng câu), rồi sửa tiếp
+
+| Câu | Điểm vướng của người nghe | Xử lý |
+|---|---|---|
+| 3 | "Máy cần từ iPhone 15 Pro trở lên": nghe một mình không biết máy đó để làm gì | đổi thành "Siri AI cần từ iPhone 15 Pro trở lên, ..." (thêm một từ; mã kịch bản đổi, ước 32,3–34,7 giây) |
+| 4 | "cũng từ 15 Pro" nghe dính câu 3; nếu quên câu 3 thì thiếu "iPhone" | giữ, vì câu 3 ngay trước có "iPhone 15 Pro" và chữ to "Tuổi sức khỏe" nằm trên hình; ghi điểm yếu |
+| 6 | "Chế độ chờ" là tên Apple Việt Nam của StandBy, người ít dùng có thể không biết | giữ tên của Apple (nguyên văn trang Apple Việt Nam); chữ to "Chế độ chờ" cùng câu |
+| 7 | iPhone 12 nghe "cài được iOS 27.3" có thể tưởng có luôn Siri AI | câu 3 đã nói rõ "Siri AI cần từ iPhone 15 Pro" bốn câu trước; không thêm vế "nhưng Siri AI thì không" vì +7 từ làm vượt 35 giây; ghi điểm yếu |
+| 5 | "tự làm tối trang web không có chế độ tối" đủ nghĩa khi chỉ nghe | giữ |
+| cả bài | thứ tự: kết quả mở ở câu 1 và 2, điều kiện ở câu 3 (giây khoảng 8 đến 11), rồi ba mục thêm, rồi lưu ý cài được | giữ; không câu nào bỏ được mà không mất ý |
+
+## Cả bài
+1. Câu hỏi của người xem: "Siri AI mới trên iPhone của tôi dùng được tiếng Việt chưa, và bản iOS vừa ra còn thêm gì?" Câu 1 hỏi, câu 2 đáp ngay.
+2. Bất ngờ ở câu 3 (khoảng giây 8 đến 11): có tiếng Việt rồi nhưng Siri AI cần iPhone 15 Pro trở lên và mỗi ngày có giới hạn lượt dùng; và câu 4: Tuổi sức khỏe cần Apple Watch.
+3. Đặc thù: Siri AI, tiếng Việt, 15 Pro, Tuổi sức khỏe, Chế độ chờ Lịch và Thời tiết. Thay "iPhone" bằng "Android" là sai ngay.
+4. Hình ảnh so sánh: không có ẩn dụ; là danh sách tin.
+5. Một mạch: câu 1 hỏi; 2 đáp; 3 điều kiện; 4 đến 6 ba mục thêm; 7 máy nào cài được; 8 kết. Không câu thừa.
+6. Kết: `ket='luu'`, "Lưu video lại, Dealy hẹn gặp lại các bạn." Không hỏi, không xin thích, bình luận, chia sẻ.
+7. Tiêu đề khớp: "Siri AI dùng được tiếng Việt, kèm 3 thay đổi nữa" khớp lời đọc (Tuổi sức khỏe, Safari tối, Chế độ chờ); mô tả nhắc đúng "iPhone 15 Pro", "iPhone 11 trở lên", "cần Apple Watch".
+8. Điểm yếu nói thẳng: dạng tin (ít được lưu hơn mẹo); hình AI không phải giao diện thật; 3 mục thêm chỉ nói một vế, người xem không thấy chúng trông ra sao; chưa kiểm trên máy thật (xem Điều kiện).
+
+## 3 giây đầu
+1. Câu 1 nói: "Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa?" (13 từ, khoảng 4,3 giây đọc cả ngắt); câu 2 "Rồi, từ iOS 27.3 vừa ra." trả lời ngay.
+2. Chữ trên hình: "Siri AI / tiếng Việt" (4 tiếng) từ khung 0, cộng phụ đề (chính là câu 1). Tắt tiếng vẫn hiểu.
+3. Hình 0,1 s / 1,5 s / 3 s: clip AI người phụ nữ cầm điện thoại nói với nó (màn hình mờ) / cùng người, cận mặt đang lắng nghe (từ "Siri AI", khoảng giây 1) / vẫn cận mặt lắng nghe (hết câu 1 ở khoảng giây 4,3; câu 2 gật đầu). **Chỉ đọc kịch bản, chưa xem hình thật** vì chưa tạo clip.
+4. Nghe và nhìn cùng một ý: câu 1 hỏi về Siri AI tiếng Việt; hình người nói với điện thoại. Hình không cho thấy Siri hiểu tiếng Việt (minh họa).
+5. Câu 1 bắt đầu bằng lời chào: "Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa?"
+
+## Đọc như người chỉ nghe (mục 5A)
+Đã che hình, đọc riêng từng câu (7 câu và câu kết): không câu nào phải nhìn hình mới hiểu. Từ chỉ trỏ đã soát ("thế này", "cái này", "như vậy", "ở đây", "việc này", "bản này"): không còn (bản nháp đầu từng có "bản này", đã thay bằng "iOS 27.3"). Điểm cần chú ý: "cũng từ 15 Pro" (câu 4) dựa vào câu 3.
+
+## So với số liệu (references/so-lieu-trang.md, bộ số đọc 16/12/2026, chưa quá 14 ngày)
+1. Mở đầu giống bài: hai bài giữ tốt nhất (44%) mở bằng vật thật hoặc cảnh thật đúng đề tài ở 0,1 giây ("Gõ hai cái vào lưng iPhone": tay thật cầm iPhone). Reel này mở bằng clip AI người nói với điện thoại: đúng đề tài nhưng không phải vật thật; **chưa có số cho kiểu mở bằng clip AI**; rủi ro: clip trông giả.
+2. Độ dài: ước 32,3–34,7 giây (bộ B gợi ý 35 đến 45 cho bài giải thích); sát 35, cắt thêm theo ghi chú ở `kich-ban.md` nếu giọng thật dài hơn.
+3. Bất ngờ ở khoảng giây 8 đến 11 (câu 3), trong khoảng 8 đến 12 bộ B gợi ý.
+4. Kết hợp dạng: tin gói lại. Dạng được lưu nhiều nhất là mẹo có bước bấm; reel `safari-toi-trang-web-reel` đi cùng để có dạng đó.
+5. Số đã cũ chưa: bộ A đọc 16/12 (3 ngày). Số 19/12 do phiên gửi chuyển không có trong tệp số liệu nên không trích.
+
+## Từng câu
+| Câu | Lỗi | Sửa |
+|---|---|---|
+| (không còn lỗi chặn) | các lỗi ở vòng 1 và 2 đã sửa | điểm yếu còn lại ghi ở "Cả bài" mục 8 và "Điều kiện" |
+
+## Hình
+Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json` và `gemini-prompts.md`: 16 khóa AI cắt từ 4 video Gemini Pro (siri_goc, dt_cac_doi, suc_khoe, dem_cuoi) và 1 clip kho Pixabay (st_dem_choi_mat, id-61298); 0 credit Flow. Đã tìm sẵn trước theo quy định AI: Pixabay đã xem bảng ứng viên cho nói với điện thoại, máy ba camera, đồng hồ thông minh, người nằm giường đêm, đồng hồ đầu giường, nhiều điện thoại (chỉ khóa st_dem_choi_mat khớp). Phải làm khi chủ cho phép: tạo bốn video Gemini Pro, tải clip kho và xem khung, cắt khung bỏ dấu sao, xem từng clip rồi ghi vào đây.
+
+## Điều kiện trước khi thu giọng (chưa làm, cần chủ cho phép)
+1. Một phiên khác (không phải phiên viết này) đọc lại và ghi dòng người duyệt của chính họ; sửa một chữ thì mã đổi và phải duyệt lại.
+2. Đối chiếu máy thật theo danh sách cuối `research.md` (Siri AI tiếng Việt trên iPhone 15 Pro, Tuổi sức khỏe, mặt Lịch và Thời tiết trên iPhone 11).
+3. Tạo hình bằng Gemini Pro, xem từng clip (không hình nào làm bằng chứng cho giao diện thật).
+4. Thu giọng 11max Cừu Ngộ Đạo: 99 từ, 446 ký tự, khoảng 513 credit; chỉ sau khi chủ đồng ý.

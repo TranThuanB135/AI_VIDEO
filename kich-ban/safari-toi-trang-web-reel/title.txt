@@ -1,0 +1,5 @@
+iPhone tự làm tối trang web nền trắng, chỉ 3 bước 🌙 #iOS273 #Safari
+
+Từ iOS 27.3, Safari có thể tự làm tối trang web không có chế độ tối. Bước 1: Cài đặt, Giao diện, chọn Tối. Bước 2: Cài đặt, Ứng dụng, Safari, bật Chế độ tối thích ứng. Bước 3: mở trang web nền trắng. Không phải trang web nào cũng làm tối được.
+
+#MeoCongNghe #iPhone

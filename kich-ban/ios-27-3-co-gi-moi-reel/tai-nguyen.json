@@ -1,0 +1,353 @@
+{
+ "ghi_chu": "Kế hoạch hình reel ios-27-3-co-gi-moi (19/12/2026). CHƯA tạo clip, CHƯA tải clip kho. 16 clip AI Gemini Pro cắt từ 4 video (siri_goc 8 giây, dt_cac_doi 10 giây, suc_khoe 8 giây, dem_cuoi 8 giây) + 1 clip kho Pixabay. Flow hôm nay chỉ còn khoảng 12 credit nên credit_flow = 0 (chủ chỉ định Gemini Pro). Màn hình điện thoại trong clip luôn MỜ, không chữ, không logo; mọi chữ do engine đè bằng head. Không nhãn 'Ảnh minh họa'.",
+ "cau": [
+  {
+   "y": "Câu 1: Siri AI mới của iPhone dùng được tiếng Việt chưa? (câu hỏi mở)",
+   "hinh": [
+    "aiv_noi_voi_dt",
+    "aiv_nghe_tra_loi"
+   ]
+  },
+  {
+   "y": "Câu 2: rồi, từ iOS 27.3 vừa ra",
+   "hinh": [
+    "aiv_gat_dau"
+   ]
+  },
+  {
+   "y": "Câu 3: Siri AI cần từ iPhone 15 Pro trở lên, mỗi ngày có giới hạn lượt dùng",
+   "hinh": [
+    "aiv_dt_pro",
+    "aiv_tay_xoay_dt",
+    "aiv_dt_dat_ban"
+   ]
+  },
+  {
+   "y": "Câu 4: app Sức khỏe có chỉ số Tuổi sức khỏe, cũng từ 15 Pro, cần Apple Watch",
+   "hinh": [
+    "aiv_di_bo",
+    "aiv_dong_ho",
+    "aiv_xem_dt"
+   ]
+  },
+  {
+   "y": "Câu 5: Safari tự làm tối trang web không có chế độ tối",
+   "hinh": [
+    "st_dem_choi_mat",
+    "aiv_dem_thu_gian"
+   ]
+  },
+  {
+   "y": "Câu 6: Chế độ chờ thêm mặt Lịch và Thời tiết",
+   "hinh": [
+    "aiv_standby_dau_giuong",
+    "aiv_standby_can"
+   ]
+  },
+  {
+   "y": "Câu 7: iPhone 11 trở lên cài được iOS 27.3",
+   "hinh": [
+    "aiv_hai_dt",
+    "aiv_dt_xep_hang"
+   ]
+  },
+  {
+   "y": "Câu 8: lưu video lại, Dealy hẹn gặp lại các bạn",
+   "hinh": [
+    "aiv_cuoi_ket",
+    "aiv_vay_tay"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "aiv_noi_voi_dt",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('woman talking to smartphone', 'speaking into phone voice assistant'): chỉ có người nhắn tin, nghe gọi hoặc cầm điện thoại, không có cảnh nói với trợ lý ảo; Apple Newsroom có clip Siri AI nhưng điều khoản chỉ đưa tin và không sửa đổi (engine phải cắt khung 9:16), nên chưa dùng.",
+   "prompt": "Gemini Pro (video), tiêu đề: Woman speaks to her phone and gets an answer. PURPOSE: opening scenes of a tech news video: a woman speaks to her smartphone and reacts to the answer; the viewer sees someone talking to a voice assistant. SCENE: bright modern living room, soft daylight from a window, beige sofa, a green plant, tidy. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 30, long straight black hair, cream-coloured knit sweater, sits on the sofa. SEGMENTS (one continuous take, about 2 s each): 0-2 s she raises a smartphone with plain unbranded back (screen facing her, soft blurred glow only) in front of her mouth and speaks to it, lips moving naturally; 2-4 s close-up of her face as she listens attentively, head slightly tilted, the phone's faint glow on her chin; 4-6 s she nods and her eyebrows rise, pleasantly surprised; 6-8 s she lowers the phone, looks into the camera and smiles warmly. CAMERA: one continuous vertical 9:16 shot: starts medium at chest height, slow push-in to a close-up by 4 s, then eases back to medium by 8 s. LIGHT AND COLOR: soft natural window light, warm neutral tones, identical light in every second of the take. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "người phụ nữ cầm điện thoại nói với nó (giây 0; chữ to \"Siri AI tiếng Việt\" do engine đè)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "siri_goc.mp4",
+    "tu": 0,
+    "den": 2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_nghe_tra_loi",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('woman talking to smartphone', 'speaking into phone voice assistant'): chỉ có người nhắn tin, nghe gọi hoặc cầm điện thoại, không có cảnh nói với trợ lý ảo; Apple Newsroom có clip Siri AI nhưng điều khoản chỉ đưa tin và không sửa đổi (engine phải cắt khung 9:16), nên chưa dùng.",
+   "prompt": "Gemini Pro (video), tiêu đề: Woman speaks to her phone and gets an answer. PURPOSE: opening scenes of a tech news video: a woman speaks to her smartphone and reacts to the answer; the viewer sees someone talking to a voice assistant. SCENE: bright modern living room, soft daylight from a window, beige sofa, a green plant, tidy. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 30, long straight black hair, cream-coloured knit sweater, sits on the sofa. SEGMENTS (one continuous take, about 2 s each): 0-2 s she raises a smartphone with plain unbranded back (screen facing her, soft blurred glow only) in front of her mouth and speaks to it, lips moving naturally; 2-4 s close-up of her face as she listens attentively, head slightly tilted, the phone's faint glow on her chin; 4-6 s she nods and her eyebrows rise, pleasantly surprised; 6-8 s she lowers the phone, looks into the camera and smiles warmly. CAMERA: one continuous vertical 9:16 shot: starts medium at chest height, slow push-in to a close-up by 4 s, then eases back to medium by 8 s. LIGHT AND COLOR: soft natural window light, warm neutral tones, identical light in every second of the take. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "cận mặt đang lắng nghe điện thoại",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "siri_goc.mp4",
+    "tu": 2,
+    "den": 4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_gat_dau",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('woman talking to smartphone'): không có cảnh gật đầu, mỉm cười hay vẫy tay hợp nhân vật; người trong clip kho khác nhân vật chung của reel.",
+   "prompt": "Gemini Pro (video), tiêu đề: Woman speaks to her phone and gets an answer. PURPOSE: opening scenes of a tech news video: a woman speaks to her smartphone and reacts to the answer; the viewer sees someone talking to a voice assistant. SCENE: bright modern living room, soft daylight from a window, beige sofa, a green plant, tidy. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 30, long straight black hair, cream-coloured knit sweater, sits on the sofa. SEGMENTS (one continuous take, about 2 s each): 0-2 s she raises a smartphone with plain unbranded back (screen facing her, soft blurred glow only) in front of her mouth and speaks to it, lips moving naturally; 2-4 s close-up of her face as she listens attentively, head slightly tilted, the phone's faint glow on her chin; 4-6 s she nods and her eyebrows rise, pleasantly surprised; 6-8 s she lowers the phone, looks into the camera and smiles warmly. CAMERA: one continuous vertical 9:16 shot: starts medium at chest height, slow push-in to a close-up by 4 s, then eases back to medium by 8 s. LIGHT AND COLOR: soft natural window light, warm neutral tones, identical light in every second of the take. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "gật đầu ngạc nhiên (câu \"Rồi\")",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "siri_goc.mp4",
+    "tu": 4,
+    "den": 6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_cuoi_ket",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('woman talking to smartphone'): không có cảnh gật đầu, mỉm cười hay vẫy tay hợp nhân vật; người trong clip kho khác nhân vật chung của reel.",
+   "prompt": "Gemini Pro (video), tiêu đề: Woman speaks to her phone and gets an answer. PURPOSE: opening scenes of a tech news video: a woman speaks to her smartphone and reacts to the answer; the viewer sees someone talking to a voice assistant. SCENE: bright modern living room, soft daylight from a window, beige sofa, a green plant, tidy. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 30, long straight black hair, cream-coloured knit sweater, sits on the sofa. SEGMENTS (one continuous take, about 2 s each): 0-2 s she raises a smartphone with plain unbranded back (screen facing her, soft blurred glow only) in front of her mouth and speaks to it, lips moving naturally; 2-4 s close-up of her face as she listens attentively, head slightly tilted, the phone's faint glow on her chin; 4-6 s she nods and her eyebrows rise, pleasantly surprised; 6-8 s she lowers the phone, looks into the camera and smiles warmly. CAMERA: one continuous vertical 9:16 shot: starts medium at chest height, slow push-in to a close-up by 4 s, then eases back to medium by 8 s. LIGHT AND COLOR: soft natural window light, warm neutral tones, identical light in every second of the take. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "hạ điện thoại, mỉm cười nhìn người xem (câu kết)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "siri_goc.mp4",
+    "tu": 6,
+    "den": 8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_dt_pro",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('iphone pro camera close up', 'smartphone triple camera'): ra máy ảnh, ống kính và logo Apple Store, không có cận mặt lưng điện thoại ba camera.",
+   "prompt": "Gemini Pro (video), tiêu đề: Phones of different generations on a desk. PURPOSE: show that a modern premium phone is needed for one feature while many older phones can install the update; compare newer and older models. SCENE: light wooden desk by a window, daytime, plain pale wall. SUBJECT AND ACTION: hands of the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater (only hands and navy sleeves visible). SEGMENTS (one continuous take, about 2 s each): 0-2 s close-up of the back of a modern premium smartphone with a three-lens camera block, plain unbranded back, held in one hand and tilting in the light; 2-4 s the hand turns the phone over to show its dark front screen; 4-6 s the hand sets the phone down flat on the desk, screen up and dark, and withdraws; 6-8 s the other hand places an older, thicker smartphone with a two-lens camera next to it, both screens off; 8-10 s the camera glides along three phones lined up on the desk from oldest (single lens) to newest (three lens), all backs plain. CAMERA: one continuous vertical 9:16 take at desk height: close shots with gentle slides, ending on a slow dolly along the line of phones. LIGHT AND COLOR: soft side window light, warm neutral tones, same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 10 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "cận mặt lưng điện thoại cao cấp ba camera, mặt lưng trơn (câu 3)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dt_cac_doi.mp4",
+    "tu": 0,
+    "den": 2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_tay_xoay_dt",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('iphone pro camera close up', 'smartphone triple camera'): ra máy ảnh, ống kính và logo Apple Store, không có cận mặt lưng điện thoại ba camera.",
+   "prompt": "Gemini Pro (video), tiêu đề: Phones of different generations on a desk. PURPOSE: show that a modern premium phone is needed for one feature while many older phones can install the update; compare newer and older models. SCENE: light wooden desk by a window, daytime, plain pale wall. SUBJECT AND ACTION: hands of the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater (only hands and navy sleeves visible). SEGMENTS (one continuous take, about 2 s each): 0-2 s close-up of the back of a modern premium smartphone with a three-lens camera block, plain unbranded back, held in one hand and tilting in the light; 2-4 s the hand turns the phone over to show its dark front screen; 4-6 s the hand sets the phone down flat on the desk, screen up and dark, and withdraws; 6-8 s the other hand places an older, thicker smartphone with a two-lens camera next to it, both screens off; 8-10 s the camera glides along three phones lined up on the desk from oldest (single lens) to newest (three lens), all backs plain. CAMERA: one continuous vertical 9:16 take at desk height: close shots with gentle slides, ending on a slow dolly along the line of phones. LIGHT AND COLOR: soft side window light, warm neutral tones, same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 10 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "tay xoay điện thoại cho thấy mặt trước tối",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dt_cac_doi.mp4",
+    "tu": 2,
+    "den": 4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_dt_dat_ban",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('iphone pro camera close up', 'smartphone triple camera'): ra máy ảnh, ống kính và logo Apple Store, không có cận mặt lưng điện thoại ba camera.",
+   "prompt": "Gemini Pro (video), tiêu đề: Phones of different generations on a desk. PURPOSE: show that a modern premium phone is needed for one feature while many older phones can install the update; compare newer and older models. SCENE: light wooden desk by a window, daytime, plain pale wall. SUBJECT AND ACTION: hands of the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater (only hands and navy sleeves visible). SEGMENTS (one continuous take, about 2 s each): 0-2 s close-up of the back of a modern premium smartphone with a three-lens camera block, plain unbranded back, held in one hand and tilting in the light; 2-4 s the hand turns the phone over to show its dark front screen; 4-6 s the hand sets the phone down flat on the desk, screen up and dark, and withdraws; 6-8 s the other hand places an older, thicker smartphone with a two-lens camera next to it, both screens off; 8-10 s the camera glides along three phones lined up on the desk from oldest (single lens) to newest (three lens), all backs plain. CAMERA: one continuous vertical 9:16 take at desk height: close shots with gentle slides, ending on a slow dolly along the line of phones. LIGHT AND COLOR: soft side window light, warm neutral tones, same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 10 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "tay đặt điện thoại xuống bàn, màn hình tối (hết lượt trong ngày)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dt_cac_doi.mp4",
+    "tu": 4,
+    "den": 6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_hai_dt",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('many smartphones table', 'old and new smartphones'): chỉ có tay cầm một điện thoại hoặc nhắn tin; không có cảnh nhiều điện thoại các đời xếp cạnh nhau.",
+   "prompt": "Gemini Pro (video), tiêu đề: Phones of different generations on a desk. PURPOSE: show that a modern premium phone is needed for one feature while many older phones can install the update; compare newer and older models. SCENE: light wooden desk by a window, daytime, plain pale wall. SUBJECT AND ACTION: hands of the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater (only hands and navy sleeves visible). SEGMENTS (one continuous take, about 2 s each): 0-2 s close-up of the back of a modern premium smartphone with a three-lens camera block, plain unbranded back, held in one hand and tilting in the light; 2-4 s the hand turns the phone over to show its dark front screen; 4-6 s the hand sets the phone down flat on the desk, screen up and dark, and withdraws; 6-8 s the other hand places an older, thicker smartphone with a two-lens camera next to it, both screens off; 8-10 s the camera glides along three phones lined up on the desk from oldest (single lens) to newest (three lens), all backs plain. CAMERA: one continuous vertical 9:16 take at desk height: close shots with gentle slides, ending on a slow dolly along the line of phones. LIGHT AND COLOR: soft side window light, warm neutral tones, same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 10 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "điện thoại cũ hai camera đặt cạnh điện thoại mới (câu 7)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dt_cac_doi.mp4",
+    "tu": 6,
+    "den": 8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_dt_xep_hang",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('many smartphones table', 'old and new smartphones'): chỉ có tay cầm một điện thoại hoặc nhắn tin; không có cảnh nhiều điện thoại các đời xếp cạnh nhau.",
+   "prompt": "Gemini Pro (video), tiêu đề: Phones of different generations on a desk. PURPOSE: show that a modern premium phone is needed for one feature while many older phones can install the update; compare newer and older models. SCENE: light wooden desk by a window, daytime, plain pale wall. SUBJECT AND ACTION: hands of the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater (only hands and navy sleeves visible). SEGMENTS (one continuous take, about 2 s each): 0-2 s close-up of the back of a modern premium smartphone with a three-lens camera block, plain unbranded back, held in one hand and tilting in the light; 2-4 s the hand turns the phone over to show its dark front screen; 4-6 s the hand sets the phone down flat on the desk, screen up and dark, and withdraws; 6-8 s the other hand places an older, thicker smartphone with a two-lens camera next to it, both screens off; 8-10 s the camera glides along three phones lined up on the desk from oldest (single lens) to newest (three lens), all backs plain. CAMERA: one continuous vertical 9:16 take at desk height: close shots with gentle slides, ending on a slow dolly along the line of phones. LIGHT AND COLOR: soft side window light, warm neutral tones, same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 10 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "ba điện thoại xếp hàng từ đời cũ đến đời mới (câu 7)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dt_cac_doi.mp4",
+    "tu": 8,
+    "den": 10
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_di_bo",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('apple watch wrist', 'smartwatch on wrist'): chỉ có đồng hồ cơ, đồng hồ quả quýt và quả táo; không có đồng hồ thông minh trên cổ tay.",
+   "prompt": "Gemini Pro (video), tiêu đề: Morning walk with a smartwatch and a phone. PURPOSE: health tracking: a person walks, glances at a smartwatch on the wrist, checks the phone, waves; it stands for a health metric that uses a watch. SCENE: quiet city park path in the early morning, trees, light mist, empty path, no other people. SUBJECT AND ACTION: the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater walks briskly along the path. SEGMENTS (one continuous take, about 2 s each): 0-2 s tracking shot of him walking toward the camera; 2-4 s close-up of his wrist as his arm swings, a plain black smartwatch on it with a small softly glowing screen (blank, no readable content); 4-6 s he stops, takes his smartphone (plain back) from his pocket and glances at it with a calm satisfied smile; 6-8 s he looks up at the camera and gives a small friendly wave. CAMERA: handheld vertical 9:16 take at chest height, steady: tracking shot, then close-up on the wrist, then medium. LIGHT AND COLOR: soft early-morning sun with golden-green tones, the same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "người đàn ông đi bộ buổi sáng trong công viên (câu 4)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "suc_khoe.mp4",
+    "tu": 0,
+    "den": 2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_dong_ho",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('apple watch wrist', 'smartwatch on wrist'): chỉ có đồng hồ cơ, đồng hồ quả quýt và quả táo; không có đồng hồ thông minh trên cổ tay.",
+   "prompt": "Gemini Pro (video), tiêu đề: Morning walk with a smartwatch and a phone. PURPOSE: health tracking: a person walks, glances at a smartwatch on the wrist, checks the phone, waves; it stands for a health metric that uses a watch. SCENE: quiet city park path in the early morning, trees, light mist, empty path, no other people. SUBJECT AND ACTION: the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater walks briskly along the path. SEGMENTS (one continuous take, about 2 s each): 0-2 s tracking shot of him walking toward the camera; 2-4 s close-up of his wrist as his arm swings, a plain black smartwatch on it with a small softly glowing screen (blank, no readable content); 4-6 s he stops, takes his smartphone (plain back) from his pocket and glances at it with a calm satisfied smile; 6-8 s he looks up at the camera and gives a small friendly wave. CAMERA: handheld vertical 9:16 take at chest height, steady: tracking shot, then close-up on the wrist, then medium. LIGHT AND COLOR: soft early-morning sun with golden-green tones, the same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "cận cổ tay đeo đồng hồ thông minh, màn hình sáng mờ không đọc được",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "suc_khoe.mp4",
+    "tu": 2,
+    "den": 4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_xem_dt",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('apple watch wrist', 'smartwatch on wrist'): chỉ có đồng hồ cơ, đồng hồ quả quýt và quả táo; không có đồng hồ thông minh trên cổ tay.",
+   "prompt": "Gemini Pro (video), tiêu đề: Morning walk with a smartwatch and a phone. PURPOSE: health tracking: a person walks, glances at a smartwatch on the wrist, checks the phone, waves; it stands for a health metric that uses a watch. SCENE: quiet city park path in the early morning, trees, light mist, empty path, no other people. SUBJECT AND ACTION: the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater walks briskly along the path. SEGMENTS (one continuous take, about 2 s each): 0-2 s tracking shot of him walking toward the camera; 2-4 s close-up of his wrist as his arm swings, a plain black smartwatch on it with a small softly glowing screen (blank, no readable content); 4-6 s he stops, takes his smartphone (plain back) from his pocket and glances at it with a calm satisfied smile; 6-8 s he looks up at the camera and gives a small friendly wave. CAMERA: handheld vertical 9:16 take at chest height, steady: tracking shot, then close-up on the wrist, then medium. LIGHT AND COLOR: soft early-morning sun with golden-green tones, the same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "người dừng lại, nhìn điện thoại, mỉm cười",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "suc_khoe.mp4",
+    "tu": 4,
+    "den": 6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_vay_tay",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('woman talking to smartphone'): không có cảnh gật đầu, mỉm cười hay vẫy tay hợp nhân vật; người trong clip kho khác nhân vật chung của reel.",
+   "prompt": "Gemini Pro (video), tiêu đề: Morning walk with a smartwatch and a phone. PURPOSE: health tracking: a person walks, glances at a smartwatch on the wrist, checks the phone, waves; it stands for a health metric that uses a watch. SCENE: quiet city park path in the early morning, trees, light mist, empty path, no other people. SUBJECT AND ACTION: the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater walks briskly along the path. SEGMENTS (one continuous take, about 2 s each): 0-2 s tracking shot of him walking toward the camera; 2-4 s close-up of his wrist as his arm swings, a plain black smartwatch on it with a small softly glowing screen (blank, no readable content); 4-6 s he stops, takes his smartphone (plain back) from his pocket and glances at it with a calm satisfied smile; 6-8 s he looks up at the camera and gives a small friendly wave. CAMERA: handheld vertical 9:16 take at chest height, steady: tracking shot, then close-up on the wrist, then medium. LIGHT AND COLOR: soft early-morning sun with golden-green tones, the same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "ngẩng lên nhìn người xem và vẫy tay (câu kết)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "suc_khoe.mp4",
+    "tu": 6,
+    "den": 8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_dem_thu_gian",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('phone in bed at night', 'bedside clock night', 'bright phone screen dark room'): có người nằm lướt điện thoại ban đêm (dùng st_dem_choi_mat cho cảnh chói), không có điện thoại dựng ngang đầu giường hiện đồng hồ; 'alarm clock' chỉ ra đồng hồ báo thức kim.",
+   "prompt": "Gemini Pro (video), tiêu đề: Night in bed with a phone, bedside clock display. PURPOSE: a calm night scene: reading a phone in the dark without glare, and a phone standing on a bedside stand as a glowing clock-like display. SCENE: dim bedroom at night, bed with pillows, wooden bedside table with a small lamp (off) and a green plant. SUBJECT AND ACTION: the same man as in every clip of this reel (Vietnamese, about 45, short black hair with a little grey) wearing a grey cotton sleep shirt. SEGMENTS (one continuous take): 0-2.7 s he lies propped on pillows reading a smartphone (plain back, screen toward him), a soft dim glow on his relaxed face; 2.7-5.3 s the camera glides to the bedside table where a smartphone stands horizontally on a small stand, its display a soft glowing blur in the dark (no readable content, only vague pale shapes); 5.3-8 s slow push-in toward that glowing display. CAMERA: one continuous vertical 9:16 take: slow lateral glide from the man to the bedside table, then a slow push-in. LIGHT AND COLOR: very dim night light, warm soft glow from the phones only, deep shadows, the same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "người nằm đọc điện thoại ban đêm, ánh sáng dịu, mặt thoải mái (câu 5)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dem_cuoi.mp4",
+    "tu": 0,
+    "den": 2.7
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_standby_dau_giuong",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('phone in bed at night', 'bedside clock night', 'bright phone screen dark room'): có người nằm lướt điện thoại ban đêm (dùng st_dem_choi_mat cho cảnh chói), không có điện thoại dựng ngang đầu giường hiện đồng hồ; 'alarm clock' chỉ ra đồng hồ báo thức kim.",
+   "prompt": "Gemini Pro (video), tiêu đề: Night in bed with a phone, bedside clock display. PURPOSE: a calm night scene: reading a phone in the dark without glare, and a phone standing on a bedside stand as a glowing clock-like display. SCENE: dim bedroom at night, bed with pillows, wooden bedside table with a small lamp (off) and a green plant. SUBJECT AND ACTION: the same man as in every clip of this reel (Vietnamese, about 45, short black hair with a little grey) wearing a grey cotton sleep shirt. SEGMENTS (one continuous take): 0-2.7 s he lies propped on pillows reading a smartphone (plain back, screen toward him), a soft dim glow on his relaxed face; 2.7-5.3 s the camera glides to the bedside table where a smartphone stands horizontally on a small stand, its display a soft glowing blur in the dark (no readable content, only vague pale shapes); 5.3-8 s slow push-in toward that glowing display. CAMERA: one continuous vertical 9:16 take: slow lateral glide from the man to the bedside table, then a slow push-in. LIGHT AND COLOR: very dim night light, warm soft glow from the phones only, deep shadows, the same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "điện thoại dựng ngang trên bàn đầu giường, màn hình phát sáng mờ (câu 6)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dem_cuoi.mp4",
+    "tu": 2.7,
+    "den": 5.3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_standby_can",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('phone in bed at night', 'bedside clock night', 'bright phone screen dark room'): có người nằm lướt điện thoại ban đêm (dùng st_dem_choi_mat cho cảnh chói), không có điện thoại dựng ngang đầu giường hiện đồng hồ; 'alarm clock' chỉ ra đồng hồ báo thức kim.",
+   "prompt": "Gemini Pro (video), tiêu đề: Night in bed with a phone, bedside clock display. PURPOSE: a calm night scene: reading a phone in the dark without glare, and a phone standing on a bedside stand as a glowing clock-like display. SCENE: dim bedroom at night, bed with pillows, wooden bedside table with a small lamp (off) and a green plant. SUBJECT AND ACTION: the same man as in every clip of this reel (Vietnamese, about 45, short black hair with a little grey) wearing a grey cotton sleep shirt. SEGMENTS (one continuous take): 0-2.7 s he lies propped on pillows reading a smartphone (plain back, screen toward him), a soft dim glow on his relaxed face; 2.7-5.3 s the camera glides to the bedside table where a smartphone stands horizontally on a small stand, its display a soft glowing blur in the dark (no readable content, only vague pale shapes); 5.3-8 s slow push-in toward that glowing display. CAMERA: one continuous vertical 9:16 take: slow lateral glide from the man to the bedside table, then a slow push-in. LIGHT AND COLOR: very dim night light, warm soft glow from the phones only, deep shadows, the same light throughout. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded, watch plain), readable text or letters, Chinese characters, watermark, interface icons, app windows or UI overlays; phone screens stay dark, blank or only a soft blurred glow; hands anatomically correct with five fingers; no extra people. DURATION: 8 seconds in total, one continuous shot, the action starts at once.",
+   "minh_hoa": "cận màn hình sáng mờ không đọc được (câu 6)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video đúng thời lượng ghi trong prompt, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng giữa các đoạn, đủ nét, không logo, không chữ đọc được), tải về đặt tên đúng tên tệp, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Nếu Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: Google Flow Omni Flash 1.2 (360p, 3 giây = 3 credit, tối đa 90 credit mỗi ngày; hôm 19/12 chỉ còn khoảng 12 credit), mỗi khóa tạo riêng một clip 3 giây",
+   "credit_flow": 0,
+   "video": {
+    "tep": "dem_cuoi.mp4",
+    "tu": 5.3,
+    "den": 8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "st_dem_choi_mat",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "bright phone screen dark room",
+    "eye strain phone night"
+   ],
+   "can": "người trong phòng tối, mặt sáng chói vì màn hình điện thoại (câu 5, cảnh \"trang web nền trắng chói\")",
+   "tranh": "chữ to, logo, màn hình hiện nội dung đọc được",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-61298/ (28 giây, 3840x2160, người đàn ông hói có râu, mặt sáng vì điện thoại), ứng viên số 4 trong bảng kho_man_trang_choi",
+   "ghi_chu": "ĐÃ XEM ảnh thu nhỏ trong bảng ứng viên (19/12/2026); CHƯA tải, chưa xem khung ở đoạn dùng; chỉ dùng khoảng 1,8 giây, không ở giây 0, đi cùng clip AI trong beat; kho dưới 1/3 thời lượng.",
+   "credit_flow": 0
+  }
+ ]
+}
