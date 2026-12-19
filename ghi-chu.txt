@@ -1,0 +1,33 @@
+GIỌNG ĐỌC REEL DynaTAC (gia-dien-thoai-1983-reel) - BẢN NGHE THỬ
+Tạo ngày 19/12/2026. Chỉ để nghe; không sửa video, không đụng lịch đăng Facebook.
+
+FILE
+dynatac-giong.mp3 - 53,44 giây, MP3 192 kbps, 44,1 kHz, mono.
+Độ lớn khoảng -13,9 LUFS, đỉnh thật -1,7 dBTP (đo lại trên chính file MP3).
+Lặng đầu 0,2 giây. Lặng sau chữ cuối 1,2 giây; đuôi chữ cuối giữ nguyên, tắt dần tự nhiên.
+Các ngắt giữa câu giữ nguyên như dấu ngắt trong kịch bản. Giữa phần chính và câu "Nên nhớ" chừa 0,7 giây lặng.
+
+LỜI ĐỌC (đúng chữ đã dùng trong video đã dựng, bản "hơn 12.000 đô", không đổi chữ)
+Phần 1 (42,3 giây):
+Chào các bạn, <0,2> chiếc điện thoại di động đầu tiên được bán ra có đắt hơn một chiếc ô tô không? <0,3> Chiếc điện thoại di động đầu tiên, <0,2> Motorola DynaTAC, <0,2> còn đắt hơn chiếc ô tô rẻ nhất nước Mỹ năm một chín tám lăm: <0,4> giá lên kệ ở Mỹ là ba nghìn chín trăm chín mươi lăm đô la. Chiếc ô tô rẻ nhất nước Mỹ năm một chín tám lăm là Yugo, <0,2> giá ba nghìn chín trăm chín mươi đô la, <0,4> rẻ hơn chiếc điện thoại DynaTAC đúng năm đô. Tính cả trượt giá tới hôm nay, <0,2> giá chiếc điện thoại DynaTAC là hơn mười hai nghìn đô la, <0,3> đủ mua mười chiếc iPhone mười tám Pro. Vậy mà chiếc điện thoại DynaTAC nặng gần tám lạng, <0,2> gọi ba mươi phút là hết pin, <0,3> sạc đầy mất khoảng mười tiếng.
+Phần 2 (câu kết):
+Nên nhớ: <0,3> tính theo tiền hôm nay, <0,2> chiếc điện thoại di động đầu tiên đắt hơn mười chiếc iPhone mười tám Pro, <0,3> mà gọi ba mươi phút đã hết pin.
+(<x,y> là dấu ngắt x,y giây gửi cho giọng đọc; số đã viết bằng chữ.)
+
+CREDIT
+Dùng thêm lần này: 0.
+Lý do: giọng của đúng lời đọc này đã được tạo lúc 00:58 ngày 19/12/2026 (2 đoạn: 734 và 162 ký tự, trừ 845 + 187 = 1.032 credit) và nằm trong bộ nhớ của engine (build/tts11max). Mã băm theo chữ và thiết lập hiện tại (giọng 11max 4a8dd237..., speech-2.8-hd, tốc độ 1.0) khớp với hai bản đó, và đó chính là âm thanh trong video đã dựng. Tạo lại cùng chữ sẽ tốn thêm khoảng 1.032 credit mà chỉ ra một bản thu khác ngẫu nhiên, nên không gửi lại. Đã chạy với TTS11MAX_BUDGET=1500: engine báo "mọi đoạn đã có sẵn, không tốn thêm credit".
+Số dư 11max: 869.283 credit (đo trước và sau đều bằng nhau).
+
+KIỂM CÁCH ĐỌC
+Tôi không nghe được âm thanh. Cách kiểm: cho Whisper (cỡ small, chạy trên máy) nghe lại hai đoạn thô và so với lời đọc. Đây chỉ là chỉ dẫn, không thay được tai người.
+- Motorola: Whisper nghe ra "Motorola". Ổn.
+- DynaTAC: Whisper nghe ra "DINATAC" ở cả 5 lần, tức đọc kiểu "đi-na-tắc". Nghi nhẹ: người Việt cũng hay đọc "đai-na-tắc". Không có căn cứ chắc chắn là sai nên không thu lại.
+- Yugo: Whisper nghe ra "UGO", tức đọc gần "u-gô" / "i-u-gô". Nghi nhẹ, không chắc chắn sai, không thu lại.
+- iPhone 18 Pro (viết "iPhone mười tám Pro"): Whisper nghe ra "iPhone 18 Pro", cả hai lần. Ổn.
+- 3.995, 3.990, 12.000 (viết "ba nghìn chín trăm chín mươi lăm", "ba nghìn chín trăm chín mươi", "mười hai nghìn"): Whisper nghe lại đúng $3,995, $3,990, $12,000. Ổn.
+Kết luận: không có từ nào chắc chắn đọc sai, nên không thu lại câu nào (credit thu lại: 0). Còn nghi: cách đọc "DynaTAC" và "Yugo" - nhờ chủ nghe và quyết. Whisper cũng nghe sai vài chỗ như "giá liên kệ", "sạc đây"; đó có thể là lỗi của Whisper chứ chưa chắc là của giọng, cần nghe để chắc.
+Nếu muốn đổi cách đọc, đề nghị viết theo âm: "Đai-na-tắc" và "Yu-gô". Mỗi đoạn thu lại khoảng 160-740 credit, vẫn trong trần 1.500, nhưng phải đổi chữ trong script.py nên video phải dựng lại (chưa làm).
+
+BƯỚC KHÔNG LÀM
+Không sửa video, không đụng lịch Facebook, không đẩy nhánh nào khác.
