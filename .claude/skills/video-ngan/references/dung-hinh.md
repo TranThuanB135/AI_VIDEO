@@ -57,7 +57,7 @@ Zack D. Films, FactTechz). Mỗi dòng dưới đây là một mục trong "LU�
 
 | Luật | Cách khai / máy kiểm gì |
 |---|---|
-| **Khung đầu là hành động thật**, không chữ tiêu đề, logo, lời chào | beat 1 không có `head`, `kick`, `label`; câu 1 không có "xin chào", "kênh", "hôm nay mình" |
+| **Khung đầu là hành động thật**, không logo; **chữ to ngắn chứa kết quả được có từ 19/12/2026** (chủ: "Sửa luật") | beat 1 ĐƯỢC có `head` (một dòng, tối đa 4 tiếng, có kết quả hoặc con số, hiện từ giây 0 cho người tắt tiếng); trước 19/12/2026 luật là "beat 1 không `head`, `kick`, `label`" (luật 13/12/2026). Lời chào "Chào các bạn," ở câu 1 vẫn bắt buộc (luật 18/12/2026) |
 | **Câu 1 không phải câu hỏi chung chung** | câu 1 là câu kể; nếu kết bằng "?" thì phải hỏi về "bạn" (câu hỏi sách giáo khoa kiểu "Màn hình cảm ứng hoạt động thế nào?" bị chặn) |
 | Câu 1 theo **một trong ba kiểu** | `conf(hook_kind=...)`: `'cam'` lời cấm rồi làm ngược ("Apple khuyên đừng…", câu có đừng/khuyên/cấm/bảo), `'dau-tien'` lời hứa "đầu tiên", `'ban'` đặt người xem vào tình huống (câu có "bạn") |
 | **Đủ hình khác nhau** (đo 13/12: 5 video viral dùng 14–25 hình mỗi 35 giây) | số hình khác nhau ≥ thời lượng / 2,3 giây (reel 35 giây: **ít nhất 15, nên ~20**). Tách câu bằng beat `cuts=[...]` |

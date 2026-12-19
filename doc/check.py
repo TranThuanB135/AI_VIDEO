@@ -45,7 +45,7 @@ MAX_YEARS = 1            # và 1 mốc năm
 NUM = re.compile(r'(?<![\w.,])(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?(?!\w)')
 
 # ── Công thức video viral (13/12/2026): xem tận mắt 5 short công nghệ 3,6–17 triệu lượt xem ──
-# Khung đầu là hành động, không chữ tiêu đề; câu đầu là câu KỂ; 2–3 giây một cảnh; đáp án ở khoảng
+# Khung đầu là hành động; câu đầu là câu KỂ; (19/12/2026: khung đầu ĐƯỢC có chữ to ngắn chứa kết quả, xem viral_rules); 2–3 giây một cảnh; đáp án ở khoảng
 # hai phần ba; sau đó chỉ một cảnh hậu quả và câu kết; chữ trên hình rất ít; số lớn quy ra vật quen.
 HOOK_KINDS = {                         # ĐÃ BỎ 17/12/2026 (không còn kiểm); giữ để đọc reel cũ
     'cam': r'\b(đừng|không nên|cấm|khuyên|không muốn|không cho|bảo)\b',   # lời cấm, rồi làm ngược
@@ -461,10 +461,9 @@ def viral_rules(S, CONF):
                 '"%s"' % first_txt))
     # 17/12/2026: bỏ luật "câu 1 theo một trong ba kiểu" (cam / dau-tien / ban): công thức ép câu mở thành câu đố.
     # Câu hỏi đầu và lời chào chuyển thành gợi ý (goi_y_rules). Xem video-ngan/references/kich-ban-ngan.md.
-    if b0 is not None:
-        txt = [k for k in ('head', 'kick', 'label') if b0.get(k)]
-        res.append((not txt, 'khung đầu không có chữ tiêu đề (beat 1 không head/kick/label)',
-                    ', '.join(txt) or 'đạt'))
+    # 19/12/2026 (chủ: "Sửa luật", sau đánh giá Facebook 19/12: reel USB 16 TB 38% qua 3 giây hơn nhóm 22–27%; khung đầu để trống và phụ đề
+    # chạy muộn; Meta AI khuyên mở bằng kết quả, chữ to cho người tắt tiếng): BỎ luật "beat 1 không head/kick/label" (luật 13/12/2026).
+    # Beat 1 được có chữ to; vẫn chịu luật tiêu đề beat tối đa HEAD_MAX_WORDS tiếng (ngay dưới). Không bắt buộc: goi_y_rules chỉ nhắc.
     longh = []
     for a, b, _ in full:
         if b and b.get('head'):
@@ -581,6 +580,9 @@ def goi_y_rules(S, CONF):
     res.append((not nocmp, 'số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...)', '; '.join(nocmp) or 'đạt'))
     V = visuals(S)
     b0 = full[0][1] or {}
+    # 19/12/2026: khung đầu nên có chữ to ngắn (một dòng, tối đa HEAD_MAX_WORDS tiếng) chứa kết quả hay con số, cho người tắt tiếng.
+    res.append((bool(b0.get('head')), 'khung đầu (beat 1) có chữ to ngắn chứa kết quả/con số (gợi ý 19/12/2026, không bắt buộc)',
+                (b0.get('head') or 'không có head').replace('\n', ' / ')))
     c0 = (b0.get('cuts') or [b0])[0]
     if V:
         res.append((bool(c0.get('nguoi')) or bool(c0.get('vat')),

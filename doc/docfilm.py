@@ -154,7 +154,8 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None, cam=''):
               frm/to (khung nhìn), static=True (hình đứng yên hẳn, tối đa 3 giây).
               Chữ của beat (head/kick/label) đứng suốt câu, không nhảy lại ở mỗi cut.
             Beat cũng nhận clip='khoa' thay cho img khi cả câu chỉ một đoạn video.
-            Beat đầu không có `head`/`kick`/`label`: khung đầu là hành động, không chữ tiêu đề.
+            Beat đầu: từ 19/12/2026 ĐƯỢC có `head` (chữ to ngắn, một dòng, tối đa 4 tiếng) chứa kết quả hay con số, hiện từ giây 0 cho người tắt tiếng
+            (trước đó, luật 13/12/2026: beat đầu không có head/kick/label). Khung đầu vẫn nên là hành động có chuyển động.
 
     Giọng (17/12/2026): trong `say` được chèn dấu ngắt <#0.4#> (giây, 0.01–99.99, không đặt hai dấu liền nhau);
     phụ đề tự bỏ dấu này. `cam=` là cảm xúc của cả mục (xem GIONG_CAM); muốn đổi cảm xúc giữa bài thì tách

@@ -4,6 +4,8 @@
 
 > **Thay đổi 18/12/2026 (chủ, sau reel remote TV: "loại bỏ các hình ảnh text trong video và thay thế"):** **không dùng ảnh chụp trang web, tài liệu hay hình vẽ code chủ yếu là chữ làm hình chính.** Mỗi câu phải có hình minh họa đúng nội dung bằng clip kho, ảnh thật của hãng về sản phẩm, hoặc ảnh AI giống thật. Nguồn kiểm chứng vẫn ghi ở `research.md` và chú thích, **không đưa lên hình**. Vì vậy các chỗ dưới đây đòi "ảnh chụp trang chính thức làm bằng chứng" hay "hình AI không làm bằng chứng nên câu nêu dữ kiện cần ảnh thật" không còn là luật chặn; `nguon_hinh.py` chỉ còn nhắc (LƯU Ý), và `check.py` báo HỎNG khi có mục `chup` chưa khai `"co_chu": false`.
 
+> **Thay đổi 19/12/2026 (chủ: "Sửa luật", sau đánh giá Facebook 19/12):** **khung đầu (beat 1) được có chữ to** (`head`, một dòng, tối đa 4 tiếng) chứa kết quả hay con số, hiện từ giây 0 cho người tắt tiếng. Bỏ luật 13/12/2026 "beat 1 không `head`/`kick`/`label`" trong `check.py` (`viral_rules`), `docfilm.py` (ghi chú `shot()`) và `dung-hinh.md`. Lý do: số liệu Facebook 19/12 (phiên gửi chuyển lại, chưa đọc số gốc): mỗi reel được thử khoảng 200 người, người xem bỏ ở giây 4–5, reel USB 16 TB tốt nhất (38% qua 3 giây) hơn nhóm 22–27%; khung đầu reel USB và Remote để trống, phụ đề nhỏ chạy muộn đến giây 1,5; Meta AI khuyên mở bằng kết quả, chữ to. `check.py` chỉ còn nhắc (LƯU Ý) khi beat 1 không có `head`; luật tiêu đề beat tối đa 4 tiếng vẫn chặn. Lời chào "Chào các bạn," ở câu 1 vẫn bắt buộc.
+
 Tách từ `SKILL.md` cũ ngày 17/12/2026 khi viết lại skill. Đây là các quyết định của chủ dự án về **đề tài, nguồn, hình,
 credit, chú thích**: vẫn còn hiệu lực, trừ những chỗ ghi **[17/12: đã đổi]** bên dưới. Phần viết kịch bản mới nằm ở
 `kich-ban-ngan.md`; phần duyệt ở skill `duyet-kich-ban`.
