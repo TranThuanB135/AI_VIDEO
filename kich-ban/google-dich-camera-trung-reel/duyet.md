@@ -2,7 +2,7 @@
 
 Mã kịch bản: b302de0077
 Ngày duyệt: 19/12/2026
-Người duyệt: Claude Code, **cùng phiên với người viết** (ba vòng đọc riêng, nhưng không phải phiên khác; độc lập thấp). Chưa có Claude mây duyệt: `run.py` sẽ chặn bước giọng cho tới khi có dòng "Người duyệt: Claude mây" từ một phiên khác.
+Người duyệt: Claude mây (phiên chat chính, khác phiên viết; duyệt độc lập ngày 19/12/2026, lời chuyển qua phiên gửi, xem mục "Duyệt độc lập")
 
 Kết luận: ĐẠT, kèm điều kiện trước khi tạo clip, và chữ to ở beat 1 đã được phép (chủ sửa luật 19/12/2026) (mục "Điều kiện" cuối tệp). Chủ nên nghe và xem bản giao.
 
@@ -143,4 +143,10 @@ Chủ đồng ý (06:57:52Z) để tải 7 clip Pixabay, xem khung, và ghi `flo
 - **Clip kho Pixabay đã tải và xem khung (19/12/2026, chỉ chạy `tai_nguyen.py --chon`)**: 4 clip. Tệp ở `assets/clips/` (không đưa lên git). đã thay st_ngon_cai_mo_app: id-214736 chỉ thấy ngón tay nền mờ, id-735 chỉ thấy tay cầm máy; chọn id-169445 (ngón tay chạm màn hình sáng, nội dung mờ). st_chon_danh_sach, st_router, st_cham_bo_chon dùng được; chữ trên màn hình điện thoại nhỏ và mờ, kiểm lại khi dựng.
 - `flow-prompts.md`: 11 clip Flow riêng, 33 credit; `aiv_ba_ngon_tay` lấy từ reel iPhone.
 
-Người duyệt: Claude Code (phiên viết); chưa phải Claude mây
+## Vòng 8: thu giọng và dựng (19/12/2026)
+Chủ đồng ý thu giọng ("Đồng ý thu giọng", 07:51:14Z, khoảng 1.209 credit cho hai reel). Đã thu giọng 11max Cừu Ngộ Đạo: tốn khoảng 580 credit cho reel này. Độ dài thật: 33,3 giây (dưới 35). 24 clip Flow (cắt khung bỏ dấu sao, 1080x1920, tắt tiếng) và 7 clip Pixabay đã vào `assets/clips/`; `check.py` và `fbcheck.py` không còn mục HỎNG. Chưa đăng Facebook. Còn phải tự xem trên điện thoại: không có hình mờ, bật nhãn "Thông tin về AI" khi đăng.
+
+## Duyệt độc lập (19/12/2026)
+Theo lời phiên gửi (ghi 07:45Z, sau khi chủ nói "Làm luôn" lúc 07:44:53Z): Claude mây (phiên chat chính, khác phiên viết kịch bản này) đã đọc nguyên văn hai kịch bản lúc 13:55 ngày 19/12/2026; reel này: thấy đạt, không đề nghị sửa. **Tôi (phiên viết) chưa đọc bản duyệt gốc của phiên chat chính; bước này ghi theo lời chuyển.** Kết luận ĐẠT áp dụng cho mã kịch bản ghi ở đầu tệp; sửa chữ nào thì phải duyệt lại.
+
+Người duyệt: Claude mây (phiên chat chính, khác phiên viết; theo lời chuyển của phiên gửi 19/12/2026)

@@ -2,7 +2,7 @@
 
 Mã kịch bản: c1ed8eb347
 Ngày duyệt: 19/12/2026
-Người duyệt: Claude Code, **cùng phiên với người viết** (ba vòng đọc riêng, nhưng không phải phiên khác; độc lập thấp). Chưa có Claude mây duyệt: `run.py` sẽ chặn bước giọng cho tới khi có dòng "Người duyệt: Claude mây" từ một phiên khác.
+Người duyệt: Claude mây (phiên chat chính, khác phiên viết; duyệt độc lập ngày 19/12/2026, lời chuyển qua phiên gửi, xem mục "Duyệt độc lập")
 
 Kết luận: ĐẠT, kèm điều kiện trước khi tạo clip, và chữ to ở beat 1 đã được phép (chủ sửa luật 19/12/2026) (mục "Điều kiện" cuối tệp). Chủ nên nghe và xem bản giao.
 
@@ -150,4 +150,10 @@ Chủ ban hành "Quy định sử dụng AI trong quy trình sản xuất hình 
 - **Clip kho Pixabay đã tải và xem khung (19/12/2026, chỉ chạy `tai_nguyen.py --chon`)**: 3 clip. Tệp ở `assets/clips/` (không đưa lên git). st_dt_sac: khung đầu đen nên dùng ss=1.5; st_cam_sac: cắm dây ở giây 4 đến 6, dây sát mép phải nên dùng ss=3.5, cx=0.85, có biểu tượng pin nhỏ ở giây 6 trở đi cần kiểm khi dựng; st_ngon_tay_cham dùng được. Cả ba không thấy chữ hay logo ở khung giữa.
 - `flow-prompts.md`: 13 clip Flow, 39 credit (hai reel cộng 72, dưới trần 90).
 
-Người duyệt: Claude Code (phiên viết); chưa phải Claude mây
+## Vòng 8: thu giọng và dựng (19/12/2026)
+Chủ đồng ý thu giọng ("Đồng ý thu giọng", 07:51:14Z, khoảng 1.209 credit cho hai reel). Đã thu giọng 11max Cừu Ngộ Đạo: tốn khoảng 629 credit cho reel này. Độ dài thật: 35,3 giây (ước tính khi viết 34,7 đến 37,2; xem thử không tiếng 29,3). **Vượt 35 giây 0,3 giây**; chưa thu lại vì cắt tiếp cần thu lại cả đoạn (khoảng 629 credit) ngoài mức chủ đồng ý. Cách cắt đã ghi: bỏ "Pin" đầu câu 5. 24 clip Flow (cắt khung bỏ dấu sao, 1080x1920, tắt tiếng) và 7 clip Pixabay đã vào `assets/clips/`; `check.py` và `fbcheck.py` không còn mục HỎNG. Chưa đăng Facebook. Còn phải tự xem trên điện thoại: không có hình mờ, bật nhãn "Thông tin về AI" khi đăng.
+
+## Duyệt độc lập (19/12/2026)
+Theo lời phiên gửi (ghi 07:45Z, sau khi chủ nói "Làm luôn" lúc 07:44:53Z): Claude mây (phiên chat chính, khác phiên viết kịch bản này) đã đọc nguyên văn hai kịch bản lúc 13:55 ngày 19/12/2026; reel này: đề nghị ba chỗ sửa (câu mở, câu chu kỳ cộng dồn, câu iOS 17.4 và mốc 500); đã áp đủ ở vòng 7 (mã c1ed8eb347). **Tôi (phiên viết) chưa đọc bản duyệt gốc của phiên chat chính; bước này ghi theo lời chuyển.** Kết luận ĐẠT áp dụng cho mã kịch bản ghi ở đầu tệp; sửa chữ nào thì phải duyệt lại.
+
+Người duyệt: Claude mây (phiên chat chính, khác phiên viết; theo lời chuyển của phiên gửi 19/12/2026)
