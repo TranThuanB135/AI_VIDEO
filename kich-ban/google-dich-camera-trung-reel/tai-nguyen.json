@@ -1,5 +1,5 @@
 {
- "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. KHÔNG chữ Trung, KHÔNG chữ đọc được, KHÔNG logo trong clip; màn hình điện thoại mờ. Mọi chữ (tên nút, mẫu 出口 → Lối ra, nhãn \"Ảnh minh họa\") do engine đè bằng head/label từ beat 2. Chữ to một dòng \"Chĩa camera → tiếng Việt\" ở beat 1 do engine đè từ giây 0 (luật khung đầu đã sửa 19/12/2026, xem duyet.md).",
+ "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. KHÔNG chữ Trung, KHÔNG chữ đọc được, KHÔNG logo trong clip; màn hình điện thoại mờ. Mọi chữ (tên nút, mẫu 出口 → Lối ra, nhãn \"Ảnh minh họa\") do engine đè bằng head/label từ beat 2. Chữ to một dòng \"Chĩa camera → tiếng Việt\" ở beat 1 do engine đè từ giây 0 (luật khung đầu đã sửa 19/12/2026, xem duyet.md). | 19/12/2026 rà theo quy định AI (references/quy-dinh-ai-hinh-video.md): clip kho Pixabay trước (4 clip), AI thật không 3D chỉ khi không có; Flow Omni 1.2 Flash 360p 3 giây = 3 credit/clip, tổng reel này 33 credit (aiv_ba_ngon_tay dùng chung, tạo một lần trong reel iPhone).",
  "cau": [
   {
    "y": "Câu 1: chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước",
@@ -12,9 +12,9 @@
   {
    "y": "Câu 2: mở Google Dịch, chọn Phát hiện ngôn ngữ, rồi chọn Tiếng Việt",
    "hinh": [
-    "aiv_ngon_cai_mo_app",
+    "st_ngon_cai_mo_app",
     "aiv_cham_o_ngon_ngu",
-    "aiv_chon_trong_danh_sach"
+    "st_chon_danh_sach"
    ]
   },
   {
@@ -27,8 +27,8 @@
   {
    "y": "Câu 4: muốn dùng không mạng, lúc còn mạng tải ngôn ngữ cần dịch",
    "hinh": [
-    "aiv_dt_gan_router",
-    "aiv_cham_bo_chon",
+    "st_router",
+    "st_cham_bo_chon",
     "aiv_vong_tai_xong"
    ]
   },
@@ -54,9 +54,12 @@
    "key": "aiv_tay_chi_camera",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand pointing phone camera at a box. first-person shot of a real adult hand holding a modern smartphone with plain back, pointing its camera at a cardboard product box whose printing is blurred and unreadable, soft daylight, slight push-in, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('phone pointing camera'): có cảnh chĩa điện thoại nhưng vào người/đường, không vào hộp hàng; chưa có cảnh khớp.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Hand pointing phone camera at a box. PURPOSE: opening shot: pointing a phone camera at foreign-language printing. SCENE: bright kitchen counter, daytime. SUBJECT AND ACTION: an adult hand (the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top, only hand and sleeve visible) holds a smartphone with plain back and points its camera at a cardboard product box whose printing is soft and unreadable. CAMERA: first-person close shot over the phone, slight push-in. LIGHT AND COLOR: soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "tay thật cầm điện thoại chĩa camera vào hộp hàng (giây 0; chữ to \"Chĩa camera → tiếng Việt\" do engine đè)",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_tay_chi_camera.mp4",
     "tu": 0,
@@ -68,9 +71,12 @@
    "key": "aiv_bien_hieu",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone toward a shop sign. over-the-shoulder view of a person raising a smartphone toward a shop sign that is out of focus and unreadable, street light, handheld, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('phone pointing camera'): không có cảnh người giơ điện thoại hướng vào biển hiệu mờ.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Phone toward a shop sign. PURPOSE: pointing the camera at foreign signage. SCENE: narrow shopping street, daytime. SUBJECT AND ACTION: over-the-shoulder view of the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top raising a smartphone toward a shop sign; the sign is soft and unreadable, no letters. CAMERA: over-the-shoulder medium shot, slow push-in. LIGHT AND COLOR: soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "người giơ điện thoại về phía biển hiệu mờ",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_bien_hieu.mp4",
     "tu": 0,
@@ -82,9 +88,12 @@
    "key": "aiv_ba_ngon_tay",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Three fingers raised. a hand raising three fingers next to a smartphone on a table, warm soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
-   "minh_hoa": "bàn tay giơ ba ngón (ba bước)",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "tim_co_san": "dùng chung clip của reel iPhone (mục aiv_ba_ngon_tay), không tạo lại.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Three fingers raised. PURPOSE: show the number three for 'three steps'. SCENE: plain tidy desk in a bright room, a smartphone resting face-down on it. SUBJECT AND ACTION: an adult hand raises three fingers (index, middle, ring) clearly and holds them still. CAMERA: medium close-up at hand height, camera static, very slight handheld drift. LIGHT AND COLOR: soft daylight from the left, warm neutral tones. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "bàn tay giơ ba ngón (ba bước); DÙNG CHUNG với reel iPhone, tạo MỘT lần (không tính thêm credit)",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 0,
    "video": {
     "tep": "aiv_ba_ngon_tay.mp4",
     "tu": 0,
@@ -93,26 +102,31 @@
    "trang_thai": "chua_tao"
   },
   {
-   "key": "aiv_ngon_cai_mo_app",
+   "key": "st_ngon_cai_mo_app",
    "loai": "clip",
-   "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Thumb opening an app. close-up of a thumb tapping an app icon on a phone home screen, icons blurred and unreadable, shallow depth of field, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
-   "minh_hoa": "ngón cái mở một ứng dụng, biểu tượng mờ",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
-   "video": {
-    "tep": "aiv_ngon_cai_mo_app.mp4",
-    "tu": 0,
-    "den": 3
-   },
-   "trang_thai": "chua_tao"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone touchscreen finger",
+    "thumb tap smartphone"
+   ],
+   "can": "ngón cái chạm màn hình điện thoại (mở ứng dụng), nội dung mờ",
+   "tranh": "chữ đọc được, logo",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-214736/ (u_l60ths3fo3, 11 s) ứng viên số 3 trong bảng kho_hai_dien_thoai",
+   "ghi_chu": "đã xem thumbnail; chưa tải",
+   "credit_flow": 0
   },
   {
    "key": "aiv_cham_o_ngon_ngu",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger touching a language bar. finger touching a bar at the top of a phone screen, text blurred and unreadable, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('finger tap touchscreen'): màn hình hiện chữ hoặc giao diện đọc được.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Finger touching a language bar. PURPOSE: step 1: tap the language selector in the translation app. SCENE: same kitchen counter, daytime. SUBJECT AND ACTION: close-up of an index finger (the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top) touching a bar at the top of a phone screen; text on the screen is blurred grey and unreadable. CAMERA: tight close-up on finger and screen, static. LIGHT AND COLOR: soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "ngón tay chạm thanh chọn ngôn ngữ",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_cham_o_ngon_ngu.mp4",
     "tu": 0,
@@ -121,26 +135,31 @@
    "trang_thai": "chua_tao"
   },
   {
-   "key": "aiv_chon_trong_danh_sach",
+   "key": "st_chon_danh_sach",
    "loai": "clip",
-   "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger choosing from a list. finger tapping one item in a vertical list on a phone screen, text blurred and unreadable, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
-   "minh_hoa": "ngón tay chọn một mục trong danh sách",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
-   "video": {
-    "tep": "aiv_chon_trong_danh_sach.mp4",
-    "tu": 0,
-    "den": 3
-   },
-   "trang_thai": "chua_tao"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone touchscreen finger scrolling",
+    "finger tap smartphone"
+   ],
+   "can": "ngón tay chọn một mục trong danh sách trên điện thoại, chữ nhỏ không đọc được",
+   "tranh": "chữ đọc được, logo",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-90/ (Coverr-Free-Footage, 13 s) ứng viên số 6 trong bảng kho_hai_dien_thoai (điện thoại Android, nội dung nhỏ)",
+   "ghi_chu": "đã xem thumbnail; chưa tải; kiểm chữ trên màn hình khi tải",
+   "credit_flow": 0
   },
   {
    "key": "aiv_cham_nut_may_anh",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger tapping a camera button. thumb tapping a round button at the bottom of a phone screen, screen content blurred, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('finger tap touchscreen'): không có cảnh bấm nút tròn dưới đáy màn hình mà không chữ.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Finger tapping a camera button. PURPOSE: step 2: tap the camera button. SCENE: same kitchen counter, daytime. SUBJECT AND ACTION: thumb (the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top) taps a round button at the bottom of a phone screen; screen content blurred. CAMERA: close-up from above the phone, static. LIGHT AND COLOR: soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "ngón cái bấm nút máy ảnh",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_cham_nut_may_anh.mp4",
     "tu": 0,
@@ -152,9 +171,12 @@
    "key": "aiv_chi_hop_hang",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone toward a shelf of boxes. smartphone with plain back held toward a shelf of product boxes in a small shop, screen not visible, slow pan, labels unreadable, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('phone pointing camera'): không có cảnh khớp.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Phone toward a shelf of boxes. PURPOSE: pointing the phone at products with foreign labels. SCENE: small grocery shop aisle, daytime. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top holds a smartphone with plain back toward a shelf of product boxes whose printing is soft and unreadable. CAMERA: over-the-shoulder medium shot, slow push-in. LIGHT AND COLOR: soft shop light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "chĩa điện thoại vào hàng trên kệ",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_chi_hop_hang.mp4",
     "tu": 0,
@@ -163,40 +185,47 @@
    "trang_thai": "chua_tao"
   },
   {
-   "key": "aiv_dt_gan_router",
+   "key": "st_router",
    "loai": "clip",
-   "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone near a home router. hand holding a smartphone near a home wifi router with small green lights, soft indoor light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
-   "minh_hoa": "cầm điện thoại cạnh bộ phát wifi (lúc còn mạng)",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
-   "video": {
-    "tep": "aiv_dt_gan_router.mp4",
-    "tu": 0,
-    "den": 3
-   },
-   "trang_thai": "chua_tao"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "wifi router",
+    "router lights"
+   ],
+   "can": "bộ phát wifi có đèn xanh (lúc còn mạng)",
+   "tranh": "logo hãng, chữ",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-45535/ (USA-Reiseblogger, 10 s) ứng viên số 0 trong bảng kho_wifi",
+   "ghi_chu": "đã xem thumbnail; chưa tải; có ký hiệu wifi nhỏ trên thiết bị, kiểm khi tải",
+   "credit_flow": 0
   },
   {
-   "key": "aiv_cham_bo_chon",
+   "key": "st_cham_bo_chon",
    "loai": "clip",
-   "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger on a picker. finger scrolling a picker list on a phone screen, text blurred and unreadable, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
-   "minh_hoa": "ngón tay cuộn bộ chọn",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
-   "video": {
-    "tep": "aiv_cham_bo_chon.mp4",
-    "tu": 0,
-    "den": 3
-   },
-   "trang_thai": "chua_tao"
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "scrolling phone",
+    "thumb scroll smartphone"
+   ],
+   "can": "ngón tay cuộn trên màn hình điện thoại (bộ chọn), chữ không đọc được",
+   "tranh": "chữ đọc được, logo",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-103/ (Coverr-Free-Footage, 14 s) ứng viên số 3 trong bảng kho_cuon_man_hinh",
+   "ghi_chu": "đã xem thumbnail; chưa tải",
+   "credit_flow": 0
   },
   {
    "key": "aiv_vong_tai_xong",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Progress ring completing. phone screen showing a plain circular progress ring filling up and finishing with a check mark shape, no text, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Chưa tìm riêng Pixabay (vòng tiến trình trên màn hình là giao diện, kho không có giao diện sạch).",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Progress ring completing. PURPOSE: step: language pack finishes downloading. SCENE: same kitchen counter, daytime. SUBJECT AND ACTION: a smartphone lies on the counter; its screen shows only a plain circular progress ring that fills up and finishes with a small tick, no text; a finger rests near the phone. CAMERA: close-up from above, static. LIGHT AND COLOR: soft daylight with a faint glow from the screen. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "vòng tải xong, không chữ",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_vong_tai_xong.mp4",
     "tu": 0,
@@ -208,9 +237,12 @@
    "key": "aiv_ke_thuoc",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Pharmacy shelf. pharmacy shelf with colorful unlabeled medicine boxes, a hand reaching to pick one, soft light, slow pan, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('pharmacy shelf', 'medicine'): ra người mặc blouse, phòng thí nghiệm, băng chuyền viên thuốc; không có kệ thuốc có tay lấy hộp.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Pharmacy shelf. PURPOSE: warning: do not trust machine translation for medicine. SCENE: pharmacy shelf, daytime. SUBJECT AND ACTION: colourful medicine boxes with soft unreadable printing on a shelf; a hand (the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top) reaches in and picks one. CAMERA: medium close shot, slight dolly-in. LIGHT AND COLOR: bright clean shop light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "kệ thuốc, hộp không nhãn đọc được",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_ke_thuoc.mp4",
     "tu": 0,
@@ -222,9 +254,12 @@
    "key": "aiv_hop_do_dien",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Appliance box on a table. plain unbranded small electrical appliance box on a table with a cable and plug beside it, a hand turning the box, soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('electric kettle', 'washing machine'): ra đồ gia dụng khác (ấm, máy giặt, bếp), không có hộp đồ điện trơn.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Appliance box on a table. PURPOSE: warning: electrical goods labels. SCENE: wooden table, daytime. SUBJECT AND ACTION: a plain unbranded small electrical appliance box on a table with a cable and plug beside it; printing on the box is soft and unreadable; a hand (the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top) turns the box slightly. CAMERA: close shot, static with slight rotation of the box. LIGHT AND COLOR: soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "hộp đồ điện trơn",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_hop_do_dien.mp4",
     "tu": 0,
@@ -236,9 +271,12 @@
    "key": "aiv_nhin_nhan_mo",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Person squinting at a tiny label. person squinting at a tiny blurred label on a box, close shot, soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('squint', 'reading small text'): ra clip sách/đọc sách, không có người nheo mắt nhìn nhãn.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Woman squinting at a tiny label. PURPOSE: warning: small blurry text can be mistranslated. SCENE: bright room, daytime. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top squints at a tiny label on a box, leaning in slightly; the label is soft and unreadable. CAMERA: close shot, static. LIGHT AND COLOR: soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "người nheo mắt nhìn nhãn nhỏ mờ",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_nhin_nhan_mo.mp4",
     "tu": 0,
@@ -250,9 +288,12 @@
    "key": "aiv_nguoi_cam_dt",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Person smiling with phone. middle-aged person smiling at a smartphone with plain back, warm light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Chưa tìm riêng Pixabay (cần đồng nhất nhân vật với clip vẫy tay).",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Woman smiling with phone. PURPOSE: closing scene. SCENE: bright living room, daytime. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top smiles at a smartphone with plain back, screen not visible. CAMERA: chest-up medium shot, static. LIGHT AND COLOR: warm soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "người ngoài 40 cầm điện thoại cười",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_nguoi_cam_dt.mp4",
     "tu": 0,
@@ -264,9 +305,12 @@
    "key": "aiv_nguoi_vay_tay",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Person waving goodbye. friendly middle-aged person waving goodbye to the camera, warm light, shoulders-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "tim_co_san": "Chưa tìm riêng Pixabay (cần đồng nhất nhân vật với clip cầm điện thoại).",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Woman waving goodbye. PURPOSE: closing scene: goodbye. SCENE: bright living room, daytime. SUBJECT AND ACTION: the same woman in every clip of this reel: Vietnamese, about 40, shoulder-length black hair, light-green cardigan over a white top waves goodbye to the camera with a friendly smile. CAMERA: shoulders-up shot, static. LIGHT AND COLOR: warm soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
    "minh_hoa": "người vẫy tay chào",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
    "video": {
     "tep": "aiv_nguoi_vay_tay.mp4",
     "tu": 0,

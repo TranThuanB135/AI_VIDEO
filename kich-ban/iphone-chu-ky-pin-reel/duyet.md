@@ -123,12 +123,20 @@ Bản nháp 1 có 5 câu, 146 từ đọc, ước 48 giây. Lỗi tìm được 
 | 5 | "không hiện số chu kỳ" ở iPhone 14 trở về trước là mức S | giữ; xem Điều kiện 2 |
 
 ## Hình
-Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json`: 16 clip AI Google Flow, **không hình vẽ bằng code**. Phải làm: cắt khung bỏ dấu sao rồi mở xem từng clip (không logo, không chữ đọc được, không mất nội dung chính); màn hình điện thoại phải mờ, không có biểu tượng Apple; ghi vào `duyet.md` kết quả xem từng clip. Hình AI chỉ minh họa; khi đăng bật nhãn "Thông tin về AI". Rủi ro: clip AI "tay thật" có thể trông giả; clip "ngón chạm menu" có thể bị hiểu là màn hình Cài đặt thật.
+Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json` (cập nhật 19/12/2026 theo quy định AI): 13 clip AI Google Flow (ảnh thật, không 3D) và 3 clip kho Pixabay, **không hình vẽ bằng code**. Phải làm: tải clip kho đã chọn, tạo clip Flow, cắt khung bỏ dấu sao rồi mở xem từng clip.
 
 ## Điều kiện trước khi tạo clip
 1. Đối chiếu nhãn "Số chu kỳ" (và đường Cài đặt > Pin > Tình trạng pin) với ảnh màn hình trong trang trợ giúp Apple hoặc iPhone 15 thật; nguồn phụ ghi đường khác.
 2. Đối chiếu "iPhone 14 trở về trước không hiện số chu kỳ" với trang Apple có ảnh màn hình iPhone 14; nếu không chắc, đổi câu 5 thành "iPhone 14 trở về trước mốc 500" và bỏ vế "không hiện".
 3. Đọc nguyên văn chú thích 1 của trang Apple tiếng Việt để chắc "dùng hết lượng pin bằng 100%".
 4. Lấy số liệu gốc ngày 19/12 từ Business Suite để thay lời chuyển.
+
+## Vòng 6: quy định AI hình và video của chủ (19/12/2026)
+Chủ ban hành "Quy định sử dụng AI trong quy trình sản xuất hình ảnh và video" (nguyên văn ở `.claude/skills/video-ngan/references/quy-dinh-ai-hinh-video.md`, nhánh `nhap-xem/quy-dinh-ai-20261219`) và dặn: AI phải tạo hình thật, không 3D, không tranh vẽ; Flow tối đa 90 credit mỗi ngày. Rà `tai-nguyen.json` theo đó:
+- **Hình có sẵn trước (mục 1.1)**: tìm clip kho Pixabay bằng `tai_nguyen.py --xem` (bảng ứng viên, chưa tải), chọn clip khớp thì dùng, không thì AI. 3 clip kho (st_ngon_tay_cham, st_dt_sac, st_cam_sac) thay cho 3 clip AI; cảnh điện thoại để trên bàn (aiv_dien_thoai_ban) thử thay bằng clip kho nhưng vượt 33% thời lượng nên giữ AI.
+- **Prompt AI (mục 3.1)**: viết lại cả 13 prompt đủ sáu ý (mục đích, bối cảnh, đối tượng và hành động, góc quay, ánh sáng, điều cần có và KHÔNG được có), có dòng STYLE "photorealistic live-action, không 3D, không CGI, không hoạt hình, không tranh vẽ" và dòng MUST NOT; một nhân vật cố định cho cả reel (mục 3.2).
+- **Flow**: model Omni Flash 1.2, 360p 3 giây = 3 credit mỗi clip (bảng giá ở tệp quy định, nguồn trang trợ giúp Google, đọc 19/12/2026). Reel này 39 credit; hai reel cộng lại 72 credit (aiv_ba_ngon_tay dùng chung, tạo một lần), còn 18 credit đệm cho khoảng sáu lần tạo lại, dưới trần 90. Không phần nào cần chuyển Gemini Pro (đặt sẵn đường dự phòng nếu phải tạo lại nhiều).
+- **Chưa kiểm được**: (1) bước "nâng 720p" miễn phí chỉ có ở gói AI Plus, Pro, Ultra theo trang Google; chưa biết gói của chủ. Nếu không có thì tạo thẳng 720p tốn 9 credit mỗi clip, 10 clip mỗi ngày: khi đó phải chia ngày hoặc dùng Gemini Pro. Cần chủ xác nhận gói trước khi tạo. (2) Clip kho mới xem ảnh thu nhỏ, chưa tải, chưa xem khung ở đoạn dùng. (3) Commons chưa tìm riêng cho từng cảnh.
+- `check.py`: còn đúng các mục HỎNG chờ clip (chưa có clip, giấy phép, bảng ảnh); clip kho chiếm dưới 33% trong giới hạn một phần ba thời lượng.
 
 Người duyệt: Claude Code (phiên viết); chưa phải Claude mây

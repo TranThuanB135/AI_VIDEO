@@ -23,7 +23,7 @@
 
 | Hình (khóa) | Nguồn | Trạng thái |
 |---|---|---|
-| aiv_tay_cam_iphone, aiv_ngon_tay_cham, aiv_ba_ngon_tay, aiv_dien_thoai_sac, aiv_nguoi_dung_may, aiv_mo_cai_dat, aiv_cham_muc_pin, aiv_hien_so_pin, aiv_dien_thoai_ban, aiv_cam_sac_vao, aiv_phong_mat_em, aiv_hai_dien_thoai, aiv_tay_cam_may_cu, aiv_lac_dau, aiv_nguoi_ban_dua_may, aiv_nguoi_mua_cam_may (16 clip AI) | Google Flow, cắt khung bỏ dấu sao, tắt tiếng (quy trình 18/12/2026). **Màn hình điện thoại trong clip luôn mờ, không chữ, không logo, không biểu tượng Apple**; điện thoại mặt lưng trơn. Mọi chữ (tên bước, số, nhãn "Ảnh minh họa") do engine đè bằng `head`/`label` từ beat 2. | chưa tạo; hình AI chỉ minh họa, bật nhãn "Thông tin về AI" khi đăng |
+| aiv_tay_cam_iphone, st_ngon_tay_cham, aiv_ba_ngon_tay, st_dt_sac, aiv_nguoi_dung_may, aiv_mo_cai_dat, aiv_cham_muc_pin, aiv_hien_so_pin, aiv_dien_thoai_ban, st_cam_sac, aiv_phong_mat_em, aiv_hai_dien_thoai, aiv_tay_cam_may_cu, aiv_lac_dau, aiv_nguoi_ban_dua_may, aiv_nguoi_mua_cam_may (16 clip AI) | Google Flow, cắt khung bỏ dấu sao, tắt tiếng (quy trình 18/12/2026). **Màn hình điện thoại trong clip luôn mờ, không chữ, không logo, không biểu tượng Apple**; điện thoại mặt lưng trơn. Mọi chữ (tên bước, số, nhãn "Ảnh minh họa") do engine đè bằng `head`/`label` từ beat 2. | chưa tạo; hình AI chỉ minh họa, bật nhãn "Thông tin về AI" khi đăng |
 
 Chữ to ở giây 0: `head` "1.000 chu kỳ: 80%" của beat 1 và nhãn "Ảnh minh họa" do engine đè. Từ 19/12/2026 chủ đã sửa luật cho phép (trước đó `check.py` chặn `head`/`kick`/`label` ở beat 1); xem `duyet.md`.
 
@@ -31,10 +31,10 @@ Chữ to ở giây 0: `head` "1.000 chu kỳ: 80%" của beat 1 và nhãn "Ảnh
 
 | Câu | Lời đọc (show) | Mức | Nguồn chính | Hình chứng minh điều gì | Kết luận hình |
 |---|---|---|---|---|---|
-| 1 | Chào các bạn, iPhone 15 xem được số chu kỳ pin, chỉ ba bước. | T (iPhone 15 xem được số chu kỳ; ba lần chạm) | N1, N2: Cài đặt, Pin, Tình trạng pin = ba lần chạm | aiv_tay_cam_iphone (tay cầm iPhone, màn hình mờ), aiv_ngon_tay_cham (ngón chạm màn hình), aiv_ba_ngon_tay (ba ngón = ba bước) | chung (minh họa, không chứng minh dòng số chu kỳ) |
-| 2 | Mỗi chu kỳ là dùng hết 100% pin. | T- (định nghĩa chu kỳ, bản chép của trợ lý) | N2 chú thích 1 | aiv_dien_thoai_sac (điện thoại đang sạc), aiv_nguoi_dung_may (dùng máy cả ngày); số "100%" do `head` đè | chung (minh họa) |
+| 1 | Chào các bạn, iPhone 15 xem được số chu kỳ pin, chỉ ba bước. | T (iPhone 15 xem được số chu kỳ; ba lần chạm) | N1, N2: Cài đặt, Pin, Tình trạng pin = ba lần chạm | aiv_tay_cam_iphone (tay cầm iPhone, màn hình mờ), st_ngon_tay_cham (ngón chạm màn hình), aiv_ba_ngon_tay (ba ngón = ba bước) | chung (minh họa, không chứng minh dòng số chu kỳ) |
+| 2 | Mỗi chu kỳ là dùng hết 100% pin. | T- (định nghĩa chu kỳ, bản chép của trợ lý) | N2 chú thích 1 | st_dt_sac (điện thoại đang sạc), aiv_nguoi_dung_may (dùng máy cả ngày); số "100%" do `head` đè | chung (minh họa) |
 | 3 | Vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ. | T (đường vào); S (nhãn "Số chu kỳ" qua N3) | N2, N1, N3 | aiv_mo_cai_dat (cuộn danh sách mờ), aiv_cham_muc_pin (chạm một dòng), aiv_hien_so_pin (màn sáng lên); tên bước do `head` "Tình trạng pin" đè, **clip không cho thấy đúng màn hình thật** | chung (minh họa, không phải giao diện thật) |
-| 4 | Pin iPhone 15 trở lên, Apple thiết kế còn 80% dung lượng sau 1.000 chu kỳ, trong điều kiện lý tưởng. | T | N1, N2 | aiv_dien_thoai_ban (điện thoại để trên bàn), aiv_cam_sac_vao (cắm sạc), aiv_phong_mat_em (phòng bình thường = điều kiện lý tưởng); số do `head` "1.000 chu kỳ / 80%" đè | chung (minh họa; số nằm ở chữ đè, không ở clip) |
+| 4 | Pin iPhone 15 trở lên, Apple thiết kế còn 80% dung lượng sau 1.000 chu kỳ, trong điều kiện lý tưởng. | T | N1, N2 | aiv_dien_thoai_ban (điện thoại để trên bàn), st_cam_sac (cắm sạc), aiv_phong_mat_em (phòng bình thường = điều kiện lý tưởng); số do `head` "1.000 chu kỳ / 80%" đè | chung (minh họa; số nằm ở chữ đè, không ở clip) |
 | 5 | Cần iOS 17.4; iPhone 14 trở về trước mốc 500, không hiện số chu kỳ. | T (iOS 17.4, 500); S (không hiện) | N1, N2; N3 | aiv_hai_dien_thoai (hai điện thoại mới và cũ), aiv_tay_cam_may_cu (tay cầm máy cũ), aiv_lac_dau (lắc đầu = không hiện); chữ "iOS 17.4 / iPhone 15+" do `head` đè | chung (minh họa) |
 | 6 | Lưu video lại, Dealy hẹn gặp lại các bạn. | K | không nêu dữ kiện | aiv_nguoi_ban_dua_may, aiv_nguoi_mua_cam_may | chung (minh họa) |
 

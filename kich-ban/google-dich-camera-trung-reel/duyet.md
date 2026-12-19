@@ -121,7 +121,7 @@ Bản nháp 1 có 7 câu, khoảng 113 từ đọc, ước 40 giây. Lỗi tìm 
 | 5 | "thuốc, mỹ phẩm, đồ điện" là lời khuyên của Dealy, không phải của Google | giữ như lời khuyên (mức K); không nói Google cảnh báo |
 
 ## Hình
-Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json`: 16 clip AI Google Flow, **không hình vẽ bằng code**. Phải làm: cắt khung bỏ dấu sao rồi mở xem từng clip (**không chữ Trung, không chữ đọc được, không logo**; chữ AI vẽ sai); màn hình điện thoại mờ hoặc không thấy; ghi kết quả xem từng clip vào `duyet.md`. Chữ Trung duy nhất là mẫu 出口 do engine đè (`head` beat 3), kèm nhãn "Ảnh minh họa", không phải kết quả thật của Google. Hình AI chỉ minh họa; khi đăng bật nhãn "Thông tin về AI". Rủi ro: clip AI "tay thật" có thể trông giả; clip "ngón chạm menu" có thể bị hiểu là giao diện app thật.
+Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json` (cập nhật 19/12/2026 theo quy định AI): 12 clip AI Google Flow (ảnh thật, không 3D) và 4 clip kho Pixabay, **không hình vẽ bằng code**. Phải làm: tải clip kho đã chọn, tạo clip Flow, cắt khung bỏ dấu sao rồi mở xem từng clip.
 
 ## Điều kiện trước khi tạo clip
 1. Thử trên máy thật: Google Dịch, ngôn ngữ nguồn tiếng Trung, đích tiếng Việt, mở Máy ảnh. Chạy tốt thì có thể đổi câu 1 lại thành "chữ Trung" (duyệt lại, mã mới). Nhớ trang Google ghi dịch camera chỉ có trên "some devices".
@@ -129,5 +129,13 @@ Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen
 3. Kiểm lại câu 4 trên iPhone: trang Google chỉ nói rõ cho Android việc dùng không mạng sau khi tải xong.
 4. Chủ xác nhận góc "hàng Trung Quốc bán nhiều ở Việt Nam" và nhóm "thuốc, mỹ phẩm, đồ điện" là ý của kênh.
 5. Lấy số liệu gốc ngày 19/12 từ Business Suite để thay lời chuyển.
+
+## Vòng 6: quy định AI hình và video của chủ (19/12/2026)
+Chủ ban hành "Quy định sử dụng AI trong quy trình sản xuất hình ảnh và video" (nguyên văn ở `.claude/skills/video-ngan/references/quy-dinh-ai-hinh-video.md`, nhánh `nhap-xem/quy-dinh-ai-20261219`) và dặn: AI phải tạo hình thật, không 3D, không tranh vẽ; Flow tối đa 90 credit mỗi ngày. Rà `tai-nguyen.json` theo đó:
+- **Hình có sẵn trước (mục 1.1)**: tìm clip kho Pixabay bằng `tai_nguyen.py --xem` (bảng ứng viên, chưa tải), chọn clip khớp thì dùng, không thì AI. 4 clip kho (st_ngon_cai_mo_app, st_chon_danh_sach, st_router, st_cham_bo_chon) thay cho 4 clip AI; kệ thuốc, đồ điện, nheo mắt, chĩa camera: Pixabay không có cảnh khớp nên giữ AI.
+- **Prompt AI (mục 3.1)**: viết lại cả 12 prompt đủ sáu ý (mục đích, bối cảnh, đối tượng và hành động, góc quay, ánh sáng, điều cần có và KHÔNG được có), có dòng STYLE "photorealistic live-action, không 3D, không CGI, không hoạt hình, không tranh vẽ" và dòng MUST NOT; một nhân vật cố định cho cả reel (mục 3.2).
+- **Flow**: model Omni Flash 1.2, 360p 3 giây = 3 credit mỗi clip (bảng giá ở tệp quy định, nguồn trang trợ giúp Google, đọc 19/12/2026). Reel này 33 credit; hai reel cộng lại 72 credit (aiv_ba_ngon_tay dùng chung, tạo một lần), còn 18 credit đệm cho khoảng sáu lần tạo lại, dưới trần 90. Không phần nào cần chuyển Gemini Pro (đặt sẵn đường dự phòng nếu phải tạo lại nhiều).
+- **Chưa kiểm được**: (1) bước "nâng 720p" miễn phí chỉ có ở gói AI Plus, Pro, Ultra theo trang Google; chưa biết gói của chủ. Nếu không có thì tạo thẳng 720p tốn 9 credit mỗi clip, 10 clip mỗi ngày: khi đó phải chia ngày hoặc dùng Gemini Pro. Cần chủ xác nhận gói trước khi tạo. (2) Clip kho mới xem ảnh thu nhỏ, chưa tải, chưa xem khung ở đoạn dùng. (3) Commons chưa tìm riêng cho từng cảnh.
+- `check.py`: còn đúng các mục HỎNG chờ clip (chưa có clip, giấy phép, bảng ảnh); clip kho chiếm dưới 33% trong giới hạn một phần ba thời lượng.
 
 Người duyệt: Claude Code (phiên viết); chưa phải Claude mây
