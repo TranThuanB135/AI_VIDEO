@@ -1,0 +1,213 @@
+{
+ "ghi_chu": "Kế hoạch hình reel iphone-chu-ky-pin (19/12/2026). CHƯA tạo hình. 13 hình code (giao diện iPhone vẽ lại, nhãn \"Ảnh minh họa\", không logo Apple, số trên máy để trống), 5 clip AI Flow (cắt khung bỏ dấu sao, tắt tiếng). Không clip kho. Nhịp cắt 1,5-2 giây; không dùng lại hình.",
+ "cau": [
+  {
+   "y": "Câu 1: iPhone 15 cũ dịp Tết xem được pin đã dùng bao nhiêu chu kỳ, chỉ ba bước",
+   "hinh": [
+    "cd_man_pin",
+    "aiv_tiem_may_cu",
+    "aiv_tay_cam_iphone",
+    "cd_ba_buoc"
+   ]
+  },
+  {
+   "y": "Câu 2: vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ và Dung lượng tối đa",
+   "hinh": [
+    "cd_man_cai_dat",
+    "cd_man_pin_menu",
+    "cd_man_tinh_trang",
+    "cd_hai_dong_so"
+   ]
+  },
+  {
+   "y": "Câu 3: mỗi chu kỳ là dùng hết 100% pin; Apple thiết kế pin iPhone 15 trở lên còn 80% sau 1.000 chu kỳ, điều kiện lý tưởng",
+   "hinh": [
+    "cd_vong_pin",
+    "cd_thanh_100",
+    "aiv_dien_thoai_ban",
+    "cd_moc_1000",
+    "cd_dieu_kien"
+   ]
+  },
+  {
+   "y": "Câu 4: cần iOS 17.4; iPhone 14 trở về trước mốc 500, không hiện số chu kỳ",
+   "hinh": [
+    "cd_the_ios",
+    "cd_the_iphone15",
+    "cd_the_iphone14"
+   ]
+  },
+  {
+   "y": "Câu 5: lưu video lại, Dealy hẹn gặp lại các bạn",
+   "hinh": [
+    "aiv_nguoi_ban_dua_may",
+    "aiv_nguoi_mua_cam_may"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "cd_man_pin",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 3,
+   "minh_hoa": "màn hình \"Tình trạng pin\" vẽ lại bằng code trong khung iPhone không logo: \"Số chu kỳ: ___\" và \"Dung lượng tối đa: ___%\" (để trống), ngón tay chạm sáng dòng số chu kỳ; chữ lớn \"1.000 chu kỳ / pin còn 80%\" (số của Apple) hiện từ khung 0 giữ hết giây 3; nhãn \"Ảnh minh họa\"",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_tiem_may_cu",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow: a small used-phone shop counter decorated for Lunar New Year with peach blossom branch and red envelopes, a middle-aged customer looking at phones in a display, slow pan, no logos, no readable text, 3 seconds",
+   "minh_hoa": "cửa hàng điện thoại cũ có trang trí Tết (cành đào, phong bao đỏ), khách ngoài 40 xem máy",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_tay_cam_iphone",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow: close-up of a hand holding a modern smartphone, back of the phone facing the camera, plain matte back, warm indoor light, slow push-in, no logos, no readable text, 3 seconds",
+   "minh_hoa": "tay cầm điện thoại mặt lưng trơn, không logo",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_ba_buoc",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "ba biểu tượng nối nhau \"1 Cài đặt, 2 Pin, 3 Tình trạng pin\" chạy theo giọng; không logo thật",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_man_cai_dat",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "màn hình Cài đặt vẽ lại (danh sách chung, dòng \"Pin\" được chạm sáng), nhãn \"Ảnh minh họa\"",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_man_pin_menu",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "màn hình mục Pin vẽ lại, dòng \"Tình trạng pin\" được chạm sáng",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_man_tinh_trang",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "màn hình Tình trạng pin vẽ lại, hai dòng \"Số chu kỳ\" và \"Dung lượng tối đa\" để trống",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_hai_dong_so",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "phóng to hai dòng \"Số chu kỳ ___\" và \"Dung lượng tối đa ___%\" lần lượt sáng lên; chỗ trống ghi \"số trên máy bạn\"",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_vong_pin",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "biểu tượng pin 100% tụt về 0 trong một vòng khép kín, chữ \"1 chu kỳ\"",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_thanh_100",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "thanh pin 100% dùng hết, chữ \"100% pin\" (định nghĩa chu kỳ, N2 chú thích 1)",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_dien_thoai_ban",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow: a smartphone lying on a wooden table beside a coffee cup, screen dark, plain back, soft morning light, slow camera drift, no logos, no readable text, 3 seconds",
+   "minh_hoa": "điện thoại nằm trên bàn gỗ cạnh tách cà phê, màn hình tắt",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_moc_1000",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "bộ đếm chạy tới 1.000 chu kỳ, thanh pin hạ từ 100% xuống 80% (N1, N2)",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_dieu_kien",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "nhãn \"điều kiện lý tưởng\" (Apple), thanh pin 80% đứng yên, chữ nhỏ \"Apple thiết kế\"",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_the_ios",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "thẻ \"iOS 17.4\" lớn, nhãn \"cần có để thấy số chu kỳ\" (N1)",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_the_iphone15",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "thẻ \"iPhone 15 trở lên · mốc 1.000 chu kỳ · có dòng Số chu kỳ\"",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "cd_the_iphone14",
+   "loai": "clip",
+   "nguon": "code",
+   "ve": "mo-phong",
+   "giay": 2,
+   "minh_hoa": "thẻ \"iPhone 14 trở về trước · mốc 500 chu kỳ · không có dòng Số chu kỳ\"",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_nguoi_ban_dua_may",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow: a seller in a small phone shop handing a used smartphone to a middle-aged customer across the counter, phone screen not visible, festive red decorations in the background, no logos, no readable text, 3 seconds",
+   "minh_hoa": "người bán đưa điện thoại cũ cho khách, không thấy màn hình",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_nguoi_mua_cam_may",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow: a middle-aged customer holding a smartphone close and looking at it with a thoughtful smile, shop interior, screen not visible, no logos, no readable text, 3 seconds",
+   "minh_hoa": "khách ngoài 40 cầm điện thoại ngắm kỹ, mỉm cười",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "trang_thai": "chua_tao"
+  }
+ ]
+}
