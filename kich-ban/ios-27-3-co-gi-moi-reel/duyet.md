@@ -1,11 +1,11 @@
-# Duyệt kịch bản: ios-27-3-co-gi-moi-reel (viết và tự duyệt 19/12/2026; hai vòng)
+# Duyệt kịch bản: ios-27-3-co-gi-moi-reel (viết và tự duyệt 19/12/2026; bốn vòng, vòng 4 sau khi chủ bỏ câu Tuổi sức khỏe)
 
-Mã kịch bản: 07e706994d
+Mã kịch bản: 2e9a5721ef
 Ngày: 19/12/2026
 Người duyệt: chưa có phiên duyệt độc lập. Hai vòng dưới đây do phiên viết tự đọc lại (nghỉ rồi đọc như người lạ); skill duyet-kich-ban đòi người duyệt khác người viết, nên bước giọng của `run.py` vẫn bị chặn cho tới khi phiên khác duyệt và ghi dòng người duyệt của họ.
 Kết luận: ĐẠT theo người viết sau hai vòng sửa (mọi lỗi trong bảng "Từng câu" đã sửa; còn các điều kiện ở cuối tệp). Chưa phải kết luận của người duyệt độc lập.
 
-Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎNG; còn đúng ba mục chờ hình (chưa có clip, chưa có nguồn và giấy phép, chưa ghép bảng ảnh) vì chưa tạo hình theo chỉ thị. LƯU Ý còn lại: 5 con số (27.3, 15, 15, 11, 27.3; mỗi số là số Apple nêu và hiện chữ trên hình), câu 2 đến 7 chỉ có hình chung (hình AI minh họa), kế hoạch hình 17 (nên ~18).
+Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎNG; còn đúng ba mục chờ hình (chưa có clip, chưa có nguồn và giấy phép, chưa ghép bảng ảnh) vì chưa tạo hình theo chỉ thị. LƯU Ý còn lại: các con số (27.3, 15, 11, 27.3; mỗi số là số Apple nêu và hiện chữ trên hình), câu 2 đến 6 chỉ có hình chung (hình AI minh họa), kế hoạch hình 15 (nên ~18).
 
 ## Vòng 1: tự duyệt nguồn, độ dài, hình (bản nháp 1, 105 từ, ước 34,1–36,6 giây)
 
@@ -42,44 +42,55 @@ Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎ
 | 4 | khớp nguồn (tiêu đề mục: N1; Apple Watch: N4); chưa chắc app Sức khỏe thiết kế lại hiện tiếng Việt không | giữ, vẫn cần đối chiếu máy thật; đề xuất bỏ cả câu này đang chờ chủ quyết |
 | 6, 7 | khớp nguồn (N1 bản tiếng Việt; N5 và MacRumors) | giữ |
 
-Nghe một lần (che hình): câu 3 và 5 sau sửa vẫn một ý mỗi câu, không từ chỉ trỏ. Độ dài (cả hai phương án, để chủ quyết câu Tuổi sức khỏe):
-- Giữ câu 4: 101 từ, ước 32,9–35,3 giây (khoảng 33,5 giây); cận trên chạm 35.
-- Bỏ câu 4: 84 từ, ước 27,7–29,7 giây (khoảng 28,2 giây); khi đó đổi tiêu đề "kèm 3 thay đổi nữa" thành "kèm 2 thay đổi nữa", bỏ video `suc_khoe.mp4` (3 khóa), còn 14 hình trong khoảng 28 giây.
+Nghe một lần (che hình): câu 3 và 5 sau sửa vẫn một ý mỗi câu, không từ chỉ trỏ. Độ dài lúc đó: giữ câu 4 (Tuổi sức khỏe) thì 101 từ, ước 32,9–35,3 giây; bỏ thì 84 từ, ước 27,7–29,7 giây. Chủ chọn bỏ: xem vòng 4.
+
+## Vòng 4: chủ bỏ câu Tuổi sức khỏe (19/12/2026, chủ trả "Bỏ câu đó" cho câu hỏi "Câu Tuổi sức khỏe bạn muốn bỏ hay giữ?")
+
+| Thay đổi | Chi tiết |
+|---|---|
+| Bỏ câu | "App Sức khỏe có chỉ số Tuổi sức khỏe, cũng từ 15 Pro, cần Apple Watch."; các câu sau dồn lên: Safari là câu 4, Chế độ chờ câu 5, máy cài được câu 6, kết câu 7 |
+| Bỏ hình đi kèm | video `suc_khoe.mp4` và 3 khóa aiv_di_bo, aiv_dong_ho, aiv_xem_dt (người đi bộ, đồng hồ thông minh, xem điện thoại); khóa aiv_vay_tay (từng nằm trong suc_khoe) nay là cảnh người phụ nữ vẫy tay ở cuối `siri_goc.mp4` (kéo dài 8 thành 10 giây) cho câu kết |
+| Thêm một hình | aiv_standby_xa ở cuối `dem_cuoi.mp4` (kéo dài 8 thành 10 giây, bốn khóa mỗi khóa 2,5 giây) để cho nhịp cắt 1,5–2 giây khi bài ngắn lại |
+| Đặt lại "vừa ra" | câu 2 là "Rồi, từ iOS 27.3 vừa ra." vì đã có chỗ (vòng 3 bỏ chỉ để nhường chỗ) |
+| Tiêu đề, mô tả | "kèm 2 thay đổi nữa"; mô tả bỏ vế Tuổi sức khỏe và Apple Watch |
+| Rà thêm | aiv_dt_dat_ban từng tả "hết lượt trong ngày", mâu thuẫn với "khá cao" ở câu 3: đổi tả thành tay đặt điện thoại xuống bàn |
+| Gemini Pro | 3 video (siri_goc 10 giây, dt_cac_doi 10 giây, dem_cuoi 10 giây) thay vì 4 |
+| Kết quả | 86 từ, ước 28,3–30,3 giây (khoảng 28,8 giây); 384 ký tự, khoảng 442 credit giọng; `check.py`: nhịp cắt TB 1,58 giây, 15 hình; mã kịch bản đổi nên các mục dưới đã viết lại theo bản mới |
 
 ## Cả bài
 1. Câu hỏi của người xem: "Siri AI mới trên iPhone của tôi dùng được tiếng Việt chưa, và bản iOS vừa ra còn thêm gì?" Câu 1 hỏi, câu 2 đáp ngay.
-2. Bất ngờ ở câu 3 (khoảng giây 8 đến 11): có tiếng Việt rồi nhưng Siri AI cần iPhone 15 Pro trở lên và mỗi ngày có giới hạn lượt dùng; và câu 4: Tuổi sức khỏe cần Apple Watch.
-3. Đặc thù: Siri AI, tiếng Việt, 15 Pro, Tuổi sức khỏe, Chế độ chờ Lịch và Thời tiết. Thay "iPhone" bằng "Android" là sai ngay.
+2. Bất ngờ ở câu 3 (khoảng giây 6 đến 10): có tiếng Việt rồi nhưng Siri AI cần iPhone 15 Pro trở lên, mỗi ngày có giới hạn lượt dùng khá cao.
+3. Đặc thù: Siri AI, tiếng Việt, 15 Pro, Chế độ chờ Lịch và Thời tiết. Thay "iPhone" bằng "Android" là sai ngay.
 4. Hình ảnh so sánh: không có ẩn dụ; là danh sách tin.
-5. Một mạch: câu 1 hỏi; 2 đáp; 3 điều kiện; 4 đến 6 ba mục thêm; 7 máy nào cài được; 8 kết. Không câu thừa.
+5. Một mạch: câu 1 hỏi; 2 đáp; 3 điều kiện; 4 và 5 hai mục thêm; 6 máy nào cài được; 7 kết. Không câu thừa.
 6. Kết: `ket='luu'`, "Lưu video lại, Dealy hẹn gặp lại các bạn." Không hỏi, không xin thích, bình luận, chia sẻ.
-7. Tiêu đề khớp: "Siri AI dùng được tiếng Việt, kèm 3 thay đổi nữa" khớp lời đọc (Tuổi sức khỏe, Safari tối, Chế độ chờ); mô tả nhắc đúng "iPhone 15 Pro", "iPhone 11 trở lên", "cần Apple Watch".
-8. Điểm yếu nói thẳng: dạng tin (ít được lưu hơn mẹo); hình AI không phải giao diện thật; 3 mục thêm chỉ nói một vế, người xem không thấy chúng trông ra sao; chưa kiểm trên máy thật (xem Điều kiện).
+7. Tiêu đề khớp: "Siri AI dùng được tiếng Việt, kèm 2 thay đổi nữa" khớp lời đọc (Safari tối, Chế độ chờ); mô tả nhắc đúng "iPhone 15 Pro", "iPhone 11 trở lên".
+8. Điểm yếu nói thẳng: dạng tin (ít được lưu hơn mẹo); hình AI không phải giao diện thật; 2 mục thêm chỉ nói một vế, người xem không thấy chúng trông ra sao; chưa kiểm trên máy thật (xem Điều kiện).
 
 ## 3 giây đầu
-1. Câu 1 nói: "Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa?" (13 từ, khoảng 4,3 giây đọc cả ngắt); câu 2 "Rồi, từ iOS 27.3." trả lời ngay.
+1. Câu 1 nói: "Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa?" (13 từ, khoảng 4,3 giây đọc cả ngắt); câu 2 "Rồi, từ iOS 27.3 vừa ra." trả lời ngay.
 2. Chữ trên hình: "Siri AI / tiếng Việt" (4 tiếng) từ khung 0, cộng phụ đề (chính là câu 1). Tắt tiếng vẫn hiểu.
 3. Hình 0,1 s / 1,5 s / 3 s: clip AI người phụ nữ cầm điện thoại nói với nó (màn hình mờ) / cùng người, cận mặt đang lắng nghe (từ "Siri AI", khoảng giây 1) / vẫn cận mặt lắng nghe (hết câu 1 ở khoảng giây 4,3; câu 2 gật đầu). **Chỉ đọc kịch bản, chưa xem hình thật** vì chưa tạo clip.
 4. Nghe và nhìn cùng một ý: câu 1 hỏi về Siri AI tiếng Việt; hình người nói với điện thoại. Hình không cho thấy Siri hiểu tiếng Việt (minh họa).
 5. Câu 1 bắt đầu bằng lời chào: "Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa?"
 
 ## Đọc như người chỉ nghe (mục 5A)
-Đã che hình, đọc riêng từng câu (7 câu và câu kết): không câu nào phải nhìn hình mới hiểu. Từ chỉ trỏ đã soát ("thế này", "cái này", "như vậy", "ở đây", "việc này", "bản này"): không còn (bản nháp đầu từng có "bản này", đã thay bằng "iOS 27.3"). Điểm cần chú ý: "cũng từ 15 Pro" (câu 4) dựa vào câu 3.
+Đã che hình, đọc riêng từng câu (6 câu và câu kết): không câu nào phải nhìn hình mới hiểu. Từ chỉ trỏ đã soát ("thế này", "cái này", "như vậy", "ở đây", "việc này", "bản này"): không còn (bản nháp đầu từng có "bản này", đã thay bằng "iOS 27.3"). Điểm cần chú ý: câu 6 ("iPhone 11 trở lên cài được") đứng ngay sau câu 3 nói Siri AI cần 15 Pro; người nghe có thể lẫn hai con số, nhưng nội dung đúng và đã chữ to "iPhone 11 trở lên" trên hình.
 
 ## So với số liệu (references/so-lieu-trang.md, bộ số đọc 16/12/2026, chưa quá 14 ngày)
 1. Mở đầu giống bài: hai bài giữ tốt nhất (44%) mở bằng vật thật hoặc cảnh thật đúng đề tài ở 0,1 giây ("Gõ hai cái vào lưng iPhone": tay thật cầm iPhone). Reel này mở bằng clip AI người nói với điện thoại: đúng đề tài nhưng không phải vật thật; **chưa có số cho kiểu mở bằng clip AI**; rủi ro: clip trông giả.
-2. Độ dài: 101 từ, ước 32,9–35,3 giây, khoảng 33,5 giây theo tỉ lệ đo ở reel trước (cận trên vượt 35 một chút); không có câu Tuổi sức khỏe thì 84 từ, ước 27,7–29,7 giây (bộ B gợi ý 35 đến 45 cho bài giải thích). Sát 35: cắt theo ghi chú ở `kich-ban.md` nếu giọng thật dài hơn.
-3. Bất ngờ ở khoảng giây 8 đến 11 (câu 3), trong khoảng 8 đến 12 bộ B gợi ý.
+2. Độ dài: 86 từ, ước 28,3–30,3 giây (khoảng 28,8 giây theo tỉ lệ đo ở reel trước), dưới 35 giây; ngắn hơn khoảng 35 đến 45 giây bộ B gợi ý cho bài giải thích, nhưng đây là bài tin gói lại, không kéo dài cho đủ.
+3. Bất ngờ ở khoảng giây 6 đến 10 (câu 3), sớm hơn một chút so với khoảng 8 đến 12 bộ B gợi ý.
 4. Kết hợp dạng: tin gói lại. Dạng được lưu nhiều nhất là mẹo có bước bấm; reel `safari-toi-trang-web-reel` đi cùng để có dạng đó.
 5. Số đã cũ chưa: bộ A đọc 16/12 (3 ngày). Số 19/12 do phiên gửi chuyển không có trong tệp số liệu nên không trích.
 
 ## Từng câu
 | Câu | Lỗi | Sửa |
 |---|---|---|
-| (không còn lỗi chặn) | các lỗi ở vòng 1 và 2 đã sửa | điểm yếu còn lại ghi ở "Cả bài" mục 8 và "Điều kiện" |
+| (không còn lỗi chặn) | các lỗi ở vòng 1 đến 4 đã sửa | điểm yếu còn lại ghi ở "Cả bài" mục 8 và "Điều kiện" |
 
 ## Hình
-Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json` và `gemini-prompts.md`: 16 khóa AI cắt từ 4 video Gemini Pro (siri_goc, dt_cac_doi, suc_khoe, dem_cuoi) và 1 clip kho Pixabay (st_dem_choi_mat, id-61298); 0 credit Flow. Đã tìm sẵn trước theo quy định AI: Pixabay đã xem bảng ứng viên cho nói với điện thoại, máy ba camera, đồng hồ thông minh, người nằm giường đêm, đồng hồ đầu giường, nhiều điện thoại (chỉ khóa st_dem_choi_mat khớp). Phải làm khi chủ cho phép: tạo bốn video Gemini Pro, tải clip kho và xem khung, cắt khung bỏ dấu sao, xem từng clip rồi ghi vào đây.
+Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json` và `gemini-prompts.md`: 14 khóa AI cắt từ 3 video Gemini Pro (siri_goc 10 giây, dt_cac_doi 10 giây, dem_cuoi 10 giây) và 1 clip kho Pixabay (st_dem_choi_mat, id-61298); 0 credit Flow. Đã tìm sẵn trước theo quy định AI: Pixabay đã xem bảng ứng viên cho nói với điện thoại, máy ba camera, người nằm giường đêm, đồng hồ đầu giường, nhiều điện thoại (chỉ khóa st_dem_choi_mat khớp). Phải làm khi chủ cho phép: tạo ba video Gemini Pro, tải clip kho và xem khung, cắt khung bỏ dấu sao, xem từng clip rồi ghi vào đây.
 
 ### Kiểm chi tiết bằng AI từng clip (chủ 19/12/2026: hình AI tổng thể ổn, chi tiết chưa giống thật; cách làm ở `gemini-prompts.md` mục D)
 Điền sau khi tạo clip; mỗi khóa một dòng, mỗi ô ghi đạt hoặc không đạt kèm vùng trượt; một ô trượt là cả khóa không đạt, sửa prompt và tạo lại (tối đa 2 lần mỗi video).
@@ -91,6 +102,6 @@ Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen
 
 ## Điều kiện trước khi thu giọng (chưa làm, cần chủ cho phép)
 1. Một phiên khác (không phải phiên viết này) đọc lại và ghi dòng người duyệt của chính họ; sửa một chữ thì mã đổi và phải duyệt lại.
-2. Đối chiếu máy thật theo danh sách cuối `research.md` (Siri AI tiếng Việt trên iPhone 15 Pro, Tuổi sức khỏe, mặt Lịch và Thời tiết trên iPhone 11).
+2. Đối chiếu máy thật theo danh sách cuối `research.md` (Siri AI tiếng Việt trên iPhone 15 Pro, mặt Lịch và Thời tiết trên iPhone 11).
 3. Tạo hình bằng Gemini Pro, xem từng clip và kiểm chi tiết bằng AI theo bảng ở mục Hình (bàn tay, mặt, điện thoại, chữ, vải và ánh sáng, đồng nhất đầu giữa cuối); clip trượt thì sửa prompt và tạo lại, tối đa 2 lần mỗi video trong ngân sách (hạn mức Gemini Pro chưa biết, dự phòng Flow khoảng 12 credit). Không hình nào làm bằng chứng cho giao diện thật.
-4. Thu giọng 11max Cừu Ngộ Đạo: 101 từ, 454 ký tự, khoảng 522 credit (không có câu Tuổi sức khỏe: khoảng 340 ký tự); chỉ sau khi chủ đồng ý.
+4. Thu giọng 11max Cừu Ngộ Đạo: 86 từ, 384 ký tự, khoảng 442 credit; chỉ sau khi chủ đồng ý.
