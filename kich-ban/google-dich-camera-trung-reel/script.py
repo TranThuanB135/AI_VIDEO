@@ -28,31 +28,29 @@ conf(kind='short',
      hook_q='Cầm hộp hàng hay biển hiệu toàn chữ nước ngoài mà không biết tiếng đó thì đọc bằng cách nào?',
      ket='luu',
      mo_dau='doan',
-     mo_dau_canh='giây 0: clip AI tay chĩa camera điện thoại vào hộp hàng nhãn quay nghiêng (KHÔNG chữ đọc được), chữ lớn "Chĩa camera / ra tiếng Việt"; '
-                 'khoảng 2 giây, từ "đọc được": hình vẽ code màn hình dịch camera, ví dụ 出口 thành "Lối ra" (nhãn Ảnh minh họa); '
-                 'từ "ba bước": hình vẽ code ba bước.',
-     payoff_2s='giây 0-2: chính cảnh chĩa camera vào chữ nước ngoài và bản dịch tiếng Việt hiện ngay trên màn hình (hình minh họa)')
+     mo_dau_canh='giây 0: clip AI tay thật cầm điện thoại (mặt lưng trơn, không logo) chĩa màn hình về phía người xem, màn hình là hình vẽ code '
+                 'dịch camera lồng vào (mẫu 出口 thành "Lối ra", nhãn Ảnh minh họa), chữ lớn "Chĩa camera / ra tiếng Việt" hiện từ khung 0 giữ hết giây 3; '
+                 'từ "vào chữ": cùng màn hình vẽ code phóng to; từ "ba bước": hình vẽ code ba bước.',
+     payoff_2s='giây 0-2: tay cầm điện thoại, màn hình dịch camera có bản dịch tiếng Việt hiện ngay trên chữ (hình minh họa)')
 
 SAY = ('Chào các bạn, <#0.2#> chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, <#0.3#> chỉ ba bước. '
        'Mở Google Dịch, <#0.2#> chọn Phát hiện ngôn ngữ, <#0.2#> rồi chọn Tiếng Việt. '
        'Bấm Máy ảnh, <#0.2#> chĩa vào chữ, <#0.2#> bản dịch hiện ngay. '
-       'Muốn giữ lại để đọc, <#0.2#> bấm nút chụp. '
        'Muốn dùng không mạng, <#0.2#> lúc còn mạng hãy bấm Máy ảnh, <#0.2#> bộ chọn ngôn ngữ, <#0.2#> rồi tải ngôn ngữ cần dịch. '
        'Chữ nhỏ, mờ có thể dịch sai: <#0.3#> thuốc, mỹ phẩm, đồ điện <#0.2#> đừng chỉ tin bản dịch máy.')
 
 SHOW = ('Chào các bạn, chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước. '
         'Mở Google Dịch, chọn Phát hiện ngôn ngữ, rồi chọn Tiếng Việt. '
         'Bấm Máy ảnh, chĩa vào chữ, bản dịch hiện ngay. '
-        'Muốn giữ lại để đọc, bấm nút chụp. '
         'Muốn dùng không mạng, lúc còn mạng hãy bấm Máy ảnh, bộ chọn ngôn ngữ, rồi tải ngôn ngữ cần dịch. '
         'Chữ nhỏ, mờ có thể dịch sai: thuốc, mỹ phẩm, đồ điện đừng chỉ tin bản dịch máy.')
 
 shot(SAY, show=SHOW,
      year_pos=2019,
      beats=[
-         # Beat 1 KHÔNG có head/kick/label (check.py). Chữ lớn "Chĩa camera / ra tiếng Việt" nằm TRONG hình vẽ code cd_man_dich, hiện từ khung 0, giữ tới hết giây 3.
-         dict(k='mo', cuts=[dict(clip='cd_man_dich', vat=True),
-                            dict(clip='aiv_tay_chi_camera', at='chữ nước ngoài'),
+         # Beat 1 KHÔNG có head/kick/label (check.py). Chữ lớn "Chĩa camera / ra tiếng Việt" nằm TRONG hình aiv_tay_man_dich (clip AI tay cầm điện thoại + màn hình vẽ code lồng vào), hiện từ khung 0, giữ tới hết giây 3; cut 2 là cd_man_dich (màn hình vẽ code phóng to, cùng chữ lớn).
+         dict(k='mo', cuts=[dict(clip='aiv_tay_man_dich', vat=True),
+                            dict(clip='cd_man_dich', at='vào chữ'),
                             dict(clip='cd_ba_buoc', at='chỉ ba')]),
          dict(k='ngon_ngu', head='Phát hiện\n[[→ Tiếng Việt]]',
               cuts=[dict(clip='cd_man_mo_dich'),
@@ -61,9 +59,6 @@ shot(SAY, show=SHOW,
          dict(k='camera', head='Máy ảnh\n[[→ dịch]]',
               cuts=[dict(clip='cd_nut_may_anh'),
                     dict(clip='aiv_chi_hop_hang', at='chĩa')]),
-         dict(k='chup', head='Nút chụp\n[[giữ lại]]',
-              cuts=[dict(clip='cd_nut_chup'),
-                    dict(clip='cd_ban_dich_dong', at='bấm nút')]),
          dict(k='offline', head='Tải sẵn\n[[không mạng]]',
               cuts=[dict(clip='cd_tai_ngon_ngu', at='Muốn dùng'),
                     dict(clip='cd_bo_chon_ngon_ngu', at='bộ chọn')]),

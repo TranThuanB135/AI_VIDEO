@@ -1,14 +1,36 @@
-# Duyệt kịch bản: iphone-chu-ky-pin-reel (viết và duyệt 19/12/2026)
+# Duyệt kịch bản: iphone-chu-ky-pin-reel (viết và duyệt 19/12/2026; bản 3 sau số liệu Facebook 19/12)
 
-Mã kịch bản: dc745c1810
+Mã kịch bản: d24ca2aa9e
 Ngày duyệt: 19/12/2026
-Người duyệt: Claude Code, **cùng phiên với người viết** (hai vòng đọc riêng, nhưng không phải phiên khác; độc lập thấp). Chưa có Claude mây duyệt: `run.py` sẽ chặn bước giọng cho tới khi có dòng "Người duyệt: Claude mây" từ một phiên khác.
+Người duyệt: Claude Code, **cùng phiên với người viết** (ba vòng đọc riêng, nhưng không phải phiên khác; độc lập thấp). Chưa có Claude mây duyệt: `run.py` sẽ chặn bước giọng cho tới khi có dòng "Người duyệt: Claude mây" từ một phiên khác.
 
-Kết luận: ĐẠT, kèm 3 việc phải xác nhận trước khi tạo hình (mục "Điều kiện" cuối tệp). Chủ nên nghe và xem bản giao.
+Kết luận: ĐẠT, kèm điều kiện trước khi tạo hình (mục "Điều kiện" cuối tệp). Chủ nên nghe và xem bản giao.
 
-Máy kiểm đã chạy lên script.py, kich-ban.md, de-tai.md, title.txt (`check.short_rules`, `bait_rules`, `goi_y_rules`, `giong_rules`, `de_tai_rules`, `quydinh`): không còn mục HỎNG. Còn 3 LƯU Ý (không chặn): câu 1 dài 20 từ (gợi ý dưới 16); 8 con số (gợi ý tối đa 6); số lớn "1.000" chưa quy ra vật quen thuộc. Giữ cả ba vì mỗi số đều là số Apple nêu và đều có chữ trên hình; quy 1.000 chu kỳ ra "hơn ba năm sạc mỗi ngày" là suy diễn Apple không nêu nên không thêm. Bản nháp 1 đã làm máy báo thêm: chữ tiêu đề ở khung đầu, tiêu đề beat 5 đến 6 tiếng, thiếu hình, lặp hình, nhịp cắt chậm; đã sửa trong vòng 2.
+Máy kiểm (`check.py`: short_rules, bait_rules, goi_y_rules, giong_rules, de_tai_rules, quydinh) đã chạy lên bản 3: phần kịch bản không còn mục HỎNG. Chỉ còn LƯU Ý: 8 con số (gợi ý tối đa 6; mỗi số là số Apple nêu và hiện chữ trên hình), số 1.000 chưa quy ra vật quen thuộc (quy ra "hơn ba năm sạc mỗi ngày" là suy diễn Apple không nêu nên không thêm), và câu 1 đến 4 chỉ có hình chung (giao diện vẽ lại; không có ảnh chính thức nào dùng được).
 
-## Vòng 1: tự duyệt (kiểm nguồn từng câu, mở đầu, độ dài, câu kết)
+## Vòng 3: sửa theo số liệu Facebook 19/12 (bản 3)
+
+Số liệu Facebook đọc ngày 19/12/2026, **do phiên gửi chuyển lại**; tôi chưa tự mở Business Suite đọc số gốc, nên ghi là lời chuyển:
+- Mỗi reel được Facebook thử với khoảng 200 người rồi dừng; người xem bỏ ở giây 4–5.
+- Reel USB 16 TB tốt nhất: 38% qua 3 giây, xem trung bình 16 giây. Remote, Quay TV, ChatGPT: 22–27% qua 3 giây, xem trung bình 4–7 giây. Bluetooth (lịch sử): 7 lượt xem.
+- 10 reel gần nhất: 6 thích, 1 bình luận, 0 chia sẻ, 0 lưu.
+- Khung đầu reel USB và Remote để trống, phụ đề nhỏ đến giây 1,5 mới chạy.
+- Meta AI khuyên: mở bằng kết quả, chữ to cho người tắt tiếng, 25–35 giây, 1 mẹo + 1 cách kiểm tra.
+- Chủ chọn **giữ** câu kết "Lưu video lại, Dealy hẹn gặp lại các bạn." cho cả hai reel (không dùng câu hỏi), dù 10 reel gần nhất 0 lượt lưu.
+
+| Việc cần sửa | Đã làm |
+|---|---|
+| Cắt dưới 35 giây | bỏ "cũ dịp Tết", bỏ "và Dung lượng tối đa", gộp cụm: còn 92 từ đọc, ước **31,1 đến 33,3 giây** (bản 2: 34 đến 36,5); số đo thật khi có giọng |
+| Bất ngờ lên trước giây 10 | đưa định nghĩa "Mỗi chu kỳ là dùng hết 100% pin" lên câu 2 (khoảng giây 5 đến 8), trước các bước bấm; không dùng vế "không phải một lần cắm sạc" vì chỉ là suy ra (mức S) |
+| Khung mở đầu: tay thật cầm điện thoại, màn hình vẽ code lồng vào, chữ lớn có kết quả từ giây 0 | cảnh đầu là clip AI tay thật cầm iPhone chĩa màn hình về người xem; màn "Tình trạng pin" vẽ code lồng vào; chữ lớn "1.000 chu kỳ / pin còn 80%" từ khung 0 giữ hết giây 3; cut 2 (khoảng giây 1,6) là màn vẽ code phóng to cùng chữ lớn |
+| Giữ câu kết "Lưu video lại" | giữ nguyên, ghi `ket='luu'` |
+| Mới (vòng đọc 3, người nghe) | "còn 80%" thiếu "của cái gì" khi đã bỏ "Dung lượng tối đa": thêm "dung lượng" ("còn 80% dung lượng sau 1.000 chu kỳ") |
+
+Lưu ý khi sửa: chữ lớn "1.000 chu kỳ / pin còn 80%" là số Apple thiết kế, **không phải kết quả trên máy người xem**; Meta AI khuyên mở bằng "kết quả", ở đề tài này kết quả của người xem phải để trống ("Số chu kỳ: ___"), nên chữ lớn dùng số của Apple. Điều này nói rõ trong lời đọc ("Apple thiết kế").
+
+## (Lịch sử) Vòng 1 và 2, viết trên bản 1 và bản 2 của kịch bản; câu số trong hai bảng này theo các bản cũ
+
+### Vòng 1: tự duyệt (kiểm nguồn từng câu, mở đầu, độ dài, câu kết)
 
 Bản nháp 1 có 5 câu, 146 từ đọc, ước 48 giây. Lỗi tìm được và cách sửa:
 
@@ -23,7 +45,7 @@ Bản nháp 1 có 5 câu, 146 từ đọc, ước 48 giây. Lỗi tìm được 
 | kết | chỉ thị đòi kết bằng một câu hỏi trả lời bằng số; luật chủ 16/12/2026 và `check.py` chặn câu mồi tương tác | kết `luu` + chào có tên Dealy, không hỏi (xem `kich-ban.md`, ghi chú cuối) |
 | độ dài | 146 từ, ước 48 giây, vượt 25 đến 35 giây; số đọc thành chữ ("một nghìn", "tám mươi phần trăm") làm dài | cắt xuống 117 từ, rồi vòng 2 cắt tiếp |
 
-## Vòng 2: nghe lần đầu như người xem 35–64 tuổi, rồi sửa tiếp
+### Vòng 2: nghe lần đầu như người xem 35–64 tuổi, rồi sửa tiếp
 
 Đọc bản đã sửa ở vòng 1, chỉ nghe, không nhìn hình:
 
@@ -39,45 +61,47 @@ Bản nháp 1 có 5 câu, 146 từ đọc, ước 48 giây. Lỗi tìm được 
 | Hình: máy báo thiếu hình, lặp hình, nhịp cắt chậm, chữ tiêu đề ở khung đầu | kế hoạch hình thành 18 hình khác nhau, nhịp 1,5 đến 2 giây, không lặp; chữ lớn đưa vào trong hình vẽ code của khung đầu; tiêu đề beat rút còn 4 tiếng |
 
 ## Cả bài
-1. Câu hỏi của người xem: "Pin chiếc iPhone tôi đang dùng (hoặc sắp mua cũ dịp Tết) đã dùng bao nhiêu chu kỳ, xem ở đâu?" Câu 1 trả lời ngay ("xem được ... chỉ ba bước").
-2. Bất ngờ: câu 3, một chu kỳ là dùng hết 100% pin, không phải một lần cắm sạc; và câu 4, chỉ iPhone 15 trở lên với iOS 17.4 mới có dòng này.
+1. Câu hỏi của người xem: "Pin chiếc iPhone tôi đang dùng (hoặc sắp mua cũ) đã dùng bao nhiêu chu kỳ, xem ở đâu?" Câu 1 trả lời ngay: iPhone 15 xem được số chu kỳ pin, ba bước.
+2. Bất ngờ ở câu 2: "Mỗi chu kỳ là dùng hết 100% pin" (không phải lần cắm sạc); và câu 5: chỉ iPhone 15 trở lên với iOS 17.4 mới có dòng này.
 3. Đặc thù: mốc 1.000 và 500 chu kỳ, 80%, iOS 17.4, ba lần chạm. Thay "iPhone" bằng "Android" là sai ngay.
 4. Hình ảnh so sánh: không có ẩn dụ; chỉ giải thích và hướng dẫn.
-5. Một mạch: câu 1 hứa, câu 2 chỉ đường, câu 3 giải nghĩa số, câu 4 nêu giới hạn, câu 5 kết. Không câu thừa.
-6. Kết: `ket='luu'`, "Lưu video lại, Dealy hẹn gặp lại các bạn." Không hỏi, không xin thích, bình luận, chia sẻ.
-7. Tiêu đề khớp: "iPhone 15 trở lên xem được pin đã dùng bao nhiêu chu kỳ" khớp câu 1 và câu 4; mô tả nhắc đúng 1.000, 500, 80%.
-8. Điểm yếu nói thẳng: sát trần 35 giây; hình giao diện vẽ lại không phải ảnh màn hình thật; góc Tết là giả định; chưa có nguồn nói số xem thế nào là "tốt" hay "xấu".
+5. Một mạch: câu 1 hứa; câu 2 giải nghĩa "chu kỳ"; câu 3 chỉ đường; câu 4 nêu mốc; câu 5 nêu giới hạn; câu 6 kết. Không câu thừa.
+6. Kết: `ket='luu'`, "Lưu video lại, Dealy hẹn gặp lại các bạn." Không hỏi, không xin thích, bình luận, chia sẻ. Chủ chọn giữ (19/12/2026).
+7. Tiêu đề khớp: "iPhone 15 trở lên xem được pin đã dùng bao nhiêu chu kỳ" khớp câu 1 và câu 5; mô tả nhắc đúng 1.000, 500, 80%. Dòng cuối tiêu đề còn nhắc "mua iPhone cũ dịp Tết" (góc giả định của người viết, không có trong lời đọc nữa).
+8. Điểm yếu nói thẳng: hình giao diện vẽ lại không phải ảnh màn hình thật; clip AI "tay thật" có thể trông giả; chưa có nguồn nói số xem thế nào là "tốt" hay "xấu"; chữ lớn ở giây 0 là số Apple, không phải số của người xem.
 
 ## 3 giây đầu
-1. Câu 1 nói: "Chào các bạn, iPhone 15 cũ dịp Tết, xem được pin đã dùng bao nhiêu chu kỳ, chỉ ba bước." (20 từ, khoảng 5,5 giây đọc cả ngắt).
-2. Chữ trên hình: "1.000 chu kỳ / pin còn 80%", chữ lớn trong hình vẽ code, từ khung 0 đến hết giây 3; hình ghi "Apple thiết kế". Một dòng có số. Engine không cho `head`/`kick` ở beat 1 nên chữ nằm trong hình.
-3. Hình 0,1 s / 1,5 s / 3 s: màn Tình trạng pin vẽ code (ngón tay chạm dòng số chu kỳ) / cùng hình / clip AI cửa hàng máy cũ ngày Tết (từ "dịp Tết"). **Chỉ đọc kịch bản, chưa xem hình thật** vì chưa tạo hình.
-4. Nghe và nhìn cùng một ý: câu 1 nói xem số chu kỳ, hình là chính màn hình có dòng đó.
-5. Câu 1 bắt đầu bằng lời chào: "Chào các bạn, iPhone 15 cũ dịp Tết, ...".
+1. Câu 1 nói: "Chào các bạn, iPhone 15 xem được số chu kỳ pin, chỉ ba bước." (14 từ, khoảng 4 giây đọc cả ngắt).
+2. Chữ trên hình: "1.000 chu kỳ / pin còn 80%", chữ lớn nằm trong hình, từ khung 0 đến hết giây 3; dòng có số, đọc được trong một giây, tắt tiếng vẫn hiểu là nói về chu kỳ pin. Engine không cho `head`/`kick` ở beat 1 nên chữ nằm trong hình.
+3. Hình 0,1 s / 1,5 s / 3 s: clip AI tay cầm iPhone chĩa màn hình về phía người xem, màn "Tình trạng pin" vẽ code lồng vào / màn vẽ code phóng to cùng chữ lớn (máy tính hình 2 bắt đầu khoảng giây 1,6) / hình ba bước (từ "chỉ ba bước"). **Chỉ đọc kịch bản, chưa xem hình thật** vì chưa tạo hình.
+4. Nghe và nhìn cùng một ý: câu 1 nói xem số chu kỳ, hình là chính màn hình có dòng đó trên một chiếc iPhone đang cầm.
+5. Câu 1 bắt đầu bằng lời chào: "Chào các bạn, iPhone 15 xem được số chu kỳ pin, chỉ ba bước."
 
 ## Đọc như người chỉ nghe (mục 5A)
-Đã che hình, đọc riêng từng câu (4 câu và câu kết): không câu nào phải nhìn hình mới hiểu. Từ chỉ trỏ mơ hồ: máy không báo; tôi cũng không thấy. "Một chu kỳ" ở câu 3 được định nghĩa ngay trong câu. "Dung lượng tối đa" chỉ nêu tên (người nghe chưa biết nghĩa), nghĩa được nối bằng "còn 80%" ở câu 3.
+Đã che hình, đọc riêng từng câu (5 câu và câu kết): không câu nào phải nhìn hình mới hiểu. Từ chỉ trỏ mơ hồ: đã soát "này", "đó", "vậy", "ở đây", "thế này", không còn từ nào. "Một chu kỳ" được định nghĩa ngay ở câu 2; "còn 80% dung lượng" nói rõ cái gì còn 80%.
 
-## So với số liệu (`so-lieu-trang.md`, bộ A đọc 16/12/2026, cỡ mẫu 200 đến 400 lượt xem; đã quá 14 ngày, cũ)
-1. Mở đầu giống bài: "Gõ hai cái vào lưng iPhone" (44% giữ 3 giây, 30 giây, tay thật cầm iPhone). Reel này mở bằng hình vẽ code có chữ lớn và số: **chưa có số cho kiểu này**; hai bài thấp nhất (17%, 21%) mở bằng hình vẽ phẳng không thấy vật. Rủi ro: màn hình vẽ code có thể bị coi là "hình vẽ phẳng". Giảm bằng cách đặt nó trong khung iPhone có ngón tay chạm, chuyển cảnh sang clip AI ở giây 3.
-2. Độ dài: ước 34 đến 36,5 giây, bằng hoặc hơn gợi ý 25 đến 35 giây của chỉ thị.
-3. Bất ngờ ở khoảng giây 12 đến 14 (câu 3): trong khoảng 8 đến 12 giây gợi ý, hơi muộn; câu định nghĩa nằm đầu câu 3.
-4. Kết hợp dạng: mẹo có ba bước bấm rõ, kết mời lưu.
-5. Số đã cũ: số bộ A đọc 16/12/2026, hơn 14 ngày một chút; chưa có số mới cho nhóm "mẹo có số".
+## So với số liệu (số 19/12 do phiên gửi chuyển; số 16/12 trong `so-lieu-trang.md`, đã cũ)
+1. Mở đầu: số 19/12 cho thấy reel tốt nhất (USB 16 TB, 38%) hơn hẳn nhóm 22–27%; khung đầu để trống và phụ đề chạy muộn là điểm yếu đã biết. Bản 3 mở bằng tay cầm điện thoại (AI) cộng chữ lớn từ khung 0, đúng khuyến nghị Meta AI và đúng cách mở của bài 44% hôm 16/12 (tay thật cầm iPhone). **Chưa có số cho kiểu mở này với clip AI**; rủi ro: clip AI trông giả.
+2. Độ dài: ước 31,1 đến 33,3 giây, nằm trong 25 đến 35 giây Meta AI khuyên.
+3. Bất ngờ ở khoảng giây 5 đến 8 (câu 2), trước giây 10, ngay chỗ người xem hay bỏ (giây 4 đến 5): câu 1 phải giữ được người xem tới đó.
+4. Kết hợp dạng: một mẹo (xem số chu kỳ) cộng cách kiểm tra (so với mốc 1.000 và 500). Đúng dạng "1 mẹo + 1 cách kiểm tra".
+5. Số cũ: số 16/12 hơn 14 ngày; số 19/12 mới nhưng chỉ có lời chuyển, cỡ mẫu khoảng 200 người mỗi reel, chênh vài phần trăm có thể là ngẫu nhiên.
+6. Lời mời lưu: 10 reel gần nhất 0 lượt lưu; chủ vẫn chọn giữ. Ghi nhận: lời mời lưu chưa có bằng chứng giúp có lượt lưu.
 
 ## Từng câu
 | Câu | Lỗi | Sửa |
 |---|---|---|
-| 2 | nhãn "Số chu kỳ" chỉ có ở nguồn phụ | giữ; xem Điều kiện 1 |
-| 4 | "không hiện số chu kỳ" ở iPhone 14 trở về trước là mức S | giữ; xem Điều kiện 2 |
-| 3 | "mỗi chu kỳ là dùng hết 100% pin" lấy từ bản chép của trợ lý tải trang, chưa nguyên văn | xem Điều kiện 3 |
+| 2 | "mỗi chu kỳ là dùng hết 100% pin" lấy từ bản chép của trợ lý tải trang (T-), chưa nguyên văn | giữ; xem Điều kiện 3 |
+| 3 | nhãn "Số chu kỳ" chỉ có ở nguồn phụ | giữ; xem Điều kiện 1 |
+| 5 | "không hiện số chu kỳ" ở iPhone 14 trở về trước là mức S | giữ; xem Điều kiện 2 |
 
 ## Hình
-Chưa có hình nào (CHƯA tạo hình theo chỉ thị). Kế hoạch ở `tai-nguyen.json`: 13 hình code, 5 clip AI Flow (cửa hàng, tay cầm điện thoại, điện thoại trên bàn, người bán, người mua). Phải làm: không logo Apple, nhãn "Ảnh minh họa", số trên máy để trống, điện thoại AI mặt lưng trơn không chữ; clip Flow cắt khung bỏ dấu sao rồi mở xem từng clip. Hình AI chỉ minh họa; khi đăng bật nhãn "Thông tin về AI".
+Chưa có hình nào (CHƯA tạo hình theo chỉ thị). Kế hoạch ở `tai-nguyen.json`: 12 hình code và 4 clip AI Flow (tay cầm iPhone ở khung mở, điện thoại để bàn, người bán đưa máy, người mua cầm máy). Phải làm: không logo Apple, nhãn "Ảnh minh họa", số trên máy để trống, clip AI mặt lưng trơn hoặc màn hình trống không chữ; clip Flow cắt khung bỏ dấu sao rồi mở xem từng clip. Hình AI chỉ minh họa; khi đăng bật nhãn "Thông tin về AI".
 
 ## Điều kiện trước khi tạo hình
-1. Đối chiếu nhãn "Số chu kỳ" (và đường Cài đặt > Pin > Tình trạng pin) với ảnh màn hình trong trang trợ giúp Apple hoặc iPhone 15 thật; N3 ghi đường khác.
-2. Đối chiếu "iPhone 14 trở về trước không hiện số chu kỳ" với trang Apple có ảnh màn hình iPhone 14; nếu không chắc, đổi câu 4 thành "iPhone 14 trở về trước mốc 500" và bỏ vế "không hiện".
+1. Đối chiếu nhãn "Số chu kỳ" (và đường Cài đặt > Pin > Tình trạng pin) với ảnh màn hình trong trang trợ giúp Apple hoặc iPhone 15 thật; nguồn phụ ghi đường khác.
+2. Đối chiếu "iPhone 14 trở về trước không hiện số chu kỳ" với trang Apple có ảnh màn hình iPhone 14; nếu không chắc, đổi câu 5 thành "iPhone 14 trở về trước mốc 500" và bỏ vế "không hiện".
 3. Đọc nguyên văn chú thích 1 của trang Apple tiếng Việt để chắc "dùng hết lượng pin bằng 100%".
+4. Lấy số liệu gốc ngày 19/12 từ Business Suite để thay lời chuyển.
 
 Người duyệt: Claude Code (phiên viết); chưa phải Claude mây

@@ -1,11 +1,11 @@
 {
- "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026). CHƯA tạo hình. 12 hình code (giao diện app dịch vẽ lại, nhãn \"Ảnh minh họa\", không logo Google; chữ Trung chỉ ở hình code với phông CJK), 5 clip AI Flow (cắt khung bỏ dấu sao, tắt tiếng; KHÔNG chữ Trung, KHÔNG chữ đọc được). Không clip kho. Nhịp cắt 1,5-2 giây; không dùng lại hình.",
+ "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026, bản sửa theo số liệu Facebook 19/12). CHƯA tạo hình. 10 hình code (giao diện app dịch vẽ lại, nhãn \"Ảnh minh họa\", không logo Google; chữ Trung chỉ ở hình code với phông CJK), 5 clip AI Flow (cắt khung bỏ dấu sao, tắt tiếng; KHÔNG chữ Trung, KHÔNG chữ đọc được). Khung mở đầu: clip AI tay thật cầm điện thoại, màn hình vẽ code lồng vào, chữ lớn từ giây 0. Không clip kho. Nhịp cắt 1,5-2 giây; không dùng lại hình.",
  "cau": [
   {
    "y": "Câu 1: chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước",
    "hinh": [
+    "aiv_tay_man_dich",
     "cd_man_dich",
-    "aiv_tay_chi_camera",
     "cd_ba_buoc"
    ]
   },
@@ -25,21 +25,14 @@
    ]
   },
   {
-   "y": "Câu 4: muốn giữ lại để đọc, bấm nút chụp",
-   "hinh": [
-    "cd_nut_chup",
-    "cd_ban_dich_dong"
-   ]
-  },
-  {
-   "y": "Câu 5: muốn dùng không mạng, lúc còn mạng tải ngôn ngữ cần dịch",
+   "y": "Câu 4: muốn dùng không mạng, lúc còn mạng tải ngôn ngữ cần dịch",
    "hinh": [
     "cd_tai_ngon_ngu",
     "cd_bo_chon_ngon_ngu"
    ]
   },
   {
-   "y": "Câu 6: chữ nhỏ, mờ có thể dịch sai; thuốc, mỹ phẩm, đồ điện đừng chỉ tin bản dịch máy",
+   "y": "Câu 5: chữ nhỏ, mờ có thể dịch sai; thuốc, mỹ phẩm, đồ điện đừng chỉ tin bản dịch máy",
    "hinh": [
     "aiv_ke_thuoc",
     "aiv_hop_do_dien",
@@ -47,7 +40,7 @@
    ]
   },
   {
-   "y": "Câu 7: lưu video lại, Dealy hẹn gặp lại các bạn",
+   "y": "Câu 6: lưu video lại, Dealy hẹn gặp lại các bạn",
    "hinh": [
     "aiv_nguoi_cam_dt",
     "cd_nut_luu"
@@ -57,21 +50,21 @@
  ],
  "muc": [
   {
+   "key": "aiv_tay_man_dich",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow: first-person close shot of a real adult hand holding a modern smartphone with a plain unbranded dark screen turned toward the camera (screen blank, no text, no icons), soft natural light, slight handheld motion, no logos, no readable text, no Chinese characters, 3 seconds",
+   "minh_hoa": "tay thật cầm điện thoại chĩa màn hình trống về phía người xem; khi dựng, màn hình vẽ code dịch camera lồng vào và chữ lớn \"Chĩa camera / ra tiếng Việt\" hiện từ khung 0 giữ hết giây 3",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; lồng màn hình vẽ code bằng engine; xem clip: không chữ Trung, không logo",
+   "trang_thai": "chua_tao"
+  },
+  {
    "key": "cd_man_dich",
    "loai": "clip",
    "nguon": "code",
    "ve": "mo-phong",
-   "giay": 3,
-   "minh_hoa": "màn dịch camera vẽ lại bằng code trong khung điện thoại không logo: khung hình có chữ Trung mẫu 出口, bản dịch \"Lối ra\" hiện đè (chỉ để minh họa, nhãn \"Ảnh minh họa\"); chữ lớn \"Chĩa camera / ra tiếng Việt\" hiện từ khung 0 giữ hết giây 3; phông CJK thật",
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "aiv_tay_chi_camera",
-   "loai": "clip",
-   "nguon": "gemini",
-   "prompt": "Google Flow: close-up of a hand holding a smartphone with a plain unbranded back, pointing its camera at a cardboard product box with blurred unreadable printing, soft daylight, slow push-in, no logos, no readable text, no Chinese characters, 3 seconds",
-   "minh_hoa": "tay cầm điện thoại mặt lưng trơn chĩa vào hộp hàng, chữ mờ không đọc được",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; xem từng clip: không chữ Trung, không chữ đọc được, không logo",
+   "giay": 2,
+   "minh_hoa": "màn dịch camera vẽ lại bằng code, phóng to, trong khung điện thoại không logo: khung hình có chữ Trung mẫu 出口, bản dịch \"Lối ra\" hiện đè (chỉ để minh họa, nhãn \"Ảnh minh họa\"); chữ lớn \"Chĩa camera / ra tiếng Việt\" vẫn hiện; phông CJK thật",
    "trang_thai": "chua_tao"
   },
   {
@@ -126,24 +119,6 @@
    "prompt": "Google Flow: smartphone with plain unbranded back held toward a shelf of product boxes in a small shop, screen not visible, slow pan, no logos, no readable text, no Chinese characters, 3 seconds",
    "minh_hoa": "tay chĩa điện thoại vào hàng hóa trên kệ, màn hình không thấy",
    "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; xem từng clip: không chữ Trung, không chữ đọc được, không logo",
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "cd_nut_chup",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "nút tròn \"chụp\" (nút màn trập chung) ở đáy màn camera, ngón tay chạm; chữ \"Giữ lại để đọc\"; nhãn \"Ảnh minh họa\"",
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "cd_ban_dich_dong",
-   "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "ảnh đóng băng với bản dịch tiếng Việt cố định trên chữ mẫu 出口 → \"Lối ra\"; chữ nhỏ \"Bản dịch đã giữ lại\"; nhãn \"Ảnh minh họa\"",
    "trang_thai": "chua_tao"
   },
   {

@@ -26,40 +26,41 @@ conf(kind='short',
      hook_q='Máy iPhone tôi đang dùng (hoặc sắp mua cũ) đã dùng bao nhiêu chu kỳ sạc rồi?',
      ket='luu',
      mo_dau='doan',
-     mo_dau_canh='giây 0: màn hình "Tình trạng pin" vẽ bằng code trong khung iPhone không logo, chữ lớn "1.000 chu kỳ / pin còn 80%", '
-                 'ngón tay chạm sáng dòng "Số chu kỳ"; khoảng 2 giây, từ "bao nhiêu": clip AI tay cầm iPhone (mặt lưng trơn, không logo); '
-                 'từ "ba bước": hình vẽ code ba màn hình nối nhau.',
-     payoff_2s='giây 0-2: chính màn hình có dòng số chu kỳ mà câu 1 nói người xem xem được (hình minh họa, số trên máy để trống)')
+     mo_dau_canh='giây 0: clip AI tay thật cầm iPhone (mặt lưng trơn, không logo) chĩa màn hình về phía người xem, màn hình điện thoại là hình vẽ code '
+                 '"Tình trạng pin" lồng vào, chữ lớn "1.000 chu kỳ / pin còn 80%" (số của Apple) hiện từ khung 0 giữ hết giây 3; '
+                 'từ "ba bước": hình vẽ code ba bước.',
+     payoff_2s='giây 0-2: tay cầm iPhone, màn hình có dòng số chu kỳ mà câu 1 nói người xem xem được (hình minh họa, số trên máy để trống)')
 
-SAY = ('Chào các bạn, <#0.2#> iPhone mười lăm cũ dịp Tết, <#0.2#> xem được pin đã dùng bao nhiêu chu kỳ, <#0.2#> chỉ ba bước. '
-       'Vào Cài đặt, <#0.2#> Pin, <#0.2#> Tình trạng pin: <#0.3#> có số chu kỳ và Dung lượng tối đa. '
-       'Mỗi chu kỳ là dùng hết một trăm phần trăm pin; <#0.3#> Apple thiết kế pin iPhone mười lăm trở lên còn tám mươi phần trăm sau một nghìn chu kỳ, <#0.2#> trong điều kiện lý tưởng. '
+SAY = ('Chào các bạn, <#0.2#> iPhone mười lăm xem được số chu kỳ pin, <#0.2#> chỉ ba bước. '
+       'Mỗi chu kỳ là dùng hết một trăm phần trăm pin. '
+       'Vào Cài đặt, <#0.2#> Pin, <#0.2#> Tình trạng pin: <#0.3#> có số chu kỳ. '
+       'Pin iPhone mười lăm trở lên, <#0.2#> Apple thiết kế còn tám mươi phần trăm dung lượng sau một nghìn chu kỳ, <#0.2#> trong điều kiện lý tưởng. '
        'Cần iOS mười bảy chấm bốn; <#0.2#> iPhone mười bốn trở về trước mốc năm trăm, <#0.2#> không hiện số chu kỳ.')
 
-SHOW = ('Chào các bạn, iPhone 15 cũ dịp Tết, xem được pin đã dùng bao nhiêu chu kỳ, chỉ ba bước. '
-        'Vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ và Dung lượng tối đa. '
-        'Mỗi chu kỳ là dùng hết 100% pin; Apple thiết kế pin iPhone 15 trở lên còn 80% sau 1.000 chu kỳ, trong điều kiện lý tưởng. '
+SHOW = ('Chào các bạn, iPhone 15 xem được số chu kỳ pin, chỉ ba bước. '
+        'Mỗi chu kỳ là dùng hết 100% pin. '
+        'Vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ. '
+        'Pin iPhone 15 trở lên, Apple thiết kế còn 80% dung lượng sau 1.000 chu kỳ, trong điều kiện lý tưởng. '
         'Cần iOS 17.4; iPhone 14 trở về trước mốc 500, không hiện số chu kỳ.')
 
 shot(SAY, show=SHOW,
      year_pos=2024,
      beats=[
-         # Beat 1 KHÔNG có head/kick/label (check.py: khung đầu là hành động). Chữ lớn "1.000 chu kỳ / pin còn 80%" nằm TRONG hình vẽ code cd_man_pin,
-         # hiện từ khung 0 và giữ tới hết giây 3 (cut 2 chỉ bắt đầu ở "dịp Tết", khoảng giây 3).
-         dict(k='mo', cuts=[dict(clip='cd_man_pin', vat=True),
-                            dict(clip='aiv_tiem_may_cu', at='dịp Tết'),
-                            dict(clip='aiv_tay_cam_iphone', at='pin đã dùng'),
+         # Beat 1 KHÔNG có head/kick/label (check.py: khung đầu là hành động). Chữ lớn "1.000 chu kỳ / pin còn 80%" nằm TRONG hình aiv_tay_man_pin
+         # (clip AI tay cầm iPhone + màn hình vẽ code lồng vào), hiện từ khung 0 và giữ tới hết giây 3; cut 2 là cd_man_pin (màn hình vẽ code phóng to, cùng chữ lớn) ở khoảng giây 1,8.
+         dict(k='mo', cuts=[dict(clip='aiv_tay_man_pin', vat=True),
+                            dict(clip='cd_man_pin', at='xem được'),
                             dict(clip='cd_ba_buoc', at='chỉ ba')]),
+         dict(k='chu_ky', head='Một chu kỳ\n[[100%]]',
+              cuts=[dict(clip='cd_vong_pin'),
+                    dict(clip='cd_thanh_100', at='100%')]),
          dict(k='buoc', head='Tình trạng\n[[pin]]',
               cuts=[dict(clip='cd_man_cai_dat'),
                     dict(clip='cd_man_pin_menu', at='Pin'),
-                    dict(clip='cd_man_tinh_trang', at='Tình trạng pin'),
-                    dict(clip='cd_hai_dong_so', at='có số')]),
+                    dict(clip='cd_man_tinh_trang', at='Tình trạng pin')]),
          dict(k='moc', head='1.000 chu kỳ\n[[80%]]',
-              cuts=[dict(clip='cd_vong_pin'),
-                    dict(clip='cd_thanh_100', at='100%'),
-                    dict(clip='aiv_dien_thoai_ban', at='Apple thiết kế'),
-                    dict(clip='cd_moc_1000', at='sau 1.000'),
+              cuts=[dict(clip='aiv_dien_thoai_ban'),
+                    dict(clip='cd_moc_1000', at='còn 80%'),
                     dict(clip='cd_dieu_kien', at='điều kiện')]),
          dict(k='gioi_han', head='iOS 17.4\n[[iPhone 15+]]',
               cuts=[dict(clip='cd_the_ios'),
