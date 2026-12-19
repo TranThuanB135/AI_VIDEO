@@ -118,7 +118,7 @@ nên 3 giây đầu là chỗ phải làm kỹ nhất. Bài ảnh và tin gần 
    luật một phần ba hình tự làm, không `own=True`, không `mockup.py`, không sơ đồ vẽ, không hình AI sinh.
    **Không bao giờ nhờ chủ quay hay chụp gì**: mục tiêu là AI tự dựng trọn video (chốt 13/12/2026).
    **Cảnh có người phải là người thật quay**, không vẽ hoạt hình người (chủ chê, chốt 13/12/2026).
-4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** Không ảnh AI.
+4. **Ảnh thật, giấy phép dùng lại được, có ghi trong `assets/credits.json`.** ~~Không ảnh AI.~~ (Luật này đã bị thay: 17/12/2026 chủ cho dùng hình AI; 19/12/2026 chủ ban hành quy định AI: tìm hình có sẵn trước, AI chỉ khi không có, AI phải ra ảnh thật không 3D không tranh vẽ, Flow tối đa 90 credit mỗi ngày: xem `quy-dinh-ai-hinh-video.md`.)
    Ưu tiên CC0 / phạm vi công cộng. Không dùng ảnh CC BY, BY-SA (video không ghi tên tác giả).
 5. **Ảnh và hình phải khớp câu đang đọc.** Hình chung (tư liệu không phải của đúng sự kiện) chỉ làm phụ — ghi rõ "chung" trong
    `research.md`, đừng viết lời đọc như thể người xem đang nhìn thấy sự kiện thật. (Kính phóng to vẽ `lens=` là cách cũ,

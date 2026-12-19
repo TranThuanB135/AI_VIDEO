@@ -100,7 +100,14 @@ Kỹ thuật hình (3 giây đầu, nhịp cắt 1,5–2 giây, hình chứng mi
 bằng ảnh chính thức, hình AI hay mockup đều được, miễn có chuyển động. Hình AI: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng
 Anh>"` (chưa chạy thử thật), mặc định giống ảnh thật (chỉ cảnh chung), không để chữ trong hình. Giao diện app: `mockup.py`, chữ do bộ dựng chèn.
 
-**Ba cách tạo hình AI, theo thứ tự dùng** (chủ chốt 17/12/2026):
+**QUY ĐỊNH AI HÌNH VÀ VIDEO (chủ ban hành 19/12/2026, thắng mọi chỗ khác nếu mâu thuẫn): đọc `references/quy-dinh-ai-hinh-video.md` TRƯỚC khi lập kế hoạch hình và trước khi tạo bất kỳ hình hay clip AI nào.** Tóm tắt:
+(1) **tìm hình có sẵn trước** (Commons, ảnh chính thức, clip kho có giấy phép), chỉ dùng AI khi không có hình phù hợp, mỗi mục AI ghi `"tim_co_san"`;
+(2) **AI phải tạo ảnh chụp thật, cảnh quay thật, KHÔNG 3D, hoạt hình, tranh vẽ** (mẫu prompt trong tệp quy định);
+(3) **Google Flow tối đa 90 credit mỗi ngày**: kiểm credit còn lại trước khi tạo, clip 3 giây, 360p rồi nâng 720p, model rẻ nhất đủ chất lượng
+(Omni Flash 1.2, bảng credit trong tệp quy định, Claude phải xem lại khi nhà cung cấp đổi giá); hết 90 thì chuyển Gemini Pro (mục 2.2);
+(4) prompt đủ sáu ý (mục đích, bối cảnh, đối tượng và hành động, góc quay, ánh sáng và phong cách, điều cần có và KHÔNG được có), giữ nhất quán giữa các clip, kiểm đầu ra bằng năm câu hỏi, không tạo thử vô ích.
+
+**Ba cách tạo hình AI** (thứ tự cũ 17/12/2026, **đã sửa theo quy định 19/12/2026**: ảnh AI đi Cloudflare, rồi Gemini Pro, rồi Google Flow; clip AI đi Google Flow trước, hết 90 credit thì Gemini Pro; Gemini API trả phí `tao_hinh.py` chỉ khi chủ bật thanh toán):
 1. **Cloudflare, `hinh_ai.py`** trước: FLUX.1 schnell, khoảng 3 giây một ảnh, trong gói miễn phí. Ảnh vuông 1024, chất lượng đủ cho tranh
    phẳng minh họa (đã thử 17/12/2026).
 2. **Gemini app qua Claude in Chrome** khi cần ảnh đẹp hơn hoặc Cloudflare không ra được. Claude Code **tự làm**, không nhờ chủ thao tác tay:

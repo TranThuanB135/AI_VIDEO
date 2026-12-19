@@ -172,7 +172,8 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
   thử lần lượt. Máy này có khóa `Keys/pixabay.txt`; Pexels đang ngừng cấp khóa mới; Commons không cần khóa.
   Khóa không đưa vào git, **không mở, không in ra**. Giấy phép NC/ND bị loại khi tìm; nguồn + giấy phép
   tự ghi vào `assets/credits.json`.
-- Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh.
+- Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh, `aiv_` clip AI.
+- **`"nguon": "gemini"` + `"loai": "clip"` (clip Google Flow, Gemini Pro) và ảnh AI: theo `quy-dinh-ai-hinh-video.md` (19/12/2026)**: ghi `"tim_co_san"` (đã tìm hình có sẵn ở đâu, vì sao không dùng được), `"prompt"` đủ sáu ý và **phong cách ảnh chụp thật, quay thật, không 3D, không hoạt hình, không tranh vẽ**, `"credit_flow"` (ước tính credit của clip: Omni Flash 1.2 360p 3 giây = 3), tải **360p rồi nâng 720p** (không tạo thẳng 720p), tổng `credit_flow` trong ngày **không quá 90**, phần vượt ghi `"nguon_du_phong": "gemini-pro"`.
 
 ```sh
 python tai_nguyen.py ../<ten>              # mục nào có, mục nào thiếu
@@ -216,7 +217,7 @@ Không chớp trắng, không giật zoom. Không phải khai gì trong `script.
 điểm cắt vẫn ở cụm `at`, mỗi hình 1,5–2 giây. Đừng tăng `RL_MO` quá 0,4 giây, hình ngắn sẽ thành nhòe.
 
 
-## 4B. Hình và clip tạo bằng Gemini: bỏ logo bằng cắt khung (chủ đặt 18/12/2026)
+## 4B. Hình và clip tạo bằng Gemini hoặc Flow: bỏ logo bằng cắt khung (chủ đặt 18/12/2026; tạo clip theo quy định 19/12/2026 trong `quy-dinh-ai-hinh-video.md`)
 
 Gemini gắn logo ngôi sao 4 cánh ở **góc dưới bên phải** mỗi hình và clip. Bỏ logo như sau, và **chỉ** như sau:
 

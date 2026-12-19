@@ -94,6 +94,8 @@ Chủ hỏi: AI nào làm hình tốt, rẻ, Claude Code gọi được. Đề x
 Đã làm (17/12/2026): tài khoản Cloudflare, token Workers AI và Account ID trong `Keys/cloudflare.txt` (dòng `Account: ...` và `Token: ...`).
 `hinh_ai.py` đã chạy thử thật: ảnh vuông 1024, khoảng 3 giây một ảnh.
 
+**Quy định AI hình và video của chủ (19/12/2026) thắng đoạn dưới nếu mâu thuẫn: xem `.claude/skills/video-ngan/references/quy-dinh-ai-hinh-video.md`** (hình có sẵn trước; AI phải ra ảnh thật, không 3D, không tranh vẽ; ảnh AI: Cloudflare, rồi Gemini Pro, rồi Google Flow; clip: Google Flow 3 giây, 360p rồi nâng 720p, **tối đa 90 credit mỗi ngày**, hết thì Gemini Pro 10 giây). Đoạn dưới là thứ tự cũ 17/12/2026, giữ để tra cứu.
+
 **Thứ tự dùng:** (1) Cloudflare `hinh_ai.py` trước; (2) **Gemini app qua Claude in Chrome** khi cần ảnh đẹp hơn hoặc Cloudflare không ra
 được: Claude Code trên máy mở `https://gemini.google.com/app` bằng extension Claude in Chrome (Chrome của chủ đã đăng nhập Google), gõ
 mô tả, tải ảnh về `assets/gemini/`, chạy `python tai_nguyen.py ../<chu-de> --tat-ca` để nhập (ghi `ai: true`, nguồn "Gemini app"). Chủ nói gói
