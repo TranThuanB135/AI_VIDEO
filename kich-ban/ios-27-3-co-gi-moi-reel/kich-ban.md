@@ -3,7 +3,7 @@
 Câu hỏi của người xem: Siri AI mới trên iPhone của tôi dùng được tiếng Việt chưa, và iOS 27.3 còn thêm gì?
 Kiểu kết: luu (lời chào có tên Dealy; giữ "Lưu video lại" như hai reel hướng dẫn trước, chủ chọn 19/12/2026)
 Kỹ thuật dùng: 1 (câu hỏi người xem), 4 (bất ngờ ở câu 2–3: có tiếng Việt rồi nhưng chỉ từ iPhone 15 Pro và có giới hạn lượt), 8 (kết theo tình huống)
-Độ dài: 7 câu và câu kết, 99 từ đọc, ước 32,3–34,7 giây (đã cắt từ bản nháp 105 từ, ước 34,1–36,6; số đo thật khi có giọng). Cận trên sát 35 giây: nếu thật vượt thì bỏ cả câu 4 (Tuổi sức khỏe; chủ chưa quyết, xem duyet.md vòng 3) hoặc bỏ "cũng từ 15 Pro" ở câu 4. Đã bỏ "vừa ra" ở câu 2 (vòng 3) để nhường chỗ cho "có thể" ở câu 5 và "khá cao" ở câu 3.
+Độ dài: 7 câu và câu kết, 101 từ đọc, ước 32,9–35,3 giây, khoảng 33,5 giây theo tỉ lệ đo ở reel trước (bản nháp đầu 105 từ, ước 34,1–36,6; số đo thật khi có giọng). Bỏ câu 4: 84 từ, ước 27,7–29,7 giây. Cận trên sát 35 giây: nếu thật vượt thì bỏ cả câu 4 (Tuổi sức khỏe; chủ chưa quyết, xem duyet.md vòng 3) hoặc bỏ "cũng từ 15 Pro" ở câu 4. Đã bỏ "vừa ra" ở câu 2 (vòng 3) để nhường chỗ cho "có thể" ở câu 5 và "khá cao" ở câu 3.
 
 | Câu | Phần | Lời đọc (show) | Giọng |
 |---|---|---|---|
