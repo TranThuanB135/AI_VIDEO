@@ -33,7 +33,7 @@ D:\AI_VIDEO\output\gia-dien-thoai-1983-reel-20261219-ket\
   giong-cau-moi.mp3             giọng câu mới
   title.txt                     chép từ bản gốc, chưa sửa
 Bản gốc (không đổi): D:\AI_VIDEO\output\gia-dien-thoai-1983-reel-20261219\gia-dien-thoai-1983.mp4
-Bản giọng thô của 11max (bộ nhớ engine): xem thư mục tạm của lần dựng; mp3 trên nhánh này là bản đã chỉnh.
+Giọng thô của 11max (chưa chỉnh, đã trả tiền, đừng xóa): D:\AI_VIDEO\gia-dien-thoai-1983-reel\build\tts11max\4db31a164b964c2b4b78e998.mp3 (+ .srt). Mp3 trên nhánh này là bản đã chỉnh.
 
 CHỖ CÒN NGHI, CẦN NGHE/XEM
 - Tôi không nghe được. Whisper small nghe lại ra đúng chữ, riêng "Dealy" nghe ra "Dilly", tức đọc kiểu "đi-li". Nếu chủ muốn đọc khác (ví dụ "Đi-li" hay "Điu-li") thì phải thu lại câu 1, khoảng 125 credit, vẫn trong trần.
