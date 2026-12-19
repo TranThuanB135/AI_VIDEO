@@ -67,8 +67,16 @@ Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎ
 ## Hình
 Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json` và `gemini-prompts.md`: 16 khóa AI cắt từ 4 video Gemini Pro (siri_goc, dt_cac_doi, suc_khoe, dem_cuoi) và 1 clip kho Pixabay (st_dem_choi_mat, id-61298); 0 credit Flow. Đã tìm sẵn trước theo quy định AI: Pixabay đã xem bảng ứng viên cho nói với điện thoại, máy ba camera, đồng hồ thông minh, người nằm giường đêm, đồng hồ đầu giường, nhiều điện thoại (chỉ khóa st_dem_choi_mat khớp). Phải làm khi chủ cho phép: tạo bốn video Gemini Pro, tải clip kho và xem khung, cắt khung bỏ dấu sao, xem từng clip rồi ghi vào đây.
 
+### Kiểm chi tiết bằng AI từng clip (chủ 19/12/2026: hình AI tổng thể ổn, chi tiết chưa giống thật; cách làm ở `gemini-prompts.md` mục D)
+Điền sau khi tạo clip; mỗi khóa một dòng, mỗi ô ghi đạt hoặc không đạt kèm vùng trượt; một ô trượt là cả khóa không đạt, sửa prompt và tạo lại (tối đa 2 lần mỗi video).
+
+| Khóa | Bàn tay (5 ngón, móng, nếp da, cách cầm) | Mặt và tóc (lỗ chân lông, sợi tóc) | Điện thoại, đồng hồ (đúng đời, cạnh thẳng, số ống kính) | Chữ, logo, giao diện | Vải, ánh sáng, bóng đổ | Đầu, giữa, cuối khung | Kết luận |
+|---|---|---|---|---|---|---|---|
+| (chưa có clip nào để kiểm) | | | | | | | |
+
+
 ## Điều kiện trước khi thu giọng (chưa làm, cần chủ cho phép)
 1. Một phiên khác (không phải phiên viết này) đọc lại và ghi dòng người duyệt của chính họ; sửa một chữ thì mã đổi và phải duyệt lại.
 2. Đối chiếu máy thật theo danh sách cuối `research.md` (Siri AI tiếng Việt trên iPhone 15 Pro, Tuổi sức khỏe, mặt Lịch và Thời tiết trên iPhone 11).
-3. Tạo hình bằng Gemini Pro, xem từng clip (không hình nào làm bằng chứng cho giao diện thật).
+3. Tạo hình bằng Gemini Pro, xem từng clip và kiểm chi tiết bằng AI theo bảng ở mục Hình (bàn tay, mặt, điện thoại, chữ, vải và ánh sáng, đồng nhất đầu giữa cuối); clip trượt thì sửa prompt và tạo lại, tối đa 2 lần mỗi video trong ngân sách (hạn mức Gemini Pro chưa biết, dự phòng Flow khoảng 12 credit). Không hình nào làm bằng chứng cho giao diện thật.
 4. Thu giọng 11max Cừu Ngộ Đạo: 99 từ, 446 ký tự, khoảng 513 credit; chỉ sau khi chủ đồng ý.

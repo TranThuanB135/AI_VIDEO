@@ -67,8 +67,16 @@ Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎ
 ## Hình
 Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json` và `gemini-prompts.md`: 14 khóa AI cắt từ 3 video Gemini Pro (dem_giuong, cai_dat_tay, may_cu_moi) và 2 clip kho Pixabay (st_dem_giuong id-233390, st_trang_trang id-3172); 0 credit Flow. Đã tìm sẵn trước theo quy định AI: Pixabay đã xem bảng ứng viên cho lướt điện thoại ban đêm (id-233390, id-61298, id-61704), cuộn trang web, nhiều điện thoại các đời, công tắc (không khóa khớp ngoài hai clip kho). Phải làm khi chủ cho phép: tạo ba video Gemini Pro, tải clip kho và mở khung kiểm không có chữ đọc được, cắt khung bỏ dấu sao, xem từng clip rồi ghi vào đây.
 
+### Kiểm chi tiết bằng AI từng clip (chủ 19/12/2026: hình AI tổng thể ổn, chi tiết chưa giống thật; cách làm ở `gemini-prompts.md` mục D)
+Điền sau khi tạo clip; mỗi khóa một dòng, mỗi ô ghi đạt hoặc không đạt kèm vùng trượt; một ô trượt là cả khóa không đạt, sửa prompt và tạo lại (tối đa 2 lần mỗi video).
+
+| Khóa | Bàn tay (5 ngón, móng, nếp da, cách cầm) | Mặt và tóc (lỗ chân lông, sợi tóc) | Điện thoại, đồng hồ (đúng đời, cạnh thẳng, số ống kính) | Chữ, logo, giao diện | Vải, ánh sáng, bóng đổ | Đầu, giữa, cuối khung | Kết luận |
+|---|---|---|---|---|---|---|---|
+| (chưa có clip nào để kiểm) | | | | | | | |
+
+
 ## Điều kiện trước khi thu giọng (chưa làm, cần chủ cho phép)
 1. Một phiên khác (không phải phiên viết này) đọc lại và ghi dòng người duyệt của chính họ; sửa một chữ thì mã đổi và phải duyệt lại.
 2. Đối chiếu máy thật chạy iOS 27.3 tiếng Việt: đúng các tên "Giao diện", "Ứng dụng", "Safari", "Chế độ tối thích ứng", nút "Bật"; lần đầu vào trang nền sáng có phải chạm "Thử" không; iPhone 11 có mục này không. Sai tên thì sửa lời đọc (mã đổi) trước khi thu giọng.
-3. Tạo hình bằng Gemini Pro, xem từng clip (không hình nào làm bằng chứng cho giao diện thật).
+3. Tạo hình bằng Gemini Pro, xem từng clip và kiểm chi tiết bằng AI theo bảng ở mục Hình (bàn tay, mặt, điện thoại, chữ, vải và ánh sáng, đồng nhất đầu giữa cuối); clip trượt thì sửa prompt và tạo lại, tối đa 2 lần mỗi video trong ngân sách (hạn mức Gemini Pro chưa biết, dự phòng Flow khoảng 12 credit). Không hình nào làm bằng chứng cho giao diện thật.
 4. Thu giọng 11max Cừu Ngộ Đạo: 91 từ, 423 ký tự, khoảng 486 credit; chỉ sau khi chủ đồng ý.
