@@ -30,18 +30,18 @@ conf(kind='short',
      payoff_2s='giây 0-2: người nói với điện thoại, đúng việc câu 1 hỏi (Siri AI dùng bằng tiếng Việt); câu trả lời "Rồi" ở câu 2 (giây 4-6)')
 
 SAY = ('Chào các bạn, <#0.2#> Siri AI mới của iPhone dùng được tiếng Việt chưa? <#0.2#> '
-       'Rồi, <#0.2#> từ iOS hai mươi bảy chấm ba vừa ra. '
-       'Siri AI cần từ iPhone mười lăm Pro trở lên, <#0.2#> mỗi ngày có giới hạn lượt dùng. '
+       'Rồi, <#0.2#> từ iOS hai mươi bảy chấm ba. '
+       'Siri AI cần từ iPhone mười lăm Pro trở lên, <#0.2#> mỗi ngày có giới hạn lượt dùng khá cao. '
        'App Sức khỏe có chỉ số Tuổi sức khỏe, <#0.2#> cũng từ mười lăm Pro, cần Apple Watch. '
-       'Safari tự làm tối trang web không có chế độ tối. '
+       'Safari có thể tự làm tối trang web không có chế độ tối. '
        'Chế độ chờ thêm mặt Lịch và Thời tiết. '
        'iPhone mười một trở lên cài được iOS hai mươi bảy chấm ba.')
 
 SHOW = ('Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa? '
-        'Rồi, từ iOS 27.3 vừa ra. '
-        'Siri AI cần từ iPhone 15 Pro trở lên, mỗi ngày có giới hạn lượt dùng. '
+        'Rồi, từ iOS 27.3. '
+        'Siri AI cần từ iPhone 15 Pro trở lên, mỗi ngày có giới hạn lượt dùng khá cao. '
         'App Sức khỏe có chỉ số Tuổi sức khỏe, cũng từ 15 Pro, cần Apple Watch. '
-        'Safari tự làm tối trang web không có chế độ tối. '
+        'Safari có thể tự làm tối trang web không có chế độ tối. '
         'Chế độ chờ thêm mặt Lịch và Thời tiết. '
         'iPhone 11 trở lên cài được iOS 27.3.')
 

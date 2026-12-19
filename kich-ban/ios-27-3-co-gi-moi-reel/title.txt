@@ -1,5 +1,5 @@
 iOS 27.3 vừa ra: Siri AI dùng được tiếng Việt, kèm 3 thay đổi nữa 📱 #iOS273 #iPhone
 
-Siri AI hỗ trợ tiếng Việt từ iPhone 15 Pro trở lên, mỗi ngày có giới hạn lượt dùng. Kèm theo: chỉ số Tuổi sức khỏe (cần Apple Watch), Safari tự làm tối trang web không có chế độ tối, Chế độ chờ thêm mặt Lịch và Thời tiết. iPhone 11 trở lên cài được iOS 27.3.
+Siri AI hỗ trợ tiếng Việt từ iPhone 15 Pro trở lên, mỗi ngày có giới hạn lượt dùng khá cao. Kèm theo: chỉ số Tuổi sức khỏe (cần Apple Watch), Safari có thể tự làm tối trang web không có chế độ tối, Chế độ chờ thêm mặt Lịch và Thời tiết. iPhone 11 trở lên cài được iOS 27.3.
 
 #CongNghe #Siri

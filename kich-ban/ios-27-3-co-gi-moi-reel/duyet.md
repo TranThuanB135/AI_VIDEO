@@ -1,6 +1,6 @@
 # Duyệt kịch bản: ios-27-3-co-gi-moi-reel (viết và tự duyệt 19/12/2026; hai vòng)
 
-Mã kịch bản: bb384fb317
+Mã kịch bản: 07e706994d
 Ngày: 19/12/2026
 Người duyệt: chưa có phiên duyệt độc lập. Hai vòng dưới đây do phiên viết tự đọc lại (nghỉ rồi đọc như người lạ); skill duyet-kich-ban đòi người duyệt khác người viết, nên bước giọng của `run.py` vẫn bị chặn cho tới khi phiên khác duyệt và ghi dòng người duyệt của họ.
 Kết luận: ĐẠT theo người viết sau hai vòng sửa (mọi lỗi trong bảng "Từng câu" đã sửa; còn các điều kiện ở cuối tệp). Chưa phải kết luận của người duyệt độc lập.
@@ -32,6 +32,20 @@ Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎ
 | 5 | "tự làm tối trang web không có chế độ tối" đủ nghĩa khi chỉ nghe | giữ |
 | cả bài | thứ tự: kết quả mở ở câu 1 và 2, điều kiện ở câu 3 (giây khoảng 8 đến 11), rồi ba mục thêm, rồi lưu ý cài được | giữ; không câu nào bỏ được mà không mất ý |
 
+## Vòng 3: rà lại nội dung (19/12/2026, theo lời chủ "nhớ review lại nội dung"; đọc lại từng câu đối với nguồn trong `research.md`)
+
+| Câu | Điểm | Xử lý |
+|---|---|---|
+| 3 | Apple (N2) ghi "Giới hạn sử dụng Siri AI hằng ngày khá cao."; lời đọc "mỗi ngày có giới hạn lượt dùng" bỏ chữ "khá cao", nghe như lời cảnh báo, lệch ý nguồn | thêm "khá cao" (+2 từ); giọng ghi chú: không đọc như cảnh báo |
+| 5 | Apple (N1 bản tiếng Anh) viết Safari "can automatically apply Dark Mode"; trang hướng dẫn Safari (bản tóm tắt) ghi mặc định tắt, phải bật. "Safari tự làm tối" nghe như tự chạy không cần làm gì | đổi thành "Safari có thể tự làm tối..." (+2 từ); cách bật nằm ở reel Safari |
+| 2 | cần chỗ cho hai sửa trên mà vẫn dưới 35 giây | bỏ "vừa ra" (−2 từ); "vừa ra" vẫn ở tiêu đề và mô tả |
+| 4 | khớp nguồn (tiêu đề mục: N1; Apple Watch: N4); chưa chắc app Sức khỏe thiết kế lại hiện tiếng Việt không | giữ, vẫn cần đối chiếu máy thật; đề xuất bỏ cả câu này đang chờ chủ quyết |
+| 6, 7 | khớp nguồn (N1 bản tiếng Việt; N5 và MacRumors) | giữ |
+
+Nghe một lần (che hình): câu 3 và 5 sau sửa vẫn một ý mỗi câu, không từ chỉ trỏ. Độ dài (cả hai phương án, để chủ quyết câu Tuổi sức khỏe):
+- Giữ câu 4: 101 từ, ước 32,9–35,3 giây (khoảng 33,5 giây); cận trên chạm 35.
+- Bỏ câu 4: 84 từ, ước 27,7–29,7 giây (khoảng 28,2 giây); khi đó đổi tiêu đề "kèm 3 thay đổi nữa" thành "kèm 2 thay đổi nữa", bỏ video `suc_khoe.mp4` (3 khóa), còn 14 hình trong khoảng 28 giây.
+
 ## Cả bài
 1. Câu hỏi của người xem: "Siri AI mới trên iPhone của tôi dùng được tiếng Việt chưa, và bản iOS vừa ra còn thêm gì?" Câu 1 hỏi, câu 2 đáp ngay.
 2. Bất ngờ ở câu 3 (khoảng giây 8 đến 11): có tiếng Việt rồi nhưng Siri AI cần iPhone 15 Pro trở lên và mỗi ngày có giới hạn lượt dùng; và câu 4: Tuổi sức khỏe cần Apple Watch.
@@ -43,7 +57,7 @@ Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎ
 8. Điểm yếu nói thẳng: dạng tin (ít được lưu hơn mẹo); hình AI không phải giao diện thật; 3 mục thêm chỉ nói một vế, người xem không thấy chúng trông ra sao; chưa kiểm trên máy thật (xem Điều kiện).
 
 ## 3 giây đầu
-1. Câu 1 nói: "Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa?" (13 từ, khoảng 4,3 giây đọc cả ngắt); câu 2 "Rồi, từ iOS 27.3 vừa ra." trả lời ngay.
+1. Câu 1 nói: "Chào các bạn, Siri AI mới của iPhone dùng được tiếng Việt chưa?" (13 từ, khoảng 4,3 giây đọc cả ngắt); câu 2 "Rồi, từ iOS 27.3." trả lời ngay.
 2. Chữ trên hình: "Siri AI / tiếng Việt" (4 tiếng) từ khung 0, cộng phụ đề (chính là câu 1). Tắt tiếng vẫn hiểu.
 3. Hình 0,1 s / 1,5 s / 3 s: clip AI người phụ nữ cầm điện thoại nói với nó (màn hình mờ) / cùng người, cận mặt đang lắng nghe (từ "Siri AI", khoảng giây 1) / vẫn cận mặt lắng nghe (hết câu 1 ở khoảng giây 4,3; câu 2 gật đầu). **Chỉ đọc kịch bản, chưa xem hình thật** vì chưa tạo clip.
 4. Nghe và nhìn cùng một ý: câu 1 hỏi về Siri AI tiếng Việt; hình người nói với điện thoại. Hình không cho thấy Siri hiểu tiếng Việt (minh họa).
@@ -54,7 +68,7 @@ Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎ
 
 ## So với số liệu (references/so-lieu-trang.md, bộ số đọc 16/12/2026, chưa quá 14 ngày)
 1. Mở đầu giống bài: hai bài giữ tốt nhất (44%) mở bằng vật thật hoặc cảnh thật đúng đề tài ở 0,1 giây ("Gõ hai cái vào lưng iPhone": tay thật cầm iPhone). Reel này mở bằng clip AI người nói với điện thoại: đúng đề tài nhưng không phải vật thật; **chưa có số cho kiểu mở bằng clip AI**; rủi ro: clip trông giả.
-2. Độ dài: ước 32,3–34,7 giây (bộ B gợi ý 35 đến 45 cho bài giải thích); sát 35, cắt thêm theo ghi chú ở `kich-ban.md` nếu giọng thật dài hơn.
+2. Độ dài: 101 từ, ước 32,9–35,3 giây, khoảng 33,5 giây theo tỉ lệ đo ở reel trước (cận trên vượt 35 một chút); không có câu Tuổi sức khỏe thì 84 từ, ước 27,7–29,7 giây (bộ B gợi ý 35 đến 45 cho bài giải thích). Sát 35: cắt theo ghi chú ở `kich-ban.md` nếu giọng thật dài hơn.
 3. Bất ngờ ở khoảng giây 8 đến 11 (câu 3), trong khoảng 8 đến 12 bộ B gợi ý.
 4. Kết hợp dạng: tin gói lại. Dạng được lưu nhiều nhất là mẹo có bước bấm; reel `safari-toi-trang-web-reel` đi cùng để có dạng đó.
 5. Số đã cũ chưa: bộ A đọc 16/12 (3 ngày). Số 19/12 do phiên gửi chuyển không có trong tệp số liệu nên không trích.
@@ -79,4 +93,4 @@ Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen
 1. Một phiên khác (không phải phiên viết này) đọc lại và ghi dòng người duyệt của chính họ; sửa một chữ thì mã đổi và phải duyệt lại.
 2. Đối chiếu máy thật theo danh sách cuối `research.md` (Siri AI tiếng Việt trên iPhone 15 Pro, Tuổi sức khỏe, mặt Lịch và Thời tiết trên iPhone 11).
 3. Tạo hình bằng Gemini Pro, xem từng clip và kiểm chi tiết bằng AI theo bảng ở mục Hình (bàn tay, mặt, điện thoại, chữ, vải và ánh sáng, đồng nhất đầu giữa cuối); clip trượt thì sửa prompt và tạo lại, tối đa 2 lần mỗi video trong ngân sách (hạn mức Gemini Pro chưa biết, dự phòng Flow khoảng 12 credit). Không hình nào làm bằng chứng cho giao diện thật.
-4. Thu giọng 11max Cừu Ngộ Đạo: 99 từ, 446 ký tự, khoảng 513 credit; chỉ sau khi chủ đồng ý.
+4. Thu giọng 11max Cừu Ngộ Đạo: 101 từ, 454 ký tự, khoảng 522 credit (không có câu Tuổi sức khỏe: khoảng 340 ký tự); chỉ sau khi chủ đồng ý.

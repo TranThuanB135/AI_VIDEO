@@ -32,6 +32,17 @@ Máy kiểm (`check.py`) đã chạy: phần kịch bản không còn mục HỎ
 | 7 | câu cuối trước lời kết nghe như hạ nhiệt | giữ: thật thà về giới hạn quan trọng hơn; nhấn giọng "không phải trang web nào" |
 | cả bài | kết quả (trang tối) không có hình thật, chỉ có mặt người dịu lại | điểm yếu nói thẳng; không có nguồn hình chính thức ảnh trang tối nào dùng được (Apple không đăng clip), không vẽ bằng code, không cần chủ quay |
 
+## Vòng 3: rà lại nội dung (19/12/2026, theo lời chủ "nhớ review lại nội dung"; đọc lại từng câu đối với nguồn trong `research.md`)
+
+| Câu | Điểm | Xử lý |
+|---|---|---|
+| 3 | "Giao diện", "Tối" nguyên văn trang Apple Việt Nam; WebKit blog nói phải đặt giao diện Tối trước | giữ |
+| 4 | "Ứng dụng", "Chế độ tối thích ứng", "Bật" chỉ có ở bản tóm tắt trang hướng dẫn Safari của Apple (mức T-) | giữ, ghi rõ cần đối chiếu máy thật trước khi thu giọng |
+| 5 | WebKit nói lần đầu Safari có thể hiện lời mời "Try" (chưa kiểm trên máy) | giữ lời đọc, chưa hứa "tự tối ngay"; đưa vào danh sách đối chiếu máy thật |
+| 2, 6, 7 | khớp nguồn; câu 7 thật thà về giới hạn (Apple: không chạy mọi trang web) | giữ |
+
+Không sửa chữ nào ở reel này nên mã kịch bản không đổi. Nghe một lần (che hình): ba bước nghe rõ, mỗi bước một câu. Độ dài 91 từ, ước 30,3–32,5 giây (khoảng 30,9 giây).
+
 ## Cả bài
 1. Câu hỏi của người xem: "Ban đêm lướt web trên iPhone bị chói vì nền trắng, làm sao cho dịu mắt?" Câu 1 hỏi, câu 2 hứa ba bước.
 2. Bất ngờ ở câu 2 (khoảng giây 5 đến 8): iOS 27.3 cho Safari tự làm tối cả trang web không có chế độ tối (nhiều người tưởng chế độ tối chỉ đổi giao diện máy).
