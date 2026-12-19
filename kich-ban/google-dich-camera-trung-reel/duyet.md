@@ -146,6 +146,9 @@ Chủ đồng ý (06:57:52Z) để tải 7 clip Pixabay, xem khung, và ghi `flo
 ## Vòng 8: thu giọng và dựng (19/12/2026)
 Chủ đồng ý thu giọng ("Đồng ý thu giọng", 07:51:14Z, khoảng 1.209 credit cho hai reel). Đã thu giọng 11max Cừu Ngộ Đạo: tốn khoảng 580 credit cho reel này. Độ dài thật: 33,3 giây (dưới 35). 24 clip Flow (cắt khung bỏ dấu sao, 1080x1920, tắt tiếng) và 7 clip Pixabay đã vào `assets/clips/`; `check.py` và `fbcheck.py` không còn mục HỎNG. Chưa đăng Facebook. Còn phải tự xem trên điện thoại: không có hình mờ, bật nhãn "Thông tin về AI" khi đăng.
 
+## Vòng 9: bỏ nhãn "Ảnh minh họa" (19/12/2026)
+Chủ thấy chữ "Ảnh minh họa" giữa khung và yêu cầu bỏ khỏi video, cập nhật SKILL không còn nhãn này. Đã bỏ `label='Ảnh minh họa'` ở mọi beat của `script.py` (hàng "Nhãn" ở bảng bên trên không còn hiệu lực), dựng lại bằng giọng đã thu (dùng bộ nhớ giọng, không tốn thêm credit), `check.py` và `fbcheck.py` không còn mục HỎNG. Hình AI chỉ báo bằng nhãn "Thông tin về AI" của Facebook khi đăng. Bản dựng mới giao vào `output/<reel>-20261219-2`; bản cũ còn nhãn giữ nguyên ở `output/<reel>-20261219` (không bị ghi đè).
+
 ## Duyệt độc lập (19/12/2026)
 Theo lời phiên gửi (ghi 07:45Z, sau khi chủ nói "Làm luôn" lúc 07:44:53Z): Claude mây (phiên chat chính, khác phiên viết kịch bản này) đã đọc nguyên văn hai kịch bản lúc 13:55 ngày 19/12/2026; reel này: thấy đạt, không đề nghị sửa. **Tôi (phiên viết) chưa đọc bản duyệt gốc của phiên chat chính; bước này ghi theo lời chuyển.** Kết luận ĐẠT áp dụng cho mã kịch bản ghi ở đầu tệp; sửa chữ nào thì phải duyệt lại.
 

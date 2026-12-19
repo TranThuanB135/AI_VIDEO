@@ -153,6 +153,9 @@ Chủ ban hành "Quy định sử dụng AI trong quy trình sản xuất hình 
 ## Vòng 8: thu giọng và dựng (19/12/2026)
 Chủ đồng ý thu giọng ("Đồng ý thu giọng", 07:51:14Z, khoảng 1.209 credit cho hai reel). Đã thu giọng 11max Cừu Ngộ Đạo: tốn khoảng 629 credit cho reel này. Độ dài thật: 35,3 giây (ước tính khi viết 34,7 đến 37,2; xem thử không tiếng 29,3). **Vượt 35 giây 0,3 giây**; chưa thu lại vì cắt tiếp cần thu lại cả đoạn (khoảng 629 credit) ngoài mức chủ đồng ý. Cách cắt đã ghi: bỏ "Pin" đầu câu 5. 24 clip Flow (cắt khung bỏ dấu sao, 1080x1920, tắt tiếng) và 7 clip Pixabay đã vào `assets/clips/`; `check.py` và `fbcheck.py` không còn mục HỎNG. Chưa đăng Facebook. Còn phải tự xem trên điện thoại: không có hình mờ, bật nhãn "Thông tin về AI" khi đăng.
 
+## Vòng 9: bỏ nhãn "Ảnh minh họa" (19/12/2026)
+Chủ thấy chữ "Ảnh minh họa" giữa khung và yêu cầu bỏ khỏi video, cập nhật SKILL không còn nhãn này. Đã bỏ `label='Ảnh minh họa'` ở mọi beat của `script.py` (hàng "Nhãn" ở bảng bên trên không còn hiệu lực), dựng lại bằng giọng đã thu (dùng bộ nhớ giọng, không tốn thêm credit), `check.py` và `fbcheck.py` không còn mục HỎNG. Hình AI chỉ báo bằng nhãn "Thông tin về AI" của Facebook khi đăng. Bản dựng mới giao vào `output/<reel>-20261219-2`; bản cũ còn nhãn giữ nguyên ở `output/<reel>-20261219` (không bị ghi đè).
+
 ## Duyệt độc lập (19/12/2026)
 Theo lời phiên gửi (ghi 07:45Z, sau khi chủ nói "Làm luôn" lúc 07:44:53Z): Claude mây (phiên chat chính, khác phiên viết kịch bản này) đã đọc nguyên văn hai kịch bản lúc 13:55 ngày 19/12/2026; reel này: đề nghị ba chỗ sửa (câu mở, câu chu kỳ cộng dồn, câu iOS 17.4 và mốc 500); đã áp đủ ở vòng 7 (mã c1ed8eb347). **Tôi (phiên viết) chưa đọc bản duyệt gốc của phiên chat chính; bước này ghi theo lời chuyển.** Kết luận ĐẠT áp dụng cho mã kịch bản ghi ở đầu tệp; sửa chữ nào thì phải duyệt lại.
 

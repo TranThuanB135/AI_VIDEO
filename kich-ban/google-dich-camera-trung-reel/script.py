@@ -2,7 +2,7 @@
 """Video ngắn hướng dẫn: "Chĩa camera dịch chữ nước ngoài sang tiếng Việt" (ví dụ chữ Trung) (mục tiêu 25-35 giây, dọc 9:16).
 Viết 19/12/2026 (chỉ nội dung: CHƯA tạo hình, CHƯA thu giọng). Hai vòng duyệt ở duyet.md.
 Hình: mọi khóa aiv_* trong tai-nguyen.json còn ở trạng thái "chua_tao" (bản 4: toàn bộ clip AI, không hình vẽ bằng code).
-KHÔNG dùng clip AI vẽ chữ Trung: chữ Trung (mẫu 出口) chỉ do engine đè bằng head ở beat "camera", kèm label "Ảnh minh họa".
+KHÔNG dùng clip AI vẽ chữ Trung: chữ Trung (mẫu 出口) chỉ do engine đè bằng head ở beat "camera" (không gắn nhãn "Ảnh minh họa": chủ bỏ 19/12/2026).
 Lời đọc nói "chữ nước ngoài", KHÔNG nói "chữ Trung": chưa có nguồn chính nào đọc được nói cặp Trung -> Việt dùng được bằng camera (research.md giới hạn 1).
 Nếu chủ thử trên máy thật thấy chạy tốt thì đổi lại "chữ Trung" (kịch bản mới phải duyệt lại, mã đổi).
 KHÔNG logo Google: nói tên "Google Dịch" bằng lời, hình dùng biểu tượng chung.
@@ -29,7 +29,7 @@ conf(kind='short',
      ket='luu',
      mo_dau='doan',
      mo_dau_canh='giây 0: clip AI tay thật cầm điện thoại chĩa camera vào hộp hàng (chữ in mờ, không đọc được), màn hình không thấy; '
-                 'chữ to một dòng "Chĩa camera → tiếng Việt" và nhãn "Ảnh minh họa" do engine đè từ khung 0 hết câu 1; phụ đề câu 1 từ khung 0; từ "vào chữ": người giơ điện thoại về phía biển hiệu mờ; từ "ba bước": tay giơ ba ngón.',
+                 'chữ to một dòng "Chĩa camera → tiếng Việt" do engine đè (không có nhãn "Ảnh minh họa": chủ bỏ 19/12/2026) từ khung 0 hết câu 1; phụ đề câu 1 từ khung 0; từ "vào chữ": người giơ điện thoại về phía biển hiệu mờ; từ "ba bước": tay giơ ba ngón.',
      payoff_2s='giây 0-2: chính cảnh chĩa camera điện thoại vào chữ lạ trên hộp hàng; kết quả tiếng Việt do phụ đề và lời đọc nói')
 
 SAY = ('Chào các bạn, <#0.2#> chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, <#0.3#> chỉ ba bước. '
@@ -49,17 +49,17 @@ shot(SAY, show=SHOW,
      beats=[
          # Bản 4 (19/12/2026): TOÀN BỘ hình là clip AI Flow (aiv_*), không hình vẽ bằng code, không chữ Trung trong clip.
          # Chữ (tên nút, mẫu 出口 -> Lối ra, nhãn) do engine đè bằng head/label. Từ 19/12/2026 beat 1 ĐƯỢC có head (chủ "Sửa luật"): chữ to một dòng chứa kết quả từ giây 0.
-         dict(k='mo', head='Chĩa camera → tiếng Việt', label='Ảnh minh họa', cuts=[dict(clip='aiv_tay_chi_camera', vat=True),
+         dict(k='mo', head='Chĩa camera → tiếng Việt', cuts=[dict(clip='aiv_tay_chi_camera', vat=True),
                             dict(clip='aiv_bien_hieu', at='vào chữ'),
                             dict(clip='aiv_ba_ngon_tay', at='chỉ ba')]),
-         dict(k='ngon_ngu', head='Phát hiện\n[[→ Tiếng Việt]]', label='Ảnh minh họa',
+         dict(k='ngon_ngu', head='Phát hiện\n[[→ Tiếng Việt]]',
               cuts=[dict(clip='st_ngon_cai_mo_app'),
                     dict(clip='aiv_cham_o_ngon_ngu', at='Phát hiện'),
                     dict(clip='st_chon_danh_sach', at='Tiếng Việt')]),
-         dict(k='camera', head='出口\n[[→ Lối ra]]', label='Ảnh minh họa',
+         dict(k='camera', head='出口\n[[→ Lối ra]]',
               cuts=[dict(clip='aiv_cham_nut_may_anh'),
                     dict(clip='aiv_chi_hop_hang', at='chĩa')]),
-         dict(k='offline', head='Tải sẵn\n[[không mạng]]', label='Ảnh minh họa',
+         dict(k='offline', head='Tải sẵn\n[[không mạng]]',
               cuts=[dict(clip='st_router', at='Muốn dùng'),
                     dict(clip='st_cham_bo_chon', at='bộ chọn'),
                     dict(clip='aiv_vong_tai_xong', at='rồi tải')]),
