@@ -25,7 +25,7 @@
 |---|---|---|
 | aiv_tay_cam_iphone, aiv_ngon_tay_cham, aiv_ba_ngon_tay, aiv_dien_thoai_sac, aiv_nguoi_dung_may, aiv_mo_cai_dat, aiv_cham_muc_pin, aiv_hien_so_pin, aiv_dien_thoai_ban, aiv_cam_sac_vao, aiv_phong_mat_em, aiv_hai_dien_thoai, aiv_tay_cam_may_cu, aiv_lac_dau, aiv_nguoi_ban_dua_may, aiv_nguoi_mua_cam_may (16 clip AI) | Google Flow, cắt khung bỏ dấu sao, tắt tiếng (quy trình 18/12/2026). **Màn hình điện thoại trong clip luôn mờ, không chữ, không logo, không biểu tượng Apple**; điện thoại mặt lưng trơn. Mọi chữ (tên bước, số, nhãn "Ảnh minh họa") do engine đè bằng `head`/`label` từ beat 2. | chưa tạo; hình AI chỉ minh họa, bật nhãn "Thông tin về AI" khi đăng |
 
-Chữ lớn ở giây 0 ("1.000 chu kỳ / pin còn 80%") **không làm được** trong bản này: `check.py` chặn `head`/`kick`/`label` ở beat 1, và chữ AI vẽ trong clip sai. Beat 1 chỉ có phụ đề. Xem `duyet.md` mục "Luật chặn".
+Chữ to ở giây 0: `head` "1.000 chu kỳ: 80%" của beat 1 và nhãn "Ảnh minh họa" do engine đè. Từ 19/12/2026 chủ đã sửa luật cho phép (trước đó `check.py` chặn `head`/`kick`/`label` ở beat 1); xem `duyet.md`.
 
 ## Bảng từng câu
 

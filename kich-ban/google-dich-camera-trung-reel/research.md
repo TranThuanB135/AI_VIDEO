@@ -25,7 +25,7 @@
 |---|---|---|
 | aiv_tay_chi_camera, aiv_bien_hieu, aiv_ba_ngon_tay, aiv_ngon_cai_mo_app, aiv_cham_o_ngon_ngu, aiv_chon_trong_danh_sach, aiv_cham_nut_may_anh, aiv_chi_hop_hang, aiv_dt_gan_router, aiv_cham_bo_chon, aiv_vong_tai_xong, aiv_ke_thuoc, aiv_hop_do_dien, aiv_nhin_nhan_mo, aiv_nguoi_cam_dt, aiv_nguoi_vay_tay (16 clip AI) | Google Flow, cắt khung bỏ dấu sao, tắt tiếng (quy trình 18/12/2026). **Không chữ Trung, không chữ đọc được, không logo trong clip**; màn hình điện thoại mờ hoặc không thấy. Mọi chữ (tên nút, mẫu 出口 → Lối ra, nhãn "Ảnh minh họa") do engine đè bằng `head`/`label` từ beat 2. | chưa tạo; hình AI chỉ minh họa, bật nhãn "Thông tin về AI" khi đăng |
 
-Chữ lớn ở giây 0 **không làm được** trong bản này: `check.py` chặn `head`/`kick`/`label` ở beat 1. Beat 1 chỉ có phụ đề. Xem `duyet.md` mục "Luật chặn".
+Chữ to ở giây 0: `head` "Chĩa camera → tiếng Việt" của beat 1 và nhãn "Ảnh minh họa" do engine đè. Từ 19/12/2026 chủ đã sửa luật cho phép (trước đó `check.py` chặn `head`/`kick`/`label` ở beat 1); xem `duyet.md`.
 
 ## Bảng từng câu
 

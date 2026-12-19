@@ -1,5 +1,5 @@
 {
- "ghi_chu": "Kế hoạch hình reel iphone-chu-ky-pin (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. Màn hình điện thoại trong clip luôn MỜ, không chữ, không logo; mọi chữ (tên bước, số, nhãn \"Ảnh minh họa\") do engine đè bằng head/label ở beat 2 trở đi. Beat 1 không cho chữ đè (check.py), nên chữ lớn ở giây 0 chỉ còn phụ đề: xem duyet.md mục \"Luật chặn\".",
+ "ghi_chu": "Kế hoạch hình reel iphone-chu-ky-pin (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. Màn hình điện thoại trong clip luôn MỜ, không chữ, không logo; mọi chữ (tên bước, số, nhãn \"Ảnh minh họa\") do engine đè bằng head/label ở beat 2 trở đi. Chữ to một dòng \"1.000 chu kỳ: 80%\" ở beat 1 do engine đè từ giây 0 (luật khung đầu đã sửa 19/12/2026, xem duyet.md).",
  "cau": [
   {
    "y": "Câu 1: iPhone 15 xem được số chu kỳ pin, chỉ ba bước",
@@ -55,7 +55,7 @@
    "loai": "clip",
    "nguon": "gemini",
    "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand holding phone toward camera. first-person close shot of a real adult hand holding a modern smartphone with a plain unbranded back-lit blurred screen turned toward the viewer, soft natural indoor light, slight handheld motion, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
-   "minh_hoa": "tay thật cầm iPhone chĩa màn hình mờ về phía người xem (giây 0; chữ kết quả do engine đè, nhưng beat 1 không cho chữ nên chỉ còn phụ đề)",
+   "minh_hoa": "tay thật cầm iPhone chĩa màn hình mờ về phía người xem (giây 0; chữ to \"1.000 chu kỳ: 80%\" do engine đè)",
    "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
    "video": {
     "tep": "aiv_tay_cam_iphone.mp4",

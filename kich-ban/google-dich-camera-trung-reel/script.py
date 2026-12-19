@@ -29,7 +29,7 @@ conf(kind='short',
      ket='luu',
      mo_dau='doan',
      mo_dau_canh='giây 0: clip AI tay thật cầm điện thoại chĩa camera vào hộp hàng (chữ in mờ, không đọc được), màn hình không thấy; '
-                 'phụ đề câu 1 hiện từ khung 0; từ "vào chữ": người giơ điện thoại về phía biển hiệu mờ; từ "ba bước": tay giơ ba ngón.',
+                 'chữ to một dòng "Chĩa camera → tiếng Việt" và nhãn "Ảnh minh họa" do engine đè từ khung 0 hết câu 1; phụ đề câu 1 từ khung 0; từ "vào chữ": người giơ điện thoại về phía biển hiệu mờ; từ "ba bước": tay giơ ba ngón.',
      payoff_2s='giây 0-2: chính cảnh chĩa camera điện thoại vào chữ lạ trên hộp hàng; kết quả tiếng Việt do phụ đề và lời đọc nói')
 
 SAY = ('Chào các bạn, <#0.2#> chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, <#0.3#> chỉ ba bước. '
@@ -48,8 +48,8 @@ shot(SAY, show=SHOW,
      year_pos=2019,
      beats=[
          # Bản 4 (19/12/2026): TOÀN BỘ hình là clip AI Flow (aiv_*), không hình vẽ bằng code, không chữ Trung trong clip.
-         # Chữ (tên nút, mẫu 出口 -> Lối ra, nhãn) do engine đè bằng head/label từ beat 2. Beat 1 KHÔNG có head/kick/label (check.py): xem duyet.md.
-         dict(k='mo', cuts=[dict(clip='aiv_tay_chi_camera', vat=True),
+         # Chữ (tên nút, mẫu 出口 -> Lối ra, nhãn) do engine đè bằng head/label. Từ 19/12/2026 beat 1 ĐƯỢC có head (chủ "Sửa luật"): chữ to một dòng chứa kết quả từ giây 0.
+         dict(k='mo', head='Chĩa camera → tiếng Việt', label='Ảnh minh họa', cuts=[dict(clip='aiv_tay_chi_camera', vat=True),
                             dict(clip='aiv_bien_hieu', at='vào chữ'),
                             dict(clip='aiv_ba_ngon_tay', at='chỉ ba')]),
          dict(k='ngon_ngu', head='Phát hiện\n[[→ Tiếng Việt]]', label='Ảnh minh họa',

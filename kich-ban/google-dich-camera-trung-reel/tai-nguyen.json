@@ -1,5 +1,5 @@
 {
- "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. KHÔNG chữ Trung, KHÔNG chữ đọc được, KHÔNG logo trong clip; màn hình điện thoại mờ. Mọi chữ (tên nút, mẫu 出口 → Lối ra, nhãn \"Ảnh minh họa\") do engine đè bằng head/label từ beat 2. Beat 1 không cho chữ đè (check.py): xem duyet.md mục \"Luật chặn\".",
+ "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. KHÔNG chữ Trung, KHÔNG chữ đọc được, KHÔNG logo trong clip; màn hình điện thoại mờ. Mọi chữ (tên nút, mẫu 出口 → Lối ra, nhãn \"Ảnh minh họa\") do engine đè bằng head/label từ beat 2. Chữ to một dòng \"Chĩa camera → tiếng Việt\" ở beat 1 do engine đè từ giây 0 (luật khung đầu đã sửa 19/12/2026, xem duyet.md).",
  "cau": [
   {
    "y": "Câu 1: chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước",
@@ -55,7 +55,7 @@
    "loai": "clip",
    "nguon": "gemini",
    "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand pointing phone camera at a box. first-person shot of a real adult hand holding a modern smartphone with plain back, pointing its camera at a cardboard product box whose printing is blurred and unreadable, soft daylight, slight push-in, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
-   "minh_hoa": "tay thật cầm điện thoại chĩa camera vào hộp hàng (giây 0)",
+   "minh_hoa": "tay thật cầm điện thoại chĩa camera vào hộp hàng (giây 0; chữ to \"Chĩa camera → tiếng Việt\" do engine đè)",
    "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
    "video": {
     "tep": "aiv_tay_chi_camera.mp4",

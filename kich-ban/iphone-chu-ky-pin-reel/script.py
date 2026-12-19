@@ -27,7 +27,7 @@ conf(kind='short',
      ket='luu',
      mo_dau='doan',
      mo_dau_canh='giây 0: clip AI tay thật cầm iPhone chĩa màn hình MỜ (không chữ, không logo) về phía người xem, có chuyển động tay; '
-                 'phụ đề câu 1 hiện từ khung 0; từ "xem được": ngón tay chạm màn hình; từ "ba bước": tay giơ ba ngón.',
+                 'chữ to một dòng "1.000 chu kỳ: 80%" (số Apple thiết kế) và nhãn "Ảnh minh họa" do engine đè từ khung 0 hết câu 1; phụ đề câu 1 từ khung 0; từ "xem được": ngón tay chạm màn hình; từ "ba bước": tay giơ ba ngón.',
      payoff_2s='giây 0-2: tay cầm iPhone chạm màn hình, đúng việc câu 1 nói (xem số chu kỳ trên iPhone); số cụ thể do phụ đề và lời đọc nói')
 
 SAY = ('Chào các bạn, <#0.2#> iPhone mười lăm xem được số chu kỳ pin, <#0.2#> chỉ ba bước. '
@@ -46,8 +46,8 @@ shot(SAY, show=SHOW,
      year_pos=2024,
      beats=[
          # Bản 4 (19/12/2026): TOÀN BỘ hình là clip AI Flow (aiv_*), không hình vẽ bằng code. Màn hình điện thoại trong clip mờ, không chữ.
-         # Chữ (tên bước, số, nhãn) do engine đè bằng head/label từ beat 2. Beat 1 KHÔNG có head/kick/label (check.py): chữ lớn giây 0 bị chặn, xem duyet.md.
-         dict(k='mo', cuts=[dict(clip='aiv_tay_cam_iphone', vat=True),
+         # Chữ (tên bước, số, nhãn) do engine đè bằng head/label. Từ 19/12/2026 beat 1 ĐƯỢC có head (chủ "Sửa luật"): chữ to một dòng chứa số từ giây 0.
+         dict(k='mo', head='1.000 chu kỳ: 80%', label='Ảnh minh họa', cuts=[dict(clip='aiv_tay_cam_iphone', vat=True),
                             dict(clip='aiv_ngon_tay_cham', at='xem được'),
                             dict(clip='aiv_ba_ngon_tay', at='chỉ ba')]),
          dict(k='chu_ky', head='Một chu kỳ\n[[100%]]', label='Ảnh minh họa',
@@ -57,7 +57,7 @@ shot(SAY, show=SHOW,
               cuts=[dict(clip='aiv_mo_cai_dat'),
                     dict(clip='aiv_cham_muc_pin', at='Pin'),
                     dict(clip='aiv_hien_so_pin', at='Tình trạng pin')]),
-         dict(k='moc', head='1.000 chu kỳ\n[[80%]]', label='Ảnh minh họa',
+         dict(k='moc', head='Pin còn\n[[80%]]', label='Ảnh minh họa',
               cuts=[dict(clip='aiv_dien_thoai_ban'),
                     dict(clip='aiv_cam_sac_vao', at='còn 80%'),
                     dict(clip='aiv_phong_mat_em', at='điều kiện')]),
