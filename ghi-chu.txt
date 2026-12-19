@@ -22,7 +22,7 @@ Số dư 11max: 869.283 credit (đo trước và sau đều bằng nhau).
 KIỂM CÁCH ĐỌC
 Tôi không nghe được âm thanh. Cách kiểm: cho Whisper (cỡ small, chạy trên máy) nghe lại hai đoạn thô và so với lời đọc. Đây chỉ là chỉ dẫn, không thay được tai người.
 - Motorola: Whisper nghe ra "Motorola". Ổn.
-- DynaTAC: Whisper nghe ra "DINATAC" ở cả 5 lần, tức đọc kiểu "đi-na-tắc". Nghi nhẹ: người Việt cũng hay đọc "đai-na-tắc". Không có căn cứ chắc chắn là sai nên không thu lại.
+- DynaTAC: Whisper nghe ra "DINATAC" ở cả 4 lần nó xuất hiện, tức đọc kiểu "đi-na-tắc". Nghi nhẹ: người Việt cũng hay đọc "đai-na-tắc". Không có căn cứ chắc chắn là sai nên không thu lại.
 - Yugo: Whisper nghe ra "UGO", tức đọc gần "u-gô" / "i-u-gô". Nghi nhẹ, không chắc chắn sai, không thu lại.
 - iPhone 18 Pro (viết "iPhone mười tám Pro"): Whisper nghe ra "iPhone 18 Pro", cả hai lần. Ổn.
 - 3.995, 3.990, 12.000 (viết "ba nghìn chín trăm chín mươi lăm", "ba nghìn chín trăm chín mươi", "mười hai nghìn"): Whisper nghe lại đúng $3,995, $3,990, $12,000. Ổn.
