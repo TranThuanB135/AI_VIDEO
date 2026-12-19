@@ -19,25 +19,24 @@
 7. **Góc "hàng Trung Quốc bán nhiều ở Việt Nam"** là giả định của người viết (K).
 8. Mẫu 出口 thành "Lối ra" trong hình vẽ code chỉ để minh họa giao diện, **không** phải kết quả thật của Google; nhãn "Ảnh minh họa" bắt buộc.
 
-## Mục "Hình" (chủ không quay, không chụp; chưa tạo hình)
+## Mục "Hình" (bản 4, 19/12/2026: toàn bộ clip AI, không hình vẽ bằng code; chưa tạo clip)
 
 | Hình (khóa) | Nguồn | Trạng thái |
 |---|---|---|
-| cd_man_dich, cd_ba_buoc, cd_man_mo_dich, cd_o_phat_hien, cd_o_tieng_viet, cd_nut_may_anh, cd_tai_ngon_ngu, cd_bo_chon_ngon_ngu, cd_canh_bao, cd_nut_luu (10 hình code) | hình vẽ bằng code: giao diện app dịch **vẽ lại**, không logo Google, không biểu tượng thật, nhãn "Ảnh minh họa". Chữ Trung chỉ nằm ở đây, dùng phông CJK thật, câu mẫu ngắn (出口 thành "Lối ra"). | chưa tạo |
-| aiv_tay_man_dich, aiv_chi_hop_hang, aiv_ke_thuoc, aiv_hop_do_dien, aiv_nguoi_cam_dt (5 clip AI) | Google Flow, cắt khung bỏ dấu sao, tắt tiếng (quy trình 18/12/2026); **không chữ đọc được, không chữ Trung, không logo**; điện thoại mặt lưng trơn hoặc màn hình trống. aiv_tay_man_dich: tay thật cầm điện thoại chĩa màn hình trống về phía người xem; màn hình vẽ code dịch camera **lồng vào** khi dựng | chưa tạo; hình AI chỉ minh họa, bật nhãn "Thông tin về AI" khi đăng |
+| aiv_tay_chi_camera, aiv_bien_hieu, aiv_ba_ngon_tay, aiv_ngon_cai_mo_app, aiv_cham_o_ngon_ngu, aiv_chon_trong_danh_sach, aiv_cham_nut_may_anh, aiv_chi_hop_hang, aiv_dt_gan_router, aiv_cham_bo_chon, aiv_vong_tai_xong, aiv_ke_thuoc, aiv_hop_do_dien, aiv_nhin_nhan_mo, aiv_nguoi_cam_dt, aiv_nguoi_vay_tay (16 clip AI) | Google Flow, cắt khung bỏ dấu sao, tắt tiếng (quy trình 18/12/2026). **Không chữ Trung, không chữ đọc được, không logo trong clip**; màn hình điện thoại mờ hoặc không thấy. Mọi chữ (tên nút, mẫu 出口 → Lối ra, nhãn "Ảnh minh họa") do engine đè bằng `head`/`label` từ beat 2. | chưa tạo; hình AI chỉ minh họa, bật nhãn "Thông tin về AI" khi đăng |
 
-Chữ lớn ở 3 giây đầu ("Chĩa camera / ra tiếng Việt") nằm **trong** hình aiv_tay_man_dich và cd_man_dich, không phải `head`/`kick` của engine (check.py chặn chữ tiêu đề ở beat 1).
+Chữ lớn ở giây 0 **không làm được** trong bản này: `check.py` chặn `head`/`kick`/`label` ở beat 1. Beat 1 chỉ có phụ đề. Xem `duyet.md` mục "Luật chặn".
 
 ## Bảng từng câu
 
 | Câu | Lời đọc (show) | Mức | Nguồn chính | Hình chứng minh điều gì | Kết luận hình |
 |---|---|---|---|---|---|
-| 1 | Chào các bạn, chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước. | T (chĩa camera, bản dịch hiện ngay); cặp Trung → Việt cố ý không nói (giới hạn 1) | N1 | cd_man_dich (màn dịch camera vẽ code + chữ lớn), aiv_tay_man_dich, cd_man_dich, cd_ba_buoc | chung (minh họa, không chứng minh gì thêm) |
-| 2 | Mở Google Dịch, chọn Phát hiện ngôn ngữ, rồi chọn Tiếng Việt. | T (chọn ngôn ngữ nguồn hoặc Phát hiện, ngôn ngữ đích); T- (tên nút tiếng Việt) | N1 | cd_man_mo_dich, cd_o_phat_hien, cd_o_tieng_viet | chung (minh họa, không chứng minh gì thêm) |
-| 3 | Bấm Máy ảnh, chĩa vào chữ, bản dịch hiện ngay. | T | N1 | cd_nut_may_anh, aiv_chi_hop_hang | chung (minh họa, không chứng minh gì thêm) |
-| 4 | Muốn dùng không mạng, lúc còn mạng hãy bấm Máy ảnh, bộ chọn ngôn ngữ, rồi tải ngôn ngữ cần dịch. | T (tải ngôn ngữ cần dịch để dùng dịch camera không mạng); S (lúc còn mạng) | N1 | cd_tai_ngon_ngu, cd_bo_chon_ngon_ngu | chung (minh họa, không chứng minh gì thêm) |
-| 5 | Chữ nhỏ, mờ có thể dịch sai: thuốc, mỹ phẩm, đồ điện đừng chỉ tin bản dịch máy. | T (chữ nhỏ, mờ, cách điệu có thể sai); K (thuốc, mỹ phẩm, đồ điện) | N1; lời khuyên Dealy | aiv_ke_thuoc, aiv_hop_do_dien, cd_canh_bao | chung (minh họa, không chứng minh gì thêm) |
-| 6 | Lưu video lại, Dealy hẹn gặp lại các bạn. | K | không nêu dữ kiện | aiv_nguoi_cam_dt, cd_nut_luu | chung (minh họa, không chứng minh gì thêm) |
+| 1 | Chào các bạn, chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước. | T (chĩa camera, bản dịch hiện ngay); cặp Trung → Việt cố ý không nói (giới hạn 1) | N1 | aiv_tay_chi_camera (tay chĩa camera vào hộp hàng), aiv_bien_hieu (giơ điện thoại về biển hiệu mờ), aiv_ba_ngon_tay (ba ngón = ba bước) | chung (minh họa) |
+| 2 | Mở Google Dịch, chọn Phát hiện ngôn ngữ, rồi chọn Tiếng Việt. | T (chọn ngôn ngữ nguồn hoặc Phát hiện, ngôn ngữ đích); T- (tên nút tiếng Việt) | N1 | aiv_ngon_cai_mo_app (mở app, biểu tượng mờ), aiv_cham_o_ngon_ngu (chạm thanh ngôn ngữ), aiv_chon_trong_danh_sach (chọn một mục); tên nút do `head` "Phát hiện → Tiếng Việt" đè | chung (minh họa, không phải giao diện thật) |
+| 3 | Bấm Máy ảnh, chĩa vào chữ, bản dịch hiện ngay. | T | N1 | aiv_cham_nut_may_anh (bấm nút máy ảnh), aiv_chi_hop_hang (chĩa vào hàng trên kệ); bản dịch mẫu "出口 → Lối ra" do `head` đè, chỉ để minh họa | chung (minh họa) |
+| 4 | Muốn dùng không mạng, lúc còn mạng hãy bấm Máy ảnh, bộ chọn ngôn ngữ, rồi tải ngôn ngữ cần dịch. | T (tải ngôn ngữ cần dịch để dùng dịch camera không mạng); S (lúc còn mạng) | N1 | aiv_dt_gan_router (cầm điện thoại cạnh bộ phát wifi = lúc còn mạng), aiv_cham_bo_chon (cuộn bộ chọn), aiv_vong_tai_xong (vòng tải xong, không chữ) | chung (minh họa) |
+| 5 | Chữ nhỏ, mờ có thể dịch sai: thuốc, mỹ phẩm, đồ điện đừng chỉ tin bản dịch máy. | T (chữ nhỏ, mờ, cách điệu có thể sai); K (thuốc, mỹ phẩm, đồ điện) | N1; lời khuyên Dealy | aiv_ke_thuoc (kệ thuốc), aiv_hop_do_dien (hộp đồ điện), aiv_nhin_nhan_mo (người nheo mắt nhìn nhãn mờ) | chung (minh họa) |
+| 6 | Lưu video lại, Dealy hẹn gặp lại các bạn. | K | không nêu dữ kiện | aiv_nguoi_cam_dt, aiv_nguoi_vay_tay | chung (minh họa) |
 
 ## Đã có ai làm (không kiểm được video)
 Thế Giới Di Động (bài dịch tiếng Trung bằng hình ảnh), Tinhte (chủ đề 2019): chỉ thấy tiêu đề trong kết quả tìm, chưa đọc. Không tìm video Facebook, YouTube, TikTok được từ máy này.

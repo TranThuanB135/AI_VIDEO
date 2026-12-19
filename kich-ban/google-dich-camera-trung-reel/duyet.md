@@ -1,12 +1,12 @@
-# Duyệt kịch bản: google-dich-camera-trung-reel (viết và duyệt 19/12/2026; bản 3 sau số liệu Facebook 19/12)
+# Duyệt kịch bản: google-dich-camera-trung-reel (viết và duyệt 19/12/2026; bản 4: toàn bộ clip AI)
 
 Mã kịch bản: b302de0077
 Ngày duyệt: 19/12/2026
 Người duyệt: Claude Code, **cùng phiên với người viết** (ba vòng đọc riêng, nhưng không phải phiên khác; độc lập thấp). Chưa có Claude mây duyệt: `run.py` sẽ chặn bước giọng cho tới khi có dòng "Người duyệt: Claude mây" từ một phiên khác.
 
-Kết luận: ĐẠT, kèm điều kiện trước khi tạo hình (mục "Điều kiện" cuối tệp). Chủ nên nghe và xem bản giao.
+Kết luận: ĐẠT, kèm điều kiện trước khi tạo clip, và **một luật cần chủ quyết (chữ lớn từ giây 0 bị `check.py` chặn)** (mục "Điều kiện" cuối tệp). Chủ nên nghe và xem bản giao.
 
-Máy kiểm (`check.py`: short_rules, bait_rules, goi_y_rules, giong_rules, de_tai_rules, quydinh) đã chạy lên bản 3: phần kịch bản không còn mục HỎNG. Chỉ còn LƯU Ý: câu 1 đến 5 chỉ có hình chung (giao diện vẽ lại, hình AI minh họa; không có ảnh chính thức nào dùng được).
+Máy kiểm (`check.py`: short_rules, bait_rules, goi_y_rules, giong_rules, de_tai_rules, quydinh) đã chạy lên bản 3: phần kịch bản không còn mục HỎNG. Chỉ còn LƯU Ý: câu 1 đến 5 chỉ có hình chung (hình AI minh họa; không có ảnh chính thức nào dùng được), kế hoạch 16 hình (nên ~18). Ba mục HỎNG còn lại đều là "chưa có clip" (đúng vì chưa tạo clip).
 
 ## Vòng 3: sửa theo số liệu Facebook 19/12 (bản 3)
 
@@ -21,10 +21,29 @@ Số liệu Facebook đọc ngày 19/12/2026, **do phiên gửi chuyển lại**
 | Việc cần sửa | Đã làm |
 |---|---|
 | Cắt dưới 35 giây | bỏ câu "Muốn giữ lại để đọc, bấm nút chụp" (câu mỏng nhất, đã ghi ở vòng 2): còn 87 từ đọc, ước **30,2 đến 32,2 giây** (bản 2: 32,7 đến 35); số đo thật khi có giọng |
-| Khung mở đầu: tay thật cầm điện thoại, màn hình vẽ code lồng vào, chữ lớn có kết quả từ giây 0 | cảnh đầu là clip AI tay cầm điện thoại chĩa màn hình về người xem; màn dịch camera vẽ code lồng vào; chữ lớn "Chĩa camera / ra tiếng Việt" từ khung 0 giữ hết giây 3; cut 2 (khoảng giây 1,5) là màn vẽ code phóng to cùng chữ lớn |
+| Khung mở đầu: tay thật cầm điện thoại, màn hình vẽ code lồng vào, chữ lớn có kết quả từ giây 0 | (bản 3, **đã thay ở vòng 4**: bỏ hình vẽ code và chữ lớn giây 0, xem "Luật chặn") cảnh đầu là clip AI tay cầm điện thoại chĩa màn hình về người xem; màn dịch camera vẽ code lồng vào; chữ lớn "Chĩa camera / ra tiếng Việt" từ khung 0 giữ hết giây 3; cut 2 (khoảng giây 1,5) là màn vẽ code phóng to cùng chữ lớn |
 | Giữ câu kết "Lưu video lại" | giữ nguyên, ghi `ket='luu'` |
 | Meta AI khuyên "1 mẹo + 1 cách kiểm tra" | bài còn 3 phần (mẹo camera, tải để dùng không mạng, cảnh báo): đã bỏ phần giữ hình; phần không mạng và phần cảnh báo giữ lại vì là điều người xem dễ gặp; nói thẳng ở "Điểm yếu" |
 | Việc nhắc riêng reel A: đưa bất ngờ lên sớm | reel B có bất ngờ ở câu 3 (bản dịch hiện ngay), câu 3 bắt đầu khoảng giây 8 đến 9, "hiện ngay" khoảng giây 10 đến 11: sát giây 10, chưa trước; giữ vì câu 2 là bước bắt buộc |
+
+## Vòng 4: chuyển toàn bộ hình sang clip AI (19/12/2026, theo ý chủ)
+
+Chủ nói (qua phiên gửi, lời nguyên văn của chủ): "chỗ này vẫn còn, tôi chưa hiểu nguyên nhân vì sao SKILL lại sai step này, mong muốn chuyển qua AI làm hết". Chủ chỉ vào mục hình trong `de-tai.md` còn nêu hình vẽ bằng code.
+
+**Nguyên nhân skill báo sai bước này (đây là lỗi của người viết, không phải của skill):** kế hoạch bản 2 và 3 dùng 10 đến 13 hình vẽ bằng code mỗi reel. Skill `video-ngan` mục 5 và `nguon_hinh.py` giới hạn hình vẽ bằng code tối đa 1 đến 2 cảnh mỗi video (chủ chốt 17/12/2026 chiều; reel ChatGPT 17/12 làm 15 cảnh vẽ code bị chê "máy làm"), và luật 18/12/2026 không cho hình chủ yếu là chữ làm hình chính. Hai mục còn khai thiếu "canh" (tên cảnh trong `doc/canh/*.py`), `check.py` sẽ báo HỎNG tới khi viết cảnh. Tôi đã chọn hướng vẽ code vì skill cho mockup giao diện app, nhưng làm quá hạn mức.
+
+**Đã làm:** bỏ toàn bộ khóa `cd_*`; mỗi reel 16 clip AI Google Flow (khóa `aiv_*`, khai theo mẫu `modem-quay-so-reel`: `loai: clip`, `nguon: gemini`, `video: {tep, tu, den}`); `script.py` và `tai-nguyen.json` viết lại; lời đọc không đổi (mã kịch bản không đổi). Màn hình điện thoại trong clip luôn mờ hoặc không thấy, không chữ, không logo. Chữ (tên bước, số, nhãn "Ảnh minh họa") do engine đè bằng `head` và `label` từ beat 2.
+
+## Luật chặn (không tự sửa skill hay `check.py`; báo lại để chủ quyết)
+
+| Yêu cầu | Luật chặn | Vì sao | Cách tôi xử lý |
+|---|---|---|---|
+| Chữ lớn có kết quả hiện từ giây 0 (đè lên clip) | `check.py` (`short_rules`): "khung đầu không có chữ tiêu đề (beat 1 không head/kick/label)"; ghi chú trong `docfilm.py`: "Beat đầu không có head/kick/label: khung đầu là hành động, không chữ tiêu đề" | luật của chủ về khung đầu (hành động, không tiêu đề); engine không có lớp chữ nào khác ngoài `head`/`kick`/`label` | bỏ chữ lớn ở beat 1; giây 0 chỉ có phụ đề (phụ đề chính là câu 1). Chữ lớn bắt đầu từ beat 2 (khoảng giây 4 đến 5). **Nếu chủ muốn chữ lớn từ giây 0, cần sửa luật này trong `check.py` và `docfilm.py`**; tôi không tự sửa. |
+| Chữ lớn "có kết quả" cho người tắt tiếng | cùng luật trên; thêm: số trên máy người xem không có, số duy nhất có là số Apple | reel A: "1.000 chu kỳ / pin còn 80%" là mốc thiết kế của Apple, không phải kết quả của người xem | giữ làm `head` ở beat 4 ("1.000 chu kỳ / 80%") |
+| Giao diện app (Cài đặt, Pin, Tình trạng pin, Google Dịch) bằng clip AI | `SKILL.md` mục 4 và `luat-chu-chot.md` (17/12/2026): không dùng hình AI giả làm giao diện app có thật; giao diện đúng từng bước nên là ảnh trang trợ giúp hoặc mockup vẽ bằng code | AI vẽ sai chữ và logo; người xem có thể tưởng đó là màn hình thật | clip AI chỉ quay tay và điện thoại với màn hình mờ; tên bước nằm ở chữ đè. `check.py` chỉ nhắc LƯU Ý ("hình chỉ minh họa"), không chặn. Người duyệt xem từng clip khi có. |
+| Nhãn "Ảnh minh họa" | `check.py` không chặn `label` ở beat 2 trở đi; **beat 1 cấm** | nhãn là `label` của beat | gắn `label='Ảnh minh họa'` ở beat 2 đến 5 (reel A) và 2 đến 4 (reel B); beat 1, beat cảnh báo (reel B) và câu kết không có nhãn. Chưa kiểm được cách nhãn đè lên tiêu đề khi dựng (chưa có clip). |
+| Chữ Trung → tiếng Việt đè lên clip | engine chỉ có `head` theo beat (không theo từng cắt) | chữ đè đứng suốt câu | mẫu "出口 → Lối ra" làm `head` của beat 3 (reel B), kèm nhãn "Ảnh minh họa"; không phải kết quả thật của Google; cặp Trung → Việt vẫn chưa kiểm (Điều kiện 1) |
+| Nhịp và số hình | `nguon_hinh.py` LƯU Ý: 16 hình, nên ~18 | reel ~31 giây | không chặn; có thể thêm 2 clip nếu chủ muốn nhịp dày hơn |
 
 ## (Lịch sử) Vòng 1 và 2, viết trên bản 1 và bản 2 của kịch bản; câu số trong hai bảng này theo các bản cũ
 
@@ -69,16 +88,16 @@ Bản nháp 1 có 7 câu, khoảng 113 từ đọc, ước 40 giây. Lỗi tìm 
 
 ## 3 giây đầu
 1. Câu 1 nói: "Chào các bạn, chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước." (17 từ, khoảng 5 giây đọc cả ngắt).
-2. Chữ trên hình: "Chĩa camera / ra tiếng Việt", chữ lớn nằm trong hình, từ khung 0 đến hết giây 3; tối đa bốn chữ mỗi dòng; tắt tiếng vẫn hiểu kết quả là ra tiếng Việt. Engine không cho `head`/`kick` ở beat 1 nên chữ nằm trong hình.
-3. Hình 0,1 s / 1,5 s / 3 s: clip AI tay cầm điện thoại chĩa màn hình về người xem, màn dịch camera vẽ code lồng vào / màn vẽ code phóng to cùng chữ lớn (máy tính hình 2 bắt đầu khoảng giây 1,5) / hình ba bước (từ "chỉ ba bước"). **Chỉ đọc kịch bản, chưa xem hình thật** vì chưa tạo hình.
-4. Nghe và nhìn cùng một ý: câu 1 nói chĩa camera vào chữ, hình là chính cảnh đó.
+2. Chữ trên hình: **chỉ có phụ đề** (chính là câu 1); **chữ lớn từ giây 0 không có** vì `check.py` chặn (xem "Luật chặn"). Tắt tiếng vẫn đọc được câu 1 bằng phụ đề.
+3. Hình 0,1 s / 1,5 s / 3 s: clip AI tay thật cầm điện thoại chĩa camera vào hộp hàng (chữ in mờ) / (từ "vào chữ", khoảng giây 1,5) người giơ điện thoại về biển hiệu mờ / (từ "chỉ ba") tay giơ ba ngón. **Chỉ đọc kịch bản, chưa xem hình thật** vì chưa tạo clip.
+4. Nghe và nhìn cùng một ý: câu 1 nói chĩa camera vào chữ, hình là chính cảnh đó; không thấy bản dịch tiếng Việt trên màn hình (màn hình không thấy, bản dịch chỉ có ở chữ đè từ beat 3).
 5. Câu 1 bắt đầu bằng lời chào: "Chào các bạn, chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước."
 
 ## Đọc như người chỉ nghe (mục 5A)
 Đã che hình, đọc riêng từng câu (5 câu và câu kết): không câu nào phải nhìn hình mới hiểu. Từ chỉ trỏ mơ hồ: đã soát "này", "đó", "vậy", "ở đây", không còn từ nào. Có hai tên nút người nghe chỉ nghe sẽ thấy lạ ("Phát hiện ngôn ngữ", "bộ chọn ngôn ngữ") nhưng đó là tên nút thật; hình nêu rõ chỗ bấm.
 
 ## So với số liệu (số 19/12 do phiên gửi chuyển; số 16/12 trong `so-lieu-trang.md`, đã cũ)
-1. Mở đầu: giống phần A: tay cầm điện thoại (AI) cộng chữ lớn từ khung 0, đúng khuyến nghị Meta AI; **chưa có số cho kiểu mở này với clip AI**; rủi ro clip AI trông giả.
+1. Mở đầu: giống phần A: tay cầm điện thoại (AI) và phụ đề từ khung 0 (chữ lớn từ khung 0 bị `check.py` chặn, xem "Luật chặn"), đúng một nửa khuyến nghị Meta AI; **chưa có số cho kiểu mở này với clip AI**; rủi ro clip AI trông giả.
 2. Độ dài: ước 30,2 đến 32,2 giây, nằm trong 25 đến 35 giây Meta AI khuyên.
 3. Bất ngờ ở khoảng giây 8 đến 11 (câu 3), sau chỗ người xem hay bỏ (giây 4 đến 5): câu 1 và câu 2 phải giữ được người xem; câu 2 là bước bắt buộc nên khó kéo bất ngờ lên sớm hơn.
 4. Kết hợp dạng: mẹo có các bước bấm rõ; nhưng ba phần thay vì "1 mẹo + 1 cách kiểm tra".
@@ -94,13 +113,14 @@ Bản nháp 1 có 7 câu, khoảng 113 từ đọc, ước 40 giây. Lỗi tìm 
 | 5 | "thuốc, mỹ phẩm, đồ điện" là lời khuyên của Dealy, không phải của Google | giữ như lời khuyên (mức K); không nói Google cảnh báo |
 
 ## Hình
-Chưa có hình nào (CHƯA tạo hình theo chỉ thị). Kế hoạch ở `tai-nguyen.json`: 10 hình code, 5 clip AI Flow (tay cầm điện thoại ở khung mở, chĩa vào hàng, kệ thuốc, hộp đồ điện, người cầm điện thoại). Phải làm: không logo Google, nhãn "Ảnh minh họa", **clip AI không có chữ Trung hay chữ đọc được** (chữ AI vẽ sai); chữ Trung chỉ trong hình vẽ code, bằng phông CJK thật, mẫu 出口 thành "Lối ra" chỉ để minh họa (không phải kết quả thật của Google). Clip Flow cắt khung bỏ dấu sao rồi mở xem từng clip. Khi đăng bật nhãn "Thông tin về AI".
+Chưa có clip nào (CHƯA tạo theo chỉ thị). Kế hoạch ở `tai-nguyen.json`: 16 clip AI Google Flow, **không hình vẽ bằng code**. Phải làm: cắt khung bỏ dấu sao rồi mở xem từng clip (**không chữ Trung, không chữ đọc được, không logo**; chữ AI vẽ sai); màn hình điện thoại mờ hoặc không thấy; ghi kết quả xem từng clip vào `duyet.md`. Chữ Trung duy nhất là mẫu 出口 do engine đè (`head` beat 3), kèm nhãn "Ảnh minh họa", không phải kết quả thật của Google. Hình AI chỉ minh họa; khi đăng bật nhãn "Thông tin về AI". Rủi ro: clip AI "tay thật" có thể trông giả; clip "ngón chạm menu" có thể bị hiểu là giao diện app thật.
 
-## Điều kiện trước khi tạo hình
+## Điều kiện trước khi tạo clip
 1. Thử trên máy thật: Google Dịch, ngôn ngữ nguồn tiếng Trung, đích tiếng Việt, mở Máy ảnh. Chạy tốt thì có thể đổi câu 1 lại thành "chữ Trung" (duyệt lại, mã mới). Nhớ trang Google ghi dịch camera chỉ có trên "some devices".
 2. Đối chiếu tên nút tiếng Việt ("Phát hiện ngôn ngữ", "Máy ảnh", bộ chọn ngôn ngữ) với app thật hoặc ảnh màn hình trong trang trợ giúp Google; nếu khác thì sửa lời đọc và hình.
 3. Kiểm lại câu 4 trên iPhone: trang Google chỉ nói rõ cho Android việc dùng không mạng sau khi tải xong.
 4. Chủ xác nhận góc "hàng Trung Quốc bán nhiều ở Việt Nam" và nhóm "thuốc, mỹ phẩm, đồ điện" là ý của kênh.
 5. Lấy số liệu gốc ngày 19/12 từ Business Suite để thay lời chuyển.
+6. Chủ quyết luật "khung đầu không có chữ" (`check.py` và `docfilm.py`): nếu muốn chữ lớn có kết quả từ giây 0 đè lên clip thì phải sửa luật đó; tôi không tự sửa. Nếu không sửa, reel mở bằng phụ đề.
 
 Người duyệt: Claude Code (phiên viết); chưa phải Claude mây

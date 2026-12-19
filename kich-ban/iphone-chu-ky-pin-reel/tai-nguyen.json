@@ -1,43 +1,43 @@
 {
- "ghi_chu": "Kế hoạch hình reel iphone-chu-ky-pin (19/12/2026, bản sửa theo số liệu Facebook 19/12). CHƯA tạo hình. 12 hình code (giao diện iPhone vẽ lại, nhãn \"Ảnh minh họa\", không logo Apple, số trên máy để trống), 4 clip AI Flow (cắt khung bỏ dấu sao, tắt tiếng). Khung mở đầu: clip AI tay thật cầm điện thoại, màn hình vẽ code lồng vào, chữ lớn từ giây 0. Không clip kho. Nhịp cắt 1,5-2 giây; không dùng lại hình.",
+ "ghi_chu": "Kế hoạch hình reel iphone-chu-ky-pin (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. Màn hình điện thoại trong clip luôn MỜ, không chữ, không logo; mọi chữ (tên bước, số, nhãn \"Ảnh minh họa\") do engine đè bằng head/label ở beat 2 trở đi. Beat 1 không cho chữ đè (check.py), nên chữ lớn ở giây 0 chỉ còn phụ đề: xem duyet.md mục \"Luật chặn\".",
  "cau": [
   {
    "y": "Câu 1: iPhone 15 xem được số chu kỳ pin, chỉ ba bước",
    "hinh": [
-    "aiv_tay_man_pin",
-    "cd_man_pin",
-    "cd_ba_buoc"
+    "aiv_tay_cam_iphone",
+    "aiv_ngon_tay_cham",
+    "aiv_ba_ngon_tay"
    ]
   },
   {
    "y": "Câu 2: mỗi chu kỳ là dùng hết 100% pin",
    "hinh": [
-    "cd_vong_pin",
-    "cd_thanh_100"
+    "aiv_dien_thoai_sac",
+    "aiv_nguoi_dung_may"
    ]
   },
   {
    "y": "Câu 3: vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ",
    "hinh": [
-    "cd_man_cai_dat",
-    "cd_man_pin_menu",
-    "cd_man_tinh_trang"
+    "aiv_mo_cai_dat",
+    "aiv_cham_muc_pin",
+    "aiv_hien_so_pin"
    ]
   },
   {
    "y": "Câu 4: pin iPhone 15 trở lên, Apple thiết kế còn 80% dung lượng sau 1.000 chu kỳ, điều kiện lý tưởng",
    "hinh": [
     "aiv_dien_thoai_ban",
-    "cd_moc_1000",
-    "cd_dieu_kien"
+    "aiv_cam_sac_vao",
+    "aiv_phong_mat_em"
    ]
   },
   {
    "y": "Câu 5: cần iOS 17.4; iPhone 14 trở về trước mốc 500, không hiện số chu kỳ",
    "hinh": [
-    "cd_the_ios",
-    "cd_the_iphone15",
-    "cd_the_iphone14"
+    "aiv_hai_dien_thoai",
+    "aiv_tay_cam_may_cu",
+    "aiv_lac_dau"
    ]
   },
   {
@@ -51,147 +51,227 @@
  ],
  "muc": [
   {
-   "key": "aiv_tay_man_pin",
+   "key": "aiv_tay_cam_iphone",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: first-person close shot of a real adult hand holding a modern smartphone with a plain unbranded dark screen turned toward the camera (screen blank, no text, no icons), soft natural indoor light, slight handheld motion, no logos, no readable text, 3 seconds",
-   "minh_hoa": "tay thật cầm điện thoại chĩa màn hình trống về phía người xem; khi dựng, màn hình vẽ code \"Tình trạng pin\" lồng vào màn hình trống và chữ lớn \"1.000 chu kỳ / pin còn 80%\" hiện từ khung 0 giữ hết giây 3",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; lồng màn hình vẽ code bằng engine; xem clip: không logo, không chữ",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand holding phone toward camera. first-person close shot of a real adult hand holding a modern smartphone with a plain unbranded back-lit blurred screen turned toward the viewer, soft natural indoor light, slight handheld motion, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "tay thật cầm iPhone chĩa màn hình mờ về phía người xem (giây 0; chữ kết quả do engine đè, nhưng beat 1 không cho chữ nên chỉ còn phụ đề)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_tay_cam_iphone.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_man_pin",
+   "key": "aiv_ngon_tay_cham",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "màn hình \"Tình trạng pin\" vẽ lại bằng code, phóng to, trong khung iPhone không logo: \"Số chu kỳ: ___\" và \"Dung lượng tối đa: ___%\" (để trống), ngón tay chạm sáng dòng số chu kỳ; chữ lớn \"1.000 chu kỳ / pin còn 80%\" (số của Apple) vẫn hiện; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger tapping phone screen. close-up of a thumb tapping a phone screen, screen content blurred and unreadable, shallow depth of field, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón tay chạm màn hình điện thoại, nội dung mờ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_ngon_tay_cham.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_ba_buoc",
+   "key": "aiv_ba_ngon_tay",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "ba biểu tượng nối nhau \"1 Cài đặt, 2 Pin, 3 Tình trạng pin\" chạy theo giọng; không logo thật",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Three fingers raised. a hand raising three fingers in front of a smartphone resting on a table, warm soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "bàn tay giơ ba ngón (ba bước)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_ba_ngon_tay.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_vong_pin",
+   "key": "aiv_dien_thoai_sac",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "biểu tượng pin 100% tụt về 0 trong một vòng khép kín, chữ \"1 chu kỳ\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone charging overnight. smartphone with plain back lying on a bedside table plugged into a charging cable, soft evening light, slow push-in, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "điện thoại đang sạc (pin được nạp lại)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_dien_thoai_sac.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_thanh_100",
+   "key": "aiv_nguoi_dung_may",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "thanh pin 100% dùng hết, chữ \"100% pin\" (định nghĩa chu kỳ, N2 chú thích 1)",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Person using phone through the day. middle-aged person scrolling a phone at a cafe table then glancing at it, natural light, handheld, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người ngoài 40 dùng điện thoại cả ngày (dùng hết pin)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_nguoi_dung_may.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_man_cai_dat",
+   "key": "aiv_mo_cai_dat",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "màn hình Cài đặt vẽ lại (danh sách chung, dòng \"Pin\" được chạm sáng), nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Thumb scrolling a settings list. close-up of a thumb scrolling a plain list on a phone screen, text blurred and unreadable, shallow depth of field, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón cái cuộn một danh sách trên điện thoại, chữ mờ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_mo_cai_dat.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_man_pin_menu",
+   "key": "aiv_cham_muc_pin",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "màn hình mục Pin vẽ lại, dòng \"Tình trạng pin\" được chạm sáng",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger touching a menu row. finger touching one row of a menu on a phone screen, text blurred and unreadable, small green battery-shaped glow only, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón tay chạm một dòng menu",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_cham_muc_pin.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_man_tinh_trang",
+   "key": "aiv_hien_so_pin",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "màn hình Tình trạng pin vẽ lại, hai dòng \"Số chu kỳ\" và \"Dung lượng tối đa\" để trống",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone screen reveals a result. phone screen lighting up as a finger lifts away, screen content blurred, soft glow, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "màn hình sáng lên sau khi chạm, nội dung mờ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_hien_so_pin.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
    "key": "aiv_dien_thoai_ban",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: a smartphone lying on a wooden table beside a coffee cup, screen dark, plain back, soft morning light, slow camera drift, no logos, no readable text, 3 seconds",
-   "minh_hoa": "điện thoại nằm trên bàn gỗ cạnh tách cà phê, màn hình tắt",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone on a clean table. smartphone with plain back resting on a tidy wooden desk, soft side light, slow dolly, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "điện thoại để trên bàn gọn",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_dien_thoai_ban.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_moc_1000",
+   "key": "aiv_cam_sac_vao",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "bộ đếm chạy tới 1.000 chu kỳ, thanh pin hạ từ 100% xuống 80% (N1, N2)",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Plugging charger into phone. close-up of a charging cable being plugged into a smartphone, gentle light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "cắm sạc vào điện thoại",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_cam_sac_vao.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_dieu_kien",
+   "key": "aiv_phong_mat_em",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "nhãn \"điều kiện lý tưởng\" (Apple), thanh pin 80% đứng yên, chữ nhỏ \"Apple thiết kế\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Calm room at room temperature. calm tidy room with a phone on a shelf near a window, soft daylight, slow pan, no thermometer text, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "phòng mát, điều kiện bình thường (điều kiện lý tưởng)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_phong_mat_em.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_the_ios",
+   "key": "aiv_hai_dien_thoai",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "thẻ \"iOS 17.4\" lớn, nhãn \"cần có để thấy số chu kỳ\" (N1)",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Two phones side by side. two smartphones with plain backs held side by side in hands, one newer and one older, soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "hai chiếc điện thoại mới và cũ cạnh nhau",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_hai_dien_thoai.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_the_iphone15",
+   "key": "aiv_tay_cam_may_cu",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "thẻ \"iPhone 15 trở lên · mốc 1.000 chu kỳ · có dòng Số chu kỳ\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand holding an older phone. hand turning an older smartphone with plain back, warm light, close shot, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "tay cầm chiếc điện thoại cũ hơn",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_tay_cam_may_cu.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_the_iphone14",
+   "key": "aiv_lac_dau",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "thẻ \"iPhone 14 trở về trước · mốc 500 chu kỳ · không có dòng Số chu kỳ\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand shaking head no. a person looks at a phone then shakes their head slightly, shoulders-up shot, neutral background, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người nhìn điện thoại rồi lắc đầu (không hiện)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_lac_dau.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
    "key": "aiv_nguoi_ban_dua_may",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: a seller in a small phone shop handing a used smartphone to a middle-aged customer across the counter, phone screen not visible, festive red decorations in the background, no logos, no readable text, 3 seconds",
-   "minh_hoa": "người bán đưa điện thoại cũ cho khách, không thấy màn hình",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Seller handing a phone. market stall seller handing a smartphone with plain back to a customer, warm light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người bán đưa điện thoại",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_nguoi_ban_dua_may.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
    "key": "aiv_nguoi_mua_cam_may",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: a middle-aged customer holding a smartphone close and looking at it with a thoughtful smile, shop interior, screen not visible, no logos, no readable text, 3 seconds",
-   "minh_hoa": "khách ngoài 40 cầm điện thoại ngắm kỹ, mỉm cười",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Customer holding phone, smiling. customer holding a smartphone, smiling, looking at the screen, warm light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người mua cầm điện thoại cười",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_nguoi_mua_cam_may.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   }
  ]

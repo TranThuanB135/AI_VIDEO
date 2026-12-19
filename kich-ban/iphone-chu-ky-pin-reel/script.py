@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Video ngắn hướng dẫn: "iPhone của bạn đã sạc bao nhiêu chu kỳ?" (mục tiêu 25-35 giây, dọc 9:16).
 Viết 19/12/2026 (chỉ nội dung: CHƯA tạo hình, CHƯA thu giọng). Hai vòng duyệt ở duyet.md.
-Hình: mọi khóa cd_*/aiv_*/st_* trong tai-nguyen.json còn ở trạng thái "chua_tao"; chưa chạy được run.py cho tới khi có hình.
-Giao diện iPhone vẽ bằng code (cd_*), nhãn "Ảnh minh họa", KHÔNG logo Apple; số trên máy bạn để chỗ trống.
+Hình: mọi khóa aiv_* trong tai-nguyen.json còn ở trạng thái "chua_tao"; chưa chạy được run.py cho tới khi có clip.
+Bản 4: toàn bộ hình là clip AI (aiv_*), màn hình điện thoại mờ, KHÔNG logo Apple, KHÔNG chữ trong clip; chữ do engine đè (head/label), nhãn "Ảnh minh họa".
 """
 from docfilm import conf, shot, outro
 
@@ -26,10 +26,9 @@ conf(kind='short',
      hook_q='Máy iPhone tôi đang dùng (hoặc sắp mua cũ) đã dùng bao nhiêu chu kỳ sạc rồi?',
      ket='luu',
      mo_dau='doan',
-     mo_dau_canh='giây 0: clip AI tay thật cầm iPhone (mặt lưng trơn, không logo) chĩa màn hình về phía người xem, màn hình điện thoại là hình vẽ code '
-                 '"Tình trạng pin" lồng vào, chữ lớn "1.000 chu kỳ / pin còn 80%" (số của Apple) hiện từ khung 0 giữ hết giây 3; '
-                 'từ "ba bước": hình vẽ code ba bước.',
-     payoff_2s='giây 0-2: tay cầm iPhone, màn hình có dòng số chu kỳ mà câu 1 nói người xem xem được (hình minh họa, số trên máy để trống)')
+     mo_dau_canh='giây 0: clip AI tay thật cầm iPhone chĩa màn hình MỜ (không chữ, không logo) về phía người xem, có chuyển động tay; '
+                 'phụ đề câu 1 hiện từ khung 0; từ "xem được": ngón tay chạm màn hình; từ "ba bước": tay giơ ba ngón.',
+     payoff_2s='giây 0-2: tay cầm iPhone chạm màn hình, đúng việc câu 1 nói (xem số chu kỳ trên iPhone); số cụ thể do phụ đề và lời đọc nói')
 
 SAY = ('Chào các bạn, <#0.2#> iPhone mười lăm xem được số chu kỳ pin, <#0.2#> chỉ ba bước. '
        'Mỗi chu kỳ là dùng hết một trăm phần trăm pin. '
@@ -46,26 +45,26 @@ SHOW = ('Chào các bạn, iPhone 15 xem được số chu kỳ pin, chỉ ba b�
 shot(SAY, show=SHOW,
      year_pos=2024,
      beats=[
-         # Beat 1 KHÔNG có head/kick/label (check.py: khung đầu là hành động). Chữ lớn "1.000 chu kỳ / pin còn 80%" nằm TRONG hình aiv_tay_man_pin
-         # (clip AI tay cầm iPhone + màn hình vẽ code lồng vào), hiện từ khung 0 và giữ tới hết giây 3; cut 2 là cd_man_pin (màn hình vẽ code phóng to, cùng chữ lớn) ở khoảng giây 1,8.
-         dict(k='mo', cuts=[dict(clip='aiv_tay_man_pin', vat=True),
-                            dict(clip='cd_man_pin', at='xem được'),
-                            dict(clip='cd_ba_buoc', at='chỉ ba')]),
-         dict(k='chu_ky', head='Một chu kỳ\n[[100%]]',
-              cuts=[dict(clip='cd_vong_pin'),
-                    dict(clip='cd_thanh_100', at='100%')]),
-         dict(k='buoc', head='Tình trạng\n[[pin]]',
-              cuts=[dict(clip='cd_man_cai_dat'),
-                    dict(clip='cd_man_pin_menu', at='Pin'),
-                    dict(clip='cd_man_tinh_trang', at='Tình trạng pin')]),
-         dict(k='moc', head='1.000 chu kỳ\n[[80%]]',
+         # Bản 4 (19/12/2026): TOÀN BỘ hình là clip AI Flow (aiv_*), không hình vẽ bằng code. Màn hình điện thoại trong clip mờ, không chữ.
+         # Chữ (tên bước, số, nhãn) do engine đè bằng head/label từ beat 2. Beat 1 KHÔNG có head/kick/label (check.py): chữ lớn giây 0 bị chặn, xem duyet.md.
+         dict(k='mo', cuts=[dict(clip='aiv_tay_cam_iphone', vat=True),
+                            dict(clip='aiv_ngon_tay_cham', at='xem được'),
+                            dict(clip='aiv_ba_ngon_tay', at='chỉ ba')]),
+         dict(k='chu_ky', head='Một chu kỳ\n[[100%]]', label='Ảnh minh họa',
+              cuts=[dict(clip='aiv_dien_thoai_sac'),
+                    dict(clip='aiv_nguoi_dung_may', at='100%')]),
+         dict(k='buoc', head='Tình trạng\n[[pin]]', label='Ảnh minh họa',
+              cuts=[dict(clip='aiv_mo_cai_dat'),
+                    dict(clip='aiv_cham_muc_pin', at='Pin'),
+                    dict(clip='aiv_hien_so_pin', at='Tình trạng pin')]),
+         dict(k='moc', head='1.000 chu kỳ\n[[80%]]', label='Ảnh minh họa',
               cuts=[dict(clip='aiv_dien_thoai_ban'),
-                    dict(clip='cd_moc_1000', at='còn 80%'),
-                    dict(clip='cd_dieu_kien', at='điều kiện')]),
-         dict(k='gioi_han', head='iOS 17.4\n[[iPhone 15+]]',
-              cuts=[dict(clip='cd_the_ios'),
-                    dict(clip='cd_the_iphone15', at='iPhone 14'),
-                    dict(clip='cd_the_iphone14', at='mốc 500')]),
+                    dict(clip='aiv_cam_sac_vao', at='còn 80%'),
+                    dict(clip='aiv_phong_mat_em', at='điều kiện')]),
+         dict(k='gioi_han', head='iOS 17.4\n[[iPhone 15+]]', label='Ảnh minh họa',
+              cuts=[dict(clip='aiv_hai_dien_thoai'),
+                    dict(clip='aiv_tay_cam_may_cu', at='iPhone 14'),
+                    dict(clip='aiv_lac_dau', at='không hiện')]),
      ])
 
 outro('Lưu video lại, <#0.3#> Dealy hẹn gặp lại các bạn.',

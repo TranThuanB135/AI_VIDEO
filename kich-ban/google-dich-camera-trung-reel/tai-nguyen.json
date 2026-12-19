@@ -1,34 +1,35 @@
 {
- "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026, bản sửa theo số liệu Facebook 19/12). CHƯA tạo hình. 10 hình code (giao diện app dịch vẽ lại, nhãn \"Ảnh minh họa\", không logo Google; chữ Trung chỉ ở hình code với phông CJK), 5 clip AI Flow (cắt khung bỏ dấu sao, tắt tiếng; KHÔNG chữ Trung, KHÔNG chữ đọc được). Khung mở đầu: clip AI tay thật cầm điện thoại, màn hình vẽ code lồng vào, chữ lớn từ giây 0. Không clip kho. Nhịp cắt 1,5-2 giây; không dùng lại hình.",
+ "ghi_chu": "Kế hoạch hình reel google-dich-camera-trung (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. KHÔNG chữ Trung, KHÔNG chữ đọc được, KHÔNG logo trong clip; màn hình điện thoại mờ. Mọi chữ (tên nút, mẫu 出口 → Lối ra, nhãn \"Ảnh minh họa\") do engine đè bằng head/label từ beat 2. Beat 1 không cho chữ đè (check.py): xem duyet.md mục \"Luật chặn\".",
  "cau": [
   {
    "y": "Câu 1: chĩa camera vào chữ nước ngoài là đọc được tiếng Việt, chỉ ba bước",
    "hinh": [
-    "aiv_tay_man_dich",
-    "cd_man_dich",
-    "cd_ba_buoc"
+    "aiv_tay_chi_camera",
+    "aiv_bien_hieu",
+    "aiv_ba_ngon_tay"
    ]
   },
   {
    "y": "Câu 2: mở Google Dịch, chọn Phát hiện ngôn ngữ, rồi chọn Tiếng Việt",
    "hinh": [
-    "cd_man_mo_dich",
-    "cd_o_phat_hien",
-    "cd_o_tieng_viet"
+    "aiv_ngon_cai_mo_app",
+    "aiv_cham_o_ngon_ngu",
+    "aiv_chon_trong_danh_sach"
    ]
   },
   {
    "y": "Câu 3: bấm Máy ảnh, chĩa vào chữ, bản dịch hiện ngay",
    "hinh": [
-    "cd_nut_may_anh",
+    "aiv_cham_nut_may_anh",
     "aiv_chi_hop_hang"
    ]
   },
   {
    "y": "Câu 4: muốn dùng không mạng, lúc còn mạng tải ngôn ngữ cần dịch",
    "hinh": [
-    "cd_tai_ngon_ngu",
-    "cd_bo_chon_ngon_ngu"
+    "aiv_dt_gan_router",
+    "aiv_cham_bo_chon",
+    "aiv_vong_tai_xong"
    ]
   },
   {
@@ -36,152 +37,241 @@
    "hinh": [
     "aiv_ke_thuoc",
     "aiv_hop_do_dien",
-    "cd_canh_bao"
+    "aiv_nhin_nhan_mo"
    ]
   },
   {
    "y": "Câu 6: lưu video lại, Dealy hẹn gặp lại các bạn",
    "hinh": [
     "aiv_nguoi_cam_dt",
-    "cd_nut_luu"
+    "aiv_nguoi_vay_tay"
    ],
    "k": true
   }
  ],
  "muc": [
   {
-   "key": "aiv_tay_man_dich",
+   "key": "aiv_tay_chi_camera",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: first-person close shot of a real adult hand holding a modern smartphone with a plain unbranded dark screen turned toward the camera (screen blank, no text, no icons), soft natural light, slight handheld motion, no logos, no readable text, no Chinese characters, 3 seconds",
-   "minh_hoa": "tay thật cầm điện thoại chĩa màn hình trống về phía người xem; khi dựng, màn hình vẽ code dịch camera lồng vào và chữ lớn \"Chĩa camera / ra tiếng Việt\" hiện từ khung 0 giữ hết giây 3",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; lồng màn hình vẽ code bằng engine; xem clip: không chữ Trung, không logo",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand pointing phone camera at a box. first-person shot of a real adult hand holding a modern smartphone with plain back, pointing its camera at a cardboard product box whose printing is blurred and unreadable, soft daylight, slight push-in, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "tay thật cầm điện thoại chĩa camera vào hộp hàng (giây 0)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_tay_chi_camera.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_man_dich",
+   "key": "aiv_bien_hieu",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "màn dịch camera vẽ lại bằng code, phóng to, trong khung điện thoại không logo: khung hình có chữ Trung mẫu 出口, bản dịch \"Lối ra\" hiện đè (chỉ để minh họa, nhãn \"Ảnh minh họa\"); chữ lớn \"Chĩa camera / ra tiếng Việt\" vẫn hiện; phông CJK thật",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone toward a shop sign. over-the-shoulder view of a person raising a smartphone toward a shop sign that is out of focus and unreadable, street light, handheld, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người giơ điện thoại về phía biển hiệu mờ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_bien_hieu.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_ba_buoc",
+   "key": "aiv_ba_ngon_tay",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "ba bước vẽ bằng code: 1 Mở Google Dịch, 2 Bấm Máy ảnh, 3 Chĩa vào chữ; không logo Google; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Three fingers raised. a hand raising three fingers next to a smartphone on a table, warm soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "bàn tay giơ ba ngón (ba bước)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_ba_ngon_tay.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_man_mo_dich",
+   "key": "aiv_ngon_cai_mo_app",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "màn hình chính app dịch vẽ lại: hai ô ngôn ngữ ở trên, không logo; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Thumb opening an app. close-up of a thumb tapping an app icon on a phone home screen, icons blurred and unreadable, shallow depth of field, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón cái mở một ứng dụng, biểu tượng mờ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_ngon_cai_mo_app.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_o_phat_hien",
+   "key": "aiv_cham_o_ngon_ngu",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "ô ngôn ngữ nguồn ghi \"Phát hiện ngôn ngữ\" được sáng lên; dòng chú thích nhỏ \"app tự đoán tiếng đang chĩa vào\"; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger touching a language bar. finger touching a bar at the top of a phone screen, text blurred and unreadable, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón tay chạm thanh chọn ngôn ngữ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_cham_o_ngon_ngu.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_o_tieng_viet",
+   "key": "aiv_chon_trong_danh_sach",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "ô ngôn ngữ đích ghi \"Tiếng Việt\" được chạm sáng; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger choosing from a list. finger tapping one item in a vertical list on a phone screen, text blurred and unreadable, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón tay chọn một mục trong danh sách",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_chon_trong_danh_sach.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_nut_may_anh",
+   "key": "aiv_cham_nut_may_anh",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "nút \"Máy ảnh\" (biểu tượng máy ảnh chung, không logo) được ngón tay chạm sáng; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger tapping a camera button. thumb tapping a round button at the bottom of a phone screen, screen content blurred, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón cái bấm nút máy ảnh",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_cham_nut_may_anh.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
    "key": "aiv_chi_hop_hang",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: smartphone with plain unbranded back held toward a shelf of product boxes in a small shop, screen not visible, slow pan, no logos, no readable text, no Chinese characters, 3 seconds",
-   "minh_hoa": "tay chĩa điện thoại vào hàng hóa trên kệ, màn hình không thấy",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; xem từng clip: không chữ Trung, không chữ đọc được, không logo",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone toward a shelf of boxes. smartphone with plain back held toward a shelf of product boxes in a small shop, screen not visible, slow pan, labels unreadable, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "chĩa điện thoại vào hàng trên kệ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_chi_hop_hang.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_tai_ngon_ngu",
+   "key": "aiv_dt_gan_router",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "danh sách ngôn ngữ vẽ code, hai dòng ví dụ (một ngôn ngữ cần dịch và \"Tiếng Việt\") có nút tải xuống; dòng chữ \"Tải lúc còn mạng\"; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Phone near a home router. hand holding a smartphone near a home wifi router with small green lights, soft indoor light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "cầm điện thoại cạnh bộ phát wifi (lúc còn mạng)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_dt_gan_router.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_bo_chon_ngon_ngu",
+   "key": "aiv_cham_bo_chon",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "màn camera với bộ chọn ngôn ngữ ở đỉnh được chạm sáng; mũi tên đến danh sách; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Finger on a picker. finger scrolling a picker list on a phone screen, text blurred and unreadable, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "ngón tay cuộn bộ chọn",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_cham_bo_chon.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_vong_tai_xong",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Progress ring completing. phone screen showing a plain circular progress ring filling up and finishing with a check mark shape, no text, close-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "vòng tải xong, không chữ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_vong_tai_xong.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
    "key": "aiv_ke_thuoc",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: pharmacy shelf with colorful unlabeled medicine boxes, a hand reaching to pick one, soft light, slow pan, no logos, no readable text, no Chinese characters, 3 seconds",
-   "minh_hoa": "kệ thuốc, hộp thuốc không nhãn đọc được",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; xem từng clip: không chữ Trung, không chữ đọc được, không logo",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Pharmacy shelf. pharmacy shelf with colorful unlabeled medicine boxes, a hand reaching to pick one, soft light, slow pan, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "kệ thuốc, hộp không nhãn đọc được",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_ke_thuoc.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
    "key": "aiv_hop_do_dien",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: a small electrical appliance box (plain, unbranded) on a table with a cable and plug beside it, a hand turning the box, soft light, no logos, no readable text, no Chinese characters, 3 seconds",
-   "minh_hoa": "hộp đồ điện trơn trên bàn",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; xem từng clip: không chữ Trung, không chữ đọc được, không logo",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Appliance box on a table. plain unbranded small electrical appliance box on a table with a cable and plug beside it, a hand turning the box, soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "hộp đồ điện trơn",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_hop_do_dien.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_canh_bao",
+   "key": "aiv_nhin_nhan_mo",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 3,
-   "minh_hoa": "biểu tượng cảnh báo tam giác chung, dòng chữ \"Chữ nhỏ, mờ có thể dịch sai\" (Google nói) và \"Thuốc, mỹ phẩm, đồ điện: đừng chỉ tin bản dịch máy\" (lời khuyên Dealy); nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Person squinting at a tiny label. person squinting at a tiny blurred label on a box, close shot, soft light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người nheo mắt nhìn nhãn nhỏ mờ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_nhin_nhan_mo.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
    "key": "aiv_nguoi_cam_dt",
    "loai": "clip",
    "nguon": "gemini",
-   "prompt": "Google Flow: a middle-aged person smiling at a smartphone with plain unbranded back, holding it up toward a shop sign that is out of focus and unreadable, warm light, no logos, no readable text, no Chinese characters, 3 seconds",
-   "minh_hoa": "người ngoài 40 cầm điện thoại cười, biển hiệu mờ",
-   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; xem từng clip: không chữ Trung, không chữ đọc được, không logo",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Person smiling with phone. middle-aged person smiling at a smartphone with plain back, warm light, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người ngoài 40 cầm điện thoại cười",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_nguoi_cam_dt.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   },
   {
-   "key": "cd_nut_luu",
+   "key": "aiv_nguoi_vay_tay",
    "loai": "clip",
-   "nguon": "code",
-   "ve": "mo-phong",
-   "giay": 2,
-   "minh_hoa": "thẻ \"Lưu video lại\" kèm biểu tượng dấu trang chung và tên \"Dealy\"; không logo Facebook; nhãn \"Ảnh minh họa\"",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Person waving goodbye. friendly middle-aged person waving goodbye to the camera, warm light, shoulders-up, no logos, no readable text, no brand marks, vertical 9:16, 3 seconds",
+   "minh_hoa": "người vẫy tay chào",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip: không logo, không chữ đọc được, không mất nội dung chính",
+   "video": {
+    "tep": "aiv_nguoi_vay_tay.mp4",
+    "tu": 0,
+    "den": 3
+   },
    "trang_thai": "chua_tao"
   }
  ]
