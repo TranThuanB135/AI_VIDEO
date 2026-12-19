@@ -108,13 +108,13 @@
     "pixabay"
    ],
    "tim": [
-    "smartphone touchscreen finger",
-    "thumb tap smartphone"
+    "scrolling phone",
+    "thumb scroll smartphone"
    ],
    "can": "ngón cái chạm màn hình điện thoại (mở ứng dụng), nội dung mờ",
    "tranh": "chữ đọc được, logo",
-   "ung_vien_da_xem": "https://pixabay.com/videos/id-214736/ (u_l60ths3fo3, 11 s) ứng viên số 3 trong bảng kho_hai_dien_thoai",
-   "ghi_chu": "đã xem thumbnail; chưa tải",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-169445/ (magicmore, 25 s, ngón tay trên màn hình sáng xanh, nội dung mờ) thay cho id-214736 (chỉ ngón tay, không thấy điện thoại) và id-735 (tay cầm máy nhìn từ mép, không thấy ngón chạm)",
+   "ghi_chu": "ĐÃ TẢI và xem khung (id-169445): ngón tay chạm màn hình sáng xanh, nội dung ảnh thu nhỏ mờ, không chữ. Dùng được.",
    "credit_flow": 0
   },
   {
@@ -141,13 +141,13 @@
     "pixabay"
    ],
    "tim": [
-    "smartphone touchscreen finger scrolling",
-    "finger tap smartphone"
+    "two smartphones hands",
+    "comparing phones"
    ],
    "can": "ngón tay chọn một mục trong danh sách trên điện thoại, chữ nhỏ không đọc được",
    "tranh": "chữ đọc được, logo",
    "ung_vien_da_xem": "https://pixabay.com/videos/id-90/ (Coverr-Free-Footage, 13 s) ứng viên số 6 trong bảng kho_hai_dien_thoai (điện thoại Android, nội dung nhỏ)",
-   "ghi_chu": "đã xem thumbnail; chưa tải; kiểm chữ trên màn hình khi tải",
+   "ghi_chu": "ĐÃ TẢI và xem khung (id-90): ngón cái chọn mục trên điện thoại Android, chữ rất nhỏ và mờ, không đọc được ở khung dọc. Dùng được; kiểm lại khi dựng.",
    "credit_flow": 0
   },
   {
@@ -197,7 +197,7 @@
    "can": "bộ phát wifi có đèn xanh (lúc còn mạng)",
    "tranh": "logo hãng, chữ",
    "ung_vien_da_xem": "https://pixabay.com/videos/id-45535/ (USA-Reiseblogger, 10 s) ứng viên số 0 trong bảng kho_wifi",
-   "ghi_chu": "đã xem thumbnail; chưa tải; có ký hiệu wifi nhỏ trên thiết bị, kiểm khi tải",
+   "ghi_chu": "ĐÃ TẢI và xem khung (id-45535): bộ phát wifi có đèn xanh, ký hiệu wifi (không chữ), không logo thấy được. Dùng được.",
    "credit_flow": 0
   },
   {
@@ -213,7 +213,7 @@
    "can": "ngón tay cuộn trên màn hình điện thoại (bộ chọn), chữ không đọc được",
    "tranh": "chữ đọc được, logo",
    "ung_vien_da_xem": "https://pixabay.com/videos/id-103/ (Coverr-Free-Footage, 14 s) ứng viên số 3 trong bảng kho_cuon_man_hinh",
-   "ghi_chu": "đã xem thumbnail; chưa tải",
+   "ghi_chu": "ĐÃ TẢI và xem khung (id-103): ngón tay cuộn trên điện thoại trắng, chữ nhỏ mờ không đọc được. Dùng được.",
    "credit_flow": 0
   },
   {

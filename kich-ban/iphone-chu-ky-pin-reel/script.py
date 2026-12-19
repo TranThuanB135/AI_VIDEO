@@ -30,40 +30,43 @@ conf(kind='short',
                  'chữ to một dòng "1.000 chu kỳ: 80%" (số Apple thiết kế) và nhãn "Ảnh minh họa" do engine đè từ khung 0 hết câu 1; phụ đề câu 1 từ khung 0; từ "xem được": ngón tay chạm màn hình; từ "ba bước": tay giơ ba ngón.',
      payoff_2s='giây 0-2: tay cầm iPhone chạm màn hình, đúng việc câu 1 nói (xem số chu kỳ trên iPhone); số cụ thể do phụ đề và lời đọc nói')
 
-SAY = ('Chào các bạn, <#0.2#> iPhone mười lăm xem được số chu kỳ pin, <#0.2#> chỉ ba bước. '
-       'Mỗi chu kỳ là dùng hết một trăm phần trăm pin. '
+SAY = ('Chào các bạn, <#0.2#> iPhone của bạn đã dùng bao nhiêu chu kỳ pin? <#0.2#> '
+       'Ba bước là biết. '
+       'Mỗi chu kỳ là dùng đủ một trăm phần trăm pin, <#0.2#> cộng dồn qua nhiều lần sạc. '
        'Vào Cài đặt, <#0.2#> Pin, <#0.2#> Tình trạng pin: <#0.3#> có số chu kỳ. '
-       'Pin iPhone mười lăm trở lên, <#0.2#> Apple thiết kế còn tám mươi phần trăm dung lượng sau một nghìn chu kỳ, <#0.2#> trong điều kiện lý tưởng. '
-       'Cần iOS mười bảy chấm bốn; <#0.2#> iPhone mười bốn trở về trước mốc năm trăm, <#0.2#> không hiện số chu kỳ.')
+       'Pin iPhone mười lăm trở lên, <#0.2#> Apple thiết kế còn tám mươi phần trăm sau một nghìn chu kỳ, <#0.2#> trong điều kiện lý tưởng. '
+       'Máy cần iOS mười bảy chấm bốn. <#0.2#> iPhone mười bốn trở về trước thì mốc là năm trăm chu kỳ, và máy không hiện số này.')
 
-SHOW = ('Chào các bạn, iPhone 15 xem được số chu kỳ pin, chỉ ba bước. '
-        'Mỗi chu kỳ là dùng hết 100% pin. '
+SHOW = ('Chào các bạn, iPhone của bạn đã dùng bao nhiêu chu kỳ pin? '
+        'Ba bước là biết. '
+        'Mỗi chu kỳ là dùng đủ 100% pin, cộng dồn qua nhiều lần sạc. '
         'Vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ. '
-        'Pin iPhone 15 trở lên, Apple thiết kế còn 80% dung lượng sau 1.000 chu kỳ, trong điều kiện lý tưởng. '
-        'Cần iOS 17.4; iPhone 14 trở về trước mốc 500, không hiện số chu kỳ.')
+        'Pin iPhone 15 trở lên, Apple thiết kế còn 80% sau 1.000 chu kỳ, trong điều kiện lý tưởng. '
+        'Máy cần iOS 17.4. iPhone 14 trở về trước thì mốc là 500 chu kỳ, và máy không hiện số này.')
 
 shot(SAY, show=SHOW,
      year_pos=2024,
      beats=[
          # Bản 4 (19/12/2026): TOÀN BỘ hình là clip AI Flow (aiv_*), không hình vẽ bằng code. Màn hình điện thoại trong clip mờ, không chữ.
          # Chữ (tên bước, số, nhãn) do engine đè bằng head/label. Từ 19/12/2026 beat 1 ĐƯỢC có head (chủ "Sửa luật"): chữ to một dòng chứa số từ giây 0.
-         dict(k='mo', head='1.000 chu kỳ: 80%', label='Ảnh minh họa', cuts=[dict(clip='aiv_tay_cam_iphone', vat=True),
-                            dict(clip='st_ngon_tay_cham', at='xem được'),
-                            dict(clip='aiv_ba_ngon_tay', at='chỉ ba')]),
+         dict(k='mo', head='Số chu kỳ [[pin?]]', label='Ảnh minh họa', cuts=[dict(clip='aiv_tay_cam_iphone', vat=True),
+                            dict(clip='st_ngon_tay_cham', at='đã dùng')]),
+         dict(k='ba_buoc', head='Ba bước', label='Ảnh minh họa', cuts=[dict(clip='aiv_ba_ngon_tay')]),
          dict(k='chu_ky', head='Một chu kỳ\n[[100%]]', label='Ảnh minh họa',
-              cuts=[dict(clip='st_dt_sac'),
-                    dict(clip='aiv_nguoi_dung_may', at='100%')]),
+              cuts=[dict(clip='st_dt_sac', ss=1.5),
+                    dict(clip='aiv_nguoi_dung_may', at='cộng dồn')]),
          dict(k='buoc', head='Tình trạng\n[[pin]]', label='Ảnh minh họa',
               cuts=[dict(clip='aiv_mo_cai_dat'),
                     dict(clip='aiv_cham_muc_pin', at='Pin'),
                     dict(clip='aiv_hien_so_pin', at='Tình trạng pin')]),
          dict(k='moc', head='Pin còn\n[[80%]]', label='Ảnh minh họa',
               cuts=[dict(clip='aiv_dien_thoai_ban'),
-                    dict(clip='st_cam_sac', at='còn 80%'),
+                    dict(clip='st_cam_sac', at='còn 80%', ss=3.5, cx=0.85),
                     dict(clip='aiv_phong_mat_em', at='điều kiện')]),
-         dict(k='gioi_han', head='iOS 17.4\n[[iPhone 15+]]', label='Ảnh minh họa',
-              cuts=[dict(clip='aiv_hai_dien_thoai'),
-                    dict(clip='aiv_tay_cam_may_cu', at='iPhone 14'),
+         dict(k='ios', head='iOS 17.4', label='Ảnh minh họa',
+              cuts=[dict(clip='aiv_hai_dien_thoai')]),
+         dict(k='gioi_han', head='iPhone 14\n[[500]]', label='Ảnh minh họa',
+              cuts=[dict(clip='aiv_tay_cam_may_cu'),
                     dict(clip='aiv_lac_dau', at='không hiện')]),
      ])
 

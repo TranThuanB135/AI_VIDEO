@@ -138,4 +138,9 @@ Chủ ban hành "Quy định sử dụng AI trong quy trình sản xuất hình 
 - **Chưa kiểm được**: (1) bước "nâng 720p" miễn phí chỉ có ở gói AI Plus, Pro, Ultra theo trang Google; chưa biết gói của chủ. Nếu không có thì tạo thẳng 720p tốn 9 credit mỗi clip, 10 clip mỗi ngày: khi đó phải chia ngày hoặc dùng Gemini Pro. Cần chủ xác nhận gói trước khi tạo. (2) Clip kho mới xem ảnh thu nhỏ, chưa tải, chưa xem khung ở đoạn dùng. (3) Commons chưa tìm riêng cho từng cảnh.
 - `check.py`: còn đúng các mục HỎNG chờ clip (chưa có clip, giấy phép, bảng ảnh); clip kho chiếm dưới 33% trong giới hạn một phần ba thời lượng.
 
+## Vòng 7: clip kho và prompt Flow (19/12/2026)
+Chủ đồng ý (06:57:52Z) để tải 7 clip Pixabay, xem khung, và ghi `flow-prompts.md` trong từng reel; chưa tạo clip Flow, chưa thu giọng.
+- **Clip kho Pixabay đã tải và xem khung (19/12/2026, chỉ chạy `tai_nguyen.py --chon`)**: 4 clip. Tệp ở `assets/clips/` (không đưa lên git). đã thay st_ngon_cai_mo_app: id-214736 chỉ thấy ngón tay nền mờ, id-735 chỉ thấy tay cầm máy; chọn id-169445 (ngón tay chạm màn hình sáng, nội dung mờ). st_chon_danh_sach, st_router, st_cham_bo_chon dùng được; chữ trên màn hình điện thoại nhỏ và mờ, kiểm lại khi dựng.
+- `flow-prompts.md`: 11 clip Flow riêng, 33 credit; `aiv_ba_ngon_tay` lấy từ reel iPhone.
+
 Người duyệt: Claude Code (phiên viết); chưa phải Claude mây

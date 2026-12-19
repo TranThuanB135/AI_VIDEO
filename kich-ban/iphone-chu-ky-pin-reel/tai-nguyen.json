@@ -2,22 +2,27 @@
  "ghi_chu": "Kế hoạch hình reel iphone-chu-ky-pin (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. Màn hình điện thoại trong clip luôn MỜ, không chữ, không logo; mọi chữ (tên bước, số, nhãn \"Ảnh minh họa\") do engine đè bằng head/label ở beat 2 trở đi. Chữ to một dòng \"1.000 chu kỳ: 80%\" ở beat 1 do engine đè từ giây 0 (luật khung đầu đã sửa 19/12/2026, xem duyet.md). | 19/12/2026 rà theo quy định AI (references/quy-dinh-ai-hinh-video.md): clip kho Pixabay trước (3 clip), AI thật không 3D chỉ khi không có; Flow Omni 1.2 Flash 360p 3 giây = 3 credit/clip, tổng reel này 39 credit (aiv_ba_ngon_tay dùng chung, tạo một lần trong reel iPhone).",
  "cau": [
   {
-   "y": "Câu 1: iPhone 15 xem được số chu kỳ pin, chỉ ba bước",
+   "y": "Câu 1: iPhone của bạn đã dùng bao nhiêu chu kỳ pin? (câu hỏi mở)",
    "hinh": [
     "aiv_tay_cam_iphone",
-    "st_ngon_tay_cham",
+    "st_ngon_tay_cham"
+   ]
+  },
+  {
+   "y": "Câu 2: ba bước là biết",
+   "hinh": [
     "aiv_ba_ngon_tay"
    ]
   },
   {
-   "y": "Câu 2: mỗi chu kỳ là dùng hết 100% pin",
+   "y": "Câu 3: mỗi chu kỳ là dùng đủ 100% pin, cộng dồn qua nhiều lần sạc",
    "hinh": [
     "st_dt_sac",
     "aiv_nguoi_dung_may"
    ]
   },
   {
-   "y": "Câu 3: vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ",
+   "y": "Câu 4: vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ",
    "hinh": [
     "aiv_mo_cai_dat",
     "aiv_cham_muc_pin",
@@ -25,7 +30,7 @@
    ]
   },
   {
-   "y": "Câu 4: pin iPhone 15 trở lên, Apple thiết kế còn 80% dung lượng sau 1.000 chu kỳ, điều kiện lý tưởng",
+   "y": "Câu 5: pin iPhone 15 trở lên, Apple thiết kế còn 80% sau 1.000 chu kỳ, điều kiện lý tưởng",
    "hinh": [
     "aiv_dien_thoai_ban",
     "st_cam_sac",
@@ -33,15 +38,20 @@
    ]
   },
   {
-   "y": "Câu 5: cần iOS 17.4; iPhone 14 trở về trước mốc 500, không hiện số chu kỳ",
+   "y": "Câu 6: máy cần iOS 17.4",
    "hinh": [
-    "aiv_hai_dien_thoai",
+    "aiv_hai_dien_thoai"
+   ]
+  },
+  {
+   "y": "Câu 7: iPhone 14 trở về trước mốc 500 chu kỳ, máy không hiện số này",
+   "hinh": [
     "aiv_tay_cam_may_cu",
     "aiv_lac_dau"
    ]
   },
   {
-   "y": "Câu 6: lưu video lại, Dealy hẹn gặp lại các bạn",
+   "y": "Câu 8: lưu video lại, Dealy hẹn gặp lại các bạn",
    "hinh": [
     "aiv_nguoi_ban_dua_may",
     "aiv_nguoi_mua_cam_may"
@@ -74,14 +84,13 @@
     "pixabay"
    ],
    "tim": [
-    "smartphone touchscreen finger",
     "two smartphones hands",
-    "finger tap smartphone"
+    "comparing phones"
    ],
    "can": "ngón tay chạm màn hình điện thoại, nội dung mờ",
    "tranh": "chữ đọc được, logo",
    "ung_vien_da_xem": "https://pixabay.com/videos/id-3176/ (Coverr-Free-Footage, 11 s) là ứng viên số 2 trong bảng kho_hai_dien_thoai",
-   "ghi_chu": "đã xem thumbnail; chưa tải",
+   "ghi_chu": "ĐÃ TẢI và xem khung: ngón tay chạm màn hình nhìn ngang từ mép máy, giây 1 chạm; không chữ. Dùng được.",
    "credit_flow": 0
   },
   {
@@ -114,7 +123,7 @@
    "can": "điện thoại đang sạc hoặc đặt lên đế sạc, không chữ, không logo đọc được",
    "tranh": "logo hãng, chữ trên màn hình",
    "ung_vien_da_xem": "https://pixabay.com/videos/id-8501/ (Matthias_Groeneveld, 29 s, bàn tay đặt điện thoại lên đế sạc) là ứng viên số 1 trong bảng kho_sac_dien_thoai",
-   "ghi_chu": "đã xem thumbnail; chưa tải; phải xem vài khung ở đoạn dùng",
+   "ghi_chu": "ĐÃ TẢI và xem khung 19/12/2026: khung đầu đen (làm mờ vào) nên cut dùng ss=1.5; bàn tay đặt điện thoại lên đế sạc, không chữ, không logo thấy được. Dùng được.",
    "credit_flow": 0
   },
   {
@@ -215,7 +224,7 @@
    "can": "bàn tay cắm dây sạc vào điện thoại trên bàn gỗ",
    "tranh": "logo hãng, chữ",
    "ung_vien_da_xem": "https://pixabay.com/videos/id-44082/ (aghyadnajjar, 10 s) là ứng viên số 0",
-   "ghi_chu": "đã xem thumbnail; chưa tải",
+   "ghi_chu": "ĐÃ TẢI và xem khung: 0 đến 3 giây chỉ có điện thoại nằm yên, cắm dây ở giây 4 đến 6 và dây nằm sát mép phải khung dọc, nên cut dùng ss=3.5, cx=0.85. Màn hình có biểu tượng pin nhỏ ở giây 6 trở đi: kiểm khi dựng. Máy có nút home kiểu iPhone cũ, không thấy logo.",
    "credit_flow": 0
   },
   {
