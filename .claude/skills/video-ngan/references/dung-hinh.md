@@ -162,7 +162,7 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
 
 - **`"nguon": "mockup"`** + `"canh"` (**ĐÃ BỎ cho reel mới từ 16/12/2026**, `check.py` báo HỎNG hình tự vẽ; phần này chỉ còn
   để đọc các reel cũ): giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
-  `doc/mockup.py` (Pillow, không cần trình duyệt), có nhãn "Hình minh họa". `python mockup.py --list`
+  `doc/mockup.py` (Pillow, không cần trình duyệt), (từ 19/12/2026 không gắn nhãn "Hình minh họa" lên video). `python mockup.py --list`
   xem các cảnh có sẵn; đề tài mới thì viết cảnh vào một file riêng `doc/canh/<ten_reel>.py` (hàm `draw(t, dur)` + `@scene`,
   tiền tố tên cảnh riêng cho mỗi reel). `mockup.py` tự nạp mọi file trong `doc/canh/`; đồ dùng chung (trang Cài đặt
   iOS/Android, màn hình chat, cuộc gọi, khiên, ổ khóa, `nav()` đi qua nhiều trang) nằm ở `doc/canh/_chung.py`.
@@ -173,7 +173,7 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
   Khóa không đưa vào git, **không mở, không in ra**. Giấy phép NC/ND bị loại khi tìm; nguồn + giấy phép
   tự ghi vào `assets/credits.json`.
 - Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh, `aiv_` clip AI.
-- **`"nguon": "gemini"` + `"loai": "clip"` (clip Google Flow, Gemini Pro) và ảnh AI: theo `quy-dinh-ai-hinh-video.md` (19/12/2026)**: ghi `"tim_co_san"` (đã tìm hình có sẵn ở đâu, vì sao không dùng được), `"prompt"` đủ sáu ý và **phong cách ảnh chụp thật, quay thật, không 3D, không hoạt hình, không tranh vẽ**, `"credit_flow"` (ước tính credit của clip: Omni Flash 1.2 360p 3 giây = 3), tải **360p rồi nâng 720p** (không tạo thẳng 720p), tổng `credit_flow` trong ngày **không quá 90**, phần vượt ghi `"nguon_du_phong": "gemini-pro"`.
+- **`"nguon": "gemini"` + `"loai": "clip"` (clip Google Flow, Gemini Pro) và ảnh AI: theo `quy-dinh-ai-hinh-video.md` (19/12/2026)**: ghi `"tim_co_san"` (đã tìm hình có sẵn ở đâu, vì sao không dùng được), `"prompt"` đủ sáu ý và **phong cách ảnh chụp thật, quay thật, không 3D, không hoạt hình, không tranh vẽ**, `"credit_flow"` (ước tính credit của clip: Omni Flash 1.2 360p 3 giây = 3), tải **360p rồi nâng 720p** (không tạo thẳng 720p), **không gắn nhãn "Ảnh minh họa" lên video** (chủ 19/12/2026), tổng `credit_flow` trong ngày **không quá 90**, phần vượt ghi `"nguon_du_phong": "gemini-pro"`.
 
 ```sh
 python tai_nguyen.py ../<ten>              # mục nào có, mục nào thiếu

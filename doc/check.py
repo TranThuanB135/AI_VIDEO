@@ -472,6 +472,14 @@ def viral_rules(S, CONF):
             if n > HEAD_MAX_WORDS:
                 longh.append('%s (%d tiếng)' % (b.get('k'), n))
     res.append((not longh, 'tiêu đề beat tối đa %d tiếng' % HEAD_MAX_WORDS, ', '.join(longh) or 'đạt'))
+    # 19/12/2026 (chủ: "sao lại có chữ đó vậy, loại bỏ ra khỏi video"): không chèn nhãn "Ảnh minh họa" / "Hình minh họa" lên video.
+    # Báo hình AI bằng nhãn "Thông tin về AI" của Facebook khi đăng, không bằng chữ trên hình.
+    nhan = []
+    for a, b, _ in full:
+        for ten in ('head', 'kick', 'label'):
+            if b and re.search(r'minh\s*h[oọ]a', str(b.get(ten) or ''), re.I):
+                nhan.append('%s.%s' % (b.get('k'), ten))
+    res.append((not nhan, 'không có nhãn "Ảnh minh họa" trên video (chủ 19/12/2026)', ', '.join(nhan) or 'đạt'))
 
     res += open_rules(S, CONF)
     res += shot_rules(S)

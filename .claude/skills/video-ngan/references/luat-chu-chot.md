@@ -2,6 +2,8 @@
 
 > **Thay đổi 17/12/2026 (chủ: "tôi không quay cái nào hết"):** mọi chỗ dưới đây đòi "hình thật của đúng đề tài", "không hình tự vẽ (own=True)", "giây 0 có tay/mặt người thật" hay "không có hình thật thì bỏ đề tài" **không còn bắt buộc**. Chọn nguồn hình theo bảng ở `QUY-TRINH.md` mục "Hình": sản phẩm, sự kiện có thật dùng hình chính thức; giao diện app dùng ảnh trang trợ giúp hoặc mockup; còn lại hình AI là nguồn chính, kể cả 3 giây đầu. Không bao giờ yêu cầu chủ quay hay chụp.
 
+> **Thay đổi 19/12/2026 (chủ, sau khi thấy chữ "Ảnh minh họa" giữa khung reel: "sao lại có chữ đó vậy, loại bỏ ra khỏi video"):** **không bao giờ chèn nhãn "Ảnh minh họa" hay "Hình minh họa" lên video** (mọi chỗ cũ nhắc nhãn này đã hết hiệu lực). Báo hình AI bằng nhãn "Thông tin về AI" của Facebook khi đăng; `check.py` báo HỎNG nếu `head`, `kick`, `label` của beat có chữ "minh họa".
+
 > **Thay đổi 18/12/2026 (chủ, sau reel remote TV: "loại bỏ các hình ảnh text trong video và thay thế"):** **không dùng ảnh chụp trang web, tài liệu hay hình vẽ code chủ yếu là chữ làm hình chính.** Mỗi câu phải có hình minh họa đúng nội dung bằng clip kho, ảnh thật của hãng về sản phẩm, hoặc ảnh AI giống thật. Nguồn kiểm chứng vẫn ghi ở `research.md` và chú thích, **không đưa lên hình**. Vì vậy các chỗ dưới đây đòi "ảnh chụp trang chính thức làm bằng chứng" hay "hình AI không làm bằng chứng nên câu nêu dữ kiện cần ảnh thật" không còn là luật chặn; `nguon_hinh.py` chỉ còn nhắc (LƯU Ý), và `check.py` báo HỎNG khi có mục `chup` chưa khai `"co_chu": false`.
 
 Tách từ `SKILL.md` cũ ngày 17/12/2026 khi viết lại skill. Đây là các quyết định của chủ dự án về **đề tài, nguồn, hình,

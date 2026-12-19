@@ -7,6 +7,7 @@
 1. **AI phải tạo hình ảnh và video kiểu ảnh chụp thật, quay thật.** Không 3D, không hoạt hình, không tranh vẽ, không minh họa vector, không CGI. Ghi thẳng điều này vào mọi prompt (mẫu ở mục "Mẫu prompt" bên dưới).
 2. **Google Flow tối đa 90 credit mỗi ngày.** Kiểm số credit còn lại trước khi tạo; hết ngân sách thì chuyển Gemini Pro theo mục 2.2. Không tạo thử vô ích.
 3. Cập nhật skill **trước** khi tạo clip (tệp này là bản cập nhật).
+4. **Không gắn nhãn "Ảnh minh họa" (hay "Hình minh họa") lên video, không bao giờ** (chủ chốt 19/12/2026: "sao lại có chữ đó vậy, loại bỏ ra khỏi video"). Việc báo hình AI chỉ làm bằng nhãn "Thông tin về AI" của Facebook khi đăng. `check.py` báo HỎNG nếu `head`, `kick` hay `label` của beat có chữ "minh họa".
 
 ## Nguyên văn quy định của chủ
 
