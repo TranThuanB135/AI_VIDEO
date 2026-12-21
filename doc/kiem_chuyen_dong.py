@@ -235,7 +235,7 @@ def khoa_ve_bang_code(topic):
     return {m['key'] for m in _load(topic).get('muc', []) if nguon_hinh.loai(m) == 'code'}
 
 
-def quet_chuyen_dong(a, cat, fps=24, bo_qua=()):
+def quet_chuyen_dong(a, cat, fps=24, bo_qua=(), het=None):
     """a: (n, H, W) khung xám. cat: danh_sach_cat. Trả về (dung_hinh, tut_roi_vot): hai danh sách mô tả."""
     import numpy as np
     H = a.shape[1]
@@ -246,7 +246,7 @@ def quet_chuyen_dong(a, cat, fps=24, bo_qua=()):
     for idx, (k, f, t, c) in enumerate(cat):
         if not c.get('clip') or k in bo_qua:
             continue                       # ảnh tĩnh (img) đứng yên là chủ ý (zoom/lia hoặc static), không phải đứng hình của clip
-        i0, i1 = int((f + CHONG_MOI) * fps) + 1, min(n, int(t * fps))
+        i0, i1 = int((f + CHONG_MOI) * fps) + 1, min(n, int((t if het is None else min(t, het)) * fps))
         if i1 - i0 < 4:
             continue
         seg = d[i0:i1]
@@ -307,7 +307,8 @@ def check_motion(topic, work, vert, ck, warn):
     if a is None:
         ck(False, 'có MP4 hoặc khung hình đã dựng để quét chuyển động', work)
         return
-    dung, tut = quet_chuyen_dong(a, cat, fps, khoa_ve_bang_code(topic))
+    het = tl['total'] - cfg.get('the_cuoi_giay', 1.2) if cfg.get('the_cuoi') else None      # thẻ logo cuối phim đứng yên theo thiết kế
+    dung, tut = quet_chuyen_dong(a, cat, fps, khoa_ve_bang_code(topic), het)
     ck(not dung, 'không đứng hình từ %.2f giây (quét từng khung của %s)' % (FREEZE_SEC, nguon), '; '.join(dung) or 'đạt')
     ck(not tut, 'chỗ nối cùng video gốc không tụt rồi vọt', '; '.join(tut) or 'đạt')
 
