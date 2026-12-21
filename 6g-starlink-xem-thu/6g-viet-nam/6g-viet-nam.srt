@@ -1,0 +1,63 @@
+﻿1
+00:00:00,442 --> 00:00:03,305
+Chào các bạn, 6G nhanh hơn 5G bao nhiêu,
+
+2
+00:00:03,325 --> 00:00:04,810
+bao giờ Việt Nam có?
+
+3
+00:00:04,962 --> 00:00:07,609
+Theo mục tiêu nghiên cứu của ITU, tốc độ
+
+4
+00:00:07,629 --> 00:00:10,392
+đỉnh của 6G có thể tới 200 gigabit mỗi
+
+5
+00:00:10,412 --> 00:00:12,610
+giây, gấp 10 lần 5G.
+
+6
+00:00:12,994 --> 00:00:15,762
+Nhưng với người dùng, ví dụ ITU nêu chỉ
+
+7
+00:00:15,782 --> 00:00:18,799
+là 300 đến 500 megabit mỗi giây, so với
+
+8
+00:00:18,819 --> 00:00:21,890
+100 của 5G, tức gấp 3 đến 5 lần.
+
+9
+00:00:22,118 --> 00:00:24,419
+Còn thời điểm cho Việt Nam, Viettel công bố
+
+10
+00:00:24,439 --> 00:00:25,850
+hồi tháng ba năm nay:
+
+11
+00:00:26,129 --> 00:00:29,525
+thử nghiệm sớm thiết bị 6G vào năm 2028,
+
+12
+00:00:29,545 --> 00:00:33,210
+chuẩn bị triển khai thương mại từ năm 2029.
+
+13
+00:00:33,773 --> 00:00:36,164
+Tóm lại, 6G nhanh hơn trên giấy, còn ở
+
+14
+00:00:36,184 --> 00:00:38,406
+Việt Nam mới là kế hoạch thử nghiệm của
+
+15
+00:00:38,426 --> 00:00:40,701
+Viettel, chưa phải mạng cho người dùng.
+
+16
+00:00:41,126 --> 00:00:42,360
+Hẹn gặp lại các bạn nhé.
