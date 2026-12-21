@@ -57,7 +57,7 @@ Zack D. Films, FactTechz). Mỗi dòng dưới đây là một mục trong "LU�
 
 | Luật | Cách khai / máy kiểm gì |
 |---|---|
-| **Khung đầu là hành động thật**, không chữ tiêu đề, logo, lời chào | beat 1 không có `head`, `kick`, `label`; câu 1 không có "xin chào", "kênh", "hôm nay mình" |
+| **Khung đầu là hành động thật**, không logo; **chữ to ngắn chứa kết quả được có từ 19/12/2026** (chủ: "Sửa luật") | beat 1 ĐƯỢC có `head` (một dòng, tối đa 4 tiếng, có kết quả hoặc con số, hiện từ giây 0 cho người tắt tiếng); trước 19/12/2026 luật là "beat 1 không `head`, `kick`, `label`" (luật 13/12/2026). Lời chào "Chào các bạn," ở câu 1 vẫn bắt buộc (luật 18/12/2026) |
 | **Câu 1 không phải câu hỏi chung chung** | câu 1 là câu kể; nếu kết bằng "?" thì phải hỏi về "bạn" (câu hỏi sách giáo khoa kiểu "Màn hình cảm ứng hoạt động thế nào?" bị chặn) |
 | Câu 1 theo **một trong ba kiểu** | `conf(hook_kind=...)`: `'cam'` lời cấm rồi làm ngược ("Apple khuyên đừng…", câu có đừng/khuyên/cấm/bảo), `'dau-tien'` lời hứa "đầu tiên", `'ban'` đặt người xem vào tình huống (câu có "bạn") |
 | **Đủ hình khác nhau** (đo 13/12: 5 video viral dùng 14–25 hình mỗi 35 giây) | số hình khác nhau ≥ thời lượng / 2,3 giây (reel 35 giây: **ít nhất 15, nên ~20**). Tách câu bằng beat `cuts=[...]` |
@@ -162,7 +162,7 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
 
 - **`"nguon": "mockup"`** + `"canh"` (**ĐÃ BỎ cho reel mới từ 16/12/2026**, `check.py` báo HỎNG hình tự vẽ; phần này chỉ còn
   để đọc các reel cũ): giao diện điện thoại vẽ lại hoặc sơ đồ động, dựng bằng
-  `doc/mockup.py` (Pillow, không cần trình duyệt), có nhãn "Hình minh họa". `python mockup.py --list`
+  `doc/mockup.py` (Pillow, không cần trình duyệt), (từ 19/12/2026 không gắn nhãn "Hình minh họa" lên video). `python mockup.py --list`
   xem các cảnh có sẵn; đề tài mới thì viết cảnh vào một file riêng `doc/canh/<ten_reel>.py` (hàm `draw(t, dur)` + `@scene`,
   tiền tố tên cảnh riêng cho mỗi reel). `mockup.py` tự nạp mọi file trong `doc/canh/`; đồ dùng chung (trang Cài đặt
   iOS/Android, màn hình chat, cuộc gọi, khiên, ổ khóa, `nav()` đi qua nhiều trang) nằm ở `doc/canh/_chung.py`.
@@ -172,7 +172,8 @@ Mọi hình của reel khai trong `<ten>/tai-nguyen.json`, mỗi mục một kh�
   thử lần lượt. Máy này có khóa `Keys/pixabay.txt`; Pexels đang ngừng cấp khóa mới; Commons không cần khóa.
   Khóa không đưa vào git, **không mở, không in ra**. Giấy phép NC/ND bị loại khi tìm; nguồn + giấy phép
   tự ghi vào `assets/credits.json`.
-- Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh.
+- Đặt tên khóa theo loại: `mk_` mockup, `st_` clip kho, `anh_` ảnh tĩnh, `aiv_` clip AI.
+- **`"nguon": "gemini"` + `"loai": "clip"` (clip Google Flow, Gemini Pro) và ảnh AI: theo `quy-dinh-ai-hinh-video.md` (19/12/2026)**: ghi `"tim_co_san"` (đã tìm hình có sẵn ở đâu, vì sao không dùng được), `"prompt"` đủ sáu ý và **phong cách ảnh chụp thật, quay thật, không 3D, không hoạt hình, không tranh vẽ**, `"credit_flow"` (ước tính credit của clip: Omni Flash 1.2 360p 3 giây = 3), tải **360p rồi nâng 720p** (không tạo thẳng 720p), **không gắn nhãn "Ảnh minh họa" lên video** (chủ 19/12/2026), tổng `credit_flow` trong ngày **không quá 90**, phần vượt ghi `"nguon_du_phong": "gemini-pro"`.
 
 ```sh
 python tai_nguyen.py ../<ten>              # mục nào có, mục nào thiếu
@@ -216,7 +217,7 @@ Không chớp trắng, không giật zoom. Không phải khai gì trong `script.
 điểm cắt vẫn ở cụm `at`, mỗi hình 1,5–2 giây. Đừng tăng `RL_MO` quá 0,4 giây, hình ngắn sẽ thành nhòe.
 
 
-## 4B. Hình và clip tạo bằng Gemini: bỏ logo bằng cắt khung (chủ đặt 18/12/2026)
+## 4B. Hình và clip tạo bằng Gemini hoặc Flow: bỏ logo bằng cắt khung (chủ đặt 18/12/2026; tạo clip theo quy định 19/12/2026 trong `quy-dinh-ai-hinh-video.md`)
 
 Gemini gắn logo ngôi sao 4 cánh ở **góc dưới bên phải** mỗi hình và clip. Bỏ logo như sau, và **chỉ** như sau:
 
@@ -231,6 +232,48 @@ Gemini gắn logo ngôi sao 4 cánh ở **góc dưới bên phải** mỗi hình
 5. `credits.json` ghi `cat_logo: true` cho mọi hình Gemini; `check.py` chặn (HỎNG) nếu thiếu, và `run.py` chặn giọng và dựng.
 
 Khung cận cắt thêm từ ảnh Gemini đã cắt logo (hậu tố `_cu` ở reel TV) không cần cắt lại.
+
+## 4C. Chỗ nối hình, đứng hình, "dựt dựt" (chủ chê reel RAM 21/12/2026; reel Siri trước đó cũng bị)
+
+Đây là lỗi đã gặp **hai lần** mà không máy nào bắt, vì `check.py` và `fbcheck.py` chỉ đo độ sáng, kích thước, kiểu chữ, không đo
+chuyển động từng khung. Bài học còn nằm trong `do-khe.md` của từng reel nên reel sau không đọc tới. Từ nay nằm ở đây và máy tự kiểm.
+
+**Nguyên nhân đo được trên reel RAM:**
+
+1. **Hai hình LIỀN NHAU từ cùng một video gốc.** Engine chồng mờ 0,3 giây (`RL_MO`): đoạn cũ đứng yên ở khung cuối trong khi đoạn mới
+   đã chạy, nên hình khựng rồi vọt (chênh khung tụt về 0,3 rồi vọt 4 đến 15). Thêm: mỗi hình tự zoom 1,00 lên 1,04 rồi quay về
+   1,00 ở hình sau, nên chỗ nối còn nhảy khung.
+2. **Khe dài hơn đoạn nguồn dùng được.** Khe (thời gian hình phải chiếu) do **lời đọc thật** quyết định, chỉ biết sau khi thu giọng;
+   khi clip ngắn hơn khe, engine giữ khung cuối (đứng hình). Reel RAM thiếu khoảng 7,5 giây, chỗ nặng nhất 2,2 giây.
+3. **Video nguồn có đoạn dùng được ngắn hơn tổng nhu cầu** (bàn làm việc chỉ dùng được giây 0 đến 7, mà kế hoạch cần 10), nên hai
+   hình chồng cùng một đoạn nguồn (cảnh lặp) hoặc phải kéo dài bằng khung đứng.
+4. **Đo khe bằng số ước** (`SEC_PER_WORD`) chứ không bằng giọng thật; và bảng đo cũ quên cộng `vo_start` (0,4 giây) nên lệch.
+5. **Chồng mờ giữa hai CẢNH KHÁC NHAU** (cửa hàng sang bàn làm việc...) cũng tạo khoảnh khắc hai hình chồng lên nhau; đây là thiết kế
+   của engine, không phải lỗi nối, nhưng người xem có thể thấy là "dựt". Muốn bớt thì rút `RL_MO` (đổi engine, chưa làm, xin chủ).
+
+**Vì sao lặp lại:** (a) máy kiểm không đo chuyển động; (b) không luật nào bắt "đoạn nguồn phải phủ hết khe" trước khi thu giọng;
+(c) người dựng làm "mỗi hình một đoạn 2 giây nối nhau" cho tiện nên sinh ra hình liền kề cùng video; (d) bài học để ở ghi chú
+từng reel thay vì trong skill.
+
+**Luật (bắt buộc, `doc/kiem_chuyen_dong.py` kiểm, `check.py` báo HỎNG):**
+
+| # | Luật | Khi nào kiểm |
+|---|---|---|
+| 1 | Đoạn nguồn (`tu` đến `den` trong `tai-nguyen.json`) của mỗi hình **phủ hết khe ước** (thiếu quá 0,4 giây là HỎNG, thiếu 0,2 đến 0,4 là LƯU Ý). Chọn clip nguồn **dài hơn nhu cầu ít nhất 25%**, và tính khe bằng `visuals()` của `check.py`, không bằng cảm giác | trước khi thu giọng |
+| 2 | **Không hai hình dùng chồng cùng đoạn của một video gốc** (chồng quá 0,2 giây là HỎNG); `den` không vượt độ dài video gốc | trước khi thu giọng |
+| 3 | Hai hình kề nhau từ **cùng video gốc** phải **liền nhau** (`tu` của hình sau = `den` của hình trước, sai số 0,15 giây). Không liền thì chen một hình từ video khác vào giữa. Nhảy cóc trong cùng một cảnh là HỎNG | trước khi thu giọng |
+| 4 | Hình liền kề cùng video gốc **không zoom riêng**: khai `frm=[0.5,0.5,1], to=[0.5,0.5,1]` ở cả hai (hình khác vẫn zoom 1,00 lên 1,04 như thường) | trước khi thu giọng |
+| 5 | Sau khi thu giọng: **khe thật** (đọc từ `timeline.json`, đúng công thức `reel.js`) phải được đoạn nguồn phủ hết, đứng quá 0,25 giây là HỎNG. Thiếu thì sửa khe nguồn, thêm đoạn chưa dùng hoặc tạo clip thêm; **không thu lại giọng** | sau khi thu giọng, trước khi dựng |
+| 6 | Sau khi dựng: quét từng khung của MP4, **không đứng hình từ 0,25 giây** và **không "tụt rồi vọt"** ở chỗ nối cùng video gốc | sau khi dựng (`run.py --only check`) |
+
+**Cách làm đúng (đã chạy trên reel RAM, đứng hình từ 7,5 giây xuống 0,15 giây):**
+
+- Lập bảng "nguồn" trước: mỗi video gốc dùng được bao nhiêu giây, cần bao nhiêu giây (tổng khe ước). Thiếu thì tạo clip dài hơn trước khi thu giọng, không dồn vào khe.
+- Sau khi thu giọng, **đo khe thật** rồi xếp `tu/den` **nối tiếp** nhau theo từng khe (script mẫu: tái tạo `rlList` của `reel.js` từ `timeline.json`, cộng `vo_start`).
+- `tai_nguyen.py` tự cắt thêm **0,3 giây đuôi** cho mỗi clip (nếu video gốc còn) để khi chồng mờ, đoạn cũ **chạy tiếp** đúng khung mà đoạn mới bắt đầu (đừng bỏ tính năng này).
+- Hình liền kề cùng video gốc: `frm = to`. Cần đổi đoạn nguồn thì chen hình từ video khác.
+- Phần đoạn nguồn chưa dùng của video gốc (đầu/cuối) là kho dự phòng để lấp khe; ghi vào bảng nguồn.
+- Trước khi giao: xem ảnh cắt tại các chỗ nối (`preview.py` hoặc quét khung quanh mỗi điểm cắt), không chỉ khung giữa mỗi hình.
 
 ## 5. Danh sách soát trước khi đưa chủ duyệt
 

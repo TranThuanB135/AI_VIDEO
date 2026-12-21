@@ -74,6 +74,20 @@ Khai `conf(ket=...)`; `check.py` và `run.py` chặn nếu thiếu, nếu câu c
 | `'viec'` | Có một việc người xem làm được ngay | "Tối nay sạc xong, bạn rút dây ra là đủ." |
 | `'hen'` | Chỉ khi phần sau **có thật** trong kế hoạch: hẹn gặp lại (câu cuối có "hẹn", "gặp lại", "phần sau") | "Còn doanh nghiệp thì khác hẳn, hẹn bạn ở video sau." |
 
+### Kết chuẩn: lời chào tạm biệt + thẻ logo (chủ 21/12/2026: "phần cuối video không có đoạn kết ... hẹn gặp lại")
+
+Chủ chê các reel dừng ngay ở câu kết luận, thiếu lời chào kết. **Mọi reel từ nay có đủ hai phần**, ngoài kiểu kết `ket`:
+
+1. **Câu cuối của `outro()` là lời chào kết, một câu ngắn, không hứa phần sau không có thật:** mặc định **"Hẹn gặp lại các bạn nhé."**
+   (24 ký tự, khoảng 28 credit). Đặt **sau** câu kết `ket` (`chot`, `luu`, `viec`...), cách bằng ngắt `<#0.3#>`:
+   `outro('Tóm lại, ... <#0.3#> Hẹn gặp lại các bạn nhé.', ...)`; lời chào là **một câu riêng nên cần beat riêng** trong `beats=[...]` của outro (số beat = số câu), cho một hình ngắn (kiểu kết `luu`, `chot`... xét câu liền trước lời chào). Kiểu kết `hen` (hẹn phần sau có thật) thì lời chào này đã có sẵn trong câu hẹn.
+   `check.py` nhắc (LƯU Ý) nếu câu cuối không có "hẹn gặp lại" / "tạm biệt" / "hẹn bạn".
+2. **Thẻ cuối bằng hình:** engine tự hiện thẻ logo Dealy lớn kèm dòng chữ trong khoảng lặng cuối phim (`conf(the_cuoi=True,
+   the_cuoi_chu='Hẹn gặp lại', the_cuoi_giay=1.2)`, mặc định bật cho video ngắn; không cần giọng thêm). Tắt: `conf(the_cuoi=False)`.
+   Thẻ không xin theo dõi, thích hay bình luận (luật "không xin tương tác" vẫn nguyên).
+3. Tính credit: lời chào thêm vào **cùng đoạn giọng của thẻ cuối** thì phải thu lại cả đoạn thẻ cuối (11max tính theo ký tự cả
+   đoạn); tách lời chào thành đoạn riêng thì chỉ trả phần chữ mới. Báo con số trước khi thu, và nhớ sửa một chữ lời đọc là đổi mã kịch bản (duyệt lại).
+
 Không dùng: câu hỏi mở ("Bạn nghĩ sao?", "Bạn đã từng…?"), xin bình luận, thả tim, chia sẻ, tag. Mặc định thẻ cuối của engine
 đã bỏ chữ "Bạn nghĩ sao?" và dòng "Viết câu trả lời của bạn ở phần bình luận" (17/12/2026).
 

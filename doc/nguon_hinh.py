@@ -143,6 +143,40 @@ def muc_rules(m):
     return out
 
 
+# ── quy định AI hình và video (chủ ban hành 19/12/2026): chỉ nhắc LƯU Ý, không chặn ───────────────────────────
+FLOW_MOI_NGAY = 90          # credit Google Flow tối đa mỗi ngày (chủ đặt 19/12/2026)
+_THAT = ('photoreal', 'live-action', 'live action', 'real camera', 'real footage', 'real photo')
+
+
+def quy_dinh_ai_rules(muc):
+    """LƯU Ý theo references/quy-dinh-ai-hinh-video.md: mục AI phải ghi "tim_co_san", prompt phải nói rõ ảnh/quay thật,
+    clip Flow ghi "credit_flow", tổng trong ngày không quá 90. Trả về list câu LƯU Ý (không có HỎNG)."""
+    luu, tong, thieu_p, thieu_t, thieu_c = [], 0, [], [], []
+    for m in muc:
+        if loai(m) != 'ai':
+            continue
+        k, p = m.get('key', '?'), str(m.get('prompt', '')).lower()
+        if not m.get('tim_co_san'):
+            thieu_t.append(k)
+        if not any(x in p for x in _THAT) or any(x in p for x in ('3d render', 'cartoon style', 'illustration style')):
+            thieu_p.append(k)
+        if m.get('loai') == 'clip':
+            if 'credit_flow' not in m:
+                thieu_c.append(k)
+            elif not m.get('nguon_du_phong'):
+                tong += float(m.get('credit_flow') or 0)
+    if thieu_t:
+        luu.append('mục AI chưa ghi "tim_co_san" (đã tìm hình có sẵn ở đâu, vì sao không dùng được; quy định AI 19/12/2026 mục 1.1-1.2): ' + ', '.join(thieu_t))
+    if thieu_p:
+        luu.append('prompt chưa nói rõ ảnh chụp thật, quay thật (photorealistic live-action, không 3D, không hoạt hình, không tranh vẽ; quy định AI 19/12/2026): ' + ', '.join(thieu_p))
+    if thieu_c:
+        luu.append('clip AI chưa ghi "credit_flow" (ước tính credit Google Flow, mục 2.1): ' + ', '.join(thieu_c))
+    if tong > FLOW_MOI_NGAY:
+        luu.append('tổng credit Google Flow dự kiến %.0f vượt trần %d mỗi ngày: phần vượt đặt "nguon_du_phong": "gemini-pro" '
+                   'hoặc dùng hình có sẵn (quy định AI 19/12/2026, mục 2.2)' % (tong, FLOW_MOI_NGAY))
+    return luu
+
+
 def ke_hoach_rules(topic):
     """(hong, luu, tom_tat). Kiểm kế hoạch hình trong tai-nguyen.json, không cần mạng."""
     d = doc(topic)
@@ -153,6 +187,7 @@ def ke_hoach_rules(topic):
     for m in muc.values():
         for bad, s in muc_rules(m):
             (hong if bad else luu).append(s)
+    luu += quy_dinh_ai_rules(list(muc.values()))
     cau = d.get('cau') or []
     if not cau:
         hong.append('tai-nguyen.json chưa có "cau": kế hoạch hình cho từng câu, lập TRƯỚC khi viết lời')
@@ -259,6 +294,7 @@ def kich_ban_rules(topic, S):
     n_cau = len([x for x in sentences_full(S) if not x[2]])
     if cau and len(cau) != n_cau:
         luu.append('kế hoạch hình có %d câu, lời đọc có %d câu: cập nhật "cau" trong tai-nguyen.json' % (len(cau), n_cau))
+    luu += quy_dinh_ai_rules(d.get('muc', []))
     tom = ', '.join('%s %.0f%%' % (TEN[x], 100 * t[x] / tot) for x in TEN if t[x])
     return hong, luu, tom
 

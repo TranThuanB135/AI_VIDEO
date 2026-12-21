@@ -636,10 +636,12 @@ def gemini_video(topic, m, again=False):
     Phải MỞ XEM clip đã cắt (khung giữa và cuối) trước khi dựng: còn logo không, có mất nội dung chính không."""
     from render import ff
     v = m.get('video') or {}
-    src = os.path.join(topic, 'assets', 'gemini', v.get('tep', ''))
+    import nguon_hinh
+    flow = 'flow' in nguon_hinh.nguon_ds(m)       # clip Google Flow: tệp ở assets/flow/ (cắt khung giống clip Gemini)
+    src = os.path.join(topic, 'assets', 'flow' if flow else 'gemini', v.get('tep', ''))
     dst = os.path.join(topic, 'assets', 'clips', m['key'] + '.mp4')
     if not v.get('tep') or not os.path.exists(src):
-        print('  CHỜ VIDEO GEMINI: %s (cần assets/gemini/%s)' % (m['key'], v.get('tep', '?')))
+        print('  CHỜ VIDEO %s: %s (cần assets/%s/%s)' % ('FLOW' if flow else 'GEMINI', m['key'], 'flow' if flow else 'gemini', v.get('tep', '?')))
         return ''
     if os.path.exists(dst) and not again and os.path.getmtime(dst) >= os.path.getmtime(src):
         return dst
@@ -648,13 +650,23 @@ def gemini_video(topic, m, again=False):
           'scale=1080:1920:flags=lanczos,setsar=1,fps=24') % (x1 - x0, y1 - y0, x0, y0)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     tu, den = float(v.get('tu', 0)), float(v.get('den', 0))
+    if den > tu:
+        # đuôi 0,3 giây (bằng thời gian chồng mờ của engine): chỗ nối với đoạn liền kề của CÙNG video gốc, hình cũ vẫn chạy
+        # tiếp đúng khung hình mà đoạn mới bắt đầu, nên không đứng khung rồi nhảy. Không vượt hết video gốc.
+        try:
+            r = subprocess.run([ff('ffprobe'), '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src],
+                               capture_output=True, text=True)
+            den = min(den + float(v.get('duoi', 0.3)), float(r.stdout.strip() or den))
+        except Exception:
+            pass
     cmd = [ff('ffmpeg'), '-v', 'error', '-y', '-ss', '%.3f' % tu] + (['-to', '%.3f' % den] if den > tu else []) + \
           ['-i', src, '-an', '-vf', vf, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'veryfast', dst]
     if subprocess.call(cmd) != 0:
         raise SystemExit('FFmpeg không cắt được %s' % src)
     cf = os.path.join(topic, 'assets', 'credits.json')
     creds = _json(cf)
-    creds[m['key']] = dict(title='Gemini (video): ' + m.get('minh_hoa', ''), src='Gemini app',
+    creds[m['key']] = dict(title=('Google Flow (video): ' if flow else 'Gemini (video): ') + m.get('minh_hoa', ''),
+                           src='Google Flow (Omni Flash 1.2)' if flow else 'Gemini app',
                            lic='Ảnh AI tự tạo', ai=True, cat_logo=True, trong_nhu_that=True, prompt=m.get('prompt', ''),
                            artist='', page='', url='')
     _save(cf, creds)

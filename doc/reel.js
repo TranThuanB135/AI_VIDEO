@@ -135,6 +135,9 @@ function rlHost() {
   /* Logo Dealy góc trên phải: chỉ biểu tượng "d" quay chậm, chữ đứng yên. Tệp gốc: doc/assets/dealy-stacked-dark.svg */
   rlEl('rllogo', root).innerHTML || ($('rllogo').innerHTML = RL_LOGO);
   rlEl('rlflash', root);
+  /* Thẻ cuối chuẩn (21/12/2026): logo Dealy lớn + một dòng chữ trong khoảng lặng cuối phim */
+  const en = rlEl('rlend', root);
+  if (!en.innerHTML) en.innerHTML = '<div class="rlend-logo">' + RL_LOGO.replace('id="rlicon"', 'id="rlicon2"') + '</div><div class="rlend-txt"></div>';
   return root;
 }
 
@@ -476,5 +479,11 @@ function drawReel(t) {
 
   rlCaption(x, t);
   $('rlflash').style.opacity = 0;
+  { // thẻ cuối: hiện dần trong the_cuoi_giay giây cuối của phim
+    const D = (CFG.the_cuoi && CFG.the_cuoi_giay) || 0, en = $('rlend');
+    const k = D ? clamp((t - (TL.total - D)) / 0.3) : 0;
+    en.style.opacity = easeIO(k);
+    if (k > 0) en.querySelector('.rlend-txt').textContent = CFG.the_cuoi_chu || '';
+  }
   const ic = $('rlicon'); if (ic) ic.setAttribute('transform', 'rotate(' + (t * RL_LOGO_DPS).toFixed(2) + ' 135 41)');
 }

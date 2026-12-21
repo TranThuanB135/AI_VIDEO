@@ -241,6 +241,8 @@ Người duyệt: Claude mây  ← người duyệt nội dung (phiên khác ng�
   3 giây đầu (mục 3, gồm lời chào ở câu 1) không trượt, mục "Đọc như người chỉ nghe" (5A) đã ghi và không còn câu nào phải nhìn hình mới hiểu,
   và mục "So với số liệu" đã ghi đủ (khác số liệu thì có lý do).
 - **Người duyệt: Claude mây:** Claude trên mây duyệt nội dung thay chủ, ở phiên khác người viết. Phiên vừa viết kịch bản không tự duyệt mình.
+  Từ 21/12/2026 (chủ: "AI review thay vì tôi") phiên viết được **giao việc duyệt cho một subagent mới** (công cụ Agent, bối cảnh trống, chỉ đọc, tối đa 3 vòng sửa-duyệt; xem `video-ngan/SKILL.md` mục 3, "Vòng duyệt tự động"). Subagent ghi `duyet.md` với dòng `Người duyệt: Claude mây (subagent duyệt riêng, bối cảnh mới)`; phiên viết **vẫn không tự ghi hay sửa** `duyet.md`. Subagent tự mở xem nguồn T, không tin ghi chú của người viết.
+  Duyệt hình thêm một mục: **chỗ nối và khe** (mục 4C của `video-ngan/references/dung-hinh.md`): đoạn nguồn phủ khe, không hai hình chồng cùng đoạn nguồn, hình liền kề cùng video gốc liền nhau; kết có lời chào "hẹn gặp lại" (`kich-ban-ngan.md`).
 - **Credit:** từ 17/12/2026 chủ bỏ luôn bước hỏi credit. Không còn dòng "Credit:" trong `duyet.md`; chỉ ghi số credit ước tính vào báo cáo.
 - Sửa kịch bản xong thì `check.py` in mã mới; mã trong `duyet.md` phải khớp. Sửa một chữ sau khi duyệt là phải duyệt lại.
 - `run.py` chặn bước giọng và dựng bản chính nếu mã lệch, chưa ĐẠT hoặc thiếu "Người duyệt: Claude mây".

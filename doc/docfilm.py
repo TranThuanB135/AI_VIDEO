@@ -80,6 +80,11 @@ CONF = dict(
     #   'chot' nhắc lại kết luận bằng một câu; 'luu' video mẹo/hướng dẫn: mời lưu video lại để làm theo;
     #   'viec' một việc người xem làm được ngay; 'hen' hẹn gặp lại hoặc hẹn phần sau (chỉ khi phần sau có thật).
     ket='',
+    # Thẻ cuối chuẩn (21/12/2026, chủ: reel kết mà không có câu chào tạm biệt "hẹn gặp lại"): câu cuối của outro() là lời chào kết
+    # (xem video-ngan/references/kich-ban-ngan.md mục "Kết chuẩn"), và khoảng lặng cuối phim hiện thẻ logo Dealy kèm một dòng chữ.
+    the_cuoi=True,                 # bật thẻ logo cuối phim (chỉ video ngắn kiểu beat)
+    the_cuoi_chu='Hẹn gặp lại',    # dòng chữ trên thẻ
+    the_cuoi_giay=1.2,             # thẻ chiếm bấy nhiêu giây cuối phim (đúng khoảng lặng sau lời đọc, build_audio.py)
 )
 
 # Cảm xúc giọng của MiniMax speech-2.8 (gửi qua 11max trong voice_settings.emotion). `whisper` không có ở 2.8.
@@ -154,7 +159,8 @@ def shot(say, fx='', media=None, show=None, year_pos=None, beats=None, cam=''):
               frm/to (khung nhìn), static=True (hình đứng yên hẳn, tối đa 3 giây).
               Chữ của beat (head/kick/label) đứng suốt câu, không nhảy lại ở mỗi cut.
             Beat cũng nhận clip='khoa' thay cho img khi cả câu chỉ một đoạn video.
-            Beat đầu không có `head`/`kick`/`label`: khung đầu là hành động, không chữ tiêu đề.
+            Beat đầu: từ 19/12/2026 ĐƯỢC có `head` (chữ to ngắn, một dòng, tối đa 4 tiếng) chứa kết quả hay con số, hiện từ giây 0 cho người tắt tiếng
+            (trước đó, luật 13/12/2026: beat đầu không có head/kick/label). Khung đầu vẫn nên là hành động có chuyển động.
 
     Giọng (17/12/2026): trong `say` được chèn dấu ngắt <#0.4#> (giây, 0.01–99.99, không đặt hai dấu liền nhau);
     phụ đề tự bỏ dấu này. `cam=` là cảm xúc của cả mục (xem GIONG_CAM); muốn đổi cảm xúc giữa bài thì tách

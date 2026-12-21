@@ -57,6 +57,7 @@ Giọng: ghi chú cảm xúc, ngắt, nhấn trong `kich-ban.md`. Truyền vào 
 |---|---|
 | **Vẫn chặn** (kỹ thuật, quyết định của chủ) | đề tài có lý do; có câu hỏi người xem (`hook_q`); nhịp cắt 1,5–2 giây, đủ hình khác nhau, không lặp hình, ảnh tĩnh ngắn; giây 0 có chuyển động (clip, hình vẽ động, hoặc ảnh có zoom/lia); khung đầu không chữ tiêu đề; chuyện cũ có ảnh tư liệu; mỗi câu nguồn mức T và hình chứng minh; không câu mồi tương tác; chú thích 10–380 ký tự; giọng 11max; lời đọc không chữ số |
 | **Mới chặn** | **câu 1 bắt đầu bằng lời chào người xem "Chào các bạn, ..." (luật chủ 18/12/2026)**; `de-tai.md` có "Kết luận đề tài: ĐẠT"; kiểu kết `ket`; câu cuối đúng kiểu kết; `kich-ban.md` có ghi chú giọng mọi câu; `duyet.md` ĐẠT, có mục "3 giây đầu" và "So với số liệu", "Người duyệt: Claude mây", mã khớp (chặn bước giọng và dựng) |
+| **Chặn chuyển động và chỗ nối (21/12/2026, `doc/kiem_chuyen_dong.py`)** | đoạn nguồn mỗi hình phủ hết khe (trước giọng: khe ước; sau giọng: khe thật từ `timeline.json`); không hai hình chồng cùng đoạn nguồn; hai hình kề nhau cùng video gốc phải liền nhau và `frm = to`; sau dựng quét từng khung MP4: không đứng hình từ 0,25 giây, không "tụt rồi vọt" ở chỗ nối. Lý do: reel RAM và reel Siri bị "dựt" mà máy cũ không đo chuyển động |
 | **Thành gợi ý** (in LƯU Ý, người duyệt quyết) | câu 1 ngắn; không có từ chỉ trỏ mơ hồ ("thế này", "cái này", "như vậy"; luật 18/12/2026: câu phải rõ khi chỉ nghe); câu hỏi đầu là câu người xem hay hỏi; số con số và mốc năm; số lớn quy ra vật quen; giây 0 là chính vật hoặc người thật; payoff 2 giây đầu |
 | **Đã bỏ** | không hình tự vẽ (`own=True`) và chặn hình AI ở 3 giây đầu (bỏ 17/12/2026: chủ không quay, mọi hình tự tạo); câu 1 theo ba kiểu (cam / dau-tien / ban); đáp án ở 50–80% lời đọc; đáp án không lộ ở câu 1–2; sau đáp án 1–3 câu; ngoại lệ "mời thử rồi bình luận"; thẻ cuối mặc định "Bạn nghĩ sao?" và dòng mời bình luận |
 
@@ -93,6 +94,8 @@ Chủ hỏi: AI nào làm hình tốt, rẻ, Claude Code gọi được. Đề x
 
 Đã làm (17/12/2026): tài khoản Cloudflare, token Workers AI và Account ID trong `Keys/cloudflare.txt` (dòng `Account: ...` và `Token: ...`).
 `hinh_ai.py` đã chạy thử thật: ảnh vuông 1024, khoảng 3 giây một ảnh.
+
+**Quy định AI hình và video của chủ (19/12/2026) thắng đoạn dưới nếu mâu thuẫn: xem `.claude/skills/video-ngan/references/quy-dinh-ai-hinh-video.md`** (hình có sẵn trước; AI phải ra ảnh thật, không 3D, không tranh vẽ; ảnh AI: Cloudflare, rồi Gemini Pro, rồi Google Flow; clip: Google Flow 3 giây, 360p rồi nâng 720p, **tối đa 90 credit mỗi ngày**, hết thì Gemini Pro 10 giây). Đoạn dưới là thứ tự cũ 17/12/2026, giữ để tra cứu.
 
 **Thứ tự dùng:** (1) Cloudflare `hinh_ai.py` trước; (2) **Gemini app qua Claude in Chrome** khi cần ảnh đẹp hơn hoặc Cloudflare không ra
 được: Claude Code trên máy mở `https://gemini.google.com/app` bằng extension Claude in Chrome (Chrome của chủ đã đăng nhập Google), gõ

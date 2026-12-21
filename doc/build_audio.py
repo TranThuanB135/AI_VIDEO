@@ -226,7 +226,9 @@ def main(topic, work):
     cfg = dict(credits=creds, era=list(CONF['era']), marks=CONF['marks'],
                slug=CONF['slug'] or os.path.basename(os.path.abspath(topic).rstrip('/').rstrip('\\')),
                brand=CONF['brand'], site=CONF['site'], logo=CONF['logo'],
-               cta=CONF['cta'], follow=CONF['follow'], fps=CONF['fps'], kind=CONF['kind'])
+               cta=CONF['cta'], follow=CONF['follow'], fps=CONF['fps'], kind=CONF['kind'],
+               the_cuoi=bool(CONF['the_cuoi']) and CONF['kind'] == 'short', the_cuoi_chu=CONF['the_cuoi_chu'],
+               the_cuoi_giay=CONF['the_cuoi_giay'])
     if paid:
         cfg['holdcap'] = True      # 11max ngắt câu dài: giữ dòng phụ đề vừa đọc trong khoảng nghỉ
     json.dump(cfg, open(os.path.join(work, 'cfg.json'), 'w', encoding='utf-8'), ensure_ascii=False)

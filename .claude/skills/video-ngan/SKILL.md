@@ -17,7 +17,7 @@ mở không hiệu quả, và **các luật duyệt cũ không làm ra video t�
 - **Chỉ một bản dọc 1080×1920.**
 - **Giọng "Cừu Ngộ Đạo" qua 11max, kể cả bản thử.** Không đặt `voice=` trong `script.py`. Tốn **1,15 credit mỗi ký tự**,
   khoảng **15,5 credit mỗi giây** phim. Bản xem thử miễn phí là `preview.py --video` (không tiếng).
-- **Gen giọng và dựng bản chính chỉ sau khi duyệt tổng thể (Claude mây duyệt thay chủ)** (17/12/2026, `run.py` chặn). Chủ không duyệt nội dung và không xác nhận credit.
+- **Gen giọng và dựng bản chính chỉ sau khi duyệt tổng thể (Claude mây duyệt thay chủ)** (17/12/2026, `run.py` chặn). Chủ không duyệt nội dung và không xác nhận credit. Từ 21/12/2026 người duyệt có thể là **subagent duyệt riêng chạy trong vòng viết-duyệt-sửa** (mục 3).
 - **Giao vào `output/<chu-de>-<yyyymmdd>/`** kèm `title.txt` và `info.txt`. Dựng lại trong ngày ra `-2`, `-3`, không đè.
 - **Không xin thích, chia sẻ, bình luận**; **không kết bằng câu hỏi mở**. Kết theo tình huống (`conf(ket=...)`).
 - **Chủ dự án không quay, không chụp gì cho video** (chốt lại 17/12/2026). Không bao giờ yêu cầu chủ quay, chụp hay xuất hiện.
@@ -74,6 +74,27 @@ Dùng skill **`duyet-kich-ban`**: đọc cả bài, kiểm riêng **3 giây đ�
 với **mã kịch bản** do `check.py` in, **Kết luận: ĐẠT/SỬA**, dòng **Người duyệt: Claude mây**. Chủ cũng không xác nhận credit
 nữa (chủ chốt 17/12/2026): chỉ ghi số credit chính xác vào báo cáo.
 
+### Vòng duyệt tự động (chủ yêu cầu 21/12/2026: "AI review thay vì tôi", không chuyển lời giữa các phiên)
+
+Reel RAM chờ chủ và chờ chuyển lời giữa các phiên khoảng 15 lần (xem `de-xuat-tang-toc.md` ở gốc repo). Từ nay **người viết tự chạy vòng viết, duyệt, sửa
+cho tới khi đạt, mà không dừng chờ chủ**, bằng một **subagent duyệt riêng** (công cụ Agent, `general-purpose`, bối cảnh mới, chỉ đọc):
+
+1. Người viết xong `script.py`, `research.md`, `kich-ban.md`, `title.txt`, chạy `python check.py ../<ten>` tới khi **0 HỎNG** (máy kiểm rẻ nhất, chạy trước).
+2. Giao subagent: "Đọc skill `duyet-kich-ban` và các tệp của `<ten>`; **chưa biết gì về cuộc trò chuyện của người viết**; duyệt đúng các mục của skill đó
+   (3 giây đầu, so số liệu trang, từng câu mơ hồ, tám kỹ thuật, kết, giọng, tiêu đề khớp); **tự mở xem các nguồn T bằng công cụ của mình**, không tin ghi chú
+   của người viết; ghi `duyet.md` (đúng khuôn, mã kịch bản do `check.py` in), dòng `Người duyệt: Claude mây (subagent duyệt riêng, bối cảnh mới)`; **không sửa
+   tệp nào khác**; trả về danh sách lỗi theo thứ tự nặng nhẹ và kết luận ĐẠT hoặc SỬA."
+3. Kết luận SỬA: người viết sửa **đúng các lỗi nêu**, chạy lại `check.py`, giao **một subagent mới** (không tái dùng) duyệt lại. **Tối đa 3 vòng.** Vòng 3 vẫn SỬA thì
+   **dừng và báo chủ** kèm danh sách lỗi còn lại (đây là điểm chủ phải quyết).
+4. Hình: sau khi cắt logo và xếp khe (mục 5 và `dung-hinh.md` mục 4C), giao một subagent duyệt hình riêng: xem bảng ảnh `assets/_sheet.jpg`, khung đầu/giữa/cuối từng clip,
+   khung quanh mỗi chỗ nối, đối chiếu cột "Hình chứng minh" của `research.md`; kiểm logo, nhân vật cùng một người, vật không nhãn, không chữ đọc được, tay đủ ngón.
+5. **Người viết không bao giờ tự ghi hay sửa `duyet.md`** và không tự viết "Người duyệt". Subagent là phiên khác người viết (không có bối cảnh của người viết), nên `run.py`
+   vẫn thấy đủ: mã khớp, ĐẠT, người duyệt "Claude mây". Máy kiểm của engine (`check.py`, `fbcheck.py`, `kiem_chuyen_dong.py`) **không bị bỏ**, chỉ chạy trước và chạy lại sau.
+6. Hạn chế nói thẳng: subagent cùng họ mô hình với người viết nên có thể cùng điểm mù; **không nghe được giọng** và chỉ xem được vài khung. Vì vậy chủ vẫn xem bản cuối.
+   **Quy tắc credit (chủ xác nhận số credit giọng và Flow của từng reel) chưa đổi**: đề xuất "duyệt một lần hạn mức credit mỗi reel" nằm ở `de-xuat-tang-toc.md`, chỉ áp dụng khi chủ đồng ý.
+
+Điểm dừng còn lại với chủ: (a) xác nhận hạn mức credit (theo quy tắc hiện hành), (b) xem video cuối trước khi đăng, (c) vòng duyệt hết 3 lần vẫn SỬA.
+
 ## 4. Luật không được phá (tóm tắt; nguyên văn ở `references/luat-chu-chot.md`)
 
 1. **Không bịa.** Mỗi câu lời đọc có dòng trong bảng `research.md`, cột **Mức**: chỉ **T** (đã tự đọc nguồn chính) và **K** (câu
@@ -88,6 +109,10 @@ nữa (chủ chốt 17/12/2026): chỉ ghi số credit chính xác vào báo cá
 5. **Không báo "xong"** khi chưa có MP4 chạy được, `check.py` và `fbcheck.py` không còn HỎNG.
 6. **Claude không nghe được âm thanh**, chỉ xem được vài khung: luôn nói rõ chủ phải tự nghe và xem cả đoạn.
 7. **Luôn dựng qua engine `doc/`** (`run.py`, `reel.js`), không viết script dựng riêng.
+8. **Không đứng hình, không nhảy cóc cùng cảnh, không "dựt"** (chủ chê reel RAM 21/12/2026; reel Siri cũng bị; `references/dung-hinh.md` mục 4C). Đoạn nguồn phải phủ hết khe **trước khi thu giọng** (clip nguồn dài hơn
+   nhu cầu ít nhất 25%); hình liền kề từ cùng video gốc phải liền nhau và `frm = to`; sau khi thu giọng đo khe thật bằng `python kiem_chuyen_dong.py ../<ten>`; sau khi dựng `check.py` quét từng khung
+   (HỎNG nếu đứng từ 0,25 giây hoặc "tụt rồi vọt" ở chỗ nối). Không tự sửa bằng cách thu lại giọng.
+9. **Kết chuẩn** (chủ 21/12/2026): câu cuối là lời chào kết ("Hẹn gặp lại các bạn nhé.") và phim kết bằng thẻ logo Dealy (`kich-ban-ngan.md` mục 3, "Kết chuẩn").
 
 ## 5. Hình
 
@@ -100,7 +125,15 @@ Kỹ thuật hình (3 giây đầu, nhịp cắt 1,5–2 giây, hình chứng mi
 bằng ảnh chính thức, hình AI hay mockup đều được, miễn có chuyển động. Hình AI: `python hinh_ai.py ../<ten> <khoa> "<mô tả tiếng
 Anh>"` (chưa chạy thử thật), mặc định giống ảnh thật (chỉ cảnh chung), không để chữ trong hình. Giao diện app: `mockup.py`, chữ do bộ dựng chèn.
 
-**Ba cách tạo hình AI, theo thứ tự dùng** (chủ chốt 17/12/2026):
+**QUY ĐỊNH AI HÌNH VÀ VIDEO (chủ ban hành 19/12/2026, thắng mọi chỗ khác nếu mâu thuẫn): đọc `references/quy-dinh-ai-hinh-video.md` TRƯỚC khi lập kế hoạch hình và trước khi tạo bất kỳ hình hay clip AI nào.** Tóm tắt:
+(1) **tìm hình có sẵn trước** (Commons, ảnh chính thức, clip kho có giấy phép), chỉ dùng AI khi không có hình phù hợp, mỗi mục AI ghi `"tim_co_san"`;
+(2) **AI phải tạo ảnh chụp thật, cảnh quay thật, KHÔNG 3D, hoạt hình, tranh vẽ** (mẫu prompt trong tệp quy định);
+(3) **Google Flow tối đa 90 credit mỗi ngày**: kiểm credit còn lại trước khi tạo, clip 3 giây, 360p rồi nâng 720p, model rẻ nhất đủ chất lượng
+(Omni Flash 1.2, bảng credit trong tệp quy định, Claude phải xem lại khi nhà cung cấp đổi giá); hết 90 thì chuyển Gemini Pro (mục 2.2);
+(4) Không gắn nhãn "Ảnh minh họa" (hay "Hình minh họa") lên video, không bao giờ (chủ chốt 19/12/2026: "sao lại có chữ đó vậy, loại bỏ ra khỏi video"). Việc báo hình AI chỉ làm bằng nhãn "Thông tin về AI" của Facebook khi đăng. `check.py` báo HỎNG nếu `head`, `kick` hay `label` của beat có chữ "minh họa".
+(5) prompt đủ sáu ý (mục đích, bối cảnh, đối tượng và hành động, góc quay, ánh sáng và phong cách, điều cần có và KHÔNG được có), giữ nhất quán giữa các clip, kiểm đầu ra bằng năm câu hỏi, không tạo thử vô ích.
+
+**Ba cách tạo hình AI** (thứ tự cũ 17/12/2026, **đã sửa theo quy định 19/12/2026**: ảnh AI đi Cloudflare, rồi Gemini Pro, rồi Google Flow; clip AI đi Google Flow trước, hết 90 credit thì Gemini Pro; Gemini API trả phí `tao_hinh.py` chỉ khi chủ bật thanh toán):
 1. **Cloudflare, `hinh_ai.py`** trước: FLUX.1 schnell, khoảng 3 giây một ảnh, trong gói miễn phí. Ảnh vuông 1024, chất lượng đủ cho tranh
    phẳng minh họa (đã thử 17/12/2026).
 2. **Gemini app qua Claude in Chrome** khi cần ảnh đẹp hơn hoặc Cloudflare không ra được. Claude Code **tự làm**, không nhờ chủ thao tác tay:
@@ -130,6 +163,8 @@ python preview.py ../<ten>                 # XEM THỬ HÌNH, chưa tốn credit
 python check.py ../<ten>                   # kỹ thuật: beat, bảng Mức T/D/S, kiểu kết, ghi chú giọng; in MÃ KỊCH BẢN
 #   → skill duyet-kich-ban: duyet.md "Kết luận: ĐẠT", dòng "Người duyệt: Claude mây"
 python run.py ../<ten> --only audio        # giọng đọc (TỐN CREDIT), run.py chặn nếu duyet.md chưa đủ
+python kiem_chuyen_dong.py ../<ten>        # MIỄN PHÍ: khe thật (từ giọng vừa thu) so với đoạn nguồn; thiếu thì xếp lại tu/den, thêm đoạn chưa dùng, KHÔNG thu lại giọng
+python tai_nguyen.py ../<ten> --tat-ca     # cắt lại clip sau khi đổi tu/den (xóa assets/clips/<khóa>.mp4 cũ trước, nếu không nó không cắt lại)
 python run.py ../<ten> --only srt
 python run.py ../<ten> --only video        # ~1000 khung cho 40 giây, vài phút
 python run.py ../<ten> --only check
@@ -140,7 +175,7 @@ python run.py ../<ten> --only deliver      # giao hàng + tự chạy fbcheck.py
 gần cuối mỗi beat, ghép thành `output/_nhap/<chu-de>/xem-thu.jpg`, đo sẵn độ sáng và viền đen. `--video` ra
 `output/_nhap/<chu-de>/nhap.mp4`. Nháp mới đè nháp cũ; bản giao thì không bao giờ bị đè.
 
-**Thứ tự chặn trước khi tốn credit:** `research.md` có bảng `Mức` và không còn câu D/S (luật 11) → cột hình chứng minh đủ →
+**Thứ tự chặn trước khi tốn credit** (từ 21/12/2026 thêm: đoạn nguồn phủ khe, mục 4C): `research.md` có bảng `Mức` và không còn câu D/S (luật 11) → cột hình chứng minh đủ →
 `check.py` sạch → `kich-ban.md` có ghi chú giọng → **duyệt tổng thể** (`duyet.md` ĐẠT, mã khớp) → báo con số credit (không chờ chủ) → mới chạy giọng.
 
 **Chạy từng bước bằng `--only`**, đừng chạy một mạch, để báo chủ dự án theo mốc của lô:

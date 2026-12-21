@@ -45,7 +45,7 @@ MAX_YEARS = 1            # và 1 mốc năm
 NUM = re.compile(r'(?<![\w.,])(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?(?!\w)')
 
 # ── Công thức video viral (13/12/2026): xem tận mắt 5 short công nghệ 3,6–17 triệu lượt xem ──
-# Khung đầu là hành động, không chữ tiêu đề; câu đầu là câu KỂ; 2–3 giây một cảnh; đáp án ở khoảng
+# Khung đầu là hành động; câu đầu là câu KỂ; (19/12/2026: khung đầu ĐƯỢC có chữ to ngắn chứa kết quả, xem viral_rules); 2–3 giây một cảnh; đáp án ở khoảng
 # hai phần ba; sau đó chỉ một cảnh hậu quả và câu kết; chữ trên hình rất ít; số lớn quy ra vật quen.
 HOOK_KINDS = {                         # ĐÃ BỎ 17/12/2026 (không còn kiểm); giữ để đọc reel cũ
     'cam': r'\b(đừng|không nên|cấm|khuyên|không muốn|không cho|bảo)\b',   # lời cấm, rồi làm ngược
@@ -461,10 +461,9 @@ def viral_rules(S, CONF):
                 '"%s"' % first_txt))
     # 17/12/2026: bỏ luật "câu 1 theo một trong ba kiểu" (cam / dau-tien / ban): công thức ép câu mở thành câu đố.
     # Câu hỏi đầu và lời chào chuyển thành gợi ý (goi_y_rules). Xem video-ngan/references/kich-ban-ngan.md.
-    if b0 is not None:
-        txt = [k for k in ('head', 'kick', 'label') if b0.get(k)]
-        res.append((not txt, 'khung đầu không có chữ tiêu đề (beat 1 không head/kick/label)',
-                    ', '.join(txt) or 'đạt'))
+    # 19/12/2026 (chủ: "Sửa luật", sau đánh giá Facebook 19/12: reel USB 16 TB 38% qua 3 giây hơn nhóm 22–27%; khung đầu để trống và phụ đề
+    # chạy muộn; Meta AI khuyên mở bằng kết quả, chữ to cho người tắt tiếng): BỎ luật "beat 1 không head/kick/label" (luật 13/12/2026).
+    # Beat 1 được có chữ to; vẫn chịu luật tiêu đề beat tối đa HEAD_MAX_WORDS tiếng (ngay dưới). Không bắt buộc: goi_y_rules chỉ nhắc.
     longh = []
     for a, b, _ in full:
         if b and b.get('head'):
@@ -472,6 +471,14 @@ def viral_rules(S, CONF):
             if n > HEAD_MAX_WORDS:
                 longh.append('%s (%d tiếng)' % (b.get('k'), n))
     res.append((not longh, 'tiêu đề beat tối đa %d tiếng' % HEAD_MAX_WORDS, ', '.join(longh) or 'đạt'))
+    # 19/12/2026 (chủ: "sao lại có chữ đó vậy, loại bỏ ra khỏi video"): không chèn nhãn "Ảnh minh họa" / "Hình minh họa" lên video.
+    # Báo hình AI bằng nhãn "Thông tin về AI" của Facebook khi đăng, không bằng chữ trên hình.
+    nhan = []
+    for a, b, _ in full:
+        for ten in ('head', 'kick', 'label'):
+            if b and re.search(r'minh\s*h[oọ]a', str(b.get(ten) or ''), re.I):
+                nhan.append('%s.%s' % (b.get('k'), ten))
+    res.append((not nhan, 'không có nhãn "Ảnh minh họa" trên video (chủ 19/12/2026)', ', '.join(nhan) or 'đạt'))
 
     res += open_rules(S, CONF)
     res += shot_rules(S)
@@ -530,6 +537,8 @@ def short_rules(S, CONF):
 # ── Kết theo tình huống (chủ chốt 17/12/2026) ──
 # "Kết thúc nên tùy theo tình huống: lưu video về máy nếu thấy hữu ích, hẹn và gặp lại... chứ không phải lúc nào
 # cũng hỏi mở để ăn bình luận. Hơn 10 video rồi có hiệu quả đâu." Máy chỉ kiểm được kiểu đã khai và chữ khóa ở câu cuối.
+CHAO_KET = re.compile(r'hẹn\s+gặp\s+lại|tạm\s+biệt|hẹn\s+bạn')     # lời chào kết chuẩn (kich-ban-ngan.md, "Kết chuẩn")
+
 KET_KINDS = {
     'chot': ('nhắc lại kết luận bằng một câu', None),
     'luu': ('video mẹo, hướng dẫn: mời lưu video lại để làm theo', r'\blưu\b'),
@@ -550,6 +559,9 @@ def ket_rules(S, CONF):
     pat = KET_KINDS.get(kind, (None, None))[1]
     if pat:
         last = full[-1][0]
+        # 21/12/2026: câu chào kết chuẩn ("Hẹn gặp lại các bạn nhé.") đứng sau câu kết; kiểu kết xét câu liền trước nó
+        if kind != 'hen' and len(full) > 1 and CHAO_KET.search(last.lower()):
+            last = full[-2][0]
         res.append((bool(re.search(pat, last.lower())), 'câu cuối đúng kiểu kết %r' % kind, '"%s"' % last))
     return res
 
@@ -581,6 +593,14 @@ def goi_y_rules(S, CONF):
     res.append((not nocmp, 'số lớn quy ra vật quen thuộc (bằng, gấp, cỡ...)', '; '.join(nocmp) or 'đạt'))
     V = visuals(S)
     b0 = full[0][1] or {}
+    # 21/12/2026 (chủ: reel kết mà không có lời chào "hẹn gặp lại"): câu cuối của thẻ cuối nên là lời chào kết chuẩn.
+    # Chỉ nhắc (LƯU Ý) để các reel cũ vẫn chạy; reel mới theo kich-ban-ngan.md mục "Kết chuẩn".
+    if full:
+        res.append((bool(CHAO_KET.search(full[-1][0].lower())),
+                    'câu cuối là lời chào kết chuẩn ("Hẹn gặp lại các bạn nhé.")', '"%s"' % full[-1][0]))
+    # 19/12/2026: khung đầu nên có chữ to ngắn (một dòng, tối đa HEAD_MAX_WORDS tiếng) chứa kết quả hay con số, cho người tắt tiếng.
+    res.append((bool(b0.get('head')), 'khung đầu (beat 1) có chữ to ngắn chứa kết quả/con số (gợi ý 19/12/2026, không bắt buộc)',
+                (b0.get('head') or 'không có head').replace('\n', ' / ')))
     c0 = (b0.get('cuts') or [b0])[0]
     if V:
         res.append((bool(c0.get('nguoi')) or bool(c0.get('vat')),
@@ -814,6 +834,22 @@ def check_script(topic):
             ck(True, 'research.md: mỗi câu có hình chứng minh điều gì (luật hình chứng minh)', '%d lưu ý' % len(h_luu))
         for good, label, detail in payoff_rules(S, CONF):
             warn(good, label, detail)
+        # 21/12/2026 (reel RAM "dựt dựt"): đoạn nguồn phải phủ hết khe, không chồng, hình liền kề cùng video gốc phải liền nhau và không zoom riêng
+        import kiem_chuyen_dong
+        cuts_seq = []
+        for _a, _b, _o in sentences_full(S):
+            if _b is not None:
+                cuts_seq += list(_b.get('cuts') or [_b])
+        import tempfile
+        da_giong = os.path.exists(os.path.join(tempfile.gettempdir(), 'doc_' + (CONF.get('slug') or os.path.basename(topic)),
+                                               'timeline.json'))
+        m_hong, m_luu = kiem_chuyen_dong.rules_truoc_giong(topic, visuals(S), cuts_seq, da_giong)
+        for label, detail in m_hong:
+            ck(False, label, detail)
+        for label, detail in m_luu:
+            warn(False, label, detail)
+        if not m_hong and kiem_chuyen_dong.cua_so(topic):
+            ck(True, 'đoạn nguồn phủ khe, không chồng, chỗ nối cùng video liền nhau (kiểm trước giọng)', '%d lưu ý' % len(m_luu))
         print('\n== HÌNH: CHỌN ĐỀ TÀI THEO HÌNH (17/12/2026) ==')
         import nguon_hinh
         k_hong, k_luu, k_tom = nguon_hinh.ke_hoach_rules(topic)
@@ -1035,6 +1071,9 @@ def main():
             print('\n== PHỤ ĐỀ ==')
             ck(False, 'có file <slug>.srt trong <chu-de>/build/ban-dung', 'chạy run.py --only srt')
         check_frames(work, vert, short)
+        if short:
+            import kiem_chuyen_dong
+            kiem_chuyen_dong.check_motion(topic, work, vert, ck, warn)
 
     print('\n' + '=' * 62)
     print('ĐẠT %d mục, LƯU Ý %d mục, HỎNG %d mục' % (len(OK), len(WARN), len(BAD)))
