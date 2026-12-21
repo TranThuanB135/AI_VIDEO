@@ -1,0 +1,75 @@
+﻿1
+00:00:00,446 --> 00:00:03,491
+Chào các bạn, Starlink nhắm tới 1 gigabit, vậy
+
+2
+00:00:03,511 --> 00:00:05,450
+vệ tinh thế hệ ba khác gì?
+
+3
+00:00:05,597 --> 00:00:08,106
+Theo bản tin về thư SpaceX gửi thượng nghị
+
+4
+00:00:08,126 --> 00:00:09,988
+sĩ Mỹ, thế hệ ba có thể đem tốc
+
+5
+00:00:10,008 --> 00:00:12,610
+độ tối đa 1 gigabit tới toàn nước Mỹ,
+
+6
+00:00:12,718 --> 00:00:15,130
+sớm nhất năm 2029.
+
+7
+00:00:15,183 --> 00:00:18,081
+Hiện nay, Starlink ở Mỹ tải xuống khoảng 70
+
+8
+00:00:18,101 --> 00:00:19,810
+đến hơn 300 megabit.
+
+9
+00:00:20,198 --> 00:00:22,298
+Theo các bản tin về kế hoạch vệ tinh
+
+10
+00:00:22,318 --> 00:00:24,532
+thế hệ ba của SpaceX, mỗi vệ tinh được
+
+11
+00:00:24,552 --> 00:00:26,996
+thiết kế để tải xuống tổng 1 terabit mỗi
+
+12
+00:00:27,016 --> 00:00:29,410
+giây, dự kiến gấp khoảng 10 lần thế hệ
+
+13
+00:00:29,430 --> 00:00:29,930
+hai.
+
+14
+00:00:30,237 --> 00:00:33,697
+Nhưng 1 terabit, tức 1.000 gigabit, là tổng của
+
+15
+00:00:33,717 --> 00:00:36,610
+cả vệ tinh, không phải tốc độ mỗi người.
+
+16
+00:00:37,245 --> 00:00:39,750
+Tóm lại, 1 gigabit là mục tiêu tối đa,
+
+17
+00:00:39,770 --> 00:00:44,244
+sớm nhất năm 2029, còn 1 terabit là tổng
+
+18
+00:00:44,264 --> 00:00:46,177
+dung lượng của cả vệ tinh.
+
+19
+00:00:46,535 --> 00:00:47,836
+Hẹn gặp lại các bạn nhé.
