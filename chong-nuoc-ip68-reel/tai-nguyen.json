@@ -1,760 +1,760 @@
 {
- "ghi_chu": "Kế hoạch hình reel chong-nuoc-ip68 (22/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 5 video Gemini Pro 10 giây (n_tam, n_ngam, n_cot, n_bien, n_lau), khe tu/den là tạm theo thời lượng ước, sửa theo lời đọc đã thu (kiem_chuyen_dong.py, phu_hinh.py). Nhân vật: Nhi (n_tam) và Khoa (n_lau), chỉ ở câu nói về người dùng; BỘ ĐỒ REEL NÀY: Nhi áo thun cotton vàng nhạt rộng, quần short dây rút xám; Khoa áo henley cotton xanh ô liu đậm, xắn tay tới khuỷu. Mọi điện thoại trơn, không logo, không dáng iPhone hay Galaxy (điều kiện duyệt đề tài 7); bàn thử nước là cảnh chung không người, không nói của hãng nào. Màn hình đang dùng luôn sáng có nội dung (luật 0c). Số và chữ (6 mét, IP68, 1,5 mét, 5 tiếng) vẽ bằng code chồng lên clip. Không nhãn minh họa. Khi tạo: đính ảnh tham chiếu 10-nhi.png / 5-khoa.png, KHÔNG nói 'same outfit'; cắt logo ngôi sao Gemini.",
- "cau": [
-  {
-   "y": "Câu 1 (mở): điện thoại chống nước IP68 có mang đi tắm, đi bơi được không (giây 0: cận tay cầm điện thoại sáng màn hình cạnh vòi sen)",
-   "hinh": [
-    "n_tam0",
-    "n_tam0b",
-    "n_tam1"
-   ]
-  },
-  {
-   "y": "Câu 2 (bất ngờ): Apple khuyên không, dù iPhone từ đời 12 chịu nước sâu 6 mét trong 30 phút (máy trên khăn cạnh hồ bơi; thẻ 6 mét 30 phút trên nền máy thả vào bể nước)",
-   "hinh": [
-    "n_bien2",
-    "v_6m0",
-    "v_6m1"
-   ]
-  },
-  {
-   "y": "Câu 3: số 8 trong IP68 chỉ nói máy chịu được khi ngâm trong nước (máy nằm yên dưới đáy bể; thẻ số 8 = ngâm)",
-   "hinh": [
-    "n_ngam0",
-    "v_ip0"
-   ]
-  },
-  {
-   "y": "Câu 4: Samsung ghi cách thử: ngâm nước ngọt, sâu 1,5 mét, 30 phút, để yên không cử động (máy rơi vào cột nước rồi nằm yên; thẻ số)",
-   "hinh": [
-    "n_cot0",
-    "v_15m0",
-    "v_15m1",
-    "v_15m2"
-   ]
-  },
-  {
-   "y": "Câu 5: Samsung dặn tránh nước biển, hồ bơi, xà phòng, nước áp lực mạnh; Apple dặn tránh nước áp lực như vòi sen (mỗi loại nước một cảnh)",
-   "hinh": [
-    "n_bien0",
-    "n_bien1",
-    "n_lau0",
-    "n_cot1",
-    "n_tam3"
-   ]
-  },
-  {
-   "y": "Câu 6: Apple ghi chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hành (máy ướt trên khăn; thẻ chữ giảm dần trên nền máy nhỏ nước; thẻ không bảo hành)",
-   "hinh": [
-    "n_bien3",
-    "v_gd0",
-    "v_bh0"
-   ]
-  },
-  {
-   "y": "Kết (viec): lỡ ướt thì lau vải mềm, để trước quạt mát, theo Apple chờ ít nhất 5 tiếng mới sạc; chào kết",
-   "hinh": [
-    "n_tam4",
-    "n_lau1",
-    "v_5h0",
-    "v_5h1",
-    "n_lau4"
-   ]
-  }
- ],
- "muc": [
-  {
-   "key": "n_tam0",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "cận tay Nhi cầm điện thoại sáng màn hình cạnh vòi sen đang chảy (giây 0)",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_tam.mp4",
-    "tu": 0.0,
-    "den": 1.7
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_tam0b",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "tay đặt điện thoại sáng màn hình lên kệ gạch cạnh vòi sen",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_tam.mp4",
-    "tu": 1.7,
-    "den": 3.0
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_tam1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "Nhi (quay lưng) bước vào vòi sen, điện thoại trên kệ ở tiền cảnh",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_tam.mp4",
-    "tu": 3.0,
-    "den": 5.6
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_tam3",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "tia vòi sen mạnh bắn tung tóe sát chiếc điện thoại",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_tam.mp4",
-    "tu": 5.6,
-    "den": 8.3
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_tam4",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "tay chộp chiếc điện thoại ướt ra khỏi chỗ nước bắn",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_tam.mp4",
-    "tu": 8.3,
-    "den": 10.0
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_bien2",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "điện thoại sáng màn hình nằm trên khăn cạnh hồ bơi, dính nước bắn (Apple khuyên không mang đi bơi)",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_bien.mp4",
-    "tu": 2.4,
-    "den": 4.4
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_6m0",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: iPhone 12 trở về sau, IP68 (nền: bàn tay thả máy vào bể nước, máy chìm)",
-   "minh_hoa": "Thẻ chữ: iPhone 12 trở về sau, IP68 (nền: bàn tay thả máy vào bể nước, máy chìm)",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_6m.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_6m.mp4",
-    "tu": 0.0,
-    "den": 2.3
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_6m1",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: sâu 6 mét, 30 phút; huy hiệu Apple: tránh bơi, tắm",
-   "minh_hoa": "Thẻ chữ: sâu 6 mét, 30 phút; huy hiệu Apple: tránh bơi, tắm",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_6m.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_6m.mp4",
-    "tu": 2.3,
-    "den": 4.1
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_ngam0",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand lowers a lit plain phone into a clear glass tank of still water; it sinks and rests on the bottom. PURPOSE: câu 2 (chịu nước sâu, nền thẻ chữ) và câu 3 (số 8 là ngâm trong nước): show immersion in still clean water; no depth marks, no numbers in the image; số và chữ chèn khi dựng. SCENE: a bright minimal white room, a clear rectangular glass tank of perfectly clean still water on a white table, soft daylight. SUBJECT AND ACTION: Only an adult's hand and forearm in a plain light-grey sleeve, no face. The plain phone's screen is lit with a colorful abstract wallpaper (no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s the hand lowers the lit phone into the water from above, the surface breaks with small ripples; 2-4.5 s the phone sinks slowly through the clear water, a few small bubbles rising; 4.5-10 s the phone rests flat and still on the bottom of the tank, screen still glowing through the calm water, very slow push-in. CAMERA: one continuous vertical 9:16 take, eye level with the tank side, slow smooth dolly, the phone always in frame until the last segment. LIGHT AND COLOR: soft even daylight, clean whites and clear aqua water, crisp refraction. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "máy nằm yên dưới đáy bể nước trong, màn hình vẫn sáng",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_ngam.mp4",
-    "tu": 4.5,
-    "den": 7.2
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_ip0",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: IP68, số 8 = ngâm trong nước (nền: máy nằm yên dưới đáy bể)",
-   "minh_hoa": "Thẻ chữ: IP68, số 8 = ngâm trong nước (nền: máy nằm yên dưới đáy bể)",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_ip.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_ip.mp4",
-    "tu": 0.0,
-    "den": 2.4
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_cot0",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A lit plain phone drops into a tall clear water column and lies perfectly still at the bottom; then a strong water jet hits another phone clamped on a stand. PURPOSE: câu 4 (phép thử ngâm: nước ngọt, để yên không cử động; nền thẻ chữ), câu 5 (nước áp lực mạnh), câu 6 (máy nhỏ nước); một bàn thử CHUNG, không người, không gắn hãng nào. SCENE: a plain white tabletop against a light grey wall: a tall clear glass water column filled with clean still water, and next to it a small metal stand with a narrow metal nozzle; soft even daylight. SUBJECT AND ACTION: No person, no hands anywhere in the frame. Plain phones with lit screens showing colorful abstract wallpapers (no text). SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s a lit plain phone drops into the top of the water column from above and sinks; 1.8-7 s the phone lies perfectly still at the bottom of the column, the last bubbles settle, the water becomes completely calm, very slow push-in, nothing moves; 7-7.4 s a quick pan to the small stand right next to the column; 7.4-8.4 s the metal nozzle shoots a strong high-pressure jet of water onto a second plain phone clamped upright; the jet is clearly visible in frame the whole time; 8.4-10 s the jet stops; the clamped phone drips water, its screen still lit. CAMERA: one continuous vertical 9:16 take, eye level, smooth slow movement, one quick pan at 7 s. LIGHT AND COLOR: soft even daylight, clean whites and greys, clear water highlights. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "điện thoại sáng màn hình rơi vào cột nước trong trên bàn thử chung, không người",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_cot.mp4",
-    "tu": 0.0,
-    "den": 1.8
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_15m0",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Samsung ghi cách thử, ngâm nước ngọt (nền: máy nằm yên dưới đáy cột nước)",
-   "minh_hoa": "Thẻ chữ: Samsung ghi cách thử, ngâm nước ngọt (nền: máy nằm yên dưới đáy cột nước)",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_15m.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_15m.mp4",
-    "tu": 0.0,
-    "den": 1.6
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_15m1",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: sâu 1,5 mét, 30 phút",
-   "minh_hoa": "Thẻ chữ: sâu 1,5 mét, 30 phút",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_15m.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_15m.mp4",
-    "tu": 1.6,
-    "den": 3.4
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_15m2",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: để yên, không cử động",
-   "minh_hoa": "Thẻ chữ: để yên, không cử động",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_15m.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_15m.mp4",
-    "tu": 3.4,
-    "den": 4.8
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_cot1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A lit plain phone drops into a tall clear water column and lies perfectly still at the bottom; then a strong water jet hits another phone clamped on a stand. PURPOSE: câu 4 (phép thử ngâm: nước ngọt, để yên không cử động; nền thẻ chữ), câu 5 (nước áp lực mạnh), câu 6 (máy nhỏ nước); một bàn thử CHUNG, không người, không gắn hãng nào. SCENE: a plain white tabletop against a light grey wall: a tall clear glass water column filled with clean still water, and next to it a small metal stand with a narrow metal nozzle; soft even daylight. SUBJECT AND ACTION: No person, no hands anywhere in the frame. Plain phones with lit screens showing colorful abstract wallpapers (no text). SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s a lit plain phone drops into the top of the water column from above and sinks; 1.8-7 s the phone lies perfectly still at the bottom of the column, the last bubbles settle, the water becomes completely calm, very slow push-in, nothing moves; 7-7.4 s a quick pan to the small stand right next to the column; 7.4-8.4 s the metal nozzle shoots a strong high-pressure jet of water onto a second plain phone clamped upright; the jet is clearly visible in frame the whole time; 8.4-10 s the jet stops; the clamped phone drips water, its screen still lit. CAMERA: one continuous vertical 9:16 take, eye level, smooth slow movement, one quick pan at 7 s. LIGHT AND COLOR: soft even daylight, clean whites and greys, clear water highlights. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "vòi kim loại xịt tia nước áp lực mạnh vào điện thoại kẹp trên giá",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_cot.mp4",
-    "tu": 7.4,
-    "den": 8.4
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_gd0",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ Apple ghi: chống nước giảm dần khi dùng (nền: điện thoại trên giá nhỏ nước sau khi tia nước tắt)",
-   "minh_hoa": "Thẻ chữ Apple ghi: chống nước giảm dần khi dùng (nền: điện thoại trên giá nhỏ nước sau khi tia nước tắt)",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_gd.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_gd.mp4",
-    "tu": 0.0,
-    "den": 1.2
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_bien0",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "sóng biển sủi bọt tràn lên cát ướt",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_bien.mp4",
-    "tu": 0.0,
-    "den": 1.6
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_bien1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "nước hồ bơi xanh bắn qua mép gạch",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_bien.mp4",
-    "tu": 1.6,
-    "den": 2.4
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_bien3",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "nước hồ bơi tràn qua khăn quanh chiếc điện thoại",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_bien.mp4",
-    "tu": 4.4,
-    "den": 6.5
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_bh0",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ Apple ghi: hỏng do chất lỏng không bảo hành (nền: cận màn hình ướt)",
-   "minh_hoa": "Thẻ chữ Apple ghi: hỏng do chất lỏng không bảo hành (nền: cận màn hình ướt)",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_bh.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_bh.mp4",
-    "tu": 0.0,
-    "den": 2.7
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_lau0",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A man's soapy hands at a kitchen sink splash a plain phone; he wipes it with a soft cloth, lays it before a fan to dry, then picks it up dry. PURPOSE: câu 5 (nước xà phòng) và câu kết (việc làm ngay khi máy bị ướt, theo trang hỗ trợ Apple). SCENE: a tidy Vietnamese home kitchen in the evening: a steel sink, a wooden table next to it, a small white desk fan, warm light. SUBJECT AND ACTION: KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dark olive-green cotton henley shirt with the sleeves pushed up to the elbows. Mostly his hands and forearms; when the face is visible, calm expression. A plain phone; its screen lights up colorfully only in the last segment. SEGMENTS (one continuous take, no cut, no fade): 0-1.9 s close-up at the sink: his hands are covered in white soap foam, soapy water splashes onto the plain phone lying at the sink edge; 1.9-3.6 s his hand, already dry, wipes the phone carefully with a soft lint-free cloth; 3.6-6 s he lays the phone on the wooden table in front of the small fan blowing cool air, a charging cable lies unplugged beside it; 6-8.4 s the phone rests drying in front of the fan, the fan blades turning, the unplugged cable still beside it, his hand moves away; 8.4-10 s he picks up the dry phone, its screen lights up with a colorful photo, he smiles slightly. CAMERA: one continuous vertical 9:16 take, close-up on hands, slow gentle handheld, the phone always in frame. LIGHT AND COLOR: warm evening indoor light, soft shadows, warm wood and steel tones. No hair dryer, no heat source, no rice, no cotton swab or paper in the port. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "bàn tay đầy bọt xà phòng, nước xà phòng bắn lên điện thoại ở mép bồn rửa",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_lau.mp4",
-    "tu": 0.0,
-    "den": 1.9
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_lau1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A man's soapy hands at a kitchen sink splash a plain phone; he wipes it with a soft cloth, lays it before a fan to dry, then picks it up dry. PURPOSE: câu 5 (nước xà phòng) và câu kết (việc làm ngay khi máy bị ướt, theo trang hỗ trợ Apple). SCENE: a tidy Vietnamese home kitchen in the evening: a steel sink, a wooden table next to it, a small white desk fan, warm light. SUBJECT AND ACTION: KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dark olive-green cotton henley shirt with the sleeves pushed up to the elbows. Mostly his hands and forearms; when the face is visible, calm expression. A plain phone; its screen lights up colorfully only in the last segment. SEGMENTS (one continuous take, no cut, no fade): 0-1.9 s close-up at the sink: his hands are covered in white soap foam, soapy water splashes onto the plain phone lying at the sink edge; 1.9-3.6 s his hand, already dry, wipes the phone carefully with a soft lint-free cloth; 3.6-6 s he lays the phone on the wooden table in front of the small fan blowing cool air, a charging cable lies unplugged beside it; 6-8.4 s the phone rests drying in front of the fan, the fan blades turning, the unplugged cable still beside it, his hand moves away; 8.4-10 s he picks up the dry phone, its screen lights up with a colorful photo, he smiles slightly. CAMERA: one continuous vertical 9:16 take, close-up on hands, slow gentle handheld, the phone always in frame. LIGHT AND COLOR: warm evening indoor light, soft shadows, warm wood and steel tones. No hair dryer, no heat source, no rice, no cotton swab or paper in the port. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "Khoa lau điện thoại bằng khăn mềm không xơ",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_lau.mp4",
-    "tu": 1.9,
-    "den": 3.6
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_5h0",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: để khô trước quạt mát (nền: Khoa đặt máy trước quạt, dây sạc rút ra)",
-   "minh_hoa": "Thẻ chữ: để khô trước quạt mát (nền: Khoa đặt máy trước quạt, dây sạc rút ra)",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_5h.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_5h.mp4",
-    "tu": 0.0,
-    "den": 2.1
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "v_5h1",
-   "loai": "clip",
-   "nguon": [
-    "gemini",
-    "phu"
-   ],
-   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
-   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: chờ ít nhất 5 tiếng mới cắm sạc; huy hiệu theo Apple",
-   "minh_hoa": "Thẻ chữ: chờ ít nhất 5 tiếng mới cắm sạc; huy hiệu theo Apple",
-   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_5h.mp4); không tốn credit.",
-   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
-   "credit_flow": 0,
-   "video": {
-    "tep": "v_5h.mp4",
-    "tu": 2.1,
-    "den": 4.4
-   },
-   "trang_thai": "chua_tao"
-  },
-  {
-   "key": "n_lau4",
-   "loai": "clip",
-   "nguon": "gemini",
-   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
-   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A man's soapy hands at a kitchen sink splash a plain phone; he wipes it with a soft cloth, lays it before a fan to dry, then picks it up dry. PURPOSE: câu 5 (nước xà phòng) và câu kết (việc làm ngay khi máy bị ướt, theo trang hỗ trợ Apple). SCENE: a tidy Vietnamese home kitchen in the evening: a steel sink, a wooden table next to it, a small white desk fan, warm light. SUBJECT AND ACTION: KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dark olive-green cotton henley shirt with the sleeves pushed up to the elbows. Mostly his hands and forearms; when the face is visible, calm expression. A plain phone; its screen lights up colorfully only in the last segment. SEGMENTS (one continuous take, no cut, no fade): 0-1.9 s close-up at the sink: his hands are covered in white soap foam, soapy water splashes onto the plain phone lying at the sink edge; 1.9-3.6 s his hand, already dry, wipes the phone carefully with a soft lint-free cloth; 3.6-6 s he lays the phone on the wooden table in front of the small fan blowing cool air, a charging cable lies unplugged beside it; 6-8.4 s the phone rests drying in front of the fan, the fan blades turning, the unplugged cable still beside it, his hand moves away; 8.4-10 s he picks up the dry phone, its screen lights up with a colorful photo, he smiles slightly. CAMERA: one continuous vertical 9:16 take, close-up on hands, slow gentle handheld, the phone always in frame. LIGHT AND COLOR: warm evening indoor light, soft shadows, warm wood and steel tones. No hair dryer, no heat source, no rice, no cotton swab or paper in the port. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
-   "minh_hoa": "Khoa cầm chiếc điện thoại đã khô, màn hình sáng, mỉm cười nhẹ (lời chào kết)",
-   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
-   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
-   "credit_flow": 0,
-   "video": {
-    "tep": "n_lau.mp4",
-    "tu": 8.4,
-    "den": 10.0
-   },
-   "trang_thai": "chua_tao"
-  }
- ],
- "phu": [
-  {
-   "tep": "v_6m.mp4",
-   "nen": {
-    "tep": "n_ngam.mp4",
-    "nguon": "gemini",
-    "tu": 0.0
-   },
-   "canh": "chu",
-   "cat": [
-    "v_6m0",
-    "v_6m1"
-   ],
-   "tham_so": {
-    "tieu_de": "iPhone 12 trở về sau",
-    "dong": [
-     {
-      "text": "IP68",
-      "mau": [
-       251,
-       191,
-       36
+  "ghi_chu": "Kế hoạch hình reel chong-nuoc-ip68 (22/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 5 video Gemini Pro 10 giây (n_tam, n_ngam, n_cot, n_bien, n_lau), khe tu/den là tạm theo thời lượng ước, sửa theo lời đọc đã thu (kiem_chuyen_dong.py, phu_hinh.py). Nhân vật: Nhi (n_tam) và Khoa (n_lau), chỉ ở câu nói về người dùng; BỘ ĐỒ REEL NÀY: Nhi áo thun cotton vàng nhạt rộng, quần short dây rút xám; Khoa áo henley cotton xanh ô liu đậm, xắn tay tới khuỷu. Mọi điện thoại trơn, không logo, không dáng iPhone hay Galaxy (điều kiện duyệt đề tài 7); bàn thử nước là cảnh chung không người, không nói của hãng nào. Màn hình đang dùng luôn sáng có nội dung (luật 0c). Số và chữ (6 mét, IP68, 1,5 mét, 5 tiếng) vẽ bằng code chồng lên clip. Không nhãn minh họa. Khi tạo: đính ảnh tham chiếu 10-nhi.png / 5-khoa.png, KHÔNG nói 'same outfit'; cắt logo ngôi sao Gemini.",
+  "cau": [
+    {
+      "y": "Câu 1 (mở): điện thoại chống nước IP68 có mang đi tắm, đi bơi được không (giây 0: cận tay cầm điện thoại sáng màn hình cạnh vòi sen)",
+      "hinh": [
+        "n_tam0",
+        "n_tam0b",
+        "n_tam1"
+      ]
+    },
+    {
+      "y": "Câu 2 (bất ngờ): Apple khuyên không, dù iPhone từ đời 12 chịu nước sâu 6 mét trong 30 phút (máy trên khăn cạnh hồ bơi; thẻ 6 mét 30 phút trên nền máy thả vào bể nước)",
+      "hinh": [
+        "n_bien2",
+        "v_6m0",
+        "v_6m1"
+      ]
+    },
+    {
+      "y": "Câu 3: số 8 trong IP68 chỉ nói máy chịu được khi ngâm trong nước (máy nằm yên dưới đáy bể; thẻ số 8 = ngâm)",
+      "hinh": [
+        "n_ngam0",
+        "v_ip0"
+      ]
+    },
+    {
+      "y": "Câu 4: Samsung ghi cách thử: ngâm nước ngọt, sâu 1,5 mét, 30 phút, để yên không cử động (máy rơi vào cột nước rồi nằm yên; thẻ số)",
+      "hinh": [
+        "n_cot0",
+        "v_15m0",
+        "v_15m1",
+        "v_15m2"
+      ]
+    },
+    {
+      "y": "Câu 5: Samsung dặn tránh nước biển, hồ bơi, xà phòng, nước áp lực mạnh; Apple dặn tránh nước áp lực như vòi sen (mỗi loại nước một cảnh)",
+      "hinh": [
+        "n_bien0",
+        "n_bien1",
+        "n_lau0",
+        "n_cot1",
+        "n_tam3"
+      ]
+    },
+    {
+      "y": "Câu 6: Apple ghi chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hành (máy ướt trên khăn; thẻ chữ giảm dần trên nền máy nhỏ nước; thẻ không bảo hành)",
+      "hinh": [
+        "n_bien3",
+        "v_gd0",
+        "v_bh0"
+      ]
+    },
+    {
+      "y": "Kết (viec): lỡ ướt thì lau vải mềm, để trước quạt mát, theo Apple chờ ít nhất 5 tiếng mới sạc; chào kết",
+      "hinh": [
+        "n_tam4",
+        "n_lau1",
+        "v_5h0",
+        "v_5h1",
+        "n_lau4"
+      ]
+    }
+  ],
+  "muc": [
+    {
+      "key": "n_tam0",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "cận tay Nhi cầm điện thoại sáng màn hình cạnh vòi sen đang chảy (giây 0)",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_tam.mp4",
+        "tu": 0.76,
+        "den": 2.49
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_tam0b",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "tay đặt điện thoại sáng màn hình lên kệ gạch cạnh vòi sen",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_tam.mp4",
+        "tu": 2.49,
+        "den": 4.0
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_tam1",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "Nhi (quay lưng) bước vào vòi sen, điện thoại trên kệ ở tiền cảnh",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_tam.mp4",
+        "tu": 4.0,
+        "den": 6.21
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_tam3",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "tia vòi sen mạnh bắn tung tóe sát chiếc điện thoại",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_tam.mp4",
+        "tu": 6.21,
+        "den": 8.85
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_tam4",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A woman's hand holds a lit plain phone beside a running shower, sets it on the shelf, the spray splashes it, she grabs it away. PURPOSE: câu 1 (mang điện thoại vào phòng tắm), câu 5 (vòi sen), câu kết (máy bị ướt): the viewer's own habit of bringing the phone into the shower. SCENE: a bright modern bathroom with white glossy wall tiles, a glass shower screen, a rain shower head running, light steam, a white tiled shelf at chest height right next to the shower, morning daylight from a frosted window. SUBJECT AND ACTION: NHI (recurring character): young Vietnamese woman, about 24 years old, fresh soft oval face, bright dark-brown eyes, dark-brown almost black hair in a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a loose pale-yellow cotton t-shirt and grey cotton drawstring shorts. She is shown mostly from behind or only her hand and forearm; calm expression when the face is visible. She holds a plain phone whose screen is lit and plays a colorful music video (abstract colors, no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s extreme close-up from the side at chest height: her right hand holds the lit phone right beside the running shower behind the glass, fine mist and droplets drift onto the screen; 2-4 s her hand sets the phone down on the white tiled shelf right next to the shower, screen still lit, droplets beading on it; 4-6 s slightly wider from behind her shoulder: her back and messy bun as she steps toward the shower, the phone on the shelf stays in the foreground, screen lit; 6-8 s close-up of the strong shower spray hitting the tiles hard just beside the phone, splashes flying onto the phone; 8-10 s her hand quickly grabs the wet phone off the shelf and pulls it away out of the splash. CAMERA: one continuous vertical 9:16 take, close-up to medium close-up, slight handheld, slow movement, the phone always in frame. LIGHT AND COLOR: soft bright morning daylight through frosted glass, cool white and pale blue tones, gentle highlights on water. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "tay chộp chiếc điện thoại ướt ra khỏi chỗ nước bắn",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_tam.mp4",
+        "tu": 8.85,
+        "den": 10.0
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_bien2",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "điện thoại sáng màn hình nằm trên khăn cạnh hồ bơi, dính nước bắn (Apple khuyên không mang đi bơi)",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_bien.mp4",
+        "tu": 2.4,
+        "den": 4.4
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_6m0",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 84,
-      "hien_cut": 0
-     },
-     {
-      "text": "sâu 6 mét",
-      "mau": [
-       56,
-       189,
-       248
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: iPhone 12 trở về sau, IP68 (nền: bàn tay thả máy vào bể nước, máy chìm)",
+      "minh_hoa": "Thẻ chữ: iPhone 12 trở về sau, IP68 (nền: bàn tay thả máy vào bể nước, máy chìm)",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_6m.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_6m.mp4",
+        "tu": 0.0,
+        "den": 2.16
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_6m1",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 66,
-      "hien_cut": 1
-     },
-     {
-      "text": "trong 30 phút",
-      "co": 56,
-      "hien_cut": 1
-     }
-    ],
-    "huy_hieu": "Apple: tránh bơi, tắm",
-    "huy_hieu_cut": 1
-   },
-   "sang": 0.06
-  },
-  {
-   "tep": "v_ip.mp4",
-   "nen": {
-    "tep": "n_ngam.mp4",
-    "nguon": "gemini",
-    "tu": 7.2
-   },
-   "canh": "chu",
-   "cat": [
-    "v_ip0"
-   ],
-   "tham_so": {
-    "tieu_de": "IP68",
-    "dong": [
-     {
-      "text": "số 8",
-      "mau": [
-       251,
-       191,
-       36
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: sâu 6 mét, 30 phút; huy hiệu Apple: tránh bơi, tắm",
+      "minh_hoa": "Thẻ chữ: sâu 6 mét, 30 phút; huy hiệu Apple: tránh bơi, tắm",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_6m.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_6m.mp4",
+        "tu": 2.21,
+        "den": 4.42
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_ngam0",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand lowers a lit plain phone into a clear glass tank of still water; it sinks and rests on the bottom. PURPOSE: câu 2 (chịu nước sâu, nền thẻ chữ) và câu 3 (số 8 là ngâm trong nước): show immersion in still clean water; no depth marks, no numbers in the image; số và chữ chèn khi dựng. SCENE: a bright minimal white room, a clear rectangular glass tank of perfectly clean still water on a white table, soft daylight. SUBJECT AND ACTION: Only an adult's hand and forearm in a plain light-grey sleeve, no face. The plain phone's screen is lit with a colorful abstract wallpaper (no text). SEGMENTS (one continuous take, no cut, no fade): 0-2 s the hand lowers the lit phone into the water from above, the surface breaks with small ripples; 2-4.5 s the phone sinks slowly through the clear water, a few small bubbles rising; 4.5-10 s the phone rests flat and still on the bottom of the tank, screen still glowing through the calm water, very slow push-in. CAMERA: one continuous vertical 9:16 take, eye level with the tank side, slow smooth dolly, the phone always in frame until the last segment. LIGHT AND COLOR: soft even daylight, clean whites and clear aqua water, crisp refraction. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "máy nằm yên dưới đáy bể nước trong, màn hình vẫn sáng",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_ngam.mp4",
+        "tu": 4.5,
+        "den": 7.2
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_ip0",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 90,
-      "hien_cut": 0
-     },
-     {
-      "text": "= ngâm trong nước",
-      "mau": [
-       56,
-       189,
-       248
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: IP68, số 8 = ngâm trong nước (nền: máy nằm yên dưới đáy bể)",
+      "minh_hoa": "Thẻ chữ: IP68, số 8 = ngâm trong nước (nền: máy nằm yên dưới đáy bể)",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_ip.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_ip.mp4",
+        "tu": 0.0,
+        "den": 1.89
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_cot0",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A lit plain phone drops into a tall clear water column and lies perfectly still at the bottom; then a strong water jet hits another phone clamped on a stand. PURPOSE: câu 4 (phép thử ngâm: nước ngọt, để yên không cử động; nền thẻ chữ), câu 5 (nước áp lực mạnh), câu 6 (máy nhỏ nước); một bàn thử CHUNG, không người, không gắn hãng nào. SCENE: a plain white tabletop against a light grey wall: a tall clear glass water column filled with clean still water, and next to it a small metal stand with a narrow metal nozzle; soft even daylight. SUBJECT AND ACTION: No person, no hands anywhere in the frame. Plain phones with lit screens showing colorful abstract wallpapers (no text). SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s a lit plain phone drops into the top of the water column from above and sinks; 1.8-7 s the phone lies perfectly still at the bottom of the column, the last bubbles settle, the water becomes completely calm, very slow push-in, nothing moves; 7-7.4 s a quick pan to the small stand right next to the column; 7.4-8.4 s the metal nozzle shoots a strong high-pressure jet of water onto a second plain phone clamped upright; the jet is clearly visible in frame the whole time; 8.4-10 s the jet stops; the clamped phone drips water, its screen still lit. CAMERA: one continuous vertical 9:16 take, eye level, smooth slow movement, one quick pan at 7 s. LIGHT AND COLOR: soft even daylight, clean whites and greys, clear water highlights. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "điện thoại sáng màn hình rơi vào cột nước trong trên bàn thử chung, không người",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_cot.mp4",
+        "tu": 0.0,
+        "den": 1.8
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_15m0",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 60,
-      "hien_cut": 0
-     }
-    ]
-   },
-   "sang": 0.06
-  },
-  {
-   "tep": "v_15m.mp4",
-   "nen": {
-    "tep": "n_cot.mp4",
-    "nguon": "gemini",
-    "tu": 1.8
-   },
-   "canh": "chu",
-   "cat": [
-    "v_15m0",
-    "v_15m1",
-    "v_15m2"
-   ],
-   "tham_so": {
-    "tieu_de": "Samsung ghi cách thử",
-    "dong": [
-     {
-      "text": "ngâm nước ngọt",
-      "mau": [
-       56,
-       189,
-       248
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Samsung ghi cách thử, ngâm nước ngọt (nền: máy nằm yên dưới đáy cột nước)",
+      "minh_hoa": "Thẻ chữ: Samsung ghi cách thử, ngâm nước ngọt (nền: máy nằm yên dưới đáy cột nước)",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_15m.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_15m.mp4",
+        "tu": 0.0,
+        "den": 1.87
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_15m1",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 62,
-      "hien_cut": 0
-     },
-     {
-      "text": "sâu 1,5 mét, 30 phút",
-      "mau": [
-       251,
-       191,
-       36
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: sâu 1,5 mét, 30 phút",
+      "minh_hoa": "Thẻ chữ: sâu 1,5 mét, 30 phút",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_15m.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_15m.mp4",
+        "tu": 1.92,
+        "den": 4.45
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_15m2",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 60,
-      "hien_cut": 1
-     },
-     {
-      "text": "để yên, không cử động",
-      "co": 54,
-      "hien_cut": 2
-     }
-    ]
-   },
-   "sang": 0.06
-  },
-  {
-   "tep": "v_gd.mp4",
-   "nen": {
-    "tep": "n_cot.mp4",
-    "nguon": "gemini",
-    "tu": 8.4
-   },
-   "canh": "chu",
-   "cat": [
-    "v_gd0"
-   ],
-   "tham_so": {
-    "tieu_de": "Apple ghi",
-    "dong": [
-     {
-      "text": "chống nước",
-      "co": 58,
-      "hien_cut": 0
-     },
-     {
-      "text": "giảm dần khi dùng",
-      "mau": [
-       251,
-       191,
-       36
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: để yên, không cử động",
+      "minh_hoa": "Thẻ chữ: để yên, không cử động",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_15m.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_15m.mp4",
+        "tu": 4.5,
+        "den": 6.3
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_cot1",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A lit plain phone drops into a tall clear water column and lies perfectly still at the bottom; then a strong water jet hits another phone clamped on a stand. PURPOSE: câu 4 (phép thử ngâm: nước ngọt, để yên không cử động; nền thẻ chữ), câu 5 (nước áp lực mạnh), câu 6 (máy nhỏ nước); một bàn thử CHUNG, không người, không gắn hãng nào. SCENE: a plain white tabletop against a light grey wall: a tall clear glass water column filled with clean still water, and next to it a small metal stand with a narrow metal nozzle; soft even daylight. SUBJECT AND ACTION: No person, no hands anywhere in the frame. Plain phones with lit screens showing colorful abstract wallpapers (no text). SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s a lit plain phone drops into the top of the water column from above and sinks; 1.8-7 s the phone lies perfectly still at the bottom of the column, the last bubbles settle, the water becomes completely calm, very slow push-in, nothing moves; 7-7.4 s a quick pan to the small stand right next to the column; 7.4-8.4 s the metal nozzle shoots a strong high-pressure jet of water onto a second plain phone clamped upright; the jet is clearly visible in frame the whole time; 8.4-10 s the jet stops; the clamped phone drips water, its screen still lit. CAMERA: one continuous vertical 9:16 take, eye level, smooth slow movement, one quick pan at 7 s. LIGHT AND COLOR: soft even daylight, clean whites and greys, clear water highlights. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "vòi kim loại xịt tia nước áp lực mạnh vào điện thoại kẹp trên giá",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_cot.mp4",
+        "tu": 7.4,
+        "den": 8.4
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_gd0",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 64,
-      "hien_cut": 0
-     }
-    ]
-   },
-   "sang": 0.06
-  },
-  {
-   "tep": "v_bh.mp4",
-   "nen": {
-    "tep": "n_bien.mp4",
-    "nguon": "gemini",
-    "tu": 6.5
-   },
-   "canh": "chu",
-   "cat": [
-    "v_bh0"
-   ],
-   "tham_so": {
-    "tieu_de": "Apple ghi",
-    "dong": [
-     {
-      "text": "hỏng do chất lỏng",
-      "co": 58,
-      "hien_cut": 0
-     },
-     {
-      "text": "không bảo hành",
-      "mau": [
-       248,
-       113,
-       113
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ Apple ghi: chống nước giảm dần khi dùng (nền: điện thoại trên giá nhỏ nước sau khi tia nước tắt)",
+      "minh_hoa": "Thẻ chữ Apple ghi: chống nước giảm dần khi dùng (nền: điện thoại trên giá nhỏ nước sau khi tia nước tắt)",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_gd.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_gd.mp4",
+        "tu": 0.0,
+        "den": 1.22
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_bien0",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "sóng biển sủi bọt tràn lên cát ướt",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_bien.mp4",
+        "tu": 0.0,
+        "den": 1.9
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_bien1",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "nước hồ bơi xanh bắn qua mép gạch",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_bien.mp4",
+        "tu": 1.9,
+        "den": 2.4
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_bien3",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Sea waves rush up the sand, then a splash from a pool lands on a lit plain phone lying on a towel at the pool edge. PURPOSE: câu 5 (nước biển, nước hồ bơi) và câu 6 (máy bị ướt); số và chữ chèn khi dựng. SCENE: a seaside hotel in Vietnam on a sunny afternoon: a beach of wet golden sand right next to a clear blue swimming pool with a tiled edge. SUBJECT AND ACTION: No face; at most a swimmer's arm splashing in the background. A plain phone with its screen lit showing a colorful beach photo (no text) lies on a striped beach towel at the pool edge. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s low close to the sand: foamy sea waves rush up the wet sand; 1.6-2.4 s the camera turns to the pool edge right by the beach: a swimmer's splash sends clear blue pool water over the tiled edge; 2.4-4.4 s the plain phone lies on the striped towel at the pool edge, screen lit, splashed droplets on it; 4.4-6.5 s another splash of pool water runs across the towel around the phone; 6.5-10 s slow push-in on the wet lit screen, droplets beading on the glass. CAMERA: one continuous vertical 9:16 take, low angle, slow handheld movement. LIGHT AND COLOR: warm bright afternoon sun, turquoise water, golden sand, natural reflections. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "nước hồ bơi tràn qua khăn quanh chiếc điện thoại",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_bien.mp4",
+        "tu": 4.4,
+        "den": 6.5
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_bh0",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 66,
-      "hien_cut": 0
-     }
-    ]
-   },
-   "sang": 0.06
-  },
-  {
-   "tep": "v_5h.mp4",
-   "nen": {
-    "tep": "n_lau.mp4",
-    "nguon": "gemini",
-    "tu": 3.6
-   },
-   "canh": "chu",
-   "cat": [
-    "v_5h0",
-    "v_5h1"
-   ],
-   "tham_so": {
-    "tieu_de": "Để khô trước quạt mát",
-    "dong": [
-     {
-      "text": "chờ ít nhất",
-      "co": 56,
-      "hien_cut": 1
-     },
-     {
-      "text": "5 tiếng",
-      "mau": [
-       251,
-       191,
-       36
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ Apple ghi: hỏng do chất lỏng không bảo hành (nền: cận màn hình ướt)",
+      "minh_hoa": "Thẻ chữ Apple ghi: hỏng do chất lỏng không bảo hành (nền: cận màn hình ướt)",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_bh.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_bh.mp4",
+        "tu": 0.0,
+        "den": 3.25
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_lau0",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A man's soapy hands at a kitchen sink splash a plain phone; he wipes it with a soft cloth, lays it before a fan to dry, then picks it up dry. PURPOSE: câu 5 (nước xà phòng) và câu kết (việc làm ngay khi máy bị ướt, theo trang hỗ trợ Apple). SCENE: a tidy Vietnamese home kitchen in the evening: a steel sink, a wooden table next to it, a small white desk fan, warm light. SUBJECT AND ACTION: KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dark olive-green cotton henley shirt with the sleeves pushed up to the elbows. Mostly his hands and forearms; when the face is visible, calm expression. A plain phone; its screen lights up colorfully only in the last segment. SEGMENTS (one continuous take, no cut, no fade): 0-1.9 s close-up at the sink: his hands are covered in white soap foam, soapy water splashes onto the plain phone lying at the sink edge; 1.9-3.6 s his hand, already dry, wipes the phone carefully with a soft lint-free cloth; 3.6-6 s he lays the phone on the wooden table in front of the small fan blowing cool air, a charging cable lies unplugged beside it; 6-8.4 s the phone rests drying in front of the fan, the fan blades turning, the unplugged cable still beside it, his hand moves away; 8.4-10 s he picks up the dry phone, its screen lights up with a colorful photo, he smiles slightly. CAMERA: one continuous vertical 9:16 take, close-up on hands, slow gentle handheld, the phone always in frame. LIGHT AND COLOR: warm evening indoor light, soft shadows, warm wood and steel tones. No hair dryer, no heat source, no rice, no cotton swab or paper in the port. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "bàn tay đầy bọt xà phòng, nước xà phòng bắn lên điện thoại ở mép bồn rửa",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_lau.mp4",
+        "tu": 0.0,
+        "den": 1.9
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_lau1",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A man's soapy hands at a kitchen sink splash a plain phone; he wipes it with a soft cloth, lays it before a fan to dry, then picks it up dry. PURPOSE: câu 5 (nước xà phòng) và câu kết (việc làm ngay khi máy bị ướt, theo trang hỗ trợ Apple). SCENE: a tidy Vietnamese home kitchen in the evening: a steel sink, a wooden table next to it, a small white desk fan, warm light. SUBJECT AND ACTION: KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dark olive-green cotton henley shirt with the sleeves pushed up to the elbows. Mostly his hands and forearms; when the face is visible, calm expression. A plain phone; its screen lights up colorfully only in the last segment. SEGMENTS (one continuous take, no cut, no fade): 0-1.9 s close-up at the sink: his hands are covered in white soap foam, soapy water splashes onto the plain phone lying at the sink edge; 1.9-3.6 s his hand, already dry, wipes the phone carefully with a soft lint-free cloth; 3.6-6 s he lays the phone on the wooden table in front of the small fan blowing cool air, a charging cable lies unplugged beside it; 6-8.4 s the phone rests drying in front of the fan, the fan blades turning, the unplugged cable still beside it, his hand moves away; 8.4-10 s he picks up the dry phone, its screen lights up with a colorful photo, he smiles slightly. CAMERA: one continuous vertical 9:16 take, close-up on hands, slow gentle handheld, the phone always in frame. LIGHT AND COLOR: warm evening indoor light, soft shadows, warm wood and steel tones. No hair dryer, no heat source, no rice, no cotton swab or paper in the port. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "Khoa lau điện thoại bằng khăn mềm không xơ",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_lau.mp4",
+        "tu": 1.9,
+        "den": 3.6
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_5h0",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
       ],
-      "co": 90,
-      "hien_cut": 1
-     },
-     {
-      "text": "mới cắm sạc",
-      "co": 56,
-      "hien_cut": 1
-     }
-    ],
-    "huy_hieu": "theo Apple",
-    "huy_hieu_cut": 1
-   },
-   "sang": 0.06
-  }
- ]
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: để khô trước quạt mát (nền: Khoa đặt máy trước quạt, dây sạc rút ra)",
+      "minh_hoa": "Thẻ chữ: để khô trước quạt mát (nền: Khoa đặt máy trước quạt, dây sạc rút ra)",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_5h.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_5h.mp4",
+        "tu": 0.0,
+        "den": 2.29
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "v_5h1",
+      "loai": "clip",
+      "nguon": [
+        "gemini",
+        "phu"
+      ],
+      "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+      "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: chờ ít nhất 5 tiếng mới cắm sạc; huy hiệu theo Apple",
+      "minh_hoa": "Thẻ chữ: chờ ít nhất 5 tiếng mới cắm sạc; huy hiệu theo Apple",
+      "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_5h.mp4); không tốn credit.",
+      "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+      "credit_flow": 0,
+      "video": {
+        "tep": "v_5h.mp4",
+        "tu": 2.34,
+        "den": 5.21
+      },
+      "trang_thai": "chua_tao"
+    },
+    {
+      "key": "n_lau4",
+      "loai": "clip",
+      "nguon": "gemini",
+      "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (22/12/2026, phiên viết, máy mây): công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh có nhân vật cố định Nhi/Khoa chỉ làm được bằng AI. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+      "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A man's soapy hands at a kitchen sink splash a plain phone; he wipes it with a soft cloth, lays it before a fan to dry, then picks it up dry. PURPOSE: câu 5 (nước xà phòng) và câu kết (việc làm ngay khi máy bị ướt, theo trang hỗ trợ Apple). SCENE: a tidy Vietnamese home kitchen in the evening: a steel sink, a wooden table next to it, a small white desk fan, warm light. SUBJECT AND ACTION: KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dark olive-green cotton henley shirt with the sleeves pushed up to the elbows. Mostly his hands and forearms; when the face is visible, calm expression. A plain phone; its screen lights up colorfully only in the last segment. SEGMENTS (one continuous take, no cut, no fade): 0-1.9 s close-up at the sink: his hands are covered in white soap foam, soapy water splashes onto the plain phone lying at the sink edge; 1.9-3.6 s his hand, already dry, wipes the phone carefully with a soft lint-free cloth; 3.6-6 s he lays the phone on the wooden table in front of the small fan blowing cool air, a charging cable lies unplugged beside it; 6-8.4 s the phone rests drying in front of the fan, the fan blades turning, the unplugged cable still beside it, his hand moves away; 8.4-10 s he picks up the dry phone, its screen lights up with a colorful photo, he smiles slightly. CAMERA: one continuous vertical 9:16 take, close-up on hands, slow gentle handheld, the phone always in frame. LIGHT AND COLOR: warm evening indoor light, soft shadows, warm wood and steel tones. No hair dryer, no heat source, no rice, no cotton swab or paper in the port. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: the phone is a plain generic modern smartphone with rounded corners and a flat back, NO logo, NO brand mark, NO recognizable camera bump shape of any real brand (a single small round lens only), correct thin proportions, straight flat edges, nothing bending or melting between frames. WATER: real water physics, real droplets, real splashes and ripples, believable refraction. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colorful images or video, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every 2-second segment is used in the edit.",
+      "minh_hoa": "Khoa cầm chiếc điện thoại đã khô, màn hình sáng, mỉm cười nhẹ (lời chào kết)",
+      "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu nhân vật nếu prompt nhắc), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+      "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+      "credit_flow": 0,
+      "video": {
+        "tep": "n_lau.mp4",
+        "tu": 7.4,
+        "den": 10.0
+      },
+      "trang_thai": "chua_tao"
+    }
+  ],
+  "phu": [
+    {
+      "tep": "v_6m.mp4",
+      "nen": {
+        "tep": "n_ngam.mp4",
+        "nguon": "gemini",
+        "tu": 0.0
+      },
+      "canh": "chu",
+      "cat": [
+        "v_6m0",
+        "v_6m1"
+      ],
+      "tham_so": {
+        "tieu_de": "iPhone 12 trở về sau",
+        "dong": [
+          {
+            "text": "IP68",
+            "mau": [
+              251,
+              191,
+              36
+            ],
+            "co": 84,
+            "hien_cut": 0
+          },
+          {
+            "text": "sâu 6 mét",
+            "mau": [
+              56,
+              189,
+              248
+            ],
+            "co": 66,
+            "hien_cut": 1
+          },
+          {
+            "text": "trong 30 phút",
+            "co": 56,
+            "hien_cut": 1
+          }
+        ],
+        "huy_hieu": "Apple: tránh bơi, tắm",
+        "huy_hieu_cut": 1
+      },
+      "sang": 0.06
+    },
+    {
+      "tep": "v_ip.mp4",
+      "nen": {
+        "tep": "n_ngam.mp4",
+        "nguon": "gemini",
+        "tu": 7.2
+      },
+      "canh": "chu",
+      "cat": [
+        "v_ip0"
+      ],
+      "tham_so": {
+        "tieu_de": "IP68",
+        "dong": [
+          {
+            "text": "số 8",
+            "mau": [
+              251,
+              191,
+              36
+            ],
+            "co": 90,
+            "hien_cut": 0
+          },
+          {
+            "text": "= ngâm trong nước",
+            "mau": [
+              56,
+              189,
+              248
+            ],
+            "co": 60,
+            "hien_cut": 0
+          }
+        ]
+      },
+      "sang": 0.06
+    },
+    {
+      "tep": "v_15m.mp4",
+      "nen": {
+        "tep": "n_cot.mp4",
+        "nguon": "gemini",
+        "tu": 1.8
+      },
+      "canh": "chu",
+      "cat": [
+        "v_15m0",
+        "v_15m1",
+        "v_15m2"
+      ],
+      "tham_so": {
+        "tieu_de": "Samsung ghi cách thử",
+        "dong": [
+          {
+            "text": "ngâm nước ngọt",
+            "mau": [
+              56,
+              189,
+              248
+            ],
+            "co": 62,
+            "hien_cut": 0
+          },
+          {
+            "text": "sâu 1,5 mét, 30 phút",
+            "mau": [
+              251,
+              191,
+              36
+            ],
+            "co": 60,
+            "hien_cut": 1
+          },
+          {
+            "text": "để yên, không cử động",
+            "co": 54,
+            "hien_cut": 2
+          }
+        ]
+      },
+      "sang": 0.06
+    },
+    {
+      "tep": "v_gd.mp4",
+      "nen": {
+        "tep": "n_cot.mp4",
+        "nguon": "gemini",
+        "tu": 8.4
+      },
+      "canh": "chu",
+      "cat": [
+        "v_gd0"
+      ],
+      "tham_so": {
+        "tieu_de": "Apple ghi",
+        "dong": [
+          {
+            "text": "chống nước",
+            "co": 58,
+            "hien_cut": 0
+          },
+          {
+            "text": "giảm dần khi dùng",
+            "mau": [
+              251,
+              191,
+              36
+            ],
+            "co": 64,
+            "hien_cut": 0
+          }
+        ]
+      },
+      "sang": 0.06
+    },
+    {
+      "tep": "v_bh.mp4",
+      "nen": {
+        "tep": "n_bien.mp4",
+        "nguon": "gemini",
+        "tu": 6.5
+      },
+      "canh": "chu",
+      "cat": [
+        "v_bh0"
+      ],
+      "tham_so": {
+        "tieu_de": "Apple ghi",
+        "dong": [
+          {
+            "text": "hỏng do chất lỏng",
+            "co": 58,
+            "hien_cut": 0
+          },
+          {
+            "text": "không bảo hành",
+            "mau": [
+              248,
+              113,
+              113
+            ],
+            "co": 66,
+            "hien_cut": 0
+          }
+        ]
+      },
+      "sang": 0.06
+    },
+    {
+      "tep": "v_5h.mp4",
+      "nen": {
+        "tep": "n_lau.mp4",
+        "nguon": "gemini",
+        "tu": 3.6
+      },
+      "canh": "chu",
+      "cat": [
+        "v_5h0",
+        "v_5h1"
+      ],
+      "tham_so": {
+        "tieu_de": "Để khô trước quạt mát",
+        "dong": [
+          {
+            "text": "chờ ít nhất",
+            "co": 56,
+            "hien_cut": 1
+          },
+          {
+            "text": "5 tiếng",
+            "mau": [
+              251,
+              191,
+              36
+            ],
+            "co": 90,
+            "hien_cut": 1
+          },
+          {
+            "text": "mới cắm sạc",
+            "co": 56,
+            "hien_cut": 1
+          }
+        ],
+        "huy_hieu": "theo Apple",
+        "huy_hieu_cut": 1
+      },
+      "sang": 0.06
+    }
+  ]
 }
