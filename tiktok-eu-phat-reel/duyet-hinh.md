@@ -15,3 +15,9 @@ Lưu ý nhẹ:
 - t_luot3: đuôi 0,3 giây đã bắt đầu vuốt, mâu thuẫn "để yên" nếu dựng nối cứng.
 - Mỗi clip cắt dài hơn kế hoạch khoảng 0,3 giây ở đuôi; kiểm bằng `kiem_chuyen_dong.py` sau khi có giọng.
 - Không còn dấu sao Gemini/Flow ở 16 clip đã cắt; không logo hãng thật; Khoa nhất quán, không thấy tay thừa ngón ở khung tĩnh.
+
+## Quyết định của chủ (22/12/2026)
+
+- **t_dem.mp4 (bản cũ, giao diện giống TikTok): chủ chọn DÙNG BẢN CŨ** (lời chủ: "Dùng bản cũ", sau khi được hỏi giữa bản Flow sạch và bản cũ). Chủ chấp nhận trái điều kiện đề tài "không giao diện TikTok, không cột nút mép phải". `t_dem_flow.mp4` (bản Flow không giao diện) để nguyên trong Tải xuống, không dùng.
+- **t_ban.mp4 (chữ Hán trên biển neon, nguồn giây 7,0 đến 8,6): giữ nguyên.** Điều này do phiên khác báo lại là chủ đã quyết; câu của chủ về t_ban không nằm trong tin tôi nhận được. Nếu chủ không đồng ý thì cắt phần phố neon của t_tu1 và t_tu2.
+- Hai lỗi chặn trên vì vậy là **chủ đã chấp nhận**, không phải đã sửa. Người xem sẽ thấy giao diện giống TikTok ở cảnh nửa đêm và chữ Hán nhỏ trên biển neon.
