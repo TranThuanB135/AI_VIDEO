@@ -8,15 +8,15 @@ Kỹ thuật dùng: 1 (câu hỏi người xem, câu 1), 4 (người xem tự nh
 
 | Câu | Phần | Lời đọc (show) | Giọng |
 |---|---|---|---|
-| 1 | Mở | Chào các bạn, vì sao lướt TikTok khó dừng tay, đến mức châu Âu vừa phạt 1,91 tỷ euro? | thân mật, nhanh; ngắt 0,2 giây sau "chào các bạn"; nhấn "một phẩy chín mốt tỷ euro" |
-| 2 | Bất ngờ | Theo trang giải thích của TikTok, xem hết một video dài là dấu hiệu bạn thích, được tính nặng hơn khi chọn video tiếp theo. | hơi hạ giọng như kể bí quyết; ngắt 0,2 giây sau "của TikTok" và sau "bạn thích"; nhấn "xem hết" |
-| 3 | Giải thích | Máy còn dựa vào video bạn thích, chia sẻ và tài khoản bạn theo dõi. | đều, rõ; nhịp đếm ba thứ |
-| 4 | Câu nguồn tin | Ngày 17/12, Ủy ban châu Âu phạt TikTok vì bốn thiết kế: cuộn vô tận, tự phát, video ngắn và đề xuất cá nhân hóa cao. | rõ, vững; ngắt 0,2 giây sau "tháng mười hai" và sau "bốn thiết kế"; đếm bốn tên chậm |
-| 5 | Tự nhận ra | Cuộn vô tận là kéo mãi vẫn còn video, tự phát là video sau tự chạy, không cần bấm. | nhẹ, như chỉ cho người quen thấy; ngắt 0,2 giây trước "tự phát" |
-| 6 | Số | Theo dữ liệu Ủy ban dẫn, người dùng dễ dàng xem hơn 500 video một ngày. | ngạc nhiên vừa phải; ngắt 0,2 giây sau "Ủy ban dẫn"; nhấn "năm trăm video" |
-| 7 | Kết (chot) | Tóm lại, Ủy ban châu Âu cho rằng chính thiết kế làm người dùng khó dừng, và buộc TikTok tắt cuộn vô tận, thêm quãng nghỉ. | chậm, chắc; ngắt 0,2 giây sau "tóm lại" và trước "và buộc"; nhấn "chính thiết kế" |
+| 1 | Mở | Chào các bạn, vì sao lướt TikTok khó dừng tay, đến mức châu Âu phạt 1,91 tỷ euro? | thân mật, nhanh; ngắt 0,2 giây sau "chào các bạn"; nhấn "một phẩy chín mốt tỷ euro" |
+| 2 | Bất ngờ | Theo trang giải thích TikTok viết năm 2020, không cần bấm thích, chỉ xem hết một video dài đã là dấu hiệu mạnh rằng bạn quan tâm. | hơi hạ giọng như kể bí quyết; ngắt 0,2 giây sau "năm hai nghìn không trăm hai mươi" và sau "bấm thích"; nhấn "xem hết" |
+| 3 | Giải thích | TikTok còn dựa vào video bạn thích, chia sẻ và tài khoản bạn theo dõi. | đều, rõ; nhịp đếm ba thứ |
+| 4 | Câu nguồn tin | Ủy ban châu Âu nêu tên bốn thiết kế: cuộn vô tận, tự động phát, video ngắn và trang đề xuất cá nhân hóa cao. | rõ, vững; ngắt 0,2 giây sau "bốn thiết kế"; đếm bốn tên chậm |
+| 5 | Tự nhận ra | Cuộn vô tận là kéo mãi vẫn còn video, tự động phát là video sau tự chạy, không cần bấm. | nhẹ, như chỉ cho người quen thấy; ngắt 0,2 giây trước "tự động phát" |
+| 6 | Số | Theo dữ liệu công khai mà Ủy ban dẫn, người dùng có thể xem hơn 500 video một ngày. | ngạc nhiên vừa phải; ngắt 0,2 giây sau "Ủy ban dẫn"; nhấn "năm trăm video" |
+| 7 | Kết (chot) | Tóm lại, Ủy ban châu Âu cho rằng chính thiết kế làm bạn khó dừng, và buộc TikTok tắt cuộn vô tận, thêm quãng nghỉ màn hình. | chậm, chắc; ngắt 0,2 giây sau "tóm lại" và trước "và buộc"; nhấn "chính thiết kế" |
 | 8 | Chào kết | Hẹn gặp lại các bạn nhé. | ấm, nhẹ; ngắt 0,3 giây trước câu |
 
-Đọc số và tên: "1,91 tỷ euro" = "một phẩy chín mốt tỷ euro"; "17/12" = "mười bảy tháng mười hai". Giọng 11max có thể đọc lạ "TikTok", "euro": nghe ở lần thu đầu, sai thì viết theo âm ("tích tóc", "ơ-rô").
+Đọc số và tên: "1,91 tỷ euro" = "một phẩy chín mốt tỷ euro"; "2020" = "hai nghìn không trăm hai mươi". Giọng 11max có thể đọc lạ "TikTok", "euro": nghe ở lần thu đầu, sai thì viết theo âm ("tích tóc", "ơ-rô").
 Nhân vật: Khoa, chỉ diễn xuất, ít lộ mặt; giọng đọc 11max là giọng duy nhất.
 Chưa duyệt: người viết không tự duyệt.
