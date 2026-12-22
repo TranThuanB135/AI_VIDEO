@@ -8,3 +8,13 @@ __pycache__/
 output/
 */assets/clips/
 .cache/
+
+# Video, am thanh, bien dich: khong dua len GitHub (giu tren may)
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.pyc
+__pycache__/
+*.bak

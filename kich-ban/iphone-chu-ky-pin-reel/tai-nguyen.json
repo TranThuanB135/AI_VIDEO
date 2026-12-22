@@ -1,0 +1,333 @@
+{
+ "ghi_chu": "Kế hoạch hình reel iphone-chu-ky-pin (19/12/2026, bản 4: TOÀN BỘ clip AI Google Flow, bỏ hình vẽ bằng code, theo ý chủ 19/12). CHƯA tạo clip. 16 clip, tắt tiếng, cắt khung bỏ dấu sao. Màn hình điện thoại trong clip luôn MỜ, không chữ, không logo; mọi chữ (tên bước, số, nhãn \"Ảnh minh họa\") do engine đè bằng head/label ở beat 2 trở đi. Chữ to một dòng \"1.000 chu kỳ: 80%\" ở beat 1 do engine đè từ giây 0 (luật khung đầu đã sửa 19/12/2026, xem duyet.md). | 19/12/2026 rà theo quy định AI (references/quy-dinh-ai-hinh-video.md): clip kho Pixabay trước (3 clip), AI thật không 3D chỉ khi không có; Flow Omni 1.2 Flash 360p 3 giây = 3 credit/clip, tổng reel này 39 credit (aiv_ba_ngon_tay dùng chung, tạo một lần trong reel iPhone).",
+ "cau": [
+  {
+   "y": "Câu 1: iPhone của bạn đã dùng bao nhiêu chu kỳ pin? (câu hỏi mở)",
+   "hinh": [
+    "aiv_tay_cam_iphone",
+    "st_ngon_tay_cham"
+   ]
+  },
+  {
+   "y": "Câu 2: ba bước là biết",
+   "hinh": [
+    "aiv_ba_ngon_tay"
+   ]
+  },
+  {
+   "y": "Câu 3: mỗi chu kỳ là dùng đủ 100% pin, cộng dồn qua nhiều lần sạc",
+   "hinh": [
+    "st_dt_sac",
+    "aiv_nguoi_dung_may"
+   ]
+  },
+  {
+   "y": "Câu 4: vào Cài đặt, Pin, Tình trạng pin: có số chu kỳ",
+   "hinh": [
+    "aiv_mo_cai_dat",
+    "aiv_cham_muc_pin",
+    "aiv_hien_so_pin"
+   ]
+  },
+  {
+   "y": "Câu 5: pin iPhone 15 trở lên, Apple thiết kế còn 80% sau 1.000 chu kỳ, điều kiện lý tưởng",
+   "hinh": [
+    "aiv_dien_thoai_ban",
+    "st_cam_sac",
+    "aiv_phong_mat_em"
+   ]
+  },
+  {
+   "y": "Câu 6: máy cần iOS 17.4",
+   "hinh": [
+    "aiv_hai_dien_thoai"
+   ]
+  },
+  {
+   "y": "Câu 7: iPhone 14 trở về trước mốc 500 chu kỳ, máy không hiện số này",
+   "hinh": [
+    "aiv_tay_cam_may_cu",
+    "aiv_lac_dau"
+   ]
+  },
+  {
+   "y": "Câu 8: lưu video lại, Dealy hẹn gặp lại các bạn",
+   "hinh": [
+    "aiv_nguoi_ban_dua_may",
+    "aiv_nguoi_mua_cam_may"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "aiv_tay_cam_iphone",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('smartphone hand', 'smartphone on desk'): có tay cầm điện thoại nhưng màn hình sáng có biểu tượng mạng xã hội hoặc đồ vật thừa; không có cảnh màn hình tối mờ hướng về người xem.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Hand holding phone toward camera. PURPOSE: opening shot of a battery tip video: a phone shown to the viewer. SCENE: bright living room, daytime, a wooden table behind. SUBJECT AND ACTION: an adult hand (the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater, only the hand and sleeve visible) holds a modern smartphone with plain unbranded back with its dark, softly blurred screen facing the viewer; the phone tilts slightly toward the lens. CAMERA: first-person close-up at chest height, slight handheld motion, slow push-in. LIGHT AND COLOR: soft natural window light, warm neutral tones. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "tay thật cầm điện thoại chĩa màn hình mờ về phía người xem (giây 0; chữ to \"1.000 chu kỳ: 80%\" do engine đè)",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_tay_cam_iphone.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "st_ngon_tay_cham",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "two smartphones hands",
+    "comparing phones"
+   ],
+   "can": "ngón tay chạm màn hình điện thoại, nội dung mờ",
+   "tranh": "chữ đọc được, logo",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-3176/ (Coverr-Free-Footage, 11 s) là ứng viên số 2 trong bảng kho_hai_dien_thoai",
+   "ghi_chu": "ĐÃ TẢI và xem khung: ngón tay chạm màn hình nhìn ngang từ mép máy, giây 1 chạm; không chữ. Dùng được.",
+   "credit_flow": 0
+  },
+  {
+   "key": "aiv_ba_ngon_tay",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay chưa tìm riêng 'three fingers'; đề nghị người duyệt cho tìm nếu muốn thay (ít tốn nhất là 3 credit, dùng chung hai reel).",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Three fingers raised. PURPOSE: show the number three for 'three steps'. SCENE: plain tidy desk in a bright room, a smartphone resting face-down on it. SUBJECT AND ACTION: an adult hand (the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater, only hand and sleeve visible) raises three fingers (index, middle, ring) clearly and holds them still. CAMERA: medium close-up at hand height, camera static, very slight handheld drift. LIGHT AND COLOR: soft daylight from the left, warm neutral tones. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "bàn tay giơ ba ngón (ba bước); DÙNG CHUNG với reel Google Dịch, tạo MỘT lần",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_ba_ngon_tay.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "st_dt_sac",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone charging cable",
+    "charging smartphone"
+   ],
+   "can": "điện thoại đang sạc hoặc đặt lên đế sạc, không chữ, không logo đọc được",
+   "tranh": "logo hãng, chữ trên màn hình",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-8501/ (Matthias_Groeneveld, 29 s, bàn tay đặt điện thoại lên đế sạc) là ứng viên số 1 trong bảng kho_sac_dien_thoai",
+   "ghi_chu": "ĐÃ TẢI và xem khung 19/12/2026: khung đầu đen (làm mờ vào) nên cut dùng ss=1.5; bàn tay đặt điện thoại lên đế sạc, không chữ, không logo thấy được. Dùng được.",
+   "credit_flow": 0
+  },
+  {
+   "key": "aiv_nguoi_dung_may",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('smartphone on desk', 'scrolling phone'): có người cầm điện thoại nhưng khác nhân vật chung của reel và màn hình sáng có chữ/biểu tượng.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Man using phone through the day. PURPOSE: show a phone used all day until the battery is spent. SCENE: cafe table by a window, daytime. SUBJECT AND ACTION: the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater, sits scrolling a smartphone, then glances at the small dark phone screen with a slight frown (no readable screen). CAMERA: chest-up three-quarter view, static camera with a slow push-in. LIGHT AND COLOR: natural window light, warm neutral tones. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "người ngoài 40 dùng điện thoại cả ngày (dùng hết pin)",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_nguoi_dung_may.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_mo_cai_dat",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('scrolling phone', 'thumb scroll smartphone'): các clip cuộn màn hình có ảnh/chữ đọc được trên màn hình hoặc hiệu ứng biểu tượng.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Thumb scrolling a settings list. PURPOSE: step 1: open the phone settings. SCENE: same living room, daytime. SUBJECT AND ACTION: close-up of a thumb (the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater) scrolling a plain list on a phone screen; the list rows are only soft grey bars, text unreadable. CAMERA: over-the-shoulder close-up, handheld, slight tilt. LIGHT AND COLOR: soft window light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "ngón cái cuộn một danh sách trên điện thoại, chữ mờ",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_mo_cai_dat.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_cham_muc_pin",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('finger tap touchscreen'): màn hình hiện chữ hoặc nội dung đọc được, không giữ được 'không chữ'.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Finger touching a menu row. PURPOSE: step 2: tap one row of the menu. SCENE: same living room, daytime. SUBJECT AND ACTION: close-up of an index finger (the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater) touching one row of a plain list on a phone screen; the screen content is blurred grey bars. CAMERA: tight close-up on the finger and screen, static. LIGHT AND COLOR: soft window light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "ngón tay chạm một dòng menu",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_cham_muc_pin.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_hien_so_pin",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 (cùng các tìm kiếm ngón tay/màn hình): không có clip màn hình sáng lên mà vẫn mờ, không chữ.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Phone screen reveals a result. PURPOSE: step 3: the result appears on the phone. SCENE: same living room, daytime. SUBJECT AND ACTION: a hand (the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater) lifts a finger from the phone screen as the screen brightens softly, content blurred and unreadable. CAMERA: close-up, slight push-in. LIGHT AND COLOR: soft window light plus a gentle glow from the screen. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "màn hình sáng lên sau khi chạm, nội dung mờ",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_hien_so_pin.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_dien_thoai_ban",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('smartphone on desk'): clip có điện thoại trên bàn nhưng kèm bàn phím laptop, tay gõ hoặc đồ thừa; chưa có cảnh bàn gọn chỉ có điện thoại.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Phone on a clean table. PURPOSE: setting the scene for a battery that is not being heated or stressed. SCENE: tidy wooden desk in a bright room, daytime. SUBJECT AND ACTION: a smartphone with plain unbranded back lies still on the desk, screen dark; no person. CAMERA: medium close shot, slow dolly-in at table height. LIGHT AND COLOR: soft side light from a window, warm neutral tones. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "điện thoại để trên bàn gọn",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_dien_thoai_ban.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "st_cam_sac",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone charging cable",
+    "charging smartphone"
+   ],
+   "can": "bàn tay cắm dây sạc vào điện thoại trên bàn gỗ",
+   "tranh": "logo hãng, chữ",
+   "ung_vien_da_xem": "https://pixabay.com/videos/id-44082/ (aghyadnajjar, 10 s) là ứng viên số 0",
+   "ghi_chu": "ĐÃ TẢI và xem khung: 0 đến 3 giây chỉ có điện thoại nằm yên, cắm dây ở giây 4 đến 6 và dây nằm sát mép phải khung dọc, nên cut dùng ss=3.5, cx=0.85. Màn hình có biểu tượng pin nhỏ ở giây 6 trở đi: kiểm khi dựng. Máy có nút home kiểu iPhone cũ, không thấy logo.",
+   "credit_flow": 0
+  },
+  {
+   "key": "aiv_phong_mat_em",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Chưa tìm riêng Pixabay cho cảnh 'phòng mát yên tĩnh có điện thoại trên kệ' (cảnh trừu tượng); hình chỉ minh họa.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Calm room at room temperature. PURPOSE: visualise 'ideal conditions' for a battery: calm, normal temperature. SCENE: tidy bedroom or study, early morning. SUBJECT AND ACTION: a smartphone (plain back) rests on a shelf near a window; a thin curtain moves softly; no person. CAMERA: wide-medium shot, very slow dolly-in. LIGHT AND COLOR: soft cool morning daylight, calm pastel tones. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "phòng mát, điều kiện bình thường (điều kiện lý tưởng)",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_phong_mat_em.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_hai_dien_thoai",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('two smartphones hands', 'comparing phones'): ra clip một điện thoại hoặc có biểu tượng mạng xã hội, không có hai máy mới/cũ cạnh nhau.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Two phones side by side. PURPOSE: compare a newer and an older smartphone. SCENE: light wooden desk, daytime. SUBJECT AND ACTION: two hands (the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater) hold two smartphones side by side, one slim modern, one thicker older with a home-button-style bezel; both backs plain, both screens dark. CAMERA: top-down close shot, slow slide to the right. LIGHT AND COLOR: soft daylight. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "hai chiếc điện thoại mới và cũ cạnh nhau",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_hai_dien_thoai.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_tay_cam_may_cu",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Pixabay đã xem bảng ứng viên 19/12/2026 ('smartphone hand'): có máy cũ nhưng kèm màn hình có chữ hoặc thao tác không liên quan; chưa chọn được clip đủ sạch.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Hand holding an older phone. PURPOSE: an older phone model (a model several years old). SCENE: light wooden desk, daytime. SUBJECT AND ACTION: a hand (the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater) turns an older, thicker smartphone with plain back, slightly worn edges. CAMERA: close shot, static, slight rotation of the phone. LIGHT AND COLOR: warm soft light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "tay cầm chiếc điện thoại cũ hơn",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_tay_cam_may_cu.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_lac_dau",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Chưa tìm riêng Pixabay (người cụ thể, biểu cảm cụ thể); cần đồng nhất nhân vật với các clip A.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Man shaking head no. PURPOSE: the older phone does not show the cycle count. SCENE: same living room, daytime. SUBJECT AND ACTION: the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater looks at a smartphone in his hand, then shakes his head slightly, a small wry smile. CAMERA: shoulders-up medium shot, static. LIGHT AND COLOR: soft window light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "người nhìn điện thoại rồi lắc đầu (không hiện)",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_lac_dau.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_nguoi_ban_dua_may",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Chưa tìm riêng Pixabay (cảnh người bán đưa máy); clip kho thường có logo cửa hàng hoặc biển hiệu.",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Seller handing a phone. PURPOSE: closing scene: buying a used phone. SCENE: small phone shop counter in a market, afternoon. SUBJECT AND ACTION: a shopkeeper (Vietnamese woman, about 35, grey apron) hands a smartphone with plain back across the counter to a customer whose arm is visible. CAMERA: medium close shot over the counter, slight handheld. LIGHT AND COLOR: warm shop light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "người bán đưa điện thoại",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_nguoi_ban_dua_may.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "aiv_nguoi_mua_cam_may",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "Chưa tìm riêng Pixabay (cần cùng nhân vật với clip lắc đầu để đồng nhất).",
+   "prompt": "Google Flow (Omni 1.2 Flash, 360p, 3 s, then upscale to 720p), tiêu đề clip: Customer holding phone, smiling. PURPOSE: closing scene: the buyer is happy after checking the phone. SCENE: small phone shop, afternoon. SUBJECT AND ACTION: the same man in every clip of this reel: Vietnamese, about 45, short black hair with a little grey, navy-blue knit sweater holds a smartphone and smiles, looking at it, screen not visible. CAMERA: chest-up medium shot, static. LIGHT AND COLOR: warm shop light. STYLE (always): photorealistic live-action footage filmed on a real cinema camera, real people and real materials, natural skin and fabric texture, shallow depth of field. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting. MUST NOT APPEAR: logos or brand marks (phone backs plain and unbranded), readable text or letters, Chinese characters, watermark, interface icons or UI overlays; phone screens stay dark, blank or heavily blurred; hands anatomically correct with five fingers; no extra people. DURATION: 3 seconds, one continuous vertical 9:16 shot, the action starts at once.",
+   "minh_hoa": "người mua cầm điện thoại cười",
+   "hinh_lay_tu": "Google Flow (Omni Flash 1.2) trong Chrome của chủ: kiểm credit còn lại trước (ghi số vào báo cáo), tạo 360p 3 giây, xem đạt rồi nâng 720p, tải về; cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng; mở xem từng clip theo năm câu hỏi mục 3.3 (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất với clip khác, đủ nét): không logo, không chữ đọc được",
+   "du_phong": "Nếu hết 90 credit Flow trong ngày: Gemini Pro (video tới 10 giây, prompt nói rõ hành động chỉ diễn ra 3 giây), cắt khung bỏ logo như trên",
+   "credit_flow": 3,
+   "video": {
+    "tep": "aiv_nguoi_mua_cam_may.mp4",
+    "tu": 0,
+    "den": 3
+   },
+   "trang_thai": "chua_tao"
+  }
+ ]
+}

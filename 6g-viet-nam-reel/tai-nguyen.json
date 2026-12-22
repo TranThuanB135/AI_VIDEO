@@ -1,0 +1,695 @@
+{
+ "ghi_chu": "Kế hoạch hình reel 6g-viet-nam (21/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 6 video Gemini Pro 10 giây (g_pho, g_ban, g_tram, g_lab, g_hai, g_cuoi) cắt 25 khóa, mỗi khóa 2 giây (khe tạm, sửa theo lời đọc đã thu). Nhân vật: Nhi và Khoa (references/nhan-vat.md); BỘ ĐỒ REEL NÀY: Nhi mặc áo blouse cotton ngắn tay vàng bơ nhạt sơ vin quần ống đứng màu be cạp cao; Khoa mặc áo henley cotton xanh rêu có cúc, khoác ngoài áo khoác làm việc màu be nhạt không cài. Reel Starlink dùng bộ đồ khác. Cảnh giải thích ít lộ mặt (lưng, tay, qua vai). Cảnh không người: trạm phát sóng tổng quát (g_tram). Không thiết bị Viettel thật, không nhãn minh họa. Khi tạo: đính ảnh tham chiếu 10-nhi.png / 5-khoa.png, KHÔNG nói 'same outfit' (bộ đồ riêng của reel); cắt logo ngôi sao Gemini. | 21/12/2026 (chủ chê hình không khớp lời): các hình v_* là đồ họa vẽ bằng code (phu_hinh.py, khóa \"phu\") chồng lên clip AI; số liệu và mốc đọc được trên hình.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): sáu G nhanh hơn năm G bao nhiêu, bao giờ Việt Nam có",
+   "hinh": [
+    "g_tay_dt",
+    "g_pho_lung",
+    "v_mo0"
+   ]
+  },
+  {
+   "y": "Câu 2: ITU nêu mục tiêu nghiên cứu, tốc độ đỉnh sáu G tới hai trăm gigabit, gấp mười lần năm G (điều kiện lý tưởng) (từ \"tốc độ đỉnh\": thanh so sánh 20 và 200 Gbit/s chồng lên clip trụ sóng, huy hiệu gấp 10 lần)",
+   "hinh": [
+    "g_tram_len",
+    "v_dinh0",
+    "v_dinh1",
+    "v_dinh2",
+    "v_dinh3"
+   ]
+  },
+  {
+   "y": "Câu 3 (bất ngờ): với người dùng, ví dụ ITU nêu chỉ là ba trăm đến năm trăm megabit, so với một trăm của năm G, gấp ba đến năm lần (từ \"300 đến 500\": thanh so sánh 300–500 và 100 Mbit/s, huy hiệu gấp 3–5 lần)",
+   "hinh": [
+    "g_hai_nguoi",
+    "g_pho_hai",
+    "v_nd0",
+    "v_nd1",
+    "v_nd2"
+   ]
+  },
+  {
+   "y": "Câu 4: Viettel công bố tháng ba năm nay thử nghiệm sớm thiết bị sáu G năm 2028, chuẩn bị triển khai thương mại từ 2029; kết: 6G nhanh hơn trên giấy, ở Việt Nam mới là kế hoạch thử nghiệm của Viettel, chưa phải mạng cho người dùng; chào kết (dòng mốc 3/2026, 2028, 2029; kết: hai cột tóm tắt)",
+   "hinh": [
+    "v_moc0",
+    "v_moc1",
+    "v_moc2",
+    "v_moc3",
+    "v_moc4",
+    "v_tom0",
+    "v_tom1",
+    "v_tom2",
+    "g_chao"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "g_tay_dt",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Woman seen from behind walks along a city street at dusk, raising a plain phone. PURPOSE: show a person using a phone in everyday life, the device 5G and 6G networks serve. SCENE: an ordinary city street at blue hour, warm shop lights out of focus, no readable signs, no logos, a few blurred passers-by far away. NHI (recurring character): young pretty Vietnamese woman, about 24 years old, soft oval face with full cheeks, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the nape, small plain gold hoop earrings, no watch, no other jewelry; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a soft butter-yellow short-sleeve cotton blouse tucked into high-waisted beige trousers. SEGMENTS (one continuous take, about 2 s each): 0-2 s back view of Nhi at chest height, her right hand raises a plain phone with no logo; the screen is not visible; 2-4 s she walks slowly forward, the camera follows from behind at shoulder height, no face visible; 4-6 s close over-the-shoulder view of her hand holding the plain phone, the screen dark and unreadable; 6-8 s she lowers the phone and glances at the street in three-quarter back view, her face not visible; 8-10 s close on the back of her hand and the phone against the blurred evening lights. CAMERA: one continuous vertical 9:16 take, smooth gimbal or slider movement, people only act and never speak, no face is shown unless stated. LIGHT AND COLOR: soft blue-hour light with warm practical lights in the background. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "Nhi giơ điện thoại trơn lên, quay từ phía sau",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/g_pho.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_pho.mp4",
+    "tu": 0,
+    "den": 1.92
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_pho_lung",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Woman seen from behind walks along a city street at dusk, raising a plain phone. PURPOSE: show a person using a phone in everyday life, the device 5G and 6G networks serve. SCENE: an ordinary city street at blue hour, warm shop lights out of focus, no readable signs, no logos, a few blurred passers-by far away. NHI (recurring character): young pretty Vietnamese woman, about 24 years old, soft oval face with full cheeks, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the nape, small plain gold hoop earrings, no watch, no other jewelry; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a soft butter-yellow short-sleeve cotton blouse tucked into high-waisted beige trousers. SEGMENTS (one continuous take, about 2 s each): 0-2 s back view of Nhi at chest height, her right hand raises a plain phone with no logo; the screen is not visible; 2-4 s she walks slowly forward, the camera follows from behind at shoulder height, no face visible; 4-6 s close over-the-shoulder view of her hand holding the plain phone, the screen dark and unreadable; 6-8 s she lowers the phone and glances at the street in three-quarter back view, her face not visible; 8-10 s close on the back of her hand and the phone against the blurred evening lights. CAMERA: one continuous vertical 9:16 take, smooth gimbal or slider movement, people only act and never speak, no face is shown unless stated. LIGHT AND COLOR: soft blue-hour light with warm practical lights in the background. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "Nhi đi chậm trên phố, máy bám từ phía sau",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/g_pho.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_pho.mp4",
+    "tu": 1.92,
+    "den": 3.16
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_pho_hai",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Woman seen from behind walks along a city street at dusk, raising a plain phone. PURPOSE: show a person using a phone in everyday life, the device 5G and 6G networks serve. SCENE: an ordinary city street at blue hour, warm shop lights out of focus, no readable signs, no logos, a few blurred passers-by far away. NHI (recurring character): young pretty Vietnamese woman, about 24 years old, soft oval face with full cheeks, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the nape, small plain gold hoop earrings, no watch, no other jewelry; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a soft butter-yellow short-sleeve cotton blouse tucked into high-waisted beige trousers. SEGMENTS (one continuous take, about 2 s each): 0-2 s back view of Nhi at chest height, her right hand raises a plain phone with no logo; the screen is not visible; 2-4 s she walks slowly forward, the camera follows from behind at shoulder height, no face visible; 4-6 s close over-the-shoulder view of her hand holding the plain phone, the screen dark and unreadable; 6-8 s she lowers the phone and glances at the street in three-quarter back view, her face not visible; 8-10 s close on the back of her hand and the phone against the blurred evening lights. CAMERA: one continuous vertical 9:16 take, smooth gimbal or slider movement, people only act and never speak, no face is shown unless stated. LIGHT AND COLOR: soft blue-hour light with warm practical lights in the background. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "bàn tay Nhi cầm điện thoại, qua vai",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/g_pho.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_pho.mp4",
+    "tu": 3.16,
+    "den": 4.72
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_tram_len",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Slow tilt up a plain steel cell tower with plain white antennas against a dusk sky. PURPOSE: show a mobile network tower, the infrastructure behind 5G and 6G. SCENE: a generic steel lattice cell tower on a rooftop at dusk, plain white flat panel antennas, no logos, no signs, no people, a hazy city skyline with soft lights. SEGMENTS (one continuous take, about 2 s each): 0-2 s slow tilt up along the tower toward the antennas against the dusk sky; 2-4 s slow glide close to the plain white antenna panels, sharp focus, no markings; 4-6 s wide view of the city skyline at dusk with the tower silhouette, lights twinkling softly; 6-8 s the tower seen between rooftops while the camera drifts slowly sideways; 8-10 s slow tilt down from the antennas to the rooftops and the street glow below. CAMERA: one continuous vertical 9:16 take, smooth slider and gimbal movement, no hands, no people. LIGHT AND COLOR: last blue light of dusk, soft glow of the city, cool neutral tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "nhìn lên cột trạm phát",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/g_tram.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_tram.mp4",
+    "tu": 0,
+    "den": 1.23
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_hai_nguoi",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Two friends seen from behind at a window table at dusk. PURPOSE: show the two recurring characters together as ordinary viewers of the topic; they act silently, faces hidden. SCENE: a small cafe window table at dusk, a plain dark laptop and two plain cups, a quiet street outside, no readable signs, no logos. NHI (recurring character): young pretty Vietnamese woman, about 24 years old, soft oval face with full cheeks, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the nape, small plain gold hoop earrings, no watch, no other jewelry; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a soft butter-yellow short-sleeve cotton blouse tucked into high-waisted beige trousers. KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a forest-green cotton henley with buttons under a light-beige unbuttoned work jacket. SEGMENTS (one continuous take, about 2 s each): 0-2 s Nhi and Khoa seen from behind side by side at the window table, both looking out at the street; 2-4 s close over-the-shoulder view of Nhi's hand lifting a cup, no face visible; 4-6 s close over-the-shoulder view of Khoa's hand pointing toward the dark laptop screen, no face visible; 6-8 s the two of them seen from behind, Nhi leans slightly toward the laptop, Khoa nods slowly (we see only the back of their heads); 8-10 s slow pull-back from behind them to a wider view of the window and the street, the two small in the frame. CAMERA: one continuous vertical 9:16 take, smooth gimbal or slider movement, people only act and never speak, no face is shown unless stated. LIGHT AND COLOR: soft blue-hour window light with warm cafe lamps. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "hai người quay lưng ngồi bên cửa sổ",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/g_hai.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_hai.mp4",
+    "tu": 0,
+    "den": 1.37
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_chao",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Two friends seen from behind at a window table at dusk. PURPOSE: show the two recurring characters together as ordinary viewers of the topic; they act silently, faces hidden. SCENE: a small cafe window table at dusk, a plain dark laptop and two plain cups, a quiet street outside, no readable signs, no logos. NHI (recurring character): young pretty Vietnamese woman, about 24 years old, soft oval face with full cheeks, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the nape, small plain gold hoop earrings, no watch, no other jewelry; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a soft butter-yellow short-sleeve cotton blouse tucked into high-waisted beige trousers. KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a forest-green cotton henley with buttons under a light-beige unbuttoned work jacket. SEGMENTS (one continuous take, about 2 s each): 0-2 s Nhi and Khoa seen from behind side by side at the window table, both looking out at the street; 2-4 s close over-the-shoulder view of Nhi's hand lifting a cup, no face visible; 4-6 s close over-the-shoulder view of Khoa's hand pointing toward the dark laptop screen, no face visible; 6-8 s the two of them seen from behind, Nhi leans slightly toward the laptop, Khoa nods slowly (we see only the back of their heads); 8-10 s slow pull-back from behind them to a wider view of the window and the street, the two small in the frame. CAMERA: one continuous vertical 9:16 take, smooth gimbal or slider movement, people only act and never speak, no face is shown unless stated. LIGHT AND COLOR: soft blue-hour window light with warm cafe lamps. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "hai người nhìn laptop, quay lưng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/g_hai.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_hai.mp4",
+    "tu": 1.37,
+    "den": 3.79
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_dinh0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tốc độ đỉnh 5G và 6G - Thanh so sánh tốc độ đỉnh 5G 20 và 6G 200 Gbit/s, gấp 10 lần",
+   "minh_hoa": "Thẻ: tốc độ đỉnh, điều kiện lý tưởng, mục tiêu nghiên cứu của ITU",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_dinh.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_dinh.mp4",
+    "tu": 0.0,
+    "den": 1.22
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_dinh1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tốc độ đỉnh 5G và 6G - Thanh so sánh tốc độ đỉnh 5G 20 và 6G 200 Gbit/s, gấp 10 lần",
+   "minh_hoa": "Thanh 5G 20 Gbit/s",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_dinh.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_dinh.mp4",
+    "tu": 1.27,
+    "den": 2.96
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_dinh2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tốc độ đỉnh 5G và 6G - Thanh so sánh tốc độ đỉnh 5G 20 và 6G 200 Gbit/s, gấp 10 lần",
+   "minh_hoa": "Thanh 6G 200 Gbit/s",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_dinh.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_dinh.mp4",
+    "tu": 3.01,
+    "den": 4.85
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_dinh3",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tốc độ đỉnh 5G và 6G - Thanh so sánh tốc độ đỉnh 5G 20 và 6G 200 Gbit/s, gấp 10 lần",
+   "minh_hoa": "Huy hiệu: gấp 10 lần",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_dinh.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_dinh.mp4",
+    "tu": 4.9,
+    "den": 6.7
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_nd0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tốc độ người dùng 5G và 6G - Thanh so sánh tốc độ người dùng 5G 100 và 6G 300-500 Mbit/s, gấp 3-5 lần",
+   "minh_hoa": "Thanh so sánh tốc độ người dùng 5G 100 và 6G 300-500 Mbit/s, gấp 3-5 lần",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_nd.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nd.mp4",
+    "tu": 0.0,
+    "den": 2.37
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_nd1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tốc độ người dùng 5G và 6G - Thanh so sánh tốc độ người dùng 5G 100 và 6G 300-500 Mbit/s, gấp 3-5 lần",
+   "minh_hoa": "Thanh so sánh tốc độ người dùng 5G 100 và 6G 300-500 Mbit/s, gấp 3-5 lần",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_nd.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nd.mp4",
+    "tu": 2.42,
+    "den": 4.55
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_nd2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tốc độ người dùng 5G và 6G - Thanh so sánh tốc độ người dùng 5G 100 và 6G 300-500 Mbit/s, gấp 3-5 lần",
+   "minh_hoa": "Thanh so sánh tốc độ người dùng 5G 100 và 6G 300-500 Mbit/s, gấp 3-5 lần",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_nd.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nd.mp4",
+    "tu": 4.6,
+    "den": 6.04
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_moc0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Mốc thời gian 6G của Viettel - Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "minh_hoa": "Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_moc.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 0.0,
+    "den": 2.33
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_moc1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Mốc thời gian 6G của Viettel - Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "minh_hoa": "Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_moc.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 2.38,
+    "den": 4.02
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_moc2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Mốc thời gian 6G của Viettel - Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "minh_hoa": "Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_moc.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 4.07,
+    "den": 7.44
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_moc3",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Mốc thời gian 6G của Viettel - Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "minh_hoa": "Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_moc.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 7.49,
+    "den": 8.36
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_moc4",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Mốc thời gian 6G của Viettel - Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "minh_hoa": "Dòng mốc Viettel công bố 3/2026, thử nghiệm sớm 2028, triển khai thương mại từ 2029",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_moc.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 8.41,
+    "den": 11.61
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_tom0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tóm tắt hai cột - Hai cột tóm tắt: trên giấy 6G nhanh hơn, ở Việt Nam mới là kế hoạch thử nghiệm",
+   "minh_hoa": "Hai cột tóm tắt: trên giấy 6G nhanh hơn, ở Việt Nam mới là kế hoạch thử nghiệm",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_tom.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_tom.mp4",
+    "tu": 0.0,
+    "den": 2.08
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_tom1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tóm tắt hai cột - Hai cột tóm tắt: trên giấy 6G nhanh hơn, ở Việt Nam mới là kế hoạch thử nghiệm",
+   "minh_hoa": "Hai cột tóm tắt: trên giấy 6G nhanh hơn, ở Việt Nam mới là kế hoạch thử nghiệm",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_tom.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_tom.mp4",
+    "tu": 2.13,
+    "den": 3.32
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_tom2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tóm tắt hai cột - Hai cột tóm tắt: trên giấy 6G nhanh hơn, ở Việt Nam mới là kế hoạch thử nghiệm",
+   "minh_hoa": "Hai cột tóm tắt: trên giấy 6G nhanh hơn, ở Việt Nam mới là kế hoạch thử nghiệm",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_tom.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_tom.mp4",
+    "tu": 3.37,
+    "den": 7.3
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_mo0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: 6G nhanh hơn 5G bao nhiêu? Bao giờ Việt Nam có?",
+   "minh_hoa": "Thẻ chữ: 6G nhanh hơn 5G bao nhiêu? Bao giờ Việt Nam có?",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_mo.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_mo.mp4",
+    "tu": 0.0,
+    "den": 1.53
+   },
+   "trang_thai": "co"
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_mo.mp4",
+   "nen": {
+    "tep": "g_ban.mp4",
+    "nguon": "gemini",
+    "tu": 0.0
+   },
+   "canh": "chu",
+   "cat": [
+    "v_mo0"
+   ],
+   "tham_so": {
+    "tieu_de": "Hai câu hỏi",
+    "dong": [
+     {
+      "text": "6G nhanh hơn 5G",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 58,
+      "hien_cut": 0
+     },
+     {
+      "text": "bao nhiêu?",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 58,
+      "hien_cut": 0
+     },
+     {
+      "text": "Bao giờ Việt Nam có?",
+      "co": 58,
+      "hien_cut": 0
+     }
+    ]
+   }
+  },
+  {
+   "tep": "v_dinh.mp4",
+   "nen": {
+    "tep": "g_tram.mp4",
+    "nguon": "gemini",
+    "tu": 2.6
+   },
+   "canh": "thanh",
+   "cat": [
+    "v_dinh0",
+    "v_dinh1",
+    "v_dinh2",
+    "v_dinh3"
+   ],
+   "tham_so": {
+    "tieu_de": "Tốc độ đỉnh, điều kiện lý tưởng",
+    "phu": "Mục tiêu nghiên cứu của ITU",
+    "dong": [
+     {
+      "nhan": "5G",
+      "gia_tri": "20 Gbit/s",
+      "frac": 0.1,
+      "mau": [
+       100,
+       116,
+       139
+      ],
+      "hien_cut": 1
+     },
+     {
+      "nhan": "6G",
+      "gia_tri": "200 Gbit/s",
+      "frac": 1.0,
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "hien_cut": 2
+     }
+    ],
+    "huy_hieu": "gấp 10 lần",
+    "huy_hieu_cut": 3
+   }
+  },
+  {
+   "tep": "v_nd.mp4",
+   "nen": {
+    "tep": "g_hai.mp4",
+    "nguon": "gemini",
+    "tu": 1.6
+   },
+   "canh": "thanh",
+   "cat": [
+    "v_nd0",
+    "v_nd1",
+    "v_nd2"
+   ],
+   "tham_so": {
+    "tieu_de": "Tốc độ người dùng",
+    "phu": "Ví dụ ITU nêu, không phải mức tối đa",
+    "dong": [
+     {
+      "nhan": "6G",
+      "gia_tri": "300–500 Mbit/s",
+      "frac": 0.6,
+      "frac2": 1.0,
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "hien_cut": 0
+     },
+     {
+      "nhan": "5G",
+      "gia_tri": "100 Mbit/s",
+      "frac": 0.2,
+      "mau": [
+       100,
+       116,
+       139
+      ],
+      "hien_cut": 1
+     }
+    ],
+    "huy_hieu": "gấp 3–5 lần",
+    "huy_hieu_cut": 2
+   },
+   "lia": 0.0025
+  },
+  {
+   "tep": "v_moc.mp4",
+   "nen": {
+    "tep": "g_cuoi.mp4",
+    "nguon": "flow",
+    "tu": 0.0
+   },
+   "canh": "moc",
+   "cat": [
+    "v_moc0",
+    "v_moc1",
+    "v_moc2",
+    "v_moc3",
+    "v_moc4"
+   ],
+   "tham_so": {
+    "tieu_de": "Lộ trình Viettel công bố",
+    "phu": "Tại MWC Barcelona 2026",
+    "moc": [
+     {
+      "ngay": "3/2026",
+      "noi_dung": "Viettel công bố lộ trình 6G"
+     },
+     {
+      "ngay": "2028",
+      "noi_dung": "Thử nghiệm sớm\nthiết bị 6G"
+     },
+     {
+      "ngay": "2029",
+      "noi_dung": "Chuẩn bị triển khai\nthương mại",
+      "mau": [
+       74,
+       222,
+       128
+      ]
+     }
+    ],
+    "hien_cut": [
+     1,
+     2,
+     3
+    ]
+   },
+   "cham": 1.25
+  },
+  {
+   "tep": "v_tom.mp4",
+   "nen": {
+    "tep": "g_ban.mp4",
+    "nguon": "gemini",
+    "tu": 1.6
+   },
+   "canh": "hai_cot",
+   "cat": [
+    "v_tom0",
+    "v_tom1",
+    "v_tom2"
+   ],
+   "tham_so": {
+    "tieu_de": "Tóm lại",
+    "cot": [
+     {
+      "tieu": "Trên giấy",
+      "dong": [
+       "Đỉnh: gấp 10 lần",
+       "Người dùng:",
+       "gấp 3–5 lần"
+      ]
+     },
+     {
+      "tieu": "Ở Việt Nam",
+      "dong": [
+       "Mới là kế hoạch",
+       "thử nghiệm",
+       "của Viettel"
+      ],
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     }
+    ],
+    "hien_cut": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}
