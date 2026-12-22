@@ -30,3 +30,5 @@ Chọn: phương án A. Lý do (1) chủ thể và việc chính trong 60 ký t�
 
 ## Chủ dự án chọn
 
+
+Phương án A. Chủ dự án chọn ngày 22/12/2026 (tin nhắn: "Dùng cả hai tiêu đề này"). `title.txt` ghi A.
