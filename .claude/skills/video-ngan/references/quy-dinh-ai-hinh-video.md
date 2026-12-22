@@ -87,6 +87,15 @@ Các yêu cầu khi sử dụng Gemini Pro:
 - Có thể chia một video dài thành nhiều phân đoạn độc lập để phù hợp với từng bối cảnh.
 - Các phân đoạn sau phải bảo đảm tính liên tục về nhân vật, không gian, ánh sáng, màu sắc và phong cách hình ảnh.
 
+### 2.3. Gemini Pro hết lượt video thì chuyển sang Google Flow (chủ thêm 22/12/2026)
+
+Khi Gemini Pro báo hết hạn mức tạo video trong ngày, chuyển sang Google Flow để tạo tiếp, không ngồi chờ Gemini mở lại.
+
+- Vẫn trong trần 90 credits mỗi ngày của mục 2.1; kiểm số credits còn lại trước khi tạo và ghi con số vào báo cáo.
+- Vẫn chọn model rẻ nhất đủ chất lượng, tạo 360p rồi nâng 720p như mục 2.1.
+- Clip Flow phải phủ đủ đoạn giây mà kế hoạch cảnh đã duyệt dành cho clip đó; ngắn hơn thì phải chia lại kế hoạch và duyệt lại trước khi dùng.
+- Thứ tự gốc cho video không đổi: Flow trước (mục 2.1), hết 90 credits thì Gemini Pro (mục 2.2). Mục này chỉ thêm đường ngược lại khi Gemini Pro hết lượt.
+
 ---
 
 ## III. NGUYÊN TẮC XÂY DỰNG PROMPT VÀ ĐỒNG BỘ HÌNH ẢNH, VIDEO
@@ -144,7 +153,7 @@ Nếu kết quả không đạt yêu cầu, phải điều chỉnh prompt và t�
 ### Thứ tự khi lập `tai-nguyen.json`
 1. **Tìm hình có sẵn trước** (mục 1.1): Commons (đúng tệp), ảnh chính thức của hãng, clip kho Pixabay/Pexels (`"nguon": ["pixabay"]` + `"tim"`, xem bảng ứng viên bằng `tai_nguyen.py --xem`). Ghi vào mỗi mục AI một dòng **`"tim_co_san"`**: đã tìm gì, ở đâu, vì sao không dùng được (`nguon_hinh.py` nhắc LƯU Ý nếu thiếu). Giữ luật cũ: clip kho chỉ phụ, ≤ 1/3 số hình, không đứng giây 0, không đứng một mình trong câu.
 2. **Hình AI chỉ khi không có hình có sẵn phù hợp** (mục 1.2). Ảnh AI: Cloudflare (`hinh_ai.py`) → Gemini Pro (app, qua Claude in Chrome) → Google Flow (mục 1.3).
-3. **Video AI**: Google Flow trước (mục 2.1), hết 90 credit trong ngày thì Gemini Pro (mục 2.2).
+3. **Video AI**: Google Flow trước (mục 2.1), hết 90 credit trong ngày thì Gemini Pro (mục 2.2); Gemini Pro báo hết lượt video thì quay lại Google Flow trong trần 90 credit (mục 2.3, chủ thêm 22/12/2026).
 4. Mỗi mục clip Flow khai **`"credit_flow"`** (ước tính credit của một clip, theo bảng bên dưới). Tổng `credit_flow` của cả kế hoạch ≤ 90; phần vượt ghi `"nguon_du_phong": "gemini-pro"` (`nguon_hinh.py` nhắc LƯU Ý khi tổng vượt 90 hoặc thiếu `credit_flow`).
 
 ### Quy trình tạo một clip Flow (video 3 giây)

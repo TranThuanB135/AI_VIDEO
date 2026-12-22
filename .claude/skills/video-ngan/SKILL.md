@@ -165,7 +165,7 @@ Anh>"` (chưa chạy thử thật), mặc định giống ảnh thật (chỉ c�
 (4) Không gắn nhãn "Ảnh minh họa" (hay "Hình minh họa") lên video, không bao giờ (chủ chốt 19/12/2026: "sao lại có chữ đó vậy, loại bỏ ra khỏi video"). Việc báo hình AI chỉ làm bằng nhãn "Thông tin về AI" của Facebook khi đăng. `check.py` báo HỎNG nếu `head`, `kick` hay `label` của beat có chữ "minh họa".
 (5) prompt đủ sáu ý (mục đích, bối cảnh, đối tượng và hành động, góc quay, ánh sáng và phong cách, điều cần có và KHÔNG được có), giữ nhất quán giữa các clip, kiểm đầu ra bằng năm câu hỏi, không tạo thử vô ích.
 
-**Ba cách tạo hình AI** (thứ tự cũ 17/12/2026, **đã sửa theo quy định 19/12/2026**: ảnh AI đi Cloudflare, rồi Gemini Pro, rồi Google Flow; clip AI đi Google Flow trước, hết 90 credit thì Gemini Pro; Gemini API trả phí `tao_hinh.py` chỉ khi chủ bật thanh toán):
+**Ba cách tạo hình AI** (thứ tự cũ 17/12/2026, **đã sửa theo quy định 19/12/2026**: ảnh AI đi Cloudflare, rồi Gemini Pro, rồi Google Flow; clip AI đi Google Flow trước, hết 90 credit thì Gemini Pro; Gemini Pro hết lượt video thì quay lại Google Flow trong trần 90 credit (mục 2.3, chủ thêm 22/12/2026); Gemini API trả phí `tao_hinh.py` chỉ khi chủ bật thanh toán):
 1. **Cloudflare, `hinh_ai.py`** trước: FLUX.1 schnell, khoảng 3 giây một ảnh, trong gói miễn phí. Ảnh vuông 1024, chất lượng đủ cho tranh
    phẳng minh họa (đã thử 17/12/2026).
 2. **Gemini app qua Claude in Chrome** khi cần ảnh đẹp hơn hoặc Cloudflare không ra được. Claude Code **tự làm**, không nhờ chủ thao tác tay:
