@@ -566,6 +566,75 @@ def ket_rules(S, CONF):
     return res
 
 
+def phat_am_rules(S, CONF, topic):
+    """21/12/2026: 11max đọc "AI" thành "ai". Chữ viết tắt trong say phải có trong doc/phat_am.json."""
+    import phat_am
+    res = []
+    says = ' '.join(s['say'] for s in S)
+    thieu = phat_am.chua_co(says)
+    res.append((not thieu, 'chữ viết tắt trong say đều có trong phat_am.json',
+                'chưa có: %s (thêm vào doc/phat_am.json, kèm cách đọc theo âm tiếng Việt)' % ', '.join(thieu) if thieu else ''))
+    co = phat_am.da_co(says)
+    if co:
+        bat = phat_am.bat(CONF, topic)
+        res.append((bat, 'từ điển phát âm đang BẬT cho reel có chữ viết tắt (%s)' % ', '.join(co),
+                    'reel đã có bản đọc trong build/tts11max nên phat_am tự TẮT: 11max sẽ đọc "AI" thành "ai". '
+                    'Chỉ đặt conf(phat_am=True) khi chấp nhận thu lại (tốn credit)'))
+    return res
+
+
+def khop_hinh_rules(topic, CONF):
+    """21/12/2026 (chủ chê hình không ăn khớp lời): reel có conf(khop_hinh=True) phải có khop-hinh.md do người duyệt hình
+    (subagent riêng, đã xem từng khung giữa mỗi hình) ghi, đúng mã dựng hiện tại, kết luận ĐẠT. Người dựng không tự viết."""
+    import khop_hinh
+    co, ma_t, kl = khop_hinh.doc_khop(topic)
+    ma = khop_hinh.ma_dung(topic)
+    return [
+        (co, 'có khop-hinh.md (duyệt hình khớp lời từng câu)', '' if co else 'thiếu: chạy khop_hinh.py rồi cho người duyệt hình xem từng ảnh trong khop-hinh/'),
+        (co and ma_t == ma, 'khop-hinh.md đúng với lời và hình hiện tại (mã dựng)', 'trong tệp: %s, hiện tại: %s' % (ma_t or 'không có mã', ma)),
+        (co and kl == 'ĐẠT', 'duyệt hình khớp lời kết luận ĐẠT', 'kết luận: %s' % (kl or 'chưa có')),
+    ]
+
+
+def ke_hoach_rules(topic, CONF):
+    """21/12/2026 (luật hình ảnh 5 và 'không bỏ phí video AI'): kế hoạch hình phải được người duyệt (subagent riêng) so từng prompt với từng câu
+    đọc TRƯỚC khi tạo clip; mỗi clip tạo ra phải được dùng đủ 10 giây; không cảnh màn hình đen/trống. Trả về [(chặn?, đạt?, nhãn, chi tiết)].
+    Clip chưa có file: chặn (HỎNG). Clip đã có file (reel làm trước luật này): chỉ LƯU Ý."""
+    import khop_hinh
+    res = []
+    try:
+        d = json.load(io.open(os.path.join(topic, 'tai-nguyen.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return res
+    def co_file(tep):
+        return any(os.path.exists(os.path.join(topic, 'assets', f, tep)) for f in ('gemini', 'flow'))
+    muc = d.get('muc', [])
+    chua = sorted({m['video']['tep'] for m in muc if m.get('video') and 'phu' not in (m['nguon'] if isinstance(m.get('nguon'), list) else [m.get('nguon')])
+                   and not co_file(m['video']['tep'])})
+    chan = bool(chua)                      # còn clip chưa tạo: đây là cổng trước khi tạo
+    co, ma_t, kl = khop_hinh.doc_ke_hoach(topic)
+    ma = khop_hinh.ma_ke_hoach(topic)
+    ok = co and ma_t == ma and kl == 'ĐẠT'
+    res.append((chan, ok, 'kế hoạch hình đã qua duyệt TRƯỚC khi tạo clip (doi-chieu-truoc.md: mã kế hoạch khớp, kết luận ĐẠT)',
+                ('chưa có doi-chieu-truoc.md' if not co else 'mã trong tệp %s, hiện tại %s, kết luận %s' % (ma_t or '?', ma, kl or '?'))
+                + ('; clip chưa tạo: %s' % ', '.join(chua) if chua else '; (clip đã có sẵn, làm trước luật này)')))
+    ts = []
+    for tep, ws in khop_hinh.dung_goc(topic).items():
+        g = khop_hinh._gop(ws)
+        if g < 9.5:
+            ts.append('%s dùng %.1f/10 giây' % (tep, g))
+    res.append((chan, not ts, 'mỗi clip AI được dùng đủ 10 giây (không bỏ phí)', '; '.join(ts)))
+    den = []
+    for m in muc:
+        pr = m.get('prompt', '')
+        if re.search(r'screen[^.;]{0,40}(dark|not visible|unreadable|blank|black)|(dark|blank|black)[^.;]{0,20}screen', pr, re.I):
+            den.append(m['key'])
+    res.append((bool(den) and any(not co_file(m['video']['tep']) for m in muc if m['key'] in den and m.get('video')), not den,
+                'prompt không để màn hình điện thoại/máy tính tối, trống (màn hình đang dùng phải có nội dung hợp câu; chữ/số chèn khi dựng)',
+                ', '.join(den)))
+    return res
+
+
 def goi_y_rules(S, CONF):
     """Gợi ý (LƯU Ý), KHÔNG chặn, kể cả trong run.py. 17/12/2026: các luật cũ dưới đây là công thức máy móc;
     giữ để người viết tự cân nhắc, người duyệt (skill duyet-kich-ban) mới là người quyết."""
@@ -787,6 +856,12 @@ def check_script(topic):
         print('\n== GỢI Ý (không chặn; người duyệt quyết) ==')
         for good, label, detail in goi_y_rules(S, CONF):
             warn(good, label, detail)
+        for good, label, detail in phat_am_rules(S, CONF, topic):
+            warn(good, label, detail)
+        if CONF.get('khop_hinh'):
+            print('\n== KẾ HOẠCH HÌNH (21/12/2026) ==')
+            for chan, good, label, detail in ke_hoach_rules(topic, CONF):
+                (ck if chan else warn)(good, label, detail)
         print('\n== GIỌNG VÀ DUYỆT (17/12/2026) ==')
         for good, label, detail in de_tai_rules(topic):
             ck(good, label, detail)
@@ -1074,6 +1149,10 @@ def main():
         if short:
             import kiem_chuyen_dong
             kiem_chuyen_dong.check_motion(topic, work, vert, ck, warn)
+            if CONF.get('khop_hinh'):
+                print('\n== HÌNH KHỚP LỜI (21/12/2026) ==')
+                for good, label, detail in khop_hinh_rules(topic, CONF):
+                    ck(good, label, detail)
 
     print('\n' + '=' * 62)
     print('ĐẠT %d mục, LƯU Ý %d mục, HỎNG %d mục' % (len(OK), len(WARN), len(BAD)))

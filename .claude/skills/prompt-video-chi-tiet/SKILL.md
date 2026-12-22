@@ -6,6 +6,12 @@ description: Dùng khi viết prompt tạo video hoặc ảnh AI (Gemini Pro, Go
 # Viết prompt video chi tiết, tạo một lần là đúng
 Người dùng dặn: prompt phải kỹ lưỡng, không làm đi làm lại tốn credit, cảnh cần 3 giây thì tạo 3 giây. Mỗi lần tạo lại là một lỗi của prompt, không phải của công cụ.
 
+## 0. Nghĩ bối cảnh trước khi viết (chủ 21/12/2026, bắt buộc)
+Với MỖI câu đọc: viết ra (a) câu nói gì, (b) cảnh đó ngoài đời trông thế nào: ai, ở đâu, đang làm gì, (c) có cần người không (chỉ khi câu nói về người dùng; cảnh về vệ tinh, sóng, tốc độ, bản đồ thì chủ đề là hình, không chèn Nhi, Khoa),
+(d) nếu có điện thoại hoặc máy tính đang dùng: **màn hình đang sáng và hiện loại nội dung hợp câu** (ví dụ bản đồ, biểu đồ, trang tin, cuộc gọi video), không bao giờ cảnh gõ phím mà màn hình đen; chữ và số cụ thể sẽ chèn khi dựng (`phu_hinh.py`),
+(e) hình có cho thấy ĐÚNG thứ câu nói không. Lập bảng này (`khop_hinh.py --ke-hoach`), cho subagent duyệt (`doi-chieu-truoc.md`) rồi mới viết prompt và tạo clip. Cảnh không khớp thì không tạo.
+**Không bỏ phí:** mỗi clip 10 giây dự định phủ những câu nào, giây nào, cho cả 10 giây đều có chỗ dùng; tính xong mới tạo.
+
 ## 1. Tính độ dài trước khi viết
 - Lấy độ dài từng cảnh từ lời đọc đã thu (khe thời gian thật của câu), cộng 0,3 giây cho chuyển cảnh.
 - Flow: tạo đúng độ dài cảnh cần (3 giây thì 3 giây). Gemini Pro: clip dài 10 giây, chỉ gộp các cảnh cùng người, cùng phòng.
@@ -24,14 +30,15 @@ Người dùng dặn: prompt phải kỹ lưỡng, không làm đi làm lại t�
 - NHÂN VẬT: tả cùng một người cho mọi clip của một reel (tuổi, tóc, áo).
 
 ## 4. Danh sách cấm (luôn có)
-Logo, chữ đọc được, chữ giả, chữ Trung, giao diện ứng dụng, màn hình có nội dung (chỉ tối hoặc ánh mờ), ngón thừa hoặc thiếu, cổ tay xoắn, vật trôi nổi, mặt hoặc tay biến dạng giữa các khung, người thừa.
+Logo thương hiệu thật, chữ giả, chữ Trung, ngón thừa hoặc thiếu, cổ tay xoắn, vật trôi nổi, mặt hoặc tay biến dạng giữa các khung, người thừa.
 
 ## 5. Rà prompt trước khi bấm
 Đọc lại và trả lời từng câu, câu nào "không" thì sửa prompt, chưa bấm:
 1. Độ dài clip có bằng hoặc dài hơn khe cảnh cần không?
 2. Clip chỉ có một hành động chính không?
 3. Thứ người xem phải thấy (ngón cái trên nút, viền sáng, mặt lưng máy) có được tả là "thấy rõ trong khung" không?
-4. Có đủ khối chi tiết giống thật và danh sách cấm không?
+4. Có đủ khối chi tiết giống thật và danh sách cấm không? Màn hình thiết bị (nếu có) có nội dung hợp câu, không tối, không trống?
+4b. Cảnh có cho thấy đúng thứ câu đọc nói không (đã qua `doi-chieu-truoc.md`)? Cả 10 giây của clip đã có chỗ dùng trong kế hoạch?
 5. Điện thoại có tả đúng đời máy kịch bản nói không (ví dụ iPhone 15 thường là 2 ống kính)?
 Lưu prompt cuối vào thư mục dự án trước khi tạo, để máy nào cũng đọc được.
 

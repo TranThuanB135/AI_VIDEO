@@ -44,7 +44,8 @@ def cua_so(topic):
     for m in _load(topic).get('muc', []):
         v = m.get('video') or {}
         if v.get('tep') and float(v.get('den', 0)) > float(v.get('tu', 0)):
-            nguon = 'flow' if 'flow' in ([m['nguon']] if isinstance(m.get('nguon'), str) else list(m.get('nguon') or [])) else 'gemini'
+            ds = [m['nguon']] if isinstance(m.get('nguon'), str) else list(m.get('nguon') or [])
+            nguon = 'phu' if 'phu' in ds else 'flow' if 'flow' in ds else 'gemini'
             out[m['key']] = (nguon + '/' + v['tep'], float(v.get('tu', 0)), float(v['den']))
     return out
 

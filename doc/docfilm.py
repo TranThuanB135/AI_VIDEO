@@ -85,6 +85,8 @@ CONF = dict(
     the_cuoi=True,                 # bật thẻ logo cuối phim (chỉ video ngắn kiểu beat)
     the_cuoi_chu='Hẹn gặp lại',    # dòng chữ trên thẻ
     the_cuoi_giay=1.2,             # thẻ chiếm bấy nhiêu giây cuối phim (đúng khoảng lặng sau lời đọc, build_audio.py)
+    phat_am=None,                  # 21/12/2026: viết lại chữ viết tắt (AI, IDC, năm G...) thành cách đọc trước khi gửi 11max (phat_am.json). None = tự: bật nếu reel chưa thu câu nào, tắt nếu đã có bản đọc (tránh đổi băm, thu lại tốn credit)
+    khop_hinh=None,                # 21/12/2026: True = check.py (có thư mục dựng) bắt buộc khop-hinh.md: người duyệt hình xem từng khung giữa mỗi hình, ghi ĐẠT/LỆCH từng câu, mã dựng khớp, kết luận ĐẠT. Dùng cho reel có số liệu, bản đồ, vệ tinh
 )
 
 # Cảm xúc giọng của MiniMax speech-2.8 (gửi qua 11max trong voice_settings.emotion). `whisper` không có ở 2.8.

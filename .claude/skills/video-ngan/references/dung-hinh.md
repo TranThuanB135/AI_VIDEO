@@ -275,6 +275,17 @@ từng reel thay vì trong skill.
 - Phần đoạn nguồn chưa dùng của video gốc (đầu/cuối) là kho dự phòng để lấp khe; ghi vào bảng nguồn.
 - Trước khi giao: xem ảnh cắt tại các chỗ nối (`preview.py` hoặc quét khung quanh mỗi điểm cắt), không chỉ khung giữa mỗi hình.
 
+## 4D. Hình khớp lời: đồ họa phủ và bước kiểm (chủ chê reel 6G và Starlink 21/12/2026)
+
+Xem `SKILL.md` mục 5 ("Hình phải khớp lời từng câu"). Kỹ thuật:
+- Khóa `"phu"` ở đầu `tai-nguyen.json`: danh sách `{"tep": "v_x.mp4", "nen": {"tep": "g_a.mp4", "nguon": "gemini"|"flow", "tu": 1.0}, "canh": "thanh|moc|hai_cot|ve_tinh", "cat": ["v_x0","v_x1",...], "tham_so": {...}, "nhoe": 3.5, "lia": 0.0}`.
+- `phu_hinh.py` đọc `timeline.json` (đã có giọng), tính giờ bắt đầu từng hình trong `cat`, dựng video nền (cắt khung bỏ logo, tối, nhòe) + khung PIL RGBA ở 24 fps, ghi `assets/phu/<tep>`, và ghi `tu/den` liền nhau cho từng khóa trong `cat`.
+  Nền dài `nen.tu` + tổng độ dài phải ≤ 10 giây của clip gốc (nếu không máy in LƯU Ý).
+- Các hình trong `cat` là cut cùng một nguồn nối tiếp (`frm==to`): chỗ nối không thấy, chỉ thấy thẻ đổi trạng thái đúng lúc lời nói tới (`at=`).
+- Cue `at=` khớp từ đầu tiên của cụm trong câu; hai cue liền nhau (vd. "dự kiến gấp") chỉ cách nhau 0,4 giây: chọn cue cách nhau ≥ 1 giây.
+- Sau khi đổi cue hay lời: `run.py --only audio` (0 credit khi giọng đã có trong cache), `refit.py`/xếp tu-den, `phu_hinh.py`, xóa `assets/clips/*.mp4`, `tai_nguyen.py --tat-ca`, `kiem_chuyen_dong.py`.
+- Kiểm khớp: `khop_hinh.py` + subagent duyệt hình → `khop-hinh.md` (mã dựng gồm lời, dãy khóa hình và khóa `phu`); `check.py` chặn khi thiếu, lệch mã hay SỬA.
+
 ## 5. Danh sách soát trước khi đưa chủ duyệt
 
 Mở bảng khung xem thử và trả lời từng câu. Máy không đọc được chữ bị đè.

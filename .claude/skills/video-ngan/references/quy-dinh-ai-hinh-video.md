@@ -180,7 +180,7 @@ SUBJECT: <who or what: age range, clothing, object, its exact state>. ACTION: <w
 CAMERA: <angle, framing, movement: e.g. first-person close-up, slight handheld, slow push-in>.
 LIGHT AND COLOR: <natural window light, warm tones...>.
 STYLE (always keep): photorealistic live-action footage filmed on a real camera, real people and real materials, natural skin and fabric texture, not 3D, not CGI, not animation, not cartoon, not illustration, not painting, not vector art.
-MUST NOT APPEAR: any logos or brand marks, readable text or letters (including Chinese characters), watermarks, interface icons, UI overlays, extra fingers or distorted hands, phone screen content (keep screens blank, dark or blurred).
+MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, Chinese characters, watermarks, extra fingers or distorted hands. (21/12/2026: bỏ lệnh 'màn hình để đen, trống hoặc nhòe' vì sinh ra laptop, điện thoại đen trống. Thiết bị đang dùng phải có màn hình sáng, hiện nội dung hợp câu đọc: ví dụ 'the laptop screen is lit and shows a simple map / bar chart / video call', chữ và số cụ thể chèn khi dựng. Xem SKILL.md mục 0c.)
 DURATION: 3 seconds, one continuous shot.
 ```
 

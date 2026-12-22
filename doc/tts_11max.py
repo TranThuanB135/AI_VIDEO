@@ -23,6 +23,7 @@ import shutil
 import socket
 import time
 import unicodedata
+import phat_am
 import urllib.error
 import urllib.request
 
@@ -226,6 +227,7 @@ def preflight(texts, conf, topic, confs=None):
     confs: thiết lập riêng của từng đoạn (ví dụ có cảm xúc giọng), cùng thứ tự với texts."""
     need = 0.0
     for i, text in enumerate(texts):
+        text = phat_am.ap_dung(text, confs[i] if confs else conf, topic)   # 21/12/2026: viết lại chữ viết tắt cho dễ đọc
         voice_id, body = _body(text, confs[i] if confs else conf)
         mp3, srt, st = _paths(topic, voice_id, body)
         if not (os.path.exists(mp3) and os.path.exists(srt)) and not os.path.exists(st):
@@ -331,6 +333,7 @@ def map_display(spoken, show):
 
 def synth(text, mp3_out, conf, topic):
     """Tạo (hoặc lấy từ bộ nhớ) bản đọc của `text`, chép ra mp3_out, trả về mốc từng từ."""
+    text = phat_am.ap_dung(text, conf, topic)   # 21/12/2026: chỉ lời đọc gửi 11max; phụ đề giữ chữ gốc (map_display)
     voice_id, body = _body(text, conf)
     mp3, srt, state_path = _paths(topic, voice_id, body)
     os.makedirs(cache_dir(topic), exist_ok=True)

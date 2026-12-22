@@ -27,6 +27,37 @@ mở không hiệu quả, và **các luật duyệt cũ không làm ra video t�
   của Facebook cho video có hình AI giống thật (`check.py`, `info.txt`, `fbcheck.py` nhắc). Video không có hình AI giống thật thì không cần.
 - **Không đăng, không lên lịch Facebook** thay chủ.
 
+## 0b. Nhân vật (chủ chọn 21/12/2026, sửa 21/12/2026: CHỈ KHI CẦN)
+
+Hai nhân vật cố định **Nhi và Khoa** (mỗi reel một bộ đồ khác, chỉ diễn xuất không nói, ít lộ mặt) **chỉ xuất hiện khi câu đọc nói về người dùng, hoặc cần người mới hiểu**. Cảnh còn lại lấy chủ đề câu làm hình
+(thiết bị, sóng, vệ tinh, bản đồ, con số, đồ họa). **Không có luật "reel nào cũng phải có Nhi, Khoa"** (luật cũ này là một nguyên nhân khiến hình lạc đề: câu nói về tốc độ vẫn phải chèn người cầm điện thoại).
+Khi có người thì đính ảnh tham chiếu và dùng bộ đồ riêng của reel. Chi tiết mô tả mặt/tóc và bảng bộ đồ: `references/nhan-vat.md`.
+
+## 0c. LUẬT HÌNH ẢNH (bắt buộc, chủ chốt 21/12/2026: "làm luật cho rõ ràng vào nếu không kết thúc dự án tại đây")
+
+1. **Hình phải khớp lời.** Mỗi câu đọc có một cảnh, cảnh đó cho thấy đúng thứ câu nói. Câu nói vệ tinh thì thấy vệ tinh, nói tốc độ thì thấy con số tốc độ, nói 5G với 6G thì thấy so sánh hai mức.
+2. **Nghĩ bối cảnh trước khi viết prompt:** ghi ra cảnh đó ngoài đời trông thế nào, ai, ở đâu, đang làm gì, rồi mới viết prompt.
+3. **Chi tiết phải thật và rõ.** Điện thoại, máy tính đang dùng thì màn hình phải hiện nội dung đúng câu đọc. Không có cảnh gõ phím mà màn hình đen hay trống. Chữ và số trên màn hình **chèn khi dựng** (`phu_hinh.py`, `mockup.py`)
+   nếu AI không vẽ rõ được; trong prompt tả màn hình đang sáng và đang hiện gì (loại nội dung, không cần chữ), hoặc chọn góc quay từ phía sau/bên cạnh cho khỏi thấy màn hình rồi chèn đồ họa riêng.
+4. **Nhân vật chỉ khi cần** (mục 0b).
+5. **Duyệt kế hoạch trước khi tạo clip:** subagent riêng (không phải người viết) so TỪNG prompt với câu đọc của nó; cảnh nào không khớp thì KHÔNG được tạo clip. Kết quả ghi `doi-chieu-truoc.md` (`Mã kế hoạch:` = `python khop_hinh.py ../<ten> --ma-kh`, từng dòng ĐẠT/LỆCH, `Kết luận: ĐẠT|SỬA`).
+   Bảng để duyệt do máy ghi: `python khop_hinh.py ../<ten> --ke-hoach` → `doi-chieu-truoc-bang.md` (mỗi câu: cảnh dự định, có nhân vật không, màn hình/chữ hiện gì; mỗi clip gốc dự định dùng mấy giây).
+6. **Duyệt sau khi dựng:** subagent riêng xem khung giữa từng hình (`khop_hinh.py`), câu nào hình không khớp thì reel không qua. Kết quả `khop-hinh.md` (mục 5, bước kiểm khớp hình–lời). `check.py` chặn.
+7. **Hai bảng, để AI duyệt, không bắt chủ đọc:** (a) TRƯỚC khi tạo clip: bảng kế hoạch từng câu (lời đọc, cảnh dự định và tóm tắt prompt, có nhân vật không, màn hình hiện gì), qua duyệt của luật 5, lưu `doi-chieu-truoc.md` trong thư mục reel;
+   (b) SAU khi dựng: bảng cuối (lời, clip, giây dùng, khớp hay không, mỗi clip dùng bao nhiêu giây), AI duyệt, lưu `khop-hinh.md`. **Chủ chỉ nhận reel đã xong, kèm một dòng nói câu nào còn chưa khớp (nếu có).**
+8. **Chỉ cấm logo thương hiệu thật.** Bỏ luật cấm giao diện màn hình (luật cũ "không giao diện ứng dụng, màn hình chỉ tối hoặc ánh mờ" sinh ra laptop, điện thoại đen trống).
+9. **Không bỏ phí video AI** (chủ 21/12/2026: "gen ra không bỏ phí đoạn nào; giai đoạn gen thì tính toán hết rồi mới gen, sau khi gen xong thì dùng"):
+   - Trước khi tạo clip mới, dùng hết mọi giây dùng được của clip đã có. Clip mới chỉ tạo sau khi bảng kế hoạch qua duyệt.
+   - Với mỗi clip dự định tạo (Gemini 10 giây), ghi trong kế hoạch: nó phủ những câu nào, giây nào (0 đến 10), sao cho **cả 10 giây đều có chỗ dùng** (đồ họa phủ dùng clip làm nền cũng tính). Bảng duyệt kế hoạch trượt clip nào dự định dùng dưới 10 giây. Tạo xong thì dùng đúng như kế hoạch.
+   - `check.py` mục "KẾ HOẠCH HÌNH" chặn khi còn clip chưa tạo mà thiếu `doi-chieu-truoc.md` ĐẠT, hoặc clip dự định dùng dưới 9,5 giây, hoặc prompt để màn hình tối/trống.
+
+**Nguyên nhân hình lạc lời ở reel 6G và Starlink (21/12/2026) và chỗ đã sửa:**
+- SKILL 0b và `references/nhan-vat.md` ghi "video nào cũng dùng hai nhân vật" → câu nói về tốc độ vẫn chèn Nhi, Khoa. Đã sửa: chỉ khi cần.
+- `prompt-video-chi-tiet` mục 4 cấm "giao diện ứng dụng, màn hình có nội dung (chỉ tối hoặc ánh mờ)" và prompt mẫu có "MUST NOT APPEAR: readable text, interface icons, UI overlays" → laptop và điện thoại đen trống. Đã bỏ, thay bằng luật 3 và 8.
+- Không có bước nào so prompt với câu đọc: duyệt kịch bản chỉ kiểm sự thật, duyệt hình chỉ kiểm logo, tay, mặt; `check.py` cho phép câu "K" chỉ có "hình chung". Đã thêm luật 5, 6 và `khop-hinh.md`, `doi-chieu-truoc.md` (`check.py` chặn).
+- Kế hoạch hình viết kiểu "câu 3 có 3 clip chung chung" chứ không "câu này nói gì thì cảnh này cho thấy gì". Đã thêm luật 1, 2 và bảng kế hoạch từng câu.
+- Chưa có bước tính giây trước khi gen nên clip 10 giây bị dùng 4 đến 7 giây. Đã thêm luật 9 và bảng "mỗi clip gốc dùng mấy giây".
+
 ## 1. Đề tài
 
 Chỉ **giải thích công nghệ và công nghệ tương lai** (AI, chip, robot, vũ trụ, năng lượng, cơ chế bên trong món đồ người xem đang
@@ -86,6 +117,7 @@ cho tới khi đạt, mà không dừng chờ chủ**, bằng một **subagent d
    tệp nào khác**; trả về danh sách lỗi theo thứ tự nặng nhẹ và kết luận ĐẠT hoặc SỬA."
 3. Kết luận SỬA: người viết sửa **đúng các lỗi nêu**, chạy lại `check.py`, giao **một subagent mới** (không tái dùng) duyệt lại. **Tối đa 3 vòng.** Vòng 3 vẫn SỬA thì
    **dừng và báo chủ** kèm danh sách lỗi còn lại (đây là điểm chủ phải quyết).
+3b. **Duyệt kế hoạch hình trước khi tạo clip** (mục 0c luật 5, 7a): `khop_hinh.py --ke-hoach` rồi một subagent riêng (`general-purpose`, sonnet) so từng prompt với câu đọc và ghi `doi-chieu-truoc.md`; `SỬA` thì sửa kế hoạch, chưa tạo clip.
 4. Hình: sau khi cắt logo và xếp khe (mục 5 và `dung-hinh.md` mục 4C), giao một subagent duyệt hình riêng: xem bảng ảnh `assets/_sheet.jpg`, khung đầu/giữa/cuối từng clip,
    khung quanh mỗi chỗ nối, đối chiếu cột "Hình chứng minh" của `research.md`; kiểm logo, nhân vật cùng một người, vật không nhãn, không chữ đọc được, tay đủ ngón.
 5. **Người viết không bao giờ tự ghi hay sửa `duyet.md`** và không tự viết "Người duyệt". Subagent là phiên khác người viết (không có bối cảnh của người viết), nên `run.py`
@@ -150,6 +182,21 @@ Anh>"` (chưa chạy thử thật), mặc định giống ảnh thật (chỉ c�
 3. **Gemini API, `tao_hinh.py`** chỉ khi chủ bật thanh toán Google (tháng 12/2026 khóa hiện có bị 429, hạn mức miễn phí của model ảnh bằng 0).
 Những chỗ `references/dung-hinh.md` và `luat-chu-chot.md` đòi "hình thật, không hình tự vẽ" đã được thay bằng bảng chọn nguồn này.
 
+**Hình phải khớp lời từng câu (chủ chê reel 6G và Starlink 21/12/2026: "video chả thể hiện việc ăn khớp với nội dung gì cả ... không kiểm xác được vấn đề gen video match với nội dung hay sao ạ").**
+- **Dòng nói về tốc độ, con số, so sánh, mốc thời gian, bản đồ, vệ tinh, sơ đồ: KHÔNG dùng cảnh người/vật chung chung và KHÔNG dựa vào chữ do AI vẽ** (AI vẽ chữ sai, màn hình laptop/điện thoại AI tạo luôn tối và trống).
+  Vẽ bằng code đồ họa thật chồng lên clip AI làm nền (tối, nhòe nhẹ): `doc/phu_hinh.py`, khóa `"phu"` trong `tai-nguyen.json`. Cảnh có sẵn: `thanh` (thanh so sánh, huy hiệu "gấp N lần"),
+  `moc` (đường mốc thời gian), `hai_cot` (tóm tắt hai cột), `ve_tinh` (vệ tinh, tia xuống nhà, dấu gạch). Mỗi hình trong `cat` là một mục `muc` có `nguon: ["gemini","phu"]` và đổi trạng thái theo từng cụm từ (`at=` của cut).
+  Số và chữ trên hình lấy đúng từ `research.md`, không thêm số không có nguồn. Chữ trong vùng an toàn y 420–1250 (phụ đề ở y ~1330–1490).
+  Thẻ phủ có vệt sáng quét nhẹ để thẻ không đứng yên (máy quét đứng hình dải giữa khung); clip nền gần đứng yên (bầu trời sao) thêm `"lia"` (phóng chậm).
+- **Mỗi clip AI dùng hết giây của nó, không bỏ phí:** cắt nối tiếp nhau cho đủ phần có nghĩa, nền của thẻ phủ lấy phần còn lại. `khop_hinh.py` in bảng "mỗi video nguồn dùng bao nhiêu giây". Phần nền tính theo `nen.tu` trong `phu`; phần bỏ phải có lý do (hình hỏng, có logo, lặp).
+- **Bước kiểm khớp hình–lời (bắt buộc khi `conf(khop_hinh=True)`, nên bật cho mọi reel có số liệu):** sau khi dựng xong video,
+  1. `python khop_hinh.py ../<ten>` ra `khop-hinh-bang.md` (mỗi hình: giây, clip, giây nguồn, lời đang đọc), `khop-hinh/NN_*.jpg` (khung giữa mỗi hình) và `khop-hinh/_bang.jpg`;
+  2. giao cho **một subagent riêng** (`general-purpose`, model sonnet, không phải người dựng): mở TỪNG ảnh, phán "khung này có cho thấy đúng điều câu đang đọc nói không", ghi `khop-hinh.md` gồm `Mã dựng:` (`khop_hinh.py --ma`), bảng ĐẠT/LỆCH từng hình và `Kết luận: ĐẠT|SỬA`.
+     Người dựng KHÔNG viết, KHÔNG sửa `khop-hinh.md` (cũng như `duyet.md`);
+  3. `check.py` (có thư mục dựng, và `run.py` bước check) báo HỎNG nếu thiếu `khop-hinh.md`, mã dựng không khớp lời/hình hiện tại, hay kết luận SỬA. Có hình LỆCH thì đổi hình hoặc đồ họa (miễn phí nếu dùng clip sẵn có), dựng lại, cho duyệt lại.
+  LỆCH điển hình: số liệu nói mà hình là người cầm điện thoại, dòng về Việt Nam mà hình là bo mạch phòng lab, chữ trên đồ họa khác số đang đọc, chữ đè lên nhau.
+- **Báo chủ bằng bảng từng câu** (lời đọc, giây, clip và giây nguồn, hình có khớp không) kèm số giây dùng của mỗi clip: `khop-hinh-bang.md` và `khop-hinh.md` là bảng đó.
+
 ## 6. Dây chuyền
 
 
@@ -167,7 +214,9 @@ python kiem_chuyen_dong.py ../<ten>        # MIỄN PHÍ: khe thật (từ giọ
 python tai_nguyen.py ../<ten> --tat-ca     # cắt lại clip sau khi đổi tu/den (xóa assets/clips/<khóa>.mp4 cũ trước, nếu không nó không cắt lại)
 python run.py ../<ten> --only srt
 python run.py ../<ten> --only video        # ~1000 khung cho 40 giây, vài phút
+python phu_hinh.py ../<ten>            # (khi có khóa "phu") dựng đồ họa chồng lên clip nền, ghi lại tu/den; chạy sau khi có giọng (cần timeline.json), rồi cắt lại clip
 python run.py ../<ten> --only check
+python khop_hinh.py ../<ten>               # sau khi dựng video: bảng hình–lời + khung giữa mỗi hình → subagent duyệt hình ghi khop-hinh.md (mục 5)
 python run.py ../<ten> --only deliver      # giao hàng + tự chạy fbcheck.py
 ```
 
@@ -198,6 +247,8 @@ không dựng hai video cùng lúc. (`preview.py` chỉ chụp vài khung nên n
 
 
 ## 7. Máy kiểm gì
+
+Chữ viết tắt trong `say` (AI, IDC, ITU, "sáu G"...): 11max đọc sai ("AI" thành "ai"), nên `doc/phat_am.json` viết lại lời đọc trước khi gửi giọng; `check.py` nhắc khi thiếu từ. Chi tiết: `references/kich-ban-ngan.md` mục 6.
 
 `check.py` chia ba mục: **LUẬT VIDEO NGẮN** (chặn), **GỢI Ý** (LƯU Ý, người duyệt quyết), **GIỌNG VÀ DUYỆT**. Danh sách luật nào
 chặn, luật nào thành gợi ý, luật nào đã bỏ: `QUY-TRINH.md` mục "Máy kiểm gì". Máy **không** biết câu có rõ không, có bất ngờ không:

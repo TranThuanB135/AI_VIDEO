@@ -130,6 +130,7 @@ shot('Bạn đã xài agent rồi đó <#0.4#> mà không để ý.',      # say
 
 - `say` **không được có chữ số** (máy đọc sai; `check.py` chặn, đã bỏ qua dấu ngắt). `show` viết chữ số cho dễ đọc.
 - `say` và `show` được lệch số từ ở con số, nhưng **số câu và dấu chấm phải giống nhau** (hình tách cảnh theo dấu chấm của `show`).
+- **Chữ viết tắt (chủ 21/12/2026: 11max đọc "AI" thành "ai" chứ không phải "ây ai")**: cứ viết nguyên chữ viết tắt trong `say` (AI, IDC, ITU, "sáu G"); `tts_11max.py` tự viết lại thành cách đọc theo `doc/phat_am.json` TRƯỚC khi gửi 11max, còn `show` và phụ đề giữ chữ gốc. Chữ viết tắt mới → thêm vào `phat_am.json` (cách đọc theo âm tiếng Việt, ví dụ AI = "ây ai"; thế hệ mạng "năm G" = "năm Gờ", chủ chốt 21/12/2026); `check.py` nhắc (LƯU Ý) khi `say` có chữ hoa mà từ điển chưa có. Reel đã có bản đọc trong `build/tts11max` thì từ điển tự TẮT (đổi lời đọc làm đổi băm, thu lại tốn credit); muốn bật hẳn: `conf(phat_am=True)`. Mọi cách đọc trong từ điển **chưa nghe thử bằng giọng thật** (thử tốn khoảng 1,15 credit mỗi ký tự): nghe ở lần thu đầu rồi sửa `phat_am.json`.
 - Một từ đọc khoảng **0,296 giây**. 25 từ khoảng 8 giây. Reel giải thích 30–60 giây.
 
 ### Thẻ cuối

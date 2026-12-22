@@ -638,16 +638,20 @@ def gemini_video(topic, m, again=False):
     v = m.get('video') or {}
     import nguon_hinh
     flow = 'flow' in nguon_hinh.nguon_ds(m)       # clip Google Flow: tệp ở assets/flow/ (cắt khung giống clip Gemini)
-    src = os.path.join(topic, 'assets', 'flow' if flow else 'gemini', v.get('tep', ''))
+    phu = 'phu' in nguon_hinh.nguon_ds(m)         # đồ họa chồng lên clip AI (phu_hinh.py): tệp ở assets/phu/, ĐÃ cắt khung, không cắt lại
+    src = os.path.join(topic, 'assets', 'phu' if phu else 'flow' if flow else 'gemini', v.get('tep', ''))
     dst = os.path.join(topic, 'assets', 'clips', m['key'] + '.mp4')
     if not v.get('tep') or not os.path.exists(src):
-        print('  CHỜ VIDEO %s: %s (cần assets/%s/%s)' % ('FLOW' if flow else 'GEMINI', m['key'], 'flow' if flow else 'gemini', v.get('tep', '?')))
+        print('  CHỜ VIDEO %s: %s (cần assets/%s/%s)' % ('PHỦ' if phu else 'FLOW' if flow else 'GEMINI', m['key'],
+                                                          'phu' if phu else 'flow' if flow else 'gemini', v.get('tep', '?')))
         return ''
     if os.path.exists(dst) and not again and os.path.getmtime(dst) >= os.path.getmtime(src):
         return dst
     x0, y0, x1, y1 = GEMINI_CAT
     vf = ('crop=trunc(iw*%.4f/2)*2:trunc(ih*%.4f/2)*2:round(iw*%.4f):round(ih*%.4f),'
           'scale=1080:1920:flags=lanczos,setsar=1,fps=24') % (x1 - x0, y1 - y0, x0, y0)
+    if phu:
+        vf = 'scale=1080:1920:flags=lanczos,setsar=1,fps=24'
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     tu, den = float(v.get('tu', 0)), float(v.get('den', 0))
     if den > tu:
@@ -665,8 +669,8 @@ def gemini_video(topic, m, again=False):
         raise SystemExit('FFmpeg không cắt được %s' % src)
     cf = os.path.join(topic, 'assets', 'credits.json')
     creds = _json(cf)
-    creds[m['key']] = dict(title=('Google Flow (video): ' if flow else 'Gemini (video): ') + m.get('minh_hoa', ''),
-                           src='Google Flow (Omni Flash 1.2)' if flow else 'Gemini app',
+    creds[m['key']] = dict(title=('Đồ họa tự làm chồng lên clip AI: ' if phu else 'Google Flow (video): ' if flow else 'Gemini (video): ') + m.get('minh_hoa', ''),
+                           src='Tự làm (phu_hinh.py) trên clip AI' if phu else 'Google Flow (Omni Flash 1.2)' if flow else 'Gemini app',
                            lic='Ảnh AI tự tạo', ai=True, cat_logo=True, trong_nhu_that=True, prompt=m.get('prompt', ''),
                            artist='', page='', url='')
     _save(cf, creds)
