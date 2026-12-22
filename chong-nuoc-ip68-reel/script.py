@@ -73,7 +73,7 @@ shot(SAY, show=SHOW,
                     dict(clip='n_tam3', frm=TINH, to=TINH, at='Apple')]),
          dict(k='bao_hanh', head='Không [[bảo hành]]',
               cuts=[dict(clip='n_bien3', frm=TINH, to=TINH),
-                    dict(clip='n_cot2', frm=TINH, to=TINH, at='giảm'),
+                    dict(clip='v_gd0', frm=TINH, to=TINH, at='giảm'),
                     dict(clip='v_bh0', frm=TINH, to=TINH, at='hỏng')]),
      ])
 

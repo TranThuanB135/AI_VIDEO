@@ -15,7 +15,7 @@
 ## Giới hạn và điều không được nói (điều kiện của phiên duyệt đề tài)
 
 1. **Bảo hành chỉ gán cho Apple.** Trang Samsung không nói gì về bảo hành. Không nói "các hãng đều không bảo hành", không nói "chắc chắn mất bảo hành ở Việt Nam". Apple ghi thêm người dùng có thể có quyền theo luật tiêu dùng; lời đọc không nói điều này (để gọn), mô tả `title.txt` cũng không hứa gì hơn.
-2. **Nước biển, nước hồ bơi, nước xà phòng, nước áp lực mạnh** là danh sách của Samsung (N3). Apple chỉ dặn tránh bơi, tắm, nước áp lực, vòi sen (N1). Lời đọc tách rõ: "Samsung dặn tránh ..., còn Apple dặn tránh cả vòi sen". Apple cũng dặn tránh bơi và tắm, đã nói ở câu 2.
+2. **Nước biển, nước hồ bơi, nước xà phòng, nước áp lực mạnh** là danh sách của Samsung (N3). Apple chỉ dặn tránh bơi, tắm, nước áp lực, vòi sen (N1). Lời đọc tách rõ: "Samsung dặn tránh ..., còn Apple dặn tránh nước áp lực như vòi sen". Apple cũng dặn tránh bơi và tắm, đã nói ở câu 2.
 3. **Phép thử nước ngọt 1,5 mét, 30 phút là của Samsung** (N3). Apple ghi độ sâu 6 mét, 30 phút nhưng trang không nói loại nước. Lời đọc: "Độ sâu thì mỗi hãng tự ghi".
 4. **"Từ đời 12"**: N1 liệt kê IP68 6 mét cho iPhone 12 trở về sau; đời trước (iPhone 11, XS...) có độ sâu khác, không nói.
 5. **"5 tiếng"** là của Apple, chỉ cho việc cắm sạc bằng dây hoặc gắn phụ kiện; Samsung ghi "tới khi khô hẳn". Câu kết nói "theo Apple".

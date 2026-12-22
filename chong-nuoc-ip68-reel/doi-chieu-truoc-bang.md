@@ -1,6 +1,6 @@
 # Bảng kế hoạch hình theo câu (máy ghi, chong-nuoc-ip68-reel)
 
-Mã kế hoạch: 6135d60934
+Mã kế hoạch: 848c286d27
 
 Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG thứ câu đọc nói không; nhân vật chỉ khi câu nói về người dùng; điện thoại/máy tính đang dùng phải có nội dung màn hình hợp câu (chèn khi dựng); mỗi clip AI phải được dùng hết 10 giây (xem cuối bảng). Kết quả ghi vào doi-chieu-truoc.md.
 
@@ -24,8 +24,8 @@ Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG th�
 | Câu 5: Samsung dặn tránh nước biển, hồ bơi, xà phòng, nước áp lực mạnh; Apple dặn tránh nư | n_cot1 | vòi kim loại xịt tia nước áp lực mạnh vào điện thoại kẹp trên giá | không | nội dung màn hình: xem prompt |
 | Câu 5: Samsung dặn tránh nước biển, hồ bơi, xà phòng, nước áp lực mạnh; Apple dặn tránh nư | n_tam3 | tia vòi sen mạnh bắn tung tóe sát chiếc điện thoại | có | nội dung màn hình: xem prompt |
 | Câu 6: Apple ghi chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hành (máy ướt t | n_bien3 | nước hồ bơi tràn qua khăn quanh chiếc điện thoại | không | nội dung màn hình: xem prompt |
-| Câu 6: Apple ghi chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hành (máy ướt t | n_cot2 | điện thoại trên giá nhỏ nước sau khi tia nước tắt | không | nội dung màn hình: xem prompt |
-| Câu 6: Apple ghi chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hành (máy ướt t | v_bh0 | Thẻ chữ Apple ghi: chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hàn | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
+| Câu 6: Apple ghi chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hành (máy ướt t | v_gd0 | Thẻ chữ Apple ghi: chống nước giảm dần khi dùng (nền: điện thoại trên giá nhỏ nư | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
+| Câu 6: Apple ghi chống nước giảm dần khi dùng, hỏng do chất lỏng không bảo hành (máy ướt t | v_bh0 | Thẻ chữ Apple ghi: hỏng do chất lỏng không bảo hành (nền: cận màn hình ướt) | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
 | Kết (viec): lỡ ướt thì lau vải mềm, để trước quạt mát, theo Apple chờ ít nhất 5 tiếng mới  | n_tam4 | tay chộp chiếc điện thoại ướt ra khỏi chỗ nước bắn | có | nội dung màn hình: xem prompt |
 | Kết (viec): lỡ ướt thì lau vải mềm, để trước quạt mát, theo Apple chờ ít nhất 5 tiếng mới  | n_lau1 | Khoa lau điện thoại bằng khăn mềm không xơ | có | nội dung màn hình: xem prompt |
 | Kết (viec): lỡ ướt thì lau vải mềm, để trước quạt mát, theo Apple chờ ít nhất 5 tiếng mới  | v_5h0 | Thẻ chữ: để khô trước quạt mát (nền: Khoa đặt máy trước quạt, dây sạc rút ra) | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
@@ -37,7 +37,7 @@ Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG th�
 | Clip gốc | Dùng (giây) | Tổng | Bỏ phí | Đoạn dùng |
 |---|---|---|---|---|
 | n_bien.mp4 | 9.6 | 10.0 | 0.4 | 0.0–1.6, 1.6–2.4, 2.4–4.4, 4.4–6.5, 6.5–9.6 |
-| n_cot.mp4 | 10.0 | 10.0 | 0.0 | 0.0–1.8, 1.8–7.0, 7.0–8.2, 8.2–10.0 |
+| n_cot.mp4 | 9.6 | 10.0 | 0.4 | 0.0–1.8, 1.8–7.0, 7.4–8.4, 8.4–10.0 |
 | n_lau.mp4 | 10.0 | 10.0 | 0.0 | 0.0–1.9, 1.9–3.6, 3.6–8.4, 8.4–10.0 |
 | n_ngam.mp4 | 10.0 | 10.0 | 0.0 | 0.0–4.5, 4.5–7.2, 7.2–10.0 |
 | n_tam.mp4 | 10.0 | 10.0 | 0.0 | 0.0–1.7, 1.7–3.0, 3.0–5.6, 5.6–8.3, 8.3–10.0 |

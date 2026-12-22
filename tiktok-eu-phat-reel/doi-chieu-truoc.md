@@ -1,38 +1,53 @@
-# Đối chiếu kế hoạch hình trước khi tạo clip (tiktok-eu-phat-reel)
+# Đối chiếu kế hoạch hình trước khi tạo clip (tiktok-eu-phat-reel), VÒNG 2
 
-Mã kế hoạch: edc9f0f26c
+Mã kế hoạch: 46736e94d0
 
-Đã đọc: SKILL video-ngan mục 0b, 0c, 5; `references/quy-dinh-ai-hinh-video.md`; `references/nhan-vat.md`; `de-tai.md` (mục Duyệt đề tài, điều kiện 5); `doi-chieu-truoc-bang.md` (chạy lại `khop_hinh.py --ke-hoach` ngày 22/12/2026); `script.py` (SHOW, cut, `at=`); `tai-nguyen.json` (prompt, tu/den, `phu`).
-Lời ở cột "Câu" là phần lời đọc rơi vào hình đó, tính theo `at=` của cut (tu/den hiện là tạm, chưa thu giọng).
+Vòng 2, 22/12/2026. Vòng 1 (mã edc9f0f26c) kết luận SỬA; tệp này ghi đè bản vòng 1.
+Đã đọc: SKILL video-ngan mục 0b, 0c, 5; `references/quy-dinh-ai-hinh-video.md`; `references/nhan-vat.md`; skill `prompt-video-chi-tiet`; `de-tai.md` (mục Duyệt đề tài, điều kiện 5 và 7); `script.py` (SAY, SHOW, cut, `at=`); `tai-nguyen.json` (prompt từng mục, `video.tu/den`, `phu`); `doi-chieu-truoc-bang.md` (vừa chạy lại `khop_hinh.py --ke-hoach`); kết quả `check.py`.
+Cột "Lời đang đọc" là phần chữ SHOW rơi vào hình đó, tính theo `at=` của cut. Tu/den là tạm (chưa thu giọng).
 
-| Khóa | Câu (lời đang đọc lúc hình hiện) | Cảnh dự định (đoạn giây của prompt hoặc đồ họa) | Kết quả | Lý do |
+## Kiểm các chỗ vòng 1 yêu cầu sửa
+
+| Yêu cầu vòng 1 | Đã sửa chưa | Ghi chú |
+|---|---|---|
+| t_co0 thành đồ họa số tiền | ĐÃ SỬA | Thành `v_co0` (`nguon: ["gemini","phu"]`), thẻ "Châu Âu phạt TikTok" + "1,91 tỷ euro" màu vàng, cut `at='phạt'` |
+| t_tim: biểu tượng ở giữa màn hình, không cột nút mép phải | ĐÃ SỬA | Prompt có "Each icon appears ALONE, LARGE, in the CENTER… no vertical column of buttons" và MUST NOT APPEAR "a column of icons on the right edge… any layout resembling a real short-video app" |
+| Thẻ hồ sơ thay ảnh đại diện có dấu cộng | ĐÃ SỬA | 2,8–4,2 giây: thẻ hồ sơ nhỏ giữa màn hình, ảnh mèo tròn, nút bo tròn thành dấu tích; cấm "round avatar with a plus badge" |
+| Mốc giây t_luot, t_ban | ĐÃ SỬA | SEGMENTS t_luot (0–1,7 / 1,7–2,4 / 2,4–4,6 / 4,6–7,1 / 7,1–10) trùng đúng tu/den các cut; t_ban đặt lần tự chuyển thứ hai "at about 7 seconds", nằm trong cut t_tu1 6,1–8,5 |
+| v_phat1 đổi dòng 1,91 tỷ euro | ĐÃ SỬA | Thẻ câu 4 giờ là "nêu tên 4 thiết kế" + bốn tên, không lặp số tiền |
+| Prompt cờ EU bỏ các dòng tay, điện thoại, nước | **CHƯA, VÀ NẶNG HƠN** | Prompt cờ EU (clip `t_co.mp4`) **không còn ở đâu trong `tai-nguyen.json`**: mục `t_co0` (nơi chứa prompt cũ) đã bị thay bằng `v_co0` (mục đồ họa) mà prompt không được chuyển đi. Xem dòng `t_co.mp4` và mục Lỗi phải sửa |
+
+## Bảng từng khóa
+
+| Khóa | Lời đang đọc lúc hình hiện | Cảnh dự định (đoạn giây prompt hoặc đồ họa) | Kết quả | Lý do |
 |---|---|---|---|---|
-| t_luot0 | Câu 1: "Chào các bạn, vì sao…" | t_luot 0–1,7: cận ngón cái vuốt lên, video dọc mới hiện ngay; chữ "Khó dừng lướt?" do engine | ĐẠT | Giây 0 cho thấy đúng chuyện lướt khó dừng, có chuyển động từ khung đầu; chỉ tay Khoa, câu nói về người dùng |
-| t_luot1 | Câu 1: "lướt TikTok" | t_luot 1,7–2,5: vuốt tiếp, video khác | ĐẠT | Đúng hành động "lướt"; màn hình là bảng tin dọc chung, không logo, không cột nút |
-| t_luot2 | Câu 1: "khó dừng tay, đến mức châu Âu vừa" | t_luot 2,5–5,6: vuốt lần nữa rồi qua vai Khoa nằm sofa phòng tối lướt mãi | ĐẠT | Đúng "khó dừng tay"; ít lộ mặt, bộ đồ riêng của reel |
-| t_co0 | Câu 1: "phạt 1,91 tỷ euro?" | t_co 8–10: cờ EU, kéo lùi thấy cả lá cờ trên nền trời, không chữ | LỆCH | Lời đang đọc con số 1,91 tỷ euro mà hình chỉ là lá cờ chung, không thấy án phạt hay con số. SKILL mục 5 và luật 1: dòng có con số phải có đồ họa số, không để cảnh chung |
-| t_luot3 | Câu 2: "Theo trang giải thích của TikTok," | t_luot 5,6–7,6: ngón cái dừng, video chạy, vạch tiến trình đầy | ĐẠT | Mở đầu ý "xem hết" của câu; xem ghi chú 2 về mốc giây trong prompt |
-| v_het0 | Câu 2: "xem hết một video dài là" | Đồ họa: "Theo trang giải thích của TikTok" + "xem hết một video dài"; nền t_ban 0–1,7 (máy tự chạy, vạch tiến trình đầy) | ĐẠT | Chữ đúng lời; nền đúng ý xem hết |
-| v_het1 | Câu 2: "dấu hiệu bạn thích," | Đồ họa: thêm dòng "= dấu hiệu bạn thích"; nền t_ban 1,7–2,8 | ĐẠT | Chữ khớp lời |
-| v_het2 | Câu 2: "được tính nặng hơn khi chọn video tiếp theo." | Đồ họa: thêm dòng "được tính nặng hơn"; nền t_ban 2,8–5,6 (video sau tự bắt đầu) | ĐẠT | Chữ khớp lời; nền cho thấy video tiếp theo được chọn |
-| t_tim0 | Câu 3: "Máy còn dựa vào video bạn thích," | t_tim 0–2: ngón cái chạm hai lần giữa màn hình, trái tim trơn hiện rồi mờ | ĐẠT | Đúng "video bạn thích"; trái tim giữa màn hình là cử chỉ chung (lưu ý chung prompt với t_tim1, t_tim2) |
-| t_tim1 | Câu 3: "chia sẻ và" | t_tim 2–3: chạm mũi tên chia sẻ cong, hàng biểu tượng tròn trượt lên | LỆCH | Nội dung đúng lời, nhưng prompt không nói nút nằm ở đâu: AI gần như chắc sẽ xếp mũi tên chia sẻ (cùng nút theo dõi) thành cột mép phải, đúng thứ điều kiện 5 của duyệt đề tài cấm (giao diện giống TikTok) |
-| t_tim2 | Câu 3: "tài khoản bạn theo dõi." | t_tim 3–4,5: chạm dấu cộng trên ảnh đại diện tròn (mèo), dấu cộng thành dấu tích | LỆCH | Nội dung đúng lời, nhưng ảnh đại diện tròn có dấu cộng đính dưới là nút theo dõi đặc trưng của TikTok, nhìn ra TikTok dù không logo; trái điều kiện 5 của duyệt đề tài |
-| v_phat0 | Câu 4: "Ngày 17/12, Ủy ban châu Âu" | Đồ họa tiêu đề "Ủy ban châu Âu, 17/12/2026"; nền t_co 0–1,75 (cờ EU cận) | ĐẠT | Ngày khớp lời (thêm năm đúng nguồn N1); cờ chỉ quay cận, không tòa nhà |
-| v_phat1 | Câu 4: "phạt TikTok vì bốn thiết kế:" | Đồ họa: "phạt TikTok" + "1,91 tỷ euro"; nền t_co 1,75–3,5 | ĐẠT | "phạt TikTok" khớp lời; số 1,91 tỷ euro đúng số đã đọc ở câu 1 và nguồn N1; "bốn thiết kế" có ở chữ đầu beat. Xem ghi chú 3 |
-| v_phat2 | Câu 4: "cuộn vô tận, tự phát," | Đồ họa: thêm "cuộn vô tận, tự phát"; nền t_co 3,5–5,0 | ĐẠT | Chữ khớp lời |
-| v_phat3 | Câu 4: "video ngắn và đề xuất cá nhân hóa cao." | Đồ họa: thêm "video ngắn", "đề xuất cá nhân hóa cao"; nền t_co 5,0–8,0 | ĐẠT | Chữ khớp lời, đủ bốn thiết kế đúng nguồn |
-| t_tu0 | Câu 5: "Cuộn vô tận là kéo mãi vẫn còn video," | t_tim 4,5–7,2: ngón cái vuốt lên liên tục, mỗi lần một video mới | ĐẠT | Đúng cơ chế cuộn vô tận; chỉ tay, áo hoodie của reel |
-| t_tu1 | Câu 5: "tự phát là video sau tự chạy," | t_ban 5,6–7,7: máy trên bàn, video sau tự bắt đầu, không tay | ĐẠT | Đúng cơ chế tự phát; màn hình sáng có nội dung |
-| t_tu2 | Câu 5: "không cần bấm." | t_ban 7,7–10: kéo lùi, máy một mình vẫn chạy | ĐẠT | Đúng "không cần bấm", không có tay |
-| t_luot4 | Câu 6: "Theo dữ liệu Ủy ban dẫn, người dùng" | t_luot 7,6–10: vuốt nhanh liên tục, video nối video | ĐẠT | Câu nói về người dùng nên có Khoa (chỉ tay) |
-| v_500 | Câu 6: "dễ dàng xem hơn 500 video một ngày." | Đồ họa: "Theo dữ liệu Ủy ban châu Âu dẫn" + "hơn 500 video" + "mỗi ngày"; nền t_tim 7,2–10 (vuốt tiếp) | ĐẠT | Số 500 khớp lời và nguồn N1, đúng chủ thể "dữ liệu Ủy ban dẫn" |
-| t_dem0 | Kết: "Tóm lại, Ủy ban châu Âu" | t_dem 0–1,9: qua vai Khoa nằm giường lướt lúc khuya | ĐẠT | Câu kết nói chuyện người dùng khó dừng, hình cho thấy chính tình huống đó; 1,9 giây chuyển ý |
-| t_dem1 | Kết: "cho rằng chính thiết kế làm người dùng" | t_dem 1,9–4,3: ngón cái lưỡng lự trên màn hình | ĐẠT | Đúng ý thiết kế giữ người dùng |
-| t_dem1b | Kết: "khó dừng," | t_dem 4,3–5,2: vẫn vuốt thêm một lần | ĐẠT | Đúng "khó dừng" |
-| v_sua0 | Kết: "và buộc TikTok tắt cuộn vô tận," | Đồ họa: "Ủy ban châu Âu buộc TikTok" + "tắt cuộn vô tận"; nền t_dem 5,2–6,8 (màn hình thẻ đồng hồ cát, không chữ) | ĐẠT | Chữ khớp lời và nguồn N1; chữ do phu_hinh.py, AI không vẽ chữ |
-| v_sua1 | Kết: "thêm quãng nghỉ." | Đồ họa: thêm "thêm quãng nghỉ"; nền t_dem 6,8–8,0 (đồng hồ cát) | ĐẠT | Chữ khớp lời; nền đồng hồ cát đúng ý quãng nghỉ |
-| t_dem2 | Chào: "Hẹn gặp lại các bạn nhé." | t_dem 8–10: Khoa úp máy lên tủ đầu giường, tắt đèn | ĐẠT | Kết tự nhiên, người dùng dừng lướt |
+| t_luot0 | Câu 1: "Chào các bạn, vì sao" | t_luot 0–1,7: cận ngón cái vuốt lên, video dọc mới hiện ngay; chữ "Khó dừng lướt?" do engine | ĐẠT | Giây 0 cho thấy đúng chuyện lướt khó dừng, chuyển động từ khung đầu; Khoa có ảnh tham chiếu, bộ đồ riêng |
+| t_luot1 | Câu 1: "lướt TikTok" | t_luot 1,7–2,4: vuốt tiếp, video khác | ĐẠT | Đúng hành động lướt; bảng tin dọc chung, không logo, không cột nút, không thanh điều hướng |
+| t_luot2 | Câu 1: "khó dừng tay, đến mức châu Âu" | t_luot 2,4–4,6: qua vai Khoa nằm sofa phòng tối, vẫn lướt | ĐẠT | Đúng "khó dừng tay"; ít lộ mặt |
+| v_co0 | Câu 1: "phạt 1,91 tỷ euro?" | Đồ họa "Châu Âu phạt TikTok" + "1,91 tỷ euro"; nền t_co 7,4–9,8 (cờ EU) | ĐẠT (phần đồ họa) | Chữ và số khớp đúng lời, đúng nguồn N1. Phần nền phụ thuộc prompt t_co đang thiếu (xem dòng `t_co.mp4`) |
+| t_luot3 | Câu 2: "Theo trang giải thích TikTok viết năm 2020," | t_luot 4,6–7,1: ngón cái để yên, video chạy, vạch tiến trình đầy tới cuối | ĐẠT | Mở ý "xem hết" của câu; mốc giây prompt nay trùng cut |
+| v_het0 | Câu 2: "không cần bấm thích, chỉ" | Đồ họa "Trang TikTok viết năm 2020" + "không cần bấm thích"; nền t_ban 0–1,5 (máy tự chạy, vạch đầy) | ĐẠT | Chữ khớp lời |
+| v_het1 | Câu 2: "xem hết một video dài đã là" | Thêm dòng "chỉ xem hết một video dài"; nền t_ban 1,5–3,6 (video tới cuối, video sau tự bắt đầu) | ĐẠT | Chữ khớp lời; nền đúng ý xem hết |
+| v_het2 | Câu 2: "dấu hiệu mạnh rằng bạn quan tâm." | Thêm "= dấu hiệu mạnh" + "rằng bạn quan tâm"; nền t_ban 3,6–6,1 | ĐẠT | Chữ khớp lời |
+| t_tim0 | Câu 3: "TikTok còn dựa vào video bạn thích," | t_tim 0–2: chạm hai lần giữa màn hình, trái tim trơn lớn hiện giữa rồi mờ | ĐẠT | Đúng "video bạn thích"; cử chỉ chung, không bố cục TikTok |
+| t_tim1 | Câu 3: "chia sẻ và" | t_tim 2–2,8: mũi tên chia sẻ cong lớn giữa màn hình, chạm, hàng biểu tượng tròn trượt lên | ĐẠT | Đúng lời, đã ở giữa màn hình; lưu ý ghi chú 2 (0,8 giây nhồi ba việc) |
+| t_tim2 | Câu 3: "tài khoản bạn theo dõi." | t_tim 2,8–4,2: thẻ hồ sơ nhỏ giữa màn hình, ảnh mèo tròn, nút thành dấu tích | ĐẠT | Đúng "theo dõi"; bỏ được ảnh đại diện có dấu cộng đặc trưng TikTok |
+| v_phat0 | Câu 4: "Ủy ban châu Âu nêu tên bốn thiết kế:" | Đồ họa "Ủy ban châu Âu, 17/12/2026" + "nêu tên 4 thiết kế"; nền t_co 0–2,5 | ĐẠT (phần đồ họa) | Chữ khớp lời, ngày đúng nguồn N1. Nền chờ prompt t_co |
+| v_phat1 | Câu 4: "cuộn vô tận, tự động phát," | Thêm "cuộn vô tận", "tự động phát"; nền t_co 2,5–4,2 | ĐẠT (phần đồ họa) | Chữ khớp lời. Nền chờ prompt t_co |
+| v_phat2 | Câu 4: "video ngắn và" | Thêm "video ngắn"; nền t_co 4,2–5,05 | ĐẠT (phần đồ họa) | Chữ khớp lời. Nền chờ prompt t_co |
+| v_phat3 | Câu 4: "trang đề xuất cá nhân hóa cao." | Thêm "đề xuất cá nhân hóa cao"; nền t_co 5,05–7,4 | ĐẠT (phần đồ họa) | Chữ khớp lời, đủ bốn thiết kế đúng nguồn. Nền chờ prompt t_co |
+| t_tu0 | Câu 5: "Cuộn vô tận là kéo mãi vẫn còn video," | t_tim 4,2–6,7: ngón cái vuốt lên liên tục, mỗi lần một video mới | ĐẠT | Đúng cơ chế cuộn vô tận |
+| t_tu1 | Câu 5: "tự động phát là video sau tự chạy," | t_ban 6,1–8,5: máy trên bàn, khoảng giây 7 video hết, video sau tự chạy, không tay | ĐẠT | Đúng cơ chế tự phát; mốc tự chuyển nằm trong cut |
+| t_tu2 | Câu 5: "không cần bấm." | t_ban 8,5–10: kéo lùi, máy một mình trên bàn vẫn chạy | ĐẠT | Đúng "không cần bấm" (xem ghi chú 3 về dòng HANDS) |
+| t_luot4 | Câu 6: "Theo dữ liệu công khai mà Ủy ban dẫn," | t_luot 7,1–10: vuốt nhanh liên tục, video nối video | ĐẠT | Báo trước ý xem rất nhiều video; câu nói về người dùng nên có Khoa (chỉ tay) |
+| v_500 | Câu 6: "người dùng có thể xem hơn 500 video một ngày." | Đồ họa "Theo dữ liệu công khai Ủy ban dẫn" + "có thể xem" + "hơn 500 video" + "mỗi ngày"; nền t_tim 6,7–10 (vuốt tiếp) | ĐẠT | Số 500 khớp lời và nguồn N1, đúng chủ thể |
+| t_dem0 | Kết: "Tóm lại, Ủy ban châu Âu" | t_dem 0–1,8: qua vai Khoa nằm giường lướt lúc khuya | ĐẠT | Chuyển ý, cho thấy chính tình huống khó dừng |
+| t_dem1 | Kết: "cho rằng chính thiết kế" | t_dem 1,8–3,3: ngón cái lưỡng lự trên màn hình | ĐẠT | Đúng ý thiết kế giữ người dùng |
+| t_dem1b | Kết: "làm bạn khó dừng, và" | t_dem 3,3–4,8: vẫn vuốt thêm một lần | ĐẠT | Đúng "khó dừng" |
+| v_sua0 | Kết: "buộc TikTok tắt cuộn vô tận," | Đồ họa "Ủy ban châu Âu buộc TikTok" + "tắt cuộn vô tận"; nền t_dem 4,8–6,5 (thẻ đồng hồ cát xanh, không chữ) | ĐẠT | Chữ khớp lời; chữ do phu_hinh.py |
+| v_sua1 | Kết: "thêm quãng nghỉ màn hình." | Thêm "thêm quãng nghỉ màn hình"; nền t_dem 6,5–8,2 (đồng hồ cát) | ĐẠT | Chữ khớp lời; nền đúng ý quãng nghỉ |
+| t_dem2 | Chào: "Hẹn gặp lại các bạn nhé." | t_dem 8,2–10: úp máy lên tủ đầu giường, tắt đèn | ĐẠT | Kết tự nhiên |
+| **t_co.mp4** (clip gốc, nền của v_co0, v_phat0–3) | Câu 1 "phạt 1,91 tỷ euro?" và cả câu 4 | Dự định: cờ EU quay cận trên nền trời (theo `minh_hoa` và `research.md`) | **LỆCH** | **Không có prompt nào cho clip này** trong `tai-nguyen.json` (không mục `muc` nào trỏ `t_co.mp4` với `nguon: "gemini"`; `phu[].nen` chỉ có `tep`, `tu`). Hệ quả: (1) người tạo clip không có câu lệnh để dán vào Gemini; (2) `tai_nguyen.py --gemini` không liệt kê clip này; (3) `check.py` mục KẾ HOẠCH HÌNH ghi "clip chưa tạo: t_ban, t_dem, t_luot, t_tim", bỏ sót t_co nên cổng không giữ được nó; (4) không kiểm được điều kiện 5 của duyệt đề tài (chỉ cờ cận, không tòa nhà) và yêu cầu vòng 1 (bỏ HANDS, DEVICES, WATER). 4,85 trên 9,8 giây đồ họa của câu 1 và câu 4 nằm trên clip chưa có mô tả |
 
 ## Mỗi clip 10 giây có dùng hết không (bảng cuối `doi-chieu-truoc-bang.md`)
 
@@ -41,22 +56,27 @@ Lời ở cột "Câu" là phần lời đọc rơi vào hình đó, tính theo 
 | t_luot.mp4 | 10,0 | 0 | ĐẠT |
 | t_ban.mp4 | 10,0 | 0 | ĐẠT |
 | t_tim.mp4 | 10,0 | 0 | ĐẠT |
-| t_co.mp4 | 10,0 | 0 | ĐẠT |
 | t_dem.mp4 | 10,0 | 0 | ĐẠT |
+| t_co.mp4 | 9,8 | 0,2 | ĐẠT về số giây (≥ 9,5), nhưng chưa có prompt (LỆCH ở trên) |
 
-## Ghi chú
+## Lỗi phải sửa (1 lỗi)
 
-1. **Prompt đủ sáu ý và kiểu ảnh thật:** cả năm prompt Gemini (t_luot, t_ban, t_tim, t_co, t_dem) có PURPOSE, SCENE, SUBJECT AND ACTION, CAMERA, LIGHT AND COLOR, STYLE (ảnh thật, không 3D, CGI, hoạt hình), MUST NOT APPEAR, chia đoạn 2 giây và thời lượng 10 giây. Màn hình đang dùng đều sáng và có nội dung (bảng tin video dọc chung, đồng hồ cát), không màn hình đen. Điện thoại trơn, không logo; không tòa nhà; cờ EU chỉ cận trên nền trời. Chữ và số đều chèn bằng `phu_hinh.py`. Khoa có ảnh tham chiếu 5-khoa.png, bộ đồ riêng (hoodie xám than, jogger xanh đậm), không nói "same outfit", chỉ xuất hiện ở câu nói về người lướt.
-2. **Mốc giây t_luot (không làm LỆCH, nên chỉnh khi sửa):** cut t_luot3 là 5,6–7,6 nhưng đoạn "vạch tiến trình đầy tới cuối" trong prompt là 6–8 giây, nên khoảnh khắc đầy vạch có thể rơi vào t_luot4 (câu 6), và 0,4 giây đầu t_luot3 là cảnh qua vai. Nên đổi SEGMENTS của prompt t_luot cho trùng cut: 4–5,6 qua vai; 5,6–7,6 ngón cái dừng, vạch đầy hẳn trước giây 7,5; 7,6–10 vuốt nhanh. Tương tự t_ban: đặt lần video tự chuyển thứ hai vào khoảng 6–7 giây (trong cut t_tu1 5,6–7,7).
-3. **v_phat1:** đạt vì số đúng, nhưng nếu sửa t_co0 như dưới (đưa 1,91 tỷ euro lên câu 1) thì nên đổi dòng "1,91 tỷ euro" ở v_phat1 thành "vì 4 thiết kế" cho chữ khớp đúng lời lúc đó và khỏi lặp.
-4. **Tu/den là tạm:** sau khi thu giọng phải khớp lại tu/den theo thời lượng thật, chạy lại `khop_hinh.py --ke-hoach`; mã kế hoạch đổi thì phải duyệt lại.
-5. Liên tục bối cảnh: t_tim là phòng ngủ, t_luot là phòng khách sofa; v_500 (nền t_tim, phòng ngủ) nối ngay sau t_luot4 (sofa). Chấp nhận được vì t_tim chỉ thấy tay và nền nhòe, nhưng có thể đổi SCENE t_tim sang cùng sofa phòng khách cho liền mạch.
-6. Đoạn mẫu chung trong prompt cờ EU (t_co) còn các dòng HANDS, DEVICES, WATER không liên quan; nên bỏ để AI khỏi thêm tay hay điện thoại vào cảnh cờ.
+1. **Thêm lại prompt đầy đủ cho `t_co.mp4`** vào `tai-nguyen.json`, ở chỗ nằm trong mã kế hoạch: ví dụ thêm khóa `"prompt"` vào `nen` của khối `phu` `v_phat.mp4` (nền dùng t_co trước, 0–7,4) và ở `nen` của khối `v_co.mp4` ghi `"prompt": "cùng clip t_co.mp4, xem nen của v_phat.mp4"`; ghi thêm vào `ghi_chu` và `hinh_lay_tu` của `v_phat0`, `v_co0` rằng **phải tạo `t_co.mp4` bằng Gemini Pro, máy không tự liệt kê clip này**. Prompt cần đủ sáu ý, theo mẫu của các clip kia, nội dung:
+   - PURPOSE: nền tối mờ cho thẻ chữ câu 4 (bốn thiết kế) và câu 1 (1,91 tỷ euro).
+   - SCENE: ban ngày, trời xanh trong, một lá cờ Liên minh châu Âu (nền xanh lam, vòng tròn 12 ngôi sao vàng năm cánh) trên cột cờ; KHÔNG tòa nhà, không mặt kính, không người.
+   - SEGMENTS: 0–7,4 giây cận vải cờ bay chậm phủ gần kín khung (luôn có chuyển động, vì nền dưới thẻ chữ dễ bị máy quét đứng hình); 7,4–10 giây kéo lùi chậm thấy cả lá cờ trên cột giữa nền trời, vẫn không tòa nhà.
+   - CAMERA, LIGHT AND COLOR, STYLE như các clip kia (ảnh quay thật, không 3D, CGI, hoạt hình).
+   - BỎ các dòng HANDS, SKIN AND HAIR, DEVICES, WATER và câu "Any phone screen…"; MUST NOT APPEAR thêm: buildings, glass facades, any real building, people, hands, phones, text, logos, wrong number of stars.
+   - DURATION: 10 giây, mỗi đoạn đều được dùng.
+   Sửa xong chạy lại `khop_hinh.py --ke-hoach` (mã kế hoạch sẽ đổi) và giao một subagent mới duyệt vòng 3.
 
-## Cách sửa các hình LỆCH (không tạo thêm clip, không tốn thêm giây)
+## Ghi chú (không làm LỆCH, nên làm cùng lúc)
 
-- **t_co0:** chuyển thành mục đồ họa `nguon: ["gemini","phu"]`: thêm một khối `phu` (`canh: "chu"`, `nen: {tep: "t_co.mp4", tu: 8.0}`, tiêu đề "Châu Âu phạt TikTok", dòng "1,91 tỷ euro" màu vàng, `hien_cut: 0`). Nền vẫn dùng đúng t_co 8–10 nên bảng giây không đổi.
-- **t_tim1, t_tim2 (một prompt chung cho t_tim.mp4, sửa ở mọi bản chép trong t_tim0, t_tim1, t_tim2, t_tu0):** thêm vào prompt: "Each icon appears alone, large, in the CENTER of the screen, then fades; nothing is ever placed along the right edge and there is no vertical column of buttons." Đổi đoạn theo dõi 3–4,5 giây thành: "a small profile card slides up in the center of the screen with a round photo of a cat and one plain rounded button below it; the thumb taps the button and it turns into a check mark" (bỏ dấu cộng đính trên ảnh đại diện). Đoạn chia sẻ 2–3 giây: "a plain curved share arrow appears in the center, the thumb taps it, a row of colorful round icons slides up from the bottom and away". Thêm vào MUST NOT APPEAR: "a column of icons on the right edge, a round avatar with a plus badge, any layout resembling a real short-video app".
+1. **Tu/den là tạm:** sau khi thu giọng phải khớp lại theo khe thật (`check.py` đã nhắc v_500 thiếu khoảng 0,2 giây), chạy lại `khop_hinh.py --ke-hoach`; mã đổi thì duyệt lại.
+2. **t_tim 2–2,8 giây nhồi ba việc** (mũi tên hiện, ngón chạm, hàng biểu tượng trượt lên) trong 0,8 giây. Nếu AI làm chậm, hàng biểu tượng chia sẻ sẽ lấn sang t_tim2 lúc đang đọc "tài khoản bạn theo dõi". Nên rút đoạn này còn "a large curved share arrow appears in the center and the thumb taps it" (bỏ hàng biểu tượng), hoặc nhích đoạn theo dõi bắt đầu muộn hơn 0,2 giây khi khớp lại sau giọng.
+3. **t_ban còn dòng HANDS** ("exactly five fingers… relaxed natural grip") trong khi cảnh phải không có tay; dòng này có thể gợi AI thêm tay, trái lời "không cần bấm" (t_tu1, t_tu2). Nên bỏ HANDS và SKIN AND HAIR khỏi prompt t_ban (giữ câu "No person and no hand anywhere in the frame").
+4. **Ngoài phạm vi bảng này:** `duyet.md` (duyệt nội dung) đang ghi mã kịch bản f2515179e9, hiện tại f9b9bd8b07, kết luận SỬA; người viết cần cho duyệt nội dung lại trước bước giọng. Nếu lời SAY/SHOW đổi tiếp thì mã kế hoạch cũng đổi và phải duyệt kế hoạch lại.
+5. Liên tục bối cảnh (ghi chú vòng 1): v_500 nền t_tim (phòng ngủ) nối sau t_luot4 (sofa); chấp nhận được vì nền tối mờ dưới thẻ chữ.
 
 Kết luận: SỬA
-Người duyệt: Claude mây (subagent duyệt riêng, bối cảnh mới)
+Người duyệt: Claude mây (subagent duyệt riêng, bối cảnh mới), vòng 2
