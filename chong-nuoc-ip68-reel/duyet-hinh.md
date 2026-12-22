@@ -1,0 +1,17 @@
+# Duyệt hình clip (22/12/2026): chong-nuoc-ip68-reel
+
+Người duyệt: subagent duyệt riêng (bối cảnh mới, chỉ đọc); tóm tắt do phiên dựng ghi lại. Chỉ xem được vài khung mỗi clip, không xem hết từng giây, không nghe được âm thanh.
+
+Kết luận của subagent: ĐẠT kèm lưu ý. Kết luận của phiên dựng: **DỪNG, chờ chủ quyết điểm 1** (trái điều kiện đề tài 7), chưa thu giọng, chưa dựng.
+
+Đã kiểm, không có lỗi: không còn dấu sao Gemini/Flow ở 15 clip đã cắt (logo ở y khoảng 0,91, bị cắt sạch); không logo hãng thật; Nhi nhất quán; không thấy tay thừa hay thiếu ngón ở khung tĩnh.
+
+Điểm cần chủ quyết:
+1. **Kiểu máy giống iPhone, trái `de-tai.md` điều kiện 7 ("không Dynamic Island, không dáng iPhone").** n_tam (cả 5 clip tắm) có viên thuốc Dynamic Island, viền phẳng, 3 nút bên trái giống iPhone 15 Pro; n_ngam0 và n_lau4 có tai thỏ giống iPhone đời cũ. n_cot có lỗ camera tròn (Galaxy/Pixel), ít gắn một hãng. Không có logo hay chữ hãng. Hướng xử lý: (a) chủ chấp nhận vì chỉ cấm logo; (b) tạo lại n_tam, n_ngam, n_lau bằng máy lỗ camera trơn (tốn credit Flow/Gemini).
+
+Lưu ý nhẹ:
+- n_tam0, 0b, 1 lộ mặt nghiêng Nhi nhiều hơn mong muốn (mặt không méo).
+- n_lau4 giây 0,9 đến 1,58: chữ giả không đọc ra trên màn hình, gần tai thỏ.
+- n_ngam0 giây 0 đến 0,35: mảnh bàn tay ở góc trên phải; bắt đầu từ giây 4,85 của nguồn thay vì 4,5 sẽ sạch.
+- Mỗi clip cắt dài hơn kế hoạch khoảng 0,3 giây ở đuôi, chồng lên đầu clip kế của cùng nguồn (n_tam0/0b, n_tam1/3/4): kiểm bằng `kiem_chuyen_dong.py` sau khi có giọng.
+- Màn hình tắt ở n_lau1 và n_lau4 giây 0 đến 0,7 là hợp lý (đang lau, để khô).
