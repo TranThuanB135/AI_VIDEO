@@ -157,6 +157,7 @@ Nếu kết quả không đạt yêu cầu, phải điều chỉnh prompt và t�
 4. Mỗi mục clip Flow khai **`"credit_flow"`** (ước tính credit của một clip, theo bảng bên dưới). Tổng `credit_flow` của cả kế hoạch ≤ 90; phần vượt ghi `"nguon_du_phong": "gemini-pro"` (`nguon_hinh.py` nhắc LƯU Ý khi tổng vượt 90 hoặc thiếu `credit_flow`).
 
 ### Quy trình tạo một clip Flow (video 3 giây)
+0. **Đối chiếu điều kiện hình của `de-tai.md`** (chủ 22/12/2026): mọi điều kiện về hình liên quan cảnh này phải được viết thành chữ trong prompt; `doi-chieu-truoc.md` ghi từng điều kiện ĐẠT. Thiếu là không tạo (SKILL.md mục 0c luật 5b). Áp dụng cả cho Gemini Pro và khi tạo lại một clip.
 1. **Kiểm credit còn lại** của ngày trước khi tạo (mở Flow, đọc số credit; ghi con số vào báo cáo). Còn ít hơn chi phí clip thì dừng, chuyển Gemini Pro.
 2. Chọn model **rẻ nhất vẫn đủ chất lượng** (bảng dưới; xem lại ở Settings của ô prompt vì trang trợ giúp ghi "Limits are subject to change at any time").
 3. Tạo **3 giây ở 360p**, xem kết quả, đạt rồi mới **nâng 720p** (mục 2.1). Hình hỏng thì chỉnh prompt rồi tạo lại, mỗi lần tạo lại tốn credit: không tạo thử vô ích (mục 3.4).
@@ -189,7 +190,7 @@ SUBJECT: <who or what: age range, clothing, object, its exact state>. ACTION: <w
 CAMERA: <angle, framing, movement: e.g. first-person close-up, slight handheld, slow push-in>.
 LIGHT AND COLOR: <natural window light, warm tones...>.
 STYLE (always keep): photorealistic live-action footage filmed on a real camera, real people and real materials, natural skin and fabric texture, not 3D, not CGI, not animation, not cartoon, not illustration, not painting, not vector art.
-MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, Chinese characters, watermarks, extra fingers or distorted hands. (21/12/2026: bỏ lệnh 'màn hình để đen, trống hoặc nhòe' vì sinh ra laptop, điện thoại đen trống. Thiết bị đang dùng phải có màn hình sáng, hiện nội dung hợp câu đọc: ví dụ 'the laptop screen is lit and shows a simple map / bar chart / video call', chữ và số cụ thể chèn khi dựng. Xem SKILL.md mục 0c.)
+MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, Chinese characters, watermarks, extra fingers or distorted hands. (21/12/2026: bỏ lệnh 'màn hình để đen, trống hoặc nhòe' vì sinh ra laptop, điện thoại đen trống. Thiết bị đang dùng phải có màn hình sáng, hiện nội dung hợp câu đọc: ví dụ 'the laptop screen is lit and shows a simple map / bar chart / video call', chữ và số cụ thể chèn khi dựng. Xem SKILL.md mục 0c. 22/12/2026: không thêm lệnh cấm dáng máy thật như 'no notch, no Dynamic Island, not iPhone-shaped' hay 'only the plain back of the phone, screen as blurred color'; chủ muốn máy như thật, chỉ cấm logo, tên hãng và giao diện ứng dụng thật, SKILL.md mục 0c luật 8.)
 DURATION: 3 seconds, one continuous shot.
 ```
 

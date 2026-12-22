@@ -624,6 +624,15 @@ def ke_hoach_rules(topic, CONF):
         if g < 9.5:
             ts.append('%s dùng %.1f/10 giây' % (tep, g))
     res.append((chan, not ts, 'mỗi clip AI được dùng đủ 10 giây (không bỏ phí)', '; '.join(ts)))
+    dk = khop_hinh.dieu_kien_hinh(topic)      # chủ 22/12/2026: điều kiện hình của de-tai.md phải có trong prompt trước khi tạo
+    if dk:
+        kq = khop_hinh.doc_dk_hinh(topic)
+        thieu = [str(n) for n, _ in dk if n not in kq]
+        lech = [str(n) for n, _ in dk if kq.get(n) == 'LỆCH']
+        res.append((chan, not thieu and not lech,
+                    'mọi điều kiện hình của de-tai.md đã viết rõ trong prompt (doi-chieu-truoc.md, mục "Điều kiện hình của de-tai.md")',
+                    '; '.join(x for x in ('chưa ghi điều kiện ' + ', '.join(thieu) if thieu else '',
+                                          'LỆCH điều kiện ' + ', '.join(lech) if lech else '') if x)))
     den = []
     for m in muc:
         pr = m.get('prompt', '')

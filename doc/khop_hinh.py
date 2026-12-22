@@ -120,6 +120,42 @@ def doc_ke_hoach(topic):
     return True, (m.group(1) if m else ''), (k.group(1) if k else '')
 
 
+# Chủ 22/12/2026 (sau ba clip chống nước phải tạo lại): mọi điều kiện về hình trong de-tai.md phải được viết thành chữ trong
+# từng prompt liên quan TRƯỚC khi tạo clip; thiếu là không tạo. Máy lọc các điều kiện có chữ về hình, người duyệt kế hoạch ghi
+# từng điều kiện vào doi-chieu-truoc.md, check.py chặn khi còn clip chưa tạo mà thiếu hay LỆCH.
+DK_HINH = re.compile(r'hình|cảnh|clip|prompt|điện thoại|máy tính|khung đầu|nhân vật|logo|giao diện', re.I)
+
+
+def dieu_kien_hinh(topic):
+    """[(số, nội dung)] các điều kiện về hình trong mục "Điều kiện" của de-tai.md (dòng đánh số, trước "Kết luận đề tài")."""
+    p = os.path.join(topic, 'de-tai.md')
+    if not os.path.exists(p):
+        return []
+    out, trong = [], False
+    for ln in io.open(p, encoding='utf-8').read().splitlines():
+        s = ln.strip()
+        if re.match(r'^\**\s*Điều kiện\b', s):
+            trong = True
+            continue
+        if not trong:
+            continue
+        if s.startswith('Kết luận đề tài'):
+            break
+        m = re.match(r'^(\d+)\.\s+(.*)', s)
+        if m and DK_HINH.search(m.group(2)):
+            out.append((int(m.group(1)), m.group(2)))
+    return out
+
+
+def doc_dk_hinh(topic):
+    """{số điều kiện: 'ĐẠT' | 'LỆCH' | 'KHÔNG ÁP DỤNG'} người duyệt ghi trong doi-chieu-truoc.md (dòng "Điều kiện N: ...")."""
+    p = os.path.join(topic, 'doi-chieu-truoc.md')
+    if not os.path.exists(p):
+        return {}
+    t = io.open(p, encoding='utf-8').read()
+    return {int(n): kq.upper() for n, kq in re.findall(r'Điều kiện\s+(\d+)\**\s*[:：]\s*\**\s*(ĐẠT|LỆCH|KHÔNG ÁP DỤNG)', t, re.I)}
+
+
 def ke_hoach(topic):
     """Ghi doi-chieu-truoc-bang.md: bảng kế hoạch từng câu (lời, cảnh, có nhân vật không, màn hình hiện gì) + mỗi clip gốc dự định dùng bao nhiêu giây.
     Người duyệt (subagent riêng) so từng dòng với lời đọc, ghi doi-chieu-truoc.md. Chạy TRƯỚC khi tạo clip mới."""
@@ -142,6 +178,14 @@ def ke_hoach(topic):
             md.append('| %s | %s | %s | %s | %s |' % (c['y'][:90].replace('|', '/'), k, (m.get('minh_hoa') or '')[:80], ng, mh))
     md += ['', '## Mỗi clip AI gốc dự định dùng bao nhiêu giây (phải đủ 10)', '', '| Clip gốc | Dùng (giây) | Tổng | Bỏ phí | Đoạn dùng |', '|---|---|---|---|---|']
     md += bang_dung_goc(topic)
+    dk = dieu_kien_hinh(topic)
+    if dk:
+        md += ['', '## Điều kiện hình trong de-tai.md (phải viết thành chữ trong từng prompt liên quan)', '',
+               'Người duyệt ghi vào doi-chieu-truoc.md mục "## Điều kiện hình của de-tai.md", mỗi điều kiện một dòng: '
+               '`- Điều kiện N: ĐẠT|LỆCH|KHÔNG ÁP DỤNG, khóa prompt đã ghi hoặc lý do`. ĐẠT chỉ khi điều kiện được viết rõ trong prompt '
+               'của MỌI hình liên quan (không suy ra từ "plain phone", từ ảnh mẫu hay từ trí nhớ). Thiếu ở một prompt là LỆCH, kết luận SỬA, chưa tạo clip. '
+               'KHÔNG ÁP DỤNG chỉ cho điều kiện không thuộc prompt (lời đọc, chữ chèn khi dựng, việc giấy tờ), ghi lý do.', '']
+        md += ['- Điều kiện %d: %s' % (n, t.replace('|', '/')) for n, t in dk]
     io.open(os.path.join(topic, 'doi-chieu-truoc-bang.md'), 'w', encoding='utf-8', newline='').write('\n'.join(md) + '\n')
     print('đã ghi', os.path.join(topic, 'doi-chieu-truoc-bang.md'))
 

@@ -37,6 +37,9 @@ Chủ chốt 17/12/2026: đề tài nhạt thì viết hay mấy cũng khó. **�
 3. **Có hình không?** Mỗi loại cảnh lấy hình từ đâu (`QUY-TRINH.md` mục "Hình"): sản phẩm, sự kiện có thật cần hình chính
    thức; giao diện app cần ảnh trang trợ giúp hoặc mockup; còn lại là hình AI. Chủ không quay, không chụp gì: không tính đến
    hình chủ tự làm. Sản phẩm, sự kiện chính của đề tài mà không có hình chính thức nào thì BỎ.
+   Điều kiện về hình ghi trong `de-tai.md` sẽ được chép vào prompt (`video-ngan` 0c luật 5b), nên viết mỗi điều kiện thành một việc thấy được trên hình.
+   **Không đặt điều kiện cấm dáng máy thật** ("không dáng iPhone", "không Dynamic Island", "không tai thỏ", "không cụm camera của hãng"): chủ muốn hình chân thật (22/12/2026).
+   Chỉ cấm logo, dấu hiệu thương hiệu thật và chép giao diện ứng dụng thật (`video-ngan` 0c luật 8).
 4. **Ai đã làm rồi, mình khác ở đâu?** Tìm nhanh hai ba video cùng đề tài (Facebook, YouTube, TikTok tiếng Việt). Ghi mình khác ở
    góc kể, ở dữ kiện mới, hay ở việc người xem làm theo được. Không khác thì BỎ hoặc đổi góc.
 5. **Dạng gì, khớp số liệu trang không?** Mẹo làm được ngay (dạng được lưu nhiều nhất), giải thích vì sao, hay tin. Độ dài dự kiến
@@ -261,7 +264,7 @@ không dán bảng kỹ thuật.
   lời chào và câu chữ rõ do chính chủ đặt nên đã vào `check.py`: lời chào là HỎNG, từ chỉ trỏ là LƯU Ý.)
 - Không bịa số liệu trang, không lấy số từ trí nhớ: chỉ từ `references/so-lieu-trang.md` hoặc ảnh chủ gửi, kèm ngày.
 - Không viết kịch bản khi `de-tai.md` chưa ĐẠT.
-- Không chấp nhận hình AI giả làm sản phẩm, sự kiện, giao diện app có thật (chủ chốt 17/12/2026). Không chấp nhận hình là ảnh chụp trang web hay tài liệu toàn chữ (chủ chốt 18/12/2026); mỗi câu phải có hình minh họa đúng nội dung. Mỗi hình AI
+- Không chấp nhận hình AI giả làm sản phẩm, sự kiện, giao diện app có thật (chủ chốt 17/12/2026). Điện thoại AI có dáng như máy thật (tai thỏ, lỗ camera, Dynamic Island, cụm nhiều ống kính) mà không logo, không tên hãng, lời đọc không nói là máy hãng nào thì **không phải** giả làm sản phẩm: không bắt lỗi (chủ 22/12/2026, `video-ngan` 0c luật 8). Không chấp nhận hình là ảnh chụp trang web hay tài liệu toàn chữ (chủ chốt 18/12/2026); mỗi câu phải có hình minh họa đúng nội dung. Mỗi hình AI
   `check.py` liệt kê (LƯU Ý "có hình AI"), người duyệt xem từng hình và ghi vào `duyet.md`.
 - Không bao giờ đề nghị chủ quay hay chụp hình cho video.
 - Không chấp nhận hình hoặc clip Gemini còn logo ngôi sao ở góc dưới phải, hoặc bỏ logo bằng tô đè hay AI (chủ đặt 18/12/2026: chỉ cắt khung giữ x 0,07 đến 0,93, y 0 đến 0,86 rồi phóng lại 9:16; `video-ngan/references/dung-hinh.md` mục 4B). Người duyệt mở xem từng hình Gemini đã cắt, ghi vào mục hình của `duyet.md` (không sót logo, không mất nội dung chính); `check.py` chặn nếu credits.json thiếu `cat_logo`.

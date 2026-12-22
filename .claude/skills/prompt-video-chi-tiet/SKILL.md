@@ -25,7 +25,7 @@ Với MỖI câu đọc: viết ra (a) câu nói gì, (b) cảnh đó ngoài đ�
 - STYLE: phim người thật, máy quay full-frame, ống kính 35mm f/2.8, 24 fps, nhòe chuyển động tự nhiên, hạt phim mịn. Không 3D, CGI, hoạt hình.
 - TAY: đủ 5 ngón mỗi tay, móng tay rõ, nếp da ở khớp, cầm máy tự nhiên, cử động chậm.
 - DA, TÓC, VẢI: lỗ chân lông, sợi tóc rời, nếp vải len hoặc cotton. Không da nhựa.
-- ĐIỆN THOẠI: đúng dáng đời máy (số ống kính, vị trí cụm camera, khung, độ dày), không cong méo giữa các khung.
+- ĐIỆN THOẠI: đúng dáng đời máy (số ống kính, vị trí cụm camera, khung, độ dày), không cong méo giữa các khung. Máy như thật là được (tai thỏ, lỗ camera, Dynamic Island đều được); chỉ cấm logo và tên hãng trên máy (chủ 22/12/2026).
 - ÁNH SÁNG: một nguồn sáng rõ, bóng đổ mềm, phản chiếu kính và kim loại thật.
 - NHÂN VẬT: tả cùng một người cho mọi clip của một reel (tuổi, tóc, áo).
 
@@ -39,6 +39,7 @@ Logo thương hiệu thật, chữ giả, chữ Trung, ngón thừa hoặc thi�
 3. Thứ người xem phải thấy (ngón cái trên nút, viền sáng, mặt lưng máy) có được tả là "thấy rõ trong khung" không?
 4. Có đủ khối chi tiết giống thật và danh sách cấm không? Màn hình thiết bị (nếu có) có nội dung hợp câu, không tối, không trống?
 4b. Cảnh có cho thấy đúng thứ câu đọc nói không (đã qua `doi-chieu-truoc.md`)? Cả 10 giây của clip đã có chỗ dùng trong kế hoạch?
+4c. Mọi điều kiện về hình trong `de-tai.md` (mục "Điều kiện") liên quan cảnh này đã viết thành chữ trong prompt chưa? Thiếu một điều thì không bấm, kể cả khi tạo lại một clip (`video-ngan` 0c luật 5b, chủ 22/12/2026).
 5. Điện thoại có tả đúng đời máy kịch bản nói không (ví dụ iPhone 15 thường là 2 ống kính)?
 Lưu prompt cuối vào thư mục dự án trước khi tạo, để máy nào cũng đọc được.
 

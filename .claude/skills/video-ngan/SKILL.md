@@ -42,10 +42,19 @@ Khi có người thì đính ảnh tham chiếu và dùng bộ đồ riêng củ
 4. **Nhân vật chỉ khi cần** (mục 0b).
 5. **Duyệt kế hoạch trước khi tạo clip:** subagent riêng (không phải người viết) so TỪNG prompt với câu đọc của nó; cảnh nào không khớp thì KHÔNG được tạo clip. Kết quả ghi `doi-chieu-truoc.md` (`Mã kế hoạch:` = `python khop_hinh.py ../<ten> --ma-kh`, từng dòng ĐẠT/LỆCH, `Kết luận: ĐẠT|SỬA`).
    Bảng để duyệt do máy ghi: `python khop_hinh.py ../<ten> --ke-hoach` → `doi-chieu-truoc-bang.md` (mỗi câu: cảnh dự định, có nhân vật không, màn hình/chữ hiện gì; mỗi clip gốc dự định dùng mấy giây).
+   **5b. Điều kiện hình của `de-tai.md` phải viết thành chữ trong prompt** (chủ 22/12/2026, sau ba clip chống nước phải tạo lại: "nhớ prompt kĩ vào chứ không là sai, sai phải gen lại thì tốn kém"):
+   trước khi tạo BẤT KỲ clip hay ảnh AI nào (kể cả tạo lại một clip), mọi điều kiện về hình trong mục "Điều kiện" của `de-tai.md` phải được ghi rõ trong prompt của **từng** hình liên quan.
+   Không suy ra từ chữ chung như "plain phone", không trông vào ảnh mẫu hay trí nhớ. Thiếu ở một prompt thì **không tạo**: sửa prompt, duyệt kế hoạch lại.
+   `--ke-hoach` in danh sách các điều kiện này cuối `doi-chieu-truoc-bang.md`; người duyệt ghi mỗi điều kiện một dòng trong `doi-chieu-truoc.md`
+   mục `## Điều kiện hình của de-tai.md`: `- Điều kiện N: ĐẠT|LỆCH|KHÔNG ÁP DỤNG, khóa prompt đã ghi hoặc lý do`. `check.py` (KẾ HOẠCH HÌNH) chặn khi còn clip chưa tạo mà thiếu dòng hoặc có LỆCH.
 6. **Duyệt sau khi dựng:** subagent riêng xem khung giữa từng hình (`khop_hinh.py`), câu nào hình không khớp thì reel không qua. Kết quả `khop-hinh.md` (mục 5, bước kiểm khớp hình–lời). `check.py` chặn.
 7. **Hai bảng, để AI duyệt, không bắt chủ đọc:** (a) TRƯỚC khi tạo clip: bảng kế hoạch từng câu (lời đọc, cảnh dự định và tóm tắt prompt, có nhân vật không, màn hình hiện gì), qua duyệt của luật 5, lưu `doi-chieu-truoc.md` trong thư mục reel;
    (b) SAU khi dựng: bảng cuối (lời, clip, giây dùng, khớp hay không, mỗi clip dùng bao nhiêu giây), AI duyệt, lưu `khop-hinh.md`. **Chủ chỉ nhận reel đã xong, kèm một dòng nói câu nào còn chưa khớp (nếu có).**
 8. **Chỉ cấm logo thương hiệu thật.** Bỏ luật cấm giao diện màn hình (luật cũ "không giao diện ứng dụng, màn hình chỉ tối hoặc ánh mờ" sinh ra laptop, điện thoại đen trống).
+   **Điện thoại, máy tính AI được có dáng như máy thật ngoài đời** (chủ 22/12/2026: "tôi đang mong muốn như thật ạ, cứ chân thật là được"): tai thỏ, lỗ camera, Dynamic Island,
+   cụm nhiều ống kính, viền phẳng đều được. Người duyệt đề tài, kế hoạch hình và hình sau dựng **không bắt lỗi dáng máy**, không đặt điều kiện "không dáng iPhone/Galaxy",
+   và người viết không ép prompt kiểu "chỉ quay mặt lưng trơn, màn hình chỉ có mảng màu nhòe" để né dáng máy. **Vẫn cấm:** logo và dấu hiệu thương hiệu thật (chữ tên hãng, biểu tượng hãng trên máy),
+   chép giao diện của một ứng dụng thật (ví dụ cột nút và thanh dưới của TikTok), và lời đọc hay chữ trên hình nói máy AI là máy của hãng nào.
 9. **Không bỏ phí video AI** (chủ 21/12/2026: "gen ra không bỏ phí đoạn nào; giai đoạn gen thì tính toán hết rồi mới gen, sau khi gen xong thì dùng"):
    - Trước khi tạo clip mới, dùng hết mọi giây dùng được của clip đã có. Clip mới chỉ tạo sau khi bảng kế hoạch qua duyệt.
    - Với mỗi clip dự định tạo (Gemini 10 giây), ghi trong kế hoạch: nó phủ những câu nào, giây nào (0 đến 10), sao cho **cả 10 giây đều có chỗ dùng** (đồ họa phủ dùng clip làm nền cũng tính). Bảng duyệt kế hoạch trượt clip nào dự định dùng dưới 10 giây. Tạo xong thì dùng đúng như kế hoạch.
@@ -117,9 +126,10 @@ cho tới khi đạt, mà không dừng chờ chủ**, bằng một **subagent d
    tệp nào khác**; trả về danh sách lỗi theo thứ tự nặng nhẹ và kết luận ĐẠT hoặc SỬA."
 3. Kết luận SỬA: người viết sửa **đúng các lỗi nêu**, chạy lại `check.py`, giao **một subagent mới** (không tái dùng) duyệt lại. **Tối đa 3 vòng.** Vòng 3 vẫn SỬA thì
    **dừng và báo chủ** kèm danh sách lỗi còn lại (đây là điểm chủ phải quyết).
-3b. **Duyệt kế hoạch hình trước khi tạo clip** (mục 0c luật 5, 7a): `khop_hinh.py --ke-hoach` rồi một subagent riêng (`general-purpose`, sonnet) so từng prompt với câu đọc và ghi `doi-chieu-truoc.md`; `SỬA` thì sửa kế hoạch, chưa tạo clip.
+3b. **Duyệt kế hoạch hình trước khi tạo clip** (mục 0c luật 5, 5b, 7a): `khop_hinh.py --ke-hoach` rồi một subagent riêng (`general-purpose`, sonnet) so từng prompt với câu đọc, kiểm từng điều kiện hình của `de-tai.md` có trong prompt, và ghi `doi-chieu-truoc.md`; `SỬA` thì sửa kế hoạch, chưa tạo clip.
 4. Hình: sau khi cắt logo và xếp khe (mục 5 và `dung-hinh.md` mục 4C), giao một subagent duyệt hình riêng: xem bảng ảnh `assets/_sheet.jpg`, khung đầu/giữa/cuối từng clip,
    khung quanh mỗi chỗ nối, đối chiếu cột "Hình chứng minh" của `research.md`; kiểm logo, nhân vật cùng một người, vật không nhãn, không chữ đọc được, tay đủ ngón.
+   Không bắt lỗi dáng điện thoại giống máy thật (tai thỏ, Dynamic Island, cụm camera): mục 0c luật 8.
 5. **Người viết không bao giờ tự ghi hay sửa `duyet.md`** và không tự viết "Người duyệt". Subagent là phiên khác người viết (không có bối cảnh của người viết), nên `run.py`
    vẫn thấy đủ: mã khớp, ĐẠT, người duyệt "Claude mây". Máy kiểm của engine (`check.py`, `fbcheck.py`, `kiem_chuyen_dong.py`) **không bị bỏ**, chỉ chạy trước và chạy lại sau.
 6. Hạn chế nói thẳng: subagent cùng họ mô hình với người viết nên có thể cùng điểm mù; **không nghe được giọng** và chỉ xem được vài khung. Vì vậy chủ vẫn xem bản cuối.
