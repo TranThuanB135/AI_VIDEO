@@ -1,0 +1,176 @@
+{
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. mk_* là sơ đồ chống rung và điện thoại VẼ LẠI (doc/canh/chong_rung.py), phong cảnh là hình vẽ; st_* là clip người/vật thật tải từ Pixabay (Keys/pixabay.txt). Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_chay_quay là giây 0: phải thấy rõ người thật đang chạy và cầm điện thoại.",
+ "muc": [
+  {
+   "key": "st_chay_quay",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman jogging smartphone",
+    "man jogging park"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: người thật vừa chạy vừa cầm điện thoại quay (cut nguoi=True)",
+   "tranh": "logo hãng điện thoại to; chữ nước ngoài to; cảnh dàn dựng lố"
+  },
+  {
+   "key": "mk_man_hinh_im",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_man_hinh_im",
+   "giay": 1.5,
+   "can": "Câu 1: điện thoại rung mạnh, phong cảnh trên màn hình đứng im"
+  },
+  {
+   "key": "st_ong_kinh_macro",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman jogging smartphone",
+    "man jogging park"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: cận cảnh cụm camera điện thoại",
+   "tranh": "logo hãng điện thoại to; chữ nước ngoài to; cảnh dàn dựng lố"
+  },
+  {
+   "key": "mk_con_quay",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_con_quay",
+   "giay": 2.1,
+   "can": "Câu 2: con chip đo chuyển động ba trục, đồ thị rung"
+  },
+  {
+   "key": "st_tay_lia",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman jogging smartphone",
+    "man jogging park"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: tay người thật cầm điện thoại lia sang ngang",
+   "tranh": "logo hãng điện thoại to; chữ nước ngoài to; cảnh dàn dựng lố"
+  },
+  {
+   "key": "mk_ong_kinh_dich",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_ong_kinh_dich",
+   "giay": 2.4,
+   "can": "Câu 3: sơ đồ tay lệch một chiều, ống kính dịch chiều ngược lại"
+  },
+  {
+   "key": "mk_xu_ly",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_xu_ly",
+   "giay": 2.7,
+   "can": "Câu 4: khung hình lệch bay qua chip \"Phần mềm\", ra thẳng hàng"
+  },
+  {
+   "key": "st_di_bo_quay",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "person walking filming street smartphone",
+    "vlogger walking with phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: người thật vừa đi vừa quay điện thoại",
+   "tranh": "logo hãng điện thoại to; chữ nước ngoài to; cảnh dàn dựng lố"
+  },
+  {
+   "key": "mk_cam_bien_rong",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_cam_bien_rong",
+   "giay": 3.0,
+   "can": "Câu 5: cả cảm biến chụp rộng, khung vàng \"Khung bạn thấy\" nhỏ hơn"
+  },
+  {
+   "key": "mk_cat_mep",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_cat_mep",
+   "giay": 3.0,
+   "can": "Câu 6: cảnh rung trong cảm biến, khung vàng đứng yên, mép bị che tối"
+  },
+  {
+   "key": "st_xe_dap_quay",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone camera",
+    "mobile phone camera close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: người thật quay khi đang chạy xe đạp hoặc di chuyển nhanh",
+   "tranh": "logo hãng điện thoại to; chữ nước ngoài to; cảnh dàn dựng lố"
+  },
+  {
+   "key": "mk_goc_hep",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_goc_hep",
+   "giay": 1.8,
+   "can": "Câu 7: bật công tắc Chống rung, khung xem trước hẹp lại"
+  },
+  {
+   "key": "st_quay_nhom",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone camera",
+    "mobile phone camera close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7: nhóm người thật được quay bằng điện thoại",
+   "tranh": "logo hãng điện thoại to; chữ nước ngoài to; cảnh dàn dựng lố"
+  },
+  {
+   "key": "st_chay_cuoi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "running selfie video",
+    "jogging smartphone",
+    "runner phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: lại là người thật chạy cầm điện thoại, gần giống hình đầu",
+   "tranh": "logo hãng điện thoại to; chữ nước ngoài to; cảnh dàn dựng lố"
+  },
+  {
+   "key": "mk_phan_bi_cat",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_phan_bi_cat",
+   "giay": 2.4,
+   "can": "Câu 8: phần mép ngoài khung hiện mờ rồi tối, nhãn \"Phần bạn không thấy\""
+  },
+  {
+   "key": "mk_hoi_chong_rung",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "cr_hoi_chong_rung",
+   "giay": 2.7,
+   "can": "Thẻ cuối: biểu tượng camera với khung vàng"
+  }
+ ]
+}

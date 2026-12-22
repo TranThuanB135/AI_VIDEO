@@ -13,6 +13,7 @@ import asyncio
 import glob
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -28,9 +29,13 @@ SR = 44100
 
 
 def ff(name):
-    hits = glob.glob(os.path.expandvars(
-        r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
-    return hits[0] if hits else name
+    """FFmpeg cài qua winget trên Windows nằm ngoài PATH; Linux/macOS thì lấy trong PATH."""
+    if os.name == 'nt':
+        hits = glob.glob(os.path.expandvars(
+            r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
+        if hits:
+            return hits[0]
+    return shutil.which(name) or name
 
 
 FFMPEG, FFPROBE = ff('ffmpeg'), ff('ffprobe')
@@ -157,6 +162,11 @@ def whoosh(vol=0.06):
 CARDS = ('chapter', 'title', 'outro')
 
 
+def _giong(conf, item):
+    """Thiết lập giọng của một mục: thêm cảm xúc nếu mục có shot(cam=...) (17/12/2026)."""
+    return dict(conf, tts_emotion=item.get('cam') or '')
+
+
 def main(topic, work):
     sys.stdout.reconfigure(encoding='utf-8')
     S, MEDIA, CONF = docfilm.load(topic)
@@ -164,7 +174,7 @@ def main(topic, work):
     items, t = [], 0.0
     paid = tts_11max.is_11max(CONF['voice'])
     if paid:
-        tts_11max.preflight([s['say'] for s in S], CONF, topic)
+        tts_11max.preflight([s['say'] for s in S], CONF, topic, [_giong(CONF, s) for s in S])
     to_display = tts_11max.map_display if paid else map_display
     for i, s in enumerate(S):
         mp3 = os.path.join(work, 'vo_%02d.mp3' % i)
@@ -173,7 +183,7 @@ def main(topic, work):
             # Không tin bộ nhớ theo số thứ tự: bộ nhớ của 11max tính theo chữ + thiết lập.
             if os.path.exists(cache):
                 os.remove(cache)       # để lần sau đổi về edge-tts không dùng nhầm bản 11max
-            words = tts_11max.synth(s['say'], mp3, CONF, topic)
+            words = tts_11max.synth(s['say'], mp3, _giong(CONF, s), topic)
         elif os.path.exists(cache) and os.path.exists(mp3):
             words = [tuple(w) for w in json.load(open(cache, encoding='utf-8'))]
         else:
@@ -206,14 +216,19 @@ def main(topic, work):
     cf = os.path.join(docfilm.assets_dir(topic), 'credits.json')
     if os.path.exists(cf):
         for k, v in json.load(open(cf, encoding='utf-8')).items():
-            creds[k] = dict(short='%s · %s · Wikimedia Commons' % (v['title'].replace('File:', ''), v['lic']), **v)
+            # Ảnh AI (tao_hinh.py, hinh_ai.py) tự ghi dòng nguồn riêng ('short'); còn lại ghi tên file + giấy phép + nguồn.
+            src = v.get('src') or 'Wikimedia Commons'          # Pexels, Pixabay, AI...
+            name = (v.get('title') or k).replace('File:', '')
+            creds[k] = dict(v, short=v.get('short') or '%s · %s · %s' % (name, v.get('lic', ''), src))
 
     json.dump(dict(total=round(total, 3), items=items),
               open(os.path.join(work, 'timeline.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     cfg = dict(credits=creds, era=list(CONF['era']), marks=CONF['marks'],
                slug=CONF['slug'] or os.path.basename(os.path.abspath(topic).rstrip('/').rstrip('\\')),
                brand=CONF['brand'], site=CONF['site'], logo=CONF['logo'],
-               cta=CONF['cta'], follow=CONF['follow'], fps=CONF['fps'], kind=CONF['kind'])
+               cta=CONF['cta'], follow=CONF['follow'], fps=CONF['fps'], kind=CONF['kind'],
+               the_cuoi=bool(CONF['the_cuoi']) and CONF['kind'] == 'short', the_cuoi_chu=CONF['the_cuoi_chu'],
+               the_cuoi_giay=CONF['the_cuoi_giay'])
     if paid:
         cfg['holdcap'] = True      # 11max ngắt câu dài: giữ dòng phụ đề vừa đọc trong khoảng nghỉ
     json.dump(cfg, open(os.path.join(work, 'cfg.json'), 'w', encoding='utf-8'), ensure_ascii=False)
@@ -232,6 +247,28 @@ def main(topic, work):
         buf[a:end] += arr[:end - a]
 
     wh = whoosh()
+    am = np.zeros(n, dtype=np.float32)       # âm thanh tự tạo chèn vào lời (conf am_thanh), không bị nhạc nền làm nhỏ
+    for spec in CONF.get('am_thanh') or []:
+        wav = load_mono(os.path.join(docfilm.assets_dir(topic), 'am_thanh', spec['tep']))
+        for it in items:
+            if not it.get('beats') or not it.get('words'):
+                continue
+            ws, at = it['words'], None
+            if spec.get('tu'):
+                at = next((a for a, _, w in ws if w == spec['tu']), None)
+            elif spec.get('sau_cau'):
+                dem = 0
+                for a, e, w in ws:
+                    if w[-1] in '.?!':
+                        dem += 1
+                        if dem == spec['sau_cau']:
+                            at = e
+                            break
+            if at is not None:
+                put(am, wav * float(spec.get('vol', 1.0)), it['start'] + it['vo_start'] + at + float(spec.get('tre', 0.0)))
+                break
+        else:
+            print('CẢNH BÁO: không tìm được chỗ chèn âm thanh %s' % spec['tep'])
     for it in items:
         if it.get('beats'):
             head = True
@@ -262,7 +299,7 @@ def main(topic, work):
     hi = np.minimum(np.arange(n) + k // 2, n)
     duck = ((cs[hi] - cs[lo]) / np.maximum(hi - lo, 1)).astype(np.float32)
 
-    mix = vo + sfx + mus * duck
+    mix = vo + sfx + am + mus * duck
     mix *= 0.88 / (np.max(np.abs(mix)) + 1e-6)
     pcm = (np.clip(mix, -1, 1) * 32767).astype(np.int16)
     with wave.open(os.path.join(work, 'audio_mix.wav'), 'wb') as w:

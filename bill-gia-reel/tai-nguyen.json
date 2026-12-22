@@ -1,0 +1,192 @@
+{
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. mk_* là ứng dụng ngân hàng VẼ LẠI kiểu chung (mockup.py), không logo/tên ngân hàng thật; st_* là clip người/vật thật tải từ Pixabay (Keys/pixabay.txt). Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_gio_dien_thoai là giây 0 của reel: phải thấy rõ tay người thật.",
+ "muc": [
+  {
+   "key": "st_gio_dien_thoai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand showing phone screen",
+    "person holding smartphone screen"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: tay người thật giơ điện thoại, màn hình quay về phía người xem như đang đưa cho người bán xem (cut nguoi=True)",
+   "tranh": "màn hình có chữ nước ngoài to hoặc logo ngân hàng thật; cảnh không thấy tay"
+  },
+  {
+   "key": "mk_bill_gia",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "bill_gia",
+   "giay": 2.2,
+   "can": "Câu 1: màn hình \"Chuyển tiền thành công\" (ngân hàng vẽ lại kiểu chung) giơ sát mắt"
+  },
+  {
+   "key": "st_dua_hang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "packing parcel hands",
+    "vendor selling hands market"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1: tay người đưa túi hàng qua quầy"
+  },
+  {
+   "key": "mk_soi_logo",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "soi_logo",
+   "giay": 2.1,
+   "can": "Câu 2: kính lúp lướt từ logo xuống mã giao dịch"
+  },
+  {
+   "key": "mk_soi_gio",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "soi_gio",
+   "giay": 1.5,
+   "can": "Câu 2: kính lúp dừng ở dòng giờ chuyển"
+  },
+  {
+   "key": "st_khach_di",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman walking shopping bags",
+    "people walking away market"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: người thật đi khuất khỏi cửa hàng/quầy"
+  },
+  {
+   "key": "mk_mo_app",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "mo_app",
+   "giay": 2.4,
+   "can": "Câu 3: chạm biểu tượng ngân hàng, ứng dụng mở ra"
+  },
+  {
+   "key": "mk_so_du_cu",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "so_du_cu",
+   "giay": 2.1,
+   "can": "Câu 4: kéo làm mới, số dư y như cũ, \"Không có giao dịch mới\""
+  },
+  {
+   "key": "st_cho",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "asian market vendor",
+    "vietnam market stall"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: người bán ở một sạp chợ (chợ Á Đông, không cần đúng Hưng Yên)",
+   "tranh": "chợ phương Tây; cảnh có chữ nước ngoài to"
+  },
+  {
+   "key": "st_dem_tien",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "counting money cash hands",
+    "banknotes counting hands"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: tay đếm một xấp tiền mặt",
+   "tranh": "tiền giả đạo cụ; ngoại tệ nổi bật nếu có lựa chọn khác"
+  },
+  {
+   "key": "st_go_phim_toi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hacker typing dark",
+    "typing keyboard dark"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: tay gõ bàn phím trong phòng tối (ý \"không cần hack\")"
+  },
+  {
+   "key": "mk_sua_anh",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "sua_anh",
+   "giay": 2.7,
+   "can": "Câu 7: trình sửa ảnh, tên người nhận trên biên lai bị xóa và gõ lại"
+  },
+  {
+   "key": "mk_bill_ra_lo",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "bill_ra_lo",
+   "giay": 2.3,
+   "can": "Câu 7: biên lai bong ra, bên dưới chỉ là thư viện ảnh với tệp .jpg"
+  },
+  {
+   "key": "mk_thong_bao_that",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "thong_bao_that",
+   "giay": 3.0,
+   "can": "Câu 8: thông báo tiền vào trượt xuống trên chính điện thoại của người bán"
+  },
+  {
+   "key": "st_nhin_dien_thoai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman looking at smartphone smiling",
+    "woman checking phone shop"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: người thật nhìn điện thoại của mình, yên tâm"
+  },
+  {
+   "key": "st_khach_ra_cua",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man walking out door",
+    "person leaving through door"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 9: người thật bước ra khỏi cửa, đi mất"
+  },
+  {
+   "key": "mk_bill_cuoi",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "bill_cuoi",
+   "giay": 1.8,
+   "can": "Câu 9: lại tấm biên lai đầu video, có nhãn \"ẢNH\" (hình cuối gần giống hình đầu)"
+  },
+  {
+   "key": "mk_hoi_kiem_tien",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "hoi_kiem_tien",
+   "giay": 2.6,
+   "can": "Thẻ cuối: chuông thông báo rung, vòng sáng tỏa ra"
+  }
+ ]
+}

@@ -27,8 +27,23 @@ cấu trúc thư mục chung.
 | Redmi Note 15 — v2, 6 chương | [story/out/redmi-note-15-cau-chuyen-v2-6-chuong_20261201/](story/out/redmi-note-15-cau-chuyen-v2-6-chuong_20261201/) | `story/` *(cũ)* | — | Bản thử nghiệm, đã dựng | nt |
 | Redmi Note 15 — v3, 5 chương | [story/out/redmi-note-15-v3-5chuong_20261204/](story/out/redmi-note-15-v3-5chuong_20261204/) | `story/` *(cũ)* | — | Bản thử nghiệm, đã dựng | nt |
 
-**Cách giao video:** mỗi video một thư mục `story/out/<tên>_<yyyymmdd>/` gồm video dọc, `.srt` và
-`title.txt` (dán thẳng khi đăng). Bản cũ và bản không dùng nằm ở `story/out/_cu/`.
+**Cách giao video (từ 13/12/2026):** mỗi lần dựng xong một thư mục `output/<chu-de>-<yyyymmdd>/`
+(ví dụ `output/an-danh-reel-20261213/`) gồm video dọc, `.srt`, `title.txt` (dán thẳng khi đăng) và `info.txt`.
+Dựng lại trong ngày ra `-2`, `-3`. Đăng xong thì đổi tên thêm `-done`. Các video trong bảng trên giao trước
+ngày đó nên vẫn nằm ở `story/out/`; bản cũ và bản không dùng ở `story/out/_cu/`.
+
+## Số liệu 48 giờ sau khi đăng
+
+Ghi **48 giờ sau khi đăng** từ Meta Business Suite → Nội dung → mở từng bài. Lô sau giữ kiểu móc câu
+của **2 reel tốt nhất** lô trước (xem `.claude/skills/video-ngan/SKILL.md` mục 8). Số đã đọc đến nay của 20 bài (đọc 16/12/2026) nằm ở
+`.claude/skills/duyet-kich-ban/references/so-lieu-trang.md`; bảng dưới ghi các bài đăng từ nay.
+
+| Video | Ngày đăng | Kiểu móc câu | Xem 3 giây / tiếp cận | Xem TB (giây) | % xem hết | Lưu | Chia sẻ | Ghi chú |
+|---|---|---|---|---|---|---|---|---|
+| *(chưa có reel nào đăng)* | | | | | | | | |
+
+Kiểu móc câu: **hỏi** (câu hỏi về thứ người xem đang có) · **trái niềm tin** (điều ngược với điều họ tin) ·
+**con số** (một con số bất ngờ).
 
 ## Rào cản chung — phải giải quyết trước khi đăng công khai bất kỳ video nào
 

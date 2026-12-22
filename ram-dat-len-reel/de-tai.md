@@ -1,0 +1,72 @@
+# Đề tài: Vì sao bộ nhớ trong laptop, điện thoại đắt lên, và IDC dự báo bao giờ mới ổn định (viết 21/12/2026)
+
+Nguồn đã đọc cho đề tài này: `nghien-cuu/ram-nguon-goc-20261221.md` (mục 2 và mục 6). Mọi số trong tệp này lấy từ đó; phiên viết kịch bản phải tự mở lại từng URL trước khi chép vào `research.md` (luật 11).
+
+Câu hỏi của người xem: "Sao thanh RAM, laptop, điện thoại dạo này đắt lên vậy, bao giờ mới rẻ lại?" (`hook_q`; chưa là câu 1, câu 1 còn phải bắt đầu bằng "Chào các bạn, ...")
+
+`topic_why` (đề xuất): `tin` = IDC công bố dự báo ngày 02/12/2026 và GearVN niêm yết giá ngày 14/12/2026; `vn` = giá linh kiện, laptop, điện thoại đang bán ở Việt Nam. Không có `sai`.
+
+1. **Quan tâm:** người xem trang đa số từ 35 tuổi trở lên, chưa theo dõi trang (`so-lieu-trang.md`), hay mua laptop, điện thoại cho nhà dịp Tết. Họ gặp chuyện này ngay ở bảng giá cửa hàng: một thanh DDR5 16 GB đang niêm yết khoảng 5,5 đến 6,5 triệu đồng (GearVN, 14/12/2026, một cửa hàng một ngày, không có giá cũ để so). Hiểu đề tài không cần biết trước gì: chip nhớ là món rất ít người nghĩ tới trong điện thoại, và câu hỏi "vì sao đắt" ai cũng hiểu.
+
+2. **Câu bất ngờ (một câu, có nguồn):** cùng một tấm wafer, làm bộ nhớ cho chip AI thì điện thoại và laptop mất phần. IDC gọi đó là "a zero-sum game": "every wafer allocated to an HBM stack for an Nvidia GPU is a wafer denied to the LPDDR5X module of a mid-range smartphone or the SSD of a consumer laptop" (IDC, 18/12/2025). Hình ảnh so sánh xuyên bài: **một tấm wafer, hai người cùng muốn**. Đỡ thêm: hợp đồng nhiều năm và đơn hàng AI đã giữ chỗ khoảng một nửa công suất DRAM và NAND (IDC, 02/12/2026). Chỗ bất ngờ nên rơi ở giây 8 đến 12 (`so-lieu-trang.md` bộ B).
+
+3. **Hình.**
+   - **3 giây đầu (kế hoạch, chưa có hình thật):** điều câu 1 nói là giá thanh RAM và laptop, nên giây 0 phải cho thấy chính vật đó, sáng, đang chuyển động (hai bài giữ tốt nhất của trang, 44% qua 3 giây, mở bằng vật thật hoặc cảnh thật đúng đề tài). Hai phương án: (a) clip kho Pixabay/Pexels có thanh RAM hoặc bo mạch, chưa tìm; (b) clip AI cảnh chung, 3 giây, tay lắp một thanh RAM không nhãn vào khe trên bo mạch. Mục (b) phải ghi `tim_co_san` và theo mẫu prompt sáu ý của `quy-dinh-ai-hinh-video.md`, ảnh chụp thật, không 3D, không logo, không chữ. Chữ to đầu (tối đa 4 tiếng) chưa chốt.
+   - **Hình có sẵn đã tìm (21/12, một lượt tìm):** trên Commons chưa thấy ảnh thanh RAM phạm vi công cộng hay CC0. Ảnh DDR5 của Smial dùng giấy phép Free Art License (copyleft, bắt ghi tác giả và chia sẻ giống nhau): **không dùng**, theo luật không dùng giấy phép bắt ghi tên kiểu BY-SA. Ảnh Micron DDR5 RDIMM trên Commons chưa xem giấy phép. Sơ đồ so sánh DDR là phạm vi công cộng nhưng là sơ đồ, không dùng làm hình chính. Ảnh WordPress.org (CC0) chưa thấy ảnh RAM. **Chưa chạy `tai_nguyen.py --du-hinh`.**
+   - **Hình còn lại (kế hoạch, cảnh chung):** clip AI người đứng trước kệ linh kiện (không chữ đọc được), tay cầm điện thoại, dãy tủ máy chủ, tay cầm thanh RAM trong hộp trơn; clip kho khi hợp, tối đa một phần ba. Không dùng ảnh chụp trang báo hay báo cáo làm hình. Không hình vẽ bằng code quá 1 đến 2 cảnh. Không nhãn "minh họa" (luật 19/12/2026).
+   - **Kế hoạch hình và prompt đã soạn (21/12/2026, chưa tạo):** `ram-dat-len-reel/tai-nguyen.json` (6 câu, 20 khóa) và `gemini-prompts.md` (4 video Gemini Pro 10 giây; chủ nói "Dùng Gemini trước", không dùng Flow). Hai video không người (wafer, phòng máy chủ) có thể thay bằng clip kho nếu `tai_nguyen.py --xem` tìm được; `tim_co_san` đang ghi CHƯA TÌM. Lệnh `--du-hinh` báo "ĐỦ HÌNH" chỉ có nghĩa kế hoạch đủ, chưa có hình nào được tạo.
+   - **Credit hình (sửa 21/12/2026 theo phiên duyệt):** Flow không dùng, 0 credit Flow; hình tạo bằng Gemini Pro (4 video 10 giây, đã tải 5 file về `assets/gemini/`, không tốn credit trang). Dòng cũ "45 credit Flow" đã bỏ.
+   - **Giọng:** khoảng 40 giây phim tốn khoảng 620 credit 11max (15,5 credit mỗi giây); số chính xác chỉ tính được sau khi chốt lời đọc.
+   - **Nhãn Facebook:** video có hình AI giống ảnh thật thì bật "Thông tin về AI" khi đăng.
+
+4. **Đã có ai làm:**
+   - Bài chữ tiếng Việt, đã thấy qua kết quả tìm (một phần đã đọc): CafeF 09/12/2026 "Hoá đơn của cơn khát chip nhớ" (đã đọc, bản gốc Đời sống & Pháp luật 08/12/2026, không dẫn nguồn); Tuổi Trẻ 21/11/2025; VietnamNet; Phúc Anh; FPT Shop; ZNews; Lao Động ("RAMageddon"); Thế Giới Di Động "khủng hoảng thiếu RAM sắp kết thúc" (chỉ thấy tiêu đề và một dòng tóm tắt nói dự báo dư cung vào 2029, **chưa đọc**, lệch với IDC nên là chỗ phải kiểm). Tiếng Anh: NPR 28/12/2025, Axios 16/12/2025 (chưa đọc).
+   - **Video Facebook, YouTube, TikTok tiếng Việt: chưa kiểm được.** Hai lượt tìm không ra video nào; công cụ tìm không vào được ba nền tảng này. Người duyệt hoặc chủ cần tìm hai ba video và điền vào mục này.
+   - **Mình khác ở:** (a) một hình ảnh so sánh có nguồn gốc IDC (một tấm wafer, hai bên cùng muốn) thay vì liệt kê giá; (b) mốc nửa cuối 2028 kèm điều kiện "chừng nào nguồn cung còn căng" và nói rõ là dự báo của một hãng; (c) bỏ các số báo Việt không dẫn nguồn (1,7 lên 5,4 triệu, "gấp ba", "ba hãng làm gần hết").
+
+5. **Dạng và độ dài:** giải thích có tin, theo `so-lieu-trang.md` bộ B nên 35 đến 45 giây, không quá 60. Dự kiến 6 câu cộng câu kết, khoảng 40 giây. Kết `chot` (nhắc kết luận: dự báo, chưa ổn định trước nửa cuối 2028, còn tăng giá). **Không khuyên "nên mua ngay" hay "nên chờ"** vì không nguồn nào nói vậy; không hỏi mở, không xin bình luận. Tối đa 2 con số trong cả video, lời đọc không chữ số. So số trang (đọc 16/12/2026, 5 ngày trước): cỡ mẫu mỗi reel nhỏ, chỉ dùng để thấy xu hướng.
+
+**Tiêu đề tạm** (skill `tieu-de`, chưa chốt, sau khi có script mới chọn; mọi tiêu đề phải kèm chữ dự báo ở `title.txt`):
+
+| | Kiểu | Tiêu đề | Căn cứ |
+|---|---|---|---|
+| A | Sự việc | Giá điện thoại trung bình toàn cầu dự báo tăng 28,7% năm 2026, năm 2027 tăng thêm 16,5% | IDC 02/12/2026: ASP điện thoại toàn cầu |
+| B | Cơ chế | Khoảng một nửa công suất bộ nhớ đã bị hợp đồng nhiều năm và đơn hàng AI giữ chỗ trước | IDC 02/12/2026 |
+| C | Cần biết | Giá bộ nhớ chưa thể ổn định trước nửa cuối năm 2028, điện thoại và laptop còn đắt | IDC 02/12/2026 |
+
+Khuyến nghị C. Nêu rõ: chưa có `script.py` nên tiêu đề chưa được chốt, và không tự ghi `title.txt`.
+
+## Điều chưa chắc, người duyệt cần xem
+
+- Mọi trang nguồn do phiên con đọc, chưa tự mở; số IDC chưa thấy tận mắt ở phiên duyệt.
+- IDC là một hãng nghiên cứu và đã đổi dự báo nhiều lần (tháng 2 nói ổn định giữa 2027; tháng 12 nói nửa cuối 2028). Thế Giới Di Động nói 2029 dư cung. Lời đọc không được nói như chắc chắn.
+- Giá giao ngay chip đang nhích xuống (TrendForce 09/12 và 16/12, DDR4 giảm 1,36% một tuần) vì nhu cầu tiêu dùng yếu. Điều đó **không** có nghĩa giá bán lẻ giảm (hai bài không nói về giá bán lẻ), và cũng không mâu thuẫn dự báo của IDC. Cú lật "chip rẻ mà RAM chưa rẻ" **bỏ**, vì chưa có nguồn.
+- Giá ở Việt Nam chỉ có một điểm đo (GearVN 14/12); không có giá cũ hơn, nên không nói "tăng bao nhiêu".
+- Chưa kiểm video cùng đề tài; chưa có hình thật nào.
+
+## Duyệt đề tài (phiên duyệt riêng, khác phiên viết; 21/12/2026)
+
+Đã làm riêng ở phiên duyệt: tự mở ba trang nguồn (không dựa báo cáo của phiên con), tìm thêm bài và video cùng đề tài, đọc `prompt Gemini` và `tai-nguyen.json` ở mức soát luật. Chưa có `kich-ban.md`, `script.py`, `research.md`: **chưa duyệt kịch bản**.
+
+**Nguồn đã tự mở (đúng nguyên văn, T sau khi phiên viết mở lại để chép vào `research.md`):**
+- IDC 02/12/2026 (trang đề "Devices December 2, 2026"), có đủ: "multiyear supply agreements and locked-in AI orders now take about half of available capacity"; "We do not expect prices to stabilise while supply remains tight, which means not before the second half of 2028 at the earliest"; "IDC forecasts the worldwide average selling price (ASP) will rise 28.7% in 2026 to $586 and another 16.5% in 2027 to $682". Lưu ý phạm vi: câu "một nửa" đứng ngay sau câu nói về DRAM và NAND nhưng tự nó chỉ nói "available capacity" (bản tóm tắt đầu trang: "memory crisis"). Lời đọc nói "công suất bộ nhớ", **không** nói "một nửa RAM" hay "một nửa công suất DRAM và NAND" như mục 2 ở trên.
+- IDC 18/12/2025, "Global Memory Shortage Crisis..." (https://www.idc.com/?p=106609): câu nguyên vẹn "This is a zero-sum game: every wafer allocated to an HBM stack for an Nvidia GPU is a wafer denied to the LPDDR5X module of a mid-range smartphone or the SSD of a consumer laptop." Đỡ được câu bất ngờ và hình ảnh "một tấm wafer, hai bên cùng muốn". Cũng có câu "major memory makers have shifted production toward memory used in AI data centers".
+- GearVN 14/12/2026: "5,5–6,5 triệu cho thanh DDR5 16GB ... (giá GearVN ngày 14/12)". **Sửa lại mục "Điều chưa chắc": trang không phải không có giá cũ.** Trang ghi từ 25/11 đến 14/12 thanh SSTC DDR4 16GB và kit Corsair 32GB DDR5 "giữ nguyên giá niêm yết"; chỉ một thanh Corsair 16GB DDR5 6000 (đang hết hàng) tăng khoảng 7 lên khoảng 7,5 triệu (từ 06/12 đến 12/12). Một mẫu hết hàng không đủ để nói "giá RAM ở Việt Nam đang tăng"; trong ba tuần gần nhất trang này còn cho thấy nhiều món đứng yên. GearVN là cửa hàng bán linh kiện, chỉ dùng như "giá niêm yết một cửa hàng một ngày", đúng như đề tài đã ghi.
+
+**Năm câu hỏi của mục 0:**
+1. **Quan tâm: đạt.** Câu hỏi của người xem rõ, gặp ở bảng giá và máy mới. Hai điểm yếu nói thẳng: (a) "người xem hay mua laptop, điện thoại cho nhà dịp Tết" là giả định của người viết, `so-lieu-trang.md` chỉ cho biết tuổi, không cho biết mùa mua; kịch bản **không nói** điều này như sự thật. (b) `tin` là IDC 02/12 (19 ngày trước), `vn` là GearVN 14/12 (7 ngày); không phải tin trong tuần nhưng còn mới, tin Việt Nam về giá linh kiện vẫn đang chạy (CafeF 09/12, GearVN 14/12). Đủ để qua, không nên nói "vừa công bố".
+2. **Câu bất ngờ: đạt, có nguồn.** Câu wafer của IDC (trên) là một câu khựng lại thật: không phải "AI cần chip", mà "tấm wafer làm cho GPU là tấm điện thoại và laptop không có". Rủi ro: ý "AI nuốt chip nhớ nên giá tăng" đã có trong gần như mọi bài báo Việt (Tuổi Trẻ 21/11/2025, VietnamNet, CafeF, FPT Shop, CellphoneS, vnreview). **Bất ngờ phải là cơ chế wafer và "một nửa công suất đã giữ chỗ", không phải "AI làm giá RAM tăng"**: nếu câu 2 và 3 chỉ nói lại ý quen, bài thành chung chung và phải SỬA.
+3. **Hình: đạt có điều kiện.** Đề tài là cơ chế thị trường, không phải một sản phẩm hay sự kiện có thật cần hình chính thức, nên hình AI cảnh chung được (đúng `QUY-TRINH.md`, `quy-dinh-ai-hinh-video.md`). Kế hoạch đã soạn tuân luật: ảnh thật quay thật, không 3D, không logo, không chữ, thanh RAM không nhãn, không dùng Flow. Còn thiếu: (a) `tim_co_san` vẫn CHƯA TÌM; quy định 19/12 mục 1.1 bắt tìm hình có sẵn trước, mới được tạo AI (một lượt tìm trên Commons chưa đủ, Pixabay và Pexels chưa tìm). (b) Hình giây 0: chọn phương án (b) (tay lắp hoặc nhấc thanh RAM, sáng, chuyển động) nếu kho không có; hình mở bằng "vật đúng đề tài" là kiểu mở của hai bài giữ tốt nhất (44% qua 3 giây, đọc 16/12/2026). Không dùng người lạ không liên quan hay khung tối đứng yên. (c) Clip Gemini phải cắt logo (x 0,07–0,93, y 0–0,86, phóng lại 9:16) và ghi `cat_logo` trong `credits.json`.
+4. **Ai đã làm: chưa kiểm được video, nói thẳng.** Công cụ ở phiên duyệt cũng không vào được Facebook, YouTube, TikTok; một lượt tìm thêm chỉ ra bài chữ (Tuổi Trẻ, VietnamNet, vnreview, FPT Shop, CellphoneS, CafeF), không ra video nào. Chủ hoặc người có truy cập nên điền hai ba video vào mục 4 khi xem được; **không chặn đề tài** vì cùng điều kiện với các đề tài đã ĐẠT trước (Siri, Google Dịch, pin iPhone). Điểm khác (a) hình ảnh wafer có nguồn gốc IDC, (b) mốc nửa cuối 2028 kèm điều kiện và nói rõ là dự báo, (c) bỏ các số báo Việt không dẫn nguồn: đều có thật và đủ.
+5. **Dạng và độ dài: đạt.** Tin kèm giải thích, 35–45 giây (bộ B, 16/12/2026); số trang đọc 16/12 (5 ngày trước, chưa cũ hơn 14 ngày; cỡ mẫu mỗi reel 200–400 lượt xem). Câu bất ngờ phải rơi giây 8–12: với 6 câu mỗi câu 2,5–3 giây, đó là **câu 3 hoặc 4**, không phải câu 5 trở đi. Dạng "tin ảnh hưởng túi tiền" thuộc loại hay được chia sẻ nhất (bộ B), trang chưa có bài nào kiểu này.
+
+**Ba điểm kịch bản bắt buộc giữ (người duyệt kịch bản sẽ đối chiếu):**
+1. **Hook hứa "bao giờ rẻ lại" thì phải nói đúng điều nguồn nói.** IDC chỉ nói giá "chưa ổn định" trước nửa cuối 2028 *chừng nào nguồn cung còn căng*; không nói giá sẽ rẻ lại vào lúc đó. Câu 1 chưa được đáp bằng "đến 2028 sẽ rẻ"; nói "IDC dự báo chưa ổn định trước nửa cuối 2028". Tiêu đề C ("Giá bộ nhớ chưa thể ổn định trước nửa cuối 2028") nên mở bằng chủ thể "IDC dự báo", vì tìm kiếm của phiên duyệt cho thấy các hãng dự báo **rất khác nhau** (đều là kết quả tìm, chưa mở, mức D, chỉ để thấy phải nêu rõ nguồn): TrendForce nói giá thôi tăng nửa cuối 2027 và giảm từ 2028; Micron nói 2027–2028 còn căng hơn 2026; Omdia nói dư cung và giá giảm từ 2028–2029; Deloitte nói có thể tới 2029–2030. Câu "Thế Giới Di Động nói 2029" ở mục 4 vẫn chưa ai đọc (tìm không thấy). Nói như chắc chắn thì SỬA.
+2. **Không khẳng định "giá ở Việt Nam đã tăng bao nhiêu"** và không dùng 1,7 triệu → 5,4 triệu, "gấp ba" (mức D). Trước câu nói "đắt lên ở Việt Nam" phải có dữ kiện T cho chính câu đó; IDC (toàn cầu, quý 2/2026: giá DRAM trung bình +47%, NAND +63%, và giá điện thoại dự báo) chỉ đỡ phạm vi toàn cầu, GearVN chỉ đỡ "đang niêm yết ở mức".
+3. **Số liệu: tối đa 2 con số và 1 mốc năm trong cả video.** Mục 5 và bảng tiêu đề gợi ý số: "một nửa", "5,5 đến 6,5 triệu", "28,7%", "16,5%", "nửa cuối 2028". Đề tài phải chốt trước khi viết: ví dụ "một nửa" (nói bằng lời), "5,5 đến 6,5 triệu", mốc 2028; **bỏ 28,7% và 16,5%** khỏi lời đọc (vẫn có thể ở tiêu đề nếu `tieu-de` chọn A, nhưng A là số toàn cầu và dự báo, dễ bị đọc nhầm là Việt Nam; khuyến nghị C giữ nguyên). Dự báo cũng đã đổi mạnh (cho năm 2027 IDC tháng 8 chỉ dự khoảng 7%, nay 16,5%), nên nói "dự báo", không "sẽ".
+
+**Việc phải làm trước khi viết kịch bản (không chặn đề tài, chặn kịch bản):** mở lại từng URL và chép nguyên câu vào `research.md` (luật 11; phiên duyệt đã mở ba trang, nhưng người viết phải tự mở); tìm clip kho Pixabay và Pexels cho thanh RAM, wafer, phòng máy chủ rồi ghi `tim_co_san`; sửa dòng "Ước credit Flow" ở mục 3 (đã bỏ Flow, dùng Gemini). Phiên viết kịch bản không tự duyệt; khi có `kich-ban.md` thì phiên duyệt đọc lại theo skill `duyet-kich-ban` mục 2 đến 6.
+
+Kết luận đề tài: ĐẠT
+Người duyệt: Claude Code (phiên duyệt riêng, khác phiên viết tranthuan-sparkling-seahorse; không có phiên mây riêng), 21/12/2026
+Người viết: Claude Code (phiên này), 21/12/2026

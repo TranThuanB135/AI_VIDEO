@@ -1,0 +1,194 @@
+{
+ "ai_buc": {
+  "title": "a frustrated man at night staring at a laptop, hands on his head, desk lamp, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_dong_ho": {
+  "title": "a wall clock showing late night in a quiet office, long shadows, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_router": {
+  "title": "a home wifi router with green lights on a shelf next to a laptop, cozy room, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_tay_dt": {
+  "title": "a hand holding a smartphone, bright natural light, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "cd_cot_gio": {
+  "title": "mockup.py: bieu_do_cot",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "bieu-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_hai_buoc": {
+  "title": "mockup.py: so_do_buoc",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "so-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "ai_loi": {
+  "title": "a black smartphone lying on a wooden desk, its screen showing only a large bright red exclamation mark icon on a dark background, close up photograph, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "chup_cur_gio": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "src": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+ },
+ "chup_cur": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "src": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+ },
+ "chup_cur_chu": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "src": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+ },
+ "chup_main": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/",
+  "src": "https://status.openai.com/",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/",
+  "url": "https://status.openai.com/"
+ },
+ "chup_cur_giam": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/",
+  "src": "https://status.openai.com/",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/",
+  "url": "https://status.openai.com/"
+ },
+ "chup_d7": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+  "src": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+  "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+ },
+ "chup_d7_dong": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+  "src": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+  "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+ },
+ "chup_he_thong": {
+  "title": "Ảnh chụp trang công khai: https://status.openai.com/",
+  "src": "https://status.openai.com/",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://status.openai.com/",
+  "url": "https://status.openai.com/"
+ },
+ "st_buc_xuc": {
+  "title": "man, woman, office, laptop, coworker, conversation, discussion, gesture, stress, frustration, workplace, teamwork, communication, business, employee, professional, computer, desk, meeting, seated, collaboration, corporate",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "aframeinmotion",
+  "page": "https://pixabay.com/videos/id-95123/",
+  "url": "https://cdn.pixabay.com/video/2021/11/08/95123-645704292_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/11/08/95123-645704292_large.mp4"
+ },
+ "st_go_may": {
+  "title": "keyboard, typing, finger, hand, computer, laptop, close-up, technology, office, work, input, text, data, internet, communication, business, computer-keyboard, writing, digital, desktop, productivity",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-10822/",
+  "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4"
+ },
+ "st_phone_sot": {
+  "title": "woman, face mask, smartphone, mobile phone, texting, glasses, sweater, park, outdoors, walkway, tree, healthcare, protection, virus, pandemic, coronavirus, communication, casual, public health, mask wearing, looking at phone",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "SYG_Anime",
+  "page": "https://pixabay.com/videos/id-63239/",
+  "url": "https://cdn.pixabay.com/video/2021/01/28/63239-505964147_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/01/28/63239-505964147_large.mp4"
+ },
+ "st_tay_dt": {
+  "title": "smartphone, mobile phone, puzzle, game, mobile gaming, hand, finger, touchscreen, screen, colorful, block, tile, close-up, tapping, digital, entertainment, casual game, blue, grid, app",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "chayka1270",
+  "page": "https://pixabay.com/videos/id-11317/",
+  "url": "https://cdn.pixabay.com/video/2017/08/11/11317-229874113_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2017/08/11/11317-229874113_large.mp4"
+ },
+ "st_luu": {
+  "title": "smartphone, mobile phone, hand, holding, touchscreen, tapping, communication, technology, device, mobile communication, close-up, isolated, white background, minimalism, lifestyle, wireless, connection, message, mobile device, silver",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-168343/",
+  "url": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4"
+ },
+ "st_binh_tinh": {
+  "title": "man, office, businessman, laptop, typing, computer, paperwork, document, desk, desk lamp, overtime, late-night, work, business, professional, tired, concentration, finance, accounting, coffee, window, indoor, white shirt, necktie",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "G3Remote",
+  "page": "https://pixabay.com/videos/id-215751/",
+  "url": "https://cdn.pixabay.com/video/2024/06/07/215751_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/06/07/215751_large.mp4"
+ }
+}

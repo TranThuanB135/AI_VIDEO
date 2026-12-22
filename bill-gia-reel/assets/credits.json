@@ -1,0 +1,162 @@
+{
+ "mk_bill_gia": {
+  "title": "mockup.py: bill_gia",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_soi_logo": {
+  "title": "mockup.py: soi_logo",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_soi_gio": {
+  "title": "mockup.py: soi_gio",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_mo_app": {
+  "title": "mockup.py: mo_app",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_so_du_cu": {
+  "title": "mockup.py: so_du_cu",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_sua_anh": {
+  "title": "mockup.py: sua_anh",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_bill_ra_lo": {
+  "title": "mockup.py: bill_ra_lo",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_thong_bao_that": {
+  "title": "mockup.py: thong_bao_that",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_bill_cuoi": {
+  "title": "mockup.py: bill_cuoi",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_kiem_tien": {
+  "title": "mockup.py: hoi_kiem_tien",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_gio_dien_thoai": {
+  "title": "smartphone, mobile phone, hand, holding, touchscreen, tapping, communication, technology, device, mobile communication, close-up, isolated, white background, minimalism, lifestyle, wireless, connection, message, mobile device, silver",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-168343/",
+  "url": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4"
+ },
+ "st_dua_hang": {
+  "title": "French fries, potato, paper bag, food packaging, takeaway, fast food, snack, fried food, glove, hand, packing, food preparation, restaurant, kitchen, wooden table, serving, portion, golden, crispy, overhead view",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-71127/",
+  "url": "https://cdn.pixabay.com/video/2021/04/15/71127-537986748_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/04/15/71127-537986748_large.mp4"
+ },
+ "st_khach_di": {
+  "title": "walking, pedestrian, leg, foot, city, street, sidewalk, urban, crowd, shopping bag, handbag, commute, pavement, low angle, motion, footwear, passerby, shopping, downtown, daylight, city traffic",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "klimkin",
+  "page": "https://pixabay.com/videos/id-23796/",
+  "url": "https://cdn.pixabay.com/video/2019/05/20/23796-337668530_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2019/05/20/23796-337668530_large.mp4"
+ },
+ "st_cho": {
+  "title": "market, outdoor market, produce market, vegetable, fruit, vendor, shopper, crowd, commerce, basket, conical hat, stall, food, traditional market, rural life, daily life, high angle, bustling, daylight, fresh produce, local market, Asian market",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "MingMedia",
+  "page": "https://pixabay.com/videos/id-42932/",
+  "url": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_large.mp4"
+ },
+ "st_dem_tien": {
+  "title": "money, cash, dollar, banknote, currency, counting, counting money, hand, woman, finance, payment, income, wage, savings, budget, transaction, close-up, finger, manicure, paper money, US dollar",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Hassas_Arts",
+  "page": "https://pixabay.com/videos/id-50622/",
+  "url": "https://cdn.pixabay.com/video/2020/09/23/50622-460909288_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/09/23/50622-460909288_large.mp4"
+ },
+ "st_go_phim_toi": {
+  "title": "keyboard, mechanical keyboard, typing, hand, computer, gaming, gamer, RGB lighting, backlit, neon, close-up, computer setup, mouse, workstation, technology, dark, blue light, red light, focus, input device",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Darioguzben",
+  "page": "https://pixabay.com/videos/id-180776/",
+  "url": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_large.mp4"
+ },
+ "st_nhin_dien_thoai": {
+  "title": "woman, smartphone, texting, sitting, smiling, communication, social-media, technology, outdoors, modern-architecture, concrete-bench, casual-clothing, striped-shirt, blue-jeans, lifestyle, internet, digital-connection, leisure, mobile-technology, looking-at-phone, modern-building, smiling-while-texting",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-130213/",
+  "url": "https://cdn.pixabay.com/video/2022/09/04/130213-748134209_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/09/04/130213-748134209_large.mp4"
+ },
+ "st_khach_ra_cua": {
+  "title": "man, hooded-jacket, walking, parking-garage, basement, underground, concrete, corridor, door, interior, solitary, moody, shadow, urban, building, fluorescent-light, empty, architecture, casual-clothing, turning",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "josalem",
+  "page": "https://pixabay.com/videos/id-85428/",
+  "url": "https://cdn.pixabay.com/video/2021/08/17/85428-588675541_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/08/17/85428-588675541_large.mp4"
+ }
+}

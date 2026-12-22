@@ -1,0 +1,9 @@
+Có thể bạn chưa biết: Siri tiếng Việt đã có trong bản thử iOS 27.3, nhưng iPhone 15 bản thường cập nhật xong vẫn sẽ không có.
+
+Siri AI chỉ chạy trên iPhone 15 Pro trở lên, iPhone 16 trở lên và iPhone Air.
+Tính đến 14/12, Apple chưa công bố ngày phát hành bản chính thức.
+
+Nguồn: Báo Văn hóa (4/11/2026); FPT Shop (12/2026); MacRumors (9/12/2026); Apple Support (22/9/2026)
+#Dealy #Siri
+
+[Kiểm trước khi đăng] Sáng 18/12, kiểm xem iOS 27.3 bản chính thức đã phát hành chưa. Nếu đã phát hành và Siri tiếng Việt dùng được: đổi "trong bản thử iOS 27.3" ở dòng đầu thành "trong iOS 27.3", thay câu "Tính đến 14/12…" bằng "iOS 27.3 bản chính thức đã phát hành ngày …/12, cập nhật tại Cài đặt > Cài đặt chung > Cập nhật phần mềm.", và làm lại ảnh (dòng phụ trên ảnh có chữ "bản thử"). Xóa dòng này khi đăng.

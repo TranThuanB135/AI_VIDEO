@@ -1,0 +1,216 @@
+{
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. mk_* là màn hình gọi, chat, chuyển tiền VẼ LẠI kiểu chung (doc/canh/goi_video_gia.py), không logo Zalo hay ngân hàng thật, không vẽ người; st_* là clip người thật tải từ Pixabay (Keys/pixabay.txt). Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_nghe_goi_video là giây 0: phải thấy rõ người thật cầm điện thoại.",
+ "muc": [
+  {
+   "key": "st_nghe_goi_video",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman video call smartphone",
+    "person talking on video call phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: người thật cầm điện thoại đang gọi video (cut nguoi=True), thấy rõ tay hoặc mặt ngay khung đầu",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật"
+  },
+  {
+   "key": "mk_cuoc_goi_den",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_cuoc_goi_den",
+   "giay": 1.5,
+   "can": "Câu 1: màn hình cuộc gọi video đến từ \"Mẹ\" (vẽ lại, không người)"
+  },
+  {
+   "key": "st_lo_lang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "worried woman looking at phone",
+    "anxious person reading smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1: người thật nhìn điện thoại, vẻ lo",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật"
+  },
+  {
+   "key": "mk_chuyen_nhanh",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_chuyen_nhanh",
+   "giay": 1.8,
+   "can": "Câu 2: màn hình chuyển tiền, số tiền gõ nhanh, chạm nút Chuyển"
+  },
+  {
+   "key": "st_bam_chuyen",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand tapping phone screen",
+    "finger typing on smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: ngón tay bấm nhanh trên điện thoại"
+  },
+  {
+   "key": "st_goi_video_giat",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "video call on phone screen",
+    "video chat smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: một cuộc gọi video đang diễn ra trên màn hình",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật"
+  },
+  {
+   "key": "mk_khong_khop",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_khong_khop",
+   "giay": 1.5,
+   "can": "Câu 3: sơ đồ giọng nói và khẩu hình lệch nhau"
+  },
+  {
+   "key": "mk_dong_ho",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_dong_ho",
+   "giay": 2.9,
+   "can": "Câu 4: đồng hồ cuộc gọi chạy tới 00:24 rồi kết thúc"
+  },
+  {
+   "key": "st_dat_may_xuong",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "putting phone down on table",
+    "hand leaves smartphone on desk"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: tay đặt điện thoại xuống bàn sau cuộc gọi"
+  },
+  {
+   "key": "mk_canh_bao",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_canh_bao",
+   "giay": 2.4,
+   "can": "Câu 5: ba thẻ cảnh báo trượt xuống màn hình khóa"
+  },
+  {
+   "key": "st_doc_tin",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "elderly woman reading smartphone",
+    "senior man looking at phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: người lớn tuổi đọc tin trên điện thoại",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật"
+  },
+  {
+   "key": "mk_chiem_tk",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_chiem_tk",
+   "giay": 2.7,
+   "can": "Câu 6: tài khoản bay từ máy người thân sang máy lạ"
+  },
+  {
+   "key": "mk_ghep_mat",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_ghep_mat",
+   "giay": 1.8,
+   "can": "Câu 6: ảnh, video, giọng nói bay vào hộp \"Mặt giả, Giọng giả\""
+  },
+  {
+   "key": "st_luot_anh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "scrolling photos on smartphone",
+    "browsing social media feed phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: tay lướt ảnh, video trên mạng xã hội"
+  },
+  {
+   "key": "mk_tat_may",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_tat_may",
+   "giay": 0.9,
+   "can": "Câu 7: chạm nút đỏ, cuộc gọi tắt"
+  },
+  {
+   "key": "mk_goi_lai",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_goi_lai",
+   "giay": 2.7,
+   "can": "Câu 7: gọi lại số di động đã lưu của \"Mẹ\""
+  },
+  {
+   "key": "st_hai_me_con",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "mother and daughter talking",
+    "family talking at home"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7: hai người thân nói chuyện thân mật",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật"
+  },
+  {
+   "key": "mk_cau_rieng",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_cau_rieng",
+   "giay": 2.1,
+   "can": "Câu 8: gõ câu hỏi chỉ người nhà biết, ổ khóa hiện ra"
+  },
+  {
+   "key": "st_goi_video_cuoi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman smiling video call phone",
+    "family video call smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: lại là người thật gọi video, gần giống hình đầu (người xem lỡ xem lại)",
+   "tranh": "mặt người quay rõ đang khóc hay bị gán chuyện xấu; chữ nước ngoài to; logo ứng dụng thật"
+  },
+  {
+   "key": "mk_hoi_cau_rieng",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "gv_hoi_cau_rieng",
+   "giay": 2.7,
+   "can": "Thẻ cuối: ổ khóa có dấu hỏi"
+  }
+ ]
+}

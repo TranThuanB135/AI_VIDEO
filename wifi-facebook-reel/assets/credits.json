@@ -1,0 +1,332 @@
+{
+ "wf_ap_dns": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: cụm \"DHCP configuration issues, DNS problems, or network outages\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_hdr_a": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: tiêu đề mục \"Connected to Wi-Fi but no internet access\" (tô vàng) (nửa đầu) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_hdr_b": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: tiêu đề mục \"Connected to Wi-Fi but no internet access\" (tô vàng) (nửa sau) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_look_a": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: dòng \"No Internet Connection appears below the network name in Settings > Wi-Fi\" (tô vàng) (nửa đầu) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_look_b": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: dòng \"No Internet Connection appears below the network name in Settings > Wi-Fi\" (tô vàng) (nửa sau) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_other": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: bước \"Try connecting the device to a different Wi-Fi network\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_test_a": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: bước \"Test the same Wi-Fi network with another device\" (tô vàng) (nửa đầu) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_test_b": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: bước \"Test the same Wi-Fi network with another device\" (tô vàng) (nửa sau) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_ap_what": {
+  "title": "Apple Platform Support: Connected to Wi-Fi but no internet access: câu \"device successfully connects ... but can't reach internet services\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "url": "https://support.apple.com/guide/platform-support/supc4380e13e/web",
+  "full": "https://support.apple.com/guide/platform-support/supc4380e13e/web"
+ },
+ "wf_cp_after": {
+  "title": "Apple Support: Use captive Wi-Fi networks on your iPhone or iPad: câu \"After you log in, you should be able to access the internet\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/en-us/102554",
+  "url": "https://support.apple.com/en-us/102554",
+  "full": "https://support.apple.com/en-us/102554"
+ },
+ "wf_cp_login": {
+  "title": "Apple Support: Use captive Wi-Fi networks on your iPhone or iPad: bước \"wait for a login screen to appear\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/en-us/102554",
+  "url": "https://support.apple.com/en-us/102554",
+  "full": "https://support.apple.com/en-us/102554"
+ },
+ "wf_cp_msg": {
+  "title": "Apple Support: Use captive Wi-Fi networks on your iPhone or iPad: câu \"a message says that the network isn't connected to the internet\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/en-us/102554",
+  "url": "https://support.apple.com/en-us/102554",
+  "full": "https://support.apple.com/en-us/102554"
+ },
+ "wf_cp_places": {
+  "title": "Apple Support: Use captive Wi-Fi networks on your iPhone or iPad: dòng \"coffee shops, internet cafes, hotels, airports\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/en-us/102554",
+  "url": "https://support.apple.com/en-us/102554",
+  "full": "https://support.apple.com/en-us/102554"
+ },
+ "wf_cp_what_a": {
+  "title": "Apple Support: Use captive Wi-Fi networks on your iPhone or iPad: đoạn \"Captive networks are public networks\" (tô vàng) (nửa đầu) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/en-us/102554",
+  "url": "https://support.apple.com/en-us/102554",
+  "full": "https://support.apple.com/en-us/102554"
+ },
+ "wf_cp_what_b": {
+  "title": "Apple Support: Use captive Wi-Fi networks on your iPhone or iPad: đoạn \"Captive networks are public networks\" (tô vàng) (nửa sau) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Apple",
+  "lic": "Trang tài liệu/blog công khai của Apple (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Apple",
+  "page": "https://support.apple.com/en-us/102554",
+  "url": "https://support.apple.com/en-us/102554",
+  "full": "https://support.apple.com/en-us/102554"
+ },
+ "wf_mt_bgp": {
+  "title": "Engineering at Meta: More details about the October 4 outage (5/10/2021): \"our DNS servers became unreachable even though they were still operational\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Meta",
+  "lic": "Trang tài liệu/blog công khai của Meta (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Meta",
+  "page": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "full": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+ },
+ "wf_mt_cmd": {
+  "title": "Engineering at Meta: More details about the October 4 outage (5/10/2021): \"unintentionally took down all the connections in our backbone network\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Meta",
+  "lic": "Trang tài liệu/blog công khai của Meta (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Meta",
+  "page": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "full": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+ },
+ "wf_mt_disc": {
+  "title": "Engineering at Meta: More details about the October 4 outage (5/10/2021): \"effectively disconnecting Facebook data centers globally\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Meta",
+  "lic": "Trang tài liệu/blog công khai của Meta (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Meta",
+  "page": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "full": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+ },
+ "wf_mt_dns_a": {
+  "title": "Engineering at Meta: More details about the October 4 outage (5/10/2021): \"DNS is the address book of the internet\" (tô vàng) (nửa đầu) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Meta",
+  "lic": "Trang tài liệu/blog công khai của Meta (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Meta",
+  "page": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "full": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+ },
+ "wf_mt_dns_b": {
+  "title": "Engineering at Meta: More details about the October 4 outage (5/10/2021): \"DNS is the address book of the internet\" (tô vàng) (nửa sau) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Meta",
+  "lic": "Trang tài liệu/blog công khai của Meta (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Meta",
+  "page": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "full": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+ },
+ "wf_mt_find": {
+  "title": "Engineering at Meta: More details about the October 4 outage (5/10/2021): \"impossible for the rest of the internet to find our servers\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Meta",
+  "lic": "Trang tài liệu/blog công khai của Meta (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Meta",
+  "page": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "full": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+ },
+ "wf_mt_top": {
+  "title": "Engineering at Meta: More details about the October 4 outage (5/10/2021): đầu bài \"More details about the October 4 outage\" (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Meta",
+  "lic": "Trang tài liệu/blog công khai của Meta (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Meta",
+  "page": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "full": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+ },
+ "wf_nc_cap": {
+  "title": "Android Developers: NetworkCapabilities: NET_CAPABILITY_INTERNET \"may or may not actually provide connectivity\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Google (Android)",
+  "lic": "Trang tài liệu/blog công khai của Google (Android) (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Google (Android)",
+  "page": "https://developer.android.com/reference/android/net/NetworkCapabilities",
+  "url": "https://developer.android.com/reference/android/net/NetworkCapabilities",
+  "full": "https://developer.android.com/reference/android/net/NetworkCapabilities"
+ },
+ "wf_nc_capt": {
+  "title": "Android Developers: NetworkCapabilities: NET_CAPABILITY_CAPTIVE_PORTAL \"captive portal\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Google (Android)",
+  "lic": "Trang tài liệu/blog công khai của Google (Android) (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Google (Android)",
+  "page": "https://developer.android.com/reference/android/net/NetworkCapabilities",
+  "url": "https://developer.android.com/reference/android/net/NetworkCapabilities",
+  "full": "https://developer.android.com/reference/android/net/NetworkCapabilities"
+ },
+ "wf_nc_val2": {
+  "title": "Android Developers: NetworkCapabilities: NET_CAPABILITY_VALIDATED \"successfully validated\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Google (Android)",
+  "lic": "Trang tài liệu/blog công khai của Google (Android) (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Google (Android)",
+  "page": "https://developer.android.com/reference/android/net/NetworkCapabilities",
+  "url": "https://developer.android.com/reference/android/net/NetworkCapabilities",
+  "full": "https://developer.android.com/reference/android/net/NetworkCapabilities"
+ },
+ "wf_wi_conv": {
+  "title": "Android Developers: WifiInfo.getRssi(): getRssi: \"convert this number into an absolute signal level which can be displayed to a user\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Google (Android)",
+  "lic": "Trang tài liệu/blog công khai của Google (Android) (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Google (Android)",
+  "page": "https://developer.android.com/reference/android/net/wifi/WifiInfo",
+  "url": "https://developer.android.com/reference/android/net/wifi/WifiInfo",
+  "full": "https://developer.android.com/reference/android/net/wifi/WifiInfo"
+ },
+ "wf_wi_rssi": {
+  "title": "Android Developers: WifiInfo.getRssi(): getRssi: \"received signal strength indicator of the current 802.11 network, in dBm\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Google (Android)",
+  "lic": "Trang tài liệu/blog công khai của Google (Android) (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Google (Android)",
+  "page": "https://developer.android.com/reference/android/net/wifi/WifiInfo",
+  "url": "https://developer.android.com/reference/android/net/wifi/WifiInfo",
+  "full": "https://developer.android.com/reference/android/net/wifi/WifiInfo"
+ },
+ "wf_wm_level": {
+  "title": "Android Developers: WifiManager.calculateSignalLevel(): calculateSignalLevel: \"RSSI signal quality rating\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Google (Android)",
+  "lic": "Trang tài liệu/blog công khai của Google (Android) (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Google (Android)",
+  "page": "https://developer.android.com/reference/android/net/wifi/WifiManager",
+  "url": "https://developer.android.com/reference/android/net/wifi/WifiManager",
+  "full": "https://developer.android.com/reference/android/net/wifi/WifiManager"
+ },
+ "wf_wm_range": {
+  "title": "Android Developers: WifiManager.calculateSignalLevel(): calculateSignalLevel: \"should be used any time a signal is being shown\" (tô vàng) (chụp cuộn trang bằng Playwright + Edge, 16/12/2026)",
+  "src": "Google (Android)",
+  "lic": "Trang tài liệu/blog công khai của Google (Android) (16/12/2026). Trang KHÔNG cấp giấy phép riêng; dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026). CHỦ CẦN XÁC NHẬN LẠI cho nguồn này. Không bắt ghi tên tác giả.",
+  "licurl": "",
+  "artist": "Google (Android)",
+  "page": "https://developer.android.com/reference/android/net/wifi/WifiManager",
+  "url": "https://developer.android.com/reference/android/net/wifi/WifiManager",
+  "full": "https://developer.android.com/reference/android/net/wifi/WifiManager"
+ },
+ "st_tay_wifi": {
+  "title": "smartphone, mobile-phone, touchscreen, typing, texting, hand, finger, communication, messaging, digital-device, technology, screen, close-up, wireless, internet, social-media, browsing, wooden-table, indoors, connection",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-202987/",
+  "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4"
+ },
+ "st_quan": {
+  "title": "businessman, smartphone, mobile phone, texting, typing, communication, technology, internet, cafe, coffee, croissant, breakfast, business, professional, suit, office, window, digital, workplace, messaging, man",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214734/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4"
+ },
+ "st_may_chu": {
+  "title": "server, server rack, data center, computer, hardware, network, storage, server technology, infrastructure, computing, server room, rackmount, indicator light, blinking light, green light, blue light, dark, black, digital technology, business",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "mignic",
+  "page": "https://pixabay.com/videos/id-377885/",
+  "url": "https://cdn.pixabay.com/video/2026/09/21/377885_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2026/09/21/377885_large.mp4"
+ },
+ "st_tay_hai": {
+  "title": "smartphone, mobile phone, touchscreen, tapping, typing, finger, hand, close-up, technology, communication, mobile device, user, screen, wireless, indoor, blurred background, bokeh, shallow depth of field, gesture, phone use",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214736/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4"
+ }
+}

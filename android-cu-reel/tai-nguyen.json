@@ -1,0 +1,205 @@
+{
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. mk_* là trang Cài đặt, sơ đồ bản tin bảo mật VẼ LẠI kiểu chung (doc/canh/android_cu.py, không logo Google/Android); st_* là clip người thật tải từ Pixabay (Keys/pixabay.txt). Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_cam_android là giây 0: phải thấy rõ tay người thật cầm điện thoại.",
+ "muc": [
+  {
+   "key": "st_cam_android",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "android phone in hand",
+    "hand holding smartphone",
+    "smartphone in hands"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: tay người thật cầm điện thoại (cut nguoi=True), thấy rõ ngay khung đầu",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_doan_so",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_doan_so",
+   "giay": 1.2,
+   "can": "Câu 1: ô số phiên bản quay như máy xổ số, dừng ở dấu hỏi"
+  },
+  {
+   "key": "st_nhin_man_hinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man looking at smartphone",
+    "woman using phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1: người thật nhìn màn hình điện thoại",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "st_vuot_tim",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "finger touching smartphone screen",
+    "hand using phone close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: ngón tay vuốt trên màn hình điện thoại",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_mo_cai_dat",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_mo_cai_dat",
+   "giay": 3.3,
+   "can": "Câu 2: Cài đặt → Thông tin điện thoại → Thông tin phần mềm → Phiên bản Android"
+  },
+  {
+   "key": "mk_hien_12",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_hien_12",
+   "giay": 2.5,
+   "can": "Câu 3: số 12 to, dấu tích Gọi điện, Lướt mạng"
+  },
+  {
+   "key": "st_goi_dien",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone call",
+    "man talking on phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: người thật đang gọi điện thoại",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "st_luot_mang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "person scrolling social media phone",
+    "young man using smartphone sofa"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: người thật lướt điện thoại thoải mái",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_tin_an_toan",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_tin_an_toan",
+   "giay": 1.5,
+   "can": "Câu 4: điện thoại chạy mượt, khiên xanh, câu hỏi \"Chạy tốt là an toàn?\""
+  },
+  {
+   "key": "mk_ban_tin",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_ban_tin",
+   "giay": 3.3,
+   "can": "Câu 5: tờ lịch từng tháng, mỗi tháng một khiên vá"
+  },
+  {
+   "key": "st_lap_trinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "programmer typing code screen",
+    "hands typing code computer"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: tay gõ mã trên máy tính (không cần thấy mặt)",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_bo_12",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_bo_12",
+   "giay": 2.5,
+   "can": "Câu 6: dòng Android 12 bị gạch, trượt khỏi danh sách được vá"
+  },
+  {
+   "key": "st_may_cu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "old phone",
+    "phone on table",
+    "cracked smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: một chiếc điện thoại cũ trên bàn",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "mk_lo_hong",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_lo_hong",
+   "giay": 3.3,
+   "can": "Câu 7: khiên nứt, chấm đỏ lỗ hổng bay vào"
+  },
+  {
+   "key": "st_lo_lang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "worried man phone",
+    "sad woman smartphone",
+    "stressed man looking at phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7: người thật nhìn điện thoại, vẻ lo",
+   "tranh": "logo hãng điện thoại to, rõ; hình robot Android; chữ nước ngoài to; người trùm mũ kiểu \"hacker\""
+  },
+  {
+   "key": "st_khoa_cua",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "old door lock close up",
+    "rusty padlock on door"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: ổ khóa cũ trên cửa (cảnh thật)"
+  },
+  {
+   "key": "mk_khoa_cu",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_khoa_cu",
+   "giay": 3.0,
+   "can": "Câu 8: ổ khóa cũ, tờ lịch lật qua mà khóa vẫn vậy"
+  },
+  {
+   "key": "mk_hoi_phien_ban",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "ad_hoi_phien_ban",
+   "giay": 2.1,
+   "can": "Thẻ cuối: điện thoại có dấu hỏi"
+  }
+ ]
+}

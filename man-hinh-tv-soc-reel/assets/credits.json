@@ -1,0 +1,311 @@
+{
+ "cd_quet_hang": {
+  "title": "mockup.py: tv_quet_hang",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "mo-phong",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "cd_hai_luoi": {
+  "title": "mockup.py: tv_hai_luoi",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "mo-phong",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_xem_tv": {
+  "title": "woman, television, watching, home, evening, darkness, screen, light, thoughtful, solitude, relaxation, sofa, blanket, sweater, portrait, indoors, warm-light, comfort, profile, quiet",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-61702/",
+  "url": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4"
+ },
+ "cm_den_nen_led": {
+  "title": "File:IPS LCD panel.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jack Whittaker (https://jackw01.github.io)",
+  "page": "https://commons.wikimedia.org/wiki/File:IPS_LCD_panel.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/IPS_LCD_panel.jpg/1920px-IPS_LCD_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/IPS_LCD_panel.jpg/1920px-IPS_LCD_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cm_cam_bien": {
+  "title": "File:Sweex USB webcam PCB with without lens close up.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Original uploader was Mike1024 at en.wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweex_USB_webcam_PCB_with_without_lens_close_up.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sweex_USB_webcam_PCB_with_without_lens_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sweex_USB_webcam_PCB_with_without_lens_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "st_remote_tv": {
+  "title": "smartphone, mobile phone, hand, finger, typing, text message, message, messaging, communication, touchscreen, technology, close-up, person, blue shirt, mobile device, digital communication, phone use, typing a message, internet, portable device, screen, wireless technology",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "chayka1270",
+  "page": "https://pixabay.com/videos/id-9490/",
+  "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4"
+ },
+ "st_gia_dinh_tv": {
+  "title": "father, daughter, toddler, child, family, parent, love, affection, embrace, holding, laughing, happiness, winter, cold, outdoors, portrait, coat, beanie, scarf, relationship",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "iddea_photo",
+  "page": "https://pixabay.com/videos/id-253998/",
+  "url": "https://cdn.pixabay.com/video/2025/01/22/253998_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2025/01/22/253998_large.mp4"
+ },
+ "aiv_quay_tv": {
+  "title": "Gemini: câu 1, giây 0: sọc chỉ có trên màn điện thoại, TV thật bình thường (minh họa)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "over-the-shoulder shot in a Vietnamese-style living room, a man's hand holds a smartphone up recording a large flat TV showing a football match; on the phone's screen the TV image has dark horizontal bands slowly rolling downward while the real TV behind looks perfectly normal, slow push-in, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_soc_can": {
+  "title": "Gemini: câu 1, từ chữ \"vệt đen\" (khoảng giây 4): cận vệt đen trôi ngang",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "extreme close-up of a smartphone screen displaying a recorded TV picture with soft dark horizontal bands drifting slowly from top to bottom, shallow depth of field, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_hai_ben": {
+  "title": "Gemini: câu 2: cùng một TV, mắt thấy sạch, điện thoại thấy sọc",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "smartphone held in the foreground recording a TV; the TV in the background looks clean and normal, but the phone screen shows dark rolling bands, rack focus from TV to phone screen, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_den_chop": {
+  "title": "Gemini: câu 3 (đã đổi ý: màn hình làm mới liên tục): dải đèn nền nhấp nháy, quay chậm (minh họa)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "macro slow-motion shot of a row of small white LEDs behind a disassembled TV panel blinking on and off very rapidly in a regular rhythm, dark workshop, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_camera_macro": {
+  "title": "Gemini: câu 4: camera điện thoại",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "macro shot of the rear camera lens of an unbranded smartphone, slow orbit, glints of light on the glass, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_quet_xuong": {
+  "title": "Gemini: câu 4: đọc từng hàng từ trên xuống (minh họa)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "abstract close-up of a glowing image sensor surface, a thin bright line sweeps steadily from the top edge to the bottom edge, row by row, repeated, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "ai_lop_anh": {
+  "title": "Gemini: câu 6: ảnh cả lớp xếp hàng (≤ 1,5 giây)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "a school class lined up in four rows on steps for a group photo in a Vietnamese schoolyard, smiling, daylight, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_chup_lop": {
+  "title": "Gemini: câu 6: chụp từng hàng, hàng trúng lúc chớp mắt thì hỏng (ví von)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "a school class group photo on steps, a bright scanning line passes over the rows from top to bottom, and the students in the third row blink exactly as the line passes over them, playful mood, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_tang_sang": {
+  "title": "Gemini: câu 7: bật chế độ chuyên nghiệp của camera khi quay TV (giao diện không chữ)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "close-up of a thumb tapping a mode switch on a smartphone camera screen filming a TV in a living room, no words or numbers shown on the screen, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_xoay_nut": {
+  "title": "Gemini: câu 7: chỉnh tốc độ chụp chậm lại, vệt mờ đi (giao diện không chữ)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "close-up of a thumb sliding along an abstract wheel on a smartphone camera screen with no words or numbers, the dark bands on the recorded TV image fade away, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_van_goi": {
+  "title": "Gemini: câu 8: vân gợn sóng nước (minh họa)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "smartphone screen recording a TV, the image on the phone shows rainbow-colored wavy moire ripples like water over the TV picture, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_nghieng": {
+  "title": "Gemini: câu 8: lùi ra xa TV, vân bớt (minh họa)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "person holding a smartphone recording a TV, slowly stepping backward away from the TV, the rainbow moire ripples on the phone screen fade as they move back, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "aiv_quay_sach": {
+  "title": "Gemini: câu kết: quay TV, màn điện thoại sạch sọc",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "prompt": "a hand holds a smartphone recording a TV showing a football match, the phone screen shows a clean picture with no bands, warm living room light, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+  "artist": "",
+  "page": "",
+  "url": "",
+  "cat_logo": true
+ },
+ "cm_chop_flash": {
+  "title": "File:Capturing another camera in mid-flash - rolling shutter effect shows only half of the flash.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "JoBrodie",
+  "page": "https://commons.wikimedia.org/wiki/File:Capturing_another_camera_in_mid-flash_-_rolling_shutter_effect_shows_only_half_of_the_flash.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Capturing_another_camera_in_mid-flash_-_rolling_shutter_effect_shows_only_half_of_the_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/12/Capturing_another_camera_in_mid-flash_-_rolling_shutter_effect_shows_only_half_of_the_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cm_globe": {
+  "title": "File:Rolling Shutter Globe moved.png",
+  "src": "Wikimedia Commons",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bautsch",
+  "page": "https://commons.wikimedia.org/wiki/File:Rolling_Shutter_Globe_moved.png",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Rolling_Shutter_Globe_moved.png/1920px-Rolling_Shutter_Globe_moved.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Rolling_Shutter_Globe_moved.png/1920px-Rolling_Shutter_Globe_moved.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cm_van_man_hinh": {
+  "title": "File:Moiré pattern with screen.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Pixelmaniac pictures (Leave a reply)",
+  "page": "https://commons.wikimedia.org/wiki/File:Moir%C3%A9_pattern_with_screen.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Moir%C3%A9_pattern_with_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Moir%C3%A9_pattern_with_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "st_dt_quay_tv": {
+  "title": "woman, beauty, cosmetics, makeup, lipstick, beauty blogger, vlogger, content creator, tutorial, smartphone, tripod, laptop, desk, home, interior, houseplant, recording, social media, white blouse, seated, gesturing",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_65itcnfqmz",
+  "page": "https://pixabay.com/videos/id-212632/",
+  "url": "https://cdn.pixabay.com/video/2024/05/19/212632_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/19/212632_large.mp4"
+ },
+ "st_man_hinh_toi": {
+  "title": "television, CRT screen, static, malfunction, interference, flicker, analog signal, retro, vintage, screen, TV set, electronics, broadcast, dark room, red light, black, white, monochrome, distortion, TV snow",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-29552/",
+  "url": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_large.mp4"
+ },
+ "aiv_van_goi_cu": {
+  "title": "AI: câu 8: cận màn điện thoại có vân gợn",
+  "src": "AI",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "trong_nhu_that": true,
+  "dong": true
+ },
+ "aiv_xoay_nut_cu": {
+  "title": "AI: câu 7: cận ngón tay chỉnh thanh trượt",
+  "src": "AI",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "trong_nhu_that": true,
+  "dong": true
+ },
+ "aiv_hai_ben_cu": {
+  "title": "AI: câu 2: cận màn điện thoại quay TV",
+  "src": "AI",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "trong_nhu_that": true,
+  "dong": true
+ },
+ "aiv_chup_lop_cu": {
+  "title": "AI: câu 6: cận hàng học sinh, vạch sáng quét ngang",
+  "src": "AI",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "trong_nhu_that": true,
+  "dong": true
+ },
+ "aiv_quay_sach_cu": {
+  "title": "AI: câu kết: cận màn điện thoại sạch sọc",
+  "src": "AI",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "trong_nhu_that": true,
+  "dong": true
+ },
+ "aiv_nghieng_cu": {
+  "title": "AI: câu 8: cận người cầm điện thoại quay TV",
+  "src": "AI",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "trong_nhu_that": true,
+  "dong": true
+ }
+}

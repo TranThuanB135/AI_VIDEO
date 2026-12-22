@@ -1,0 +1,219 @@
+{
+ "ghi_chu": "Mọi hình của reel, không ai phải quay. KHÔNG có hình iPhone Duo thật: mk_* là sơ đồ cỗ máy gập và máy gập dáng chung VẼ LẠI (doc/canh/iphone_duo_gap.py), không logo; st_* là clip người/vật thật tải từ Pixabay (Keys/pixabay.txt), điện thoại gập bất kỳ. Tránh clip thấy logo hãng to. Chọn clip: --xem <khóa> rồi --chon <khóa> <số>, xong XEM assets/_sheet.jpg. st_tay_gap_may là giây 0: phải thấy rõ tay người thật mở hoặc gập điện thoại. Pixabay không có điện thoại gập thì đổi sang tay mở gập một cuốn sổ nhỏ hoặc máy tính xách tay (ẩn dụ gập), đừng vẽ người.",
+ "muc": [
+  {
+   "key": "st_tay_gap_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "laptop screen closing",
+    "glasses case",
+    "wallet hands"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: tay người thật mở rồi gập một chiếc điện thoại gập (cut nguoi=True)",
+   "tranh": "logo hãng to (Samsung, Huawei...) chiếm khung; chữ nước ngoài to"
+  },
+  {
+   "key": "mk_may_gap",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_may_gap",
+   "giay": 2.7,
+   "can": "Câu 1: sơ đồ cỗ máy gập, bộ đếm chạy"
+  },
+  {
+   "key": "st_ngay_dem",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "sunset time lapse sky",
+    "day to night timelapse"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: trời chuyển ngày sang đêm (tua nhanh)"
+  },
+  {
+   "key": "mk_bay_tuan",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_bay_tuan",
+   "giay": 0.9,
+   "can": "Câu 2: lịch lật Tuần 1 tới Tuần 7, ngày đêm luân phiên"
+  },
+  {
+   "key": "st_canh_tay_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "industrial robot",
+    "automation machine"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: cánh tay máy thật chuyển động lặp đi lặp lại"
+  },
+  {
+   "key": "st_mo_man_hinh",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "folding paper",
+    "bending paper crease",
+    "folding paper hands"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: nếp gấp, tay gập một tờ giấy/tấm thẻ (ẩn dụ nếp gấp dễ nứt)",
+   "tranh": "logo hãng to (Samsung, Huawei...) chiếm khung; chữ nước ngoài to"
+  },
+  {
+   "key": "mk_nep_gap",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_nep_gap",
+   "giay": 1.5,
+   "can": "Câu 3: kính lúp dò nếp gấp giữa màn hình, nhãn \"Nứt ở nếp gấp?\""
+  },
+  {
+   "key": "mk_dem_trieu",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_dem_trieu",
+   "giay": 2.2,
+   "can": "Câu 4: bộ đếm lăn tới 1.000.000"
+  },
+  {
+   "key": "st_mo_may_sang",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "waking up phone bed",
+    "phone alarm morning",
+    "hand picking up phone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: người thật cầm điện thoại lên mở máy",
+   "tranh": "logo hãng to (Samsung, Huawei...) chiếm khung; chữ nước ngoài to"
+  },
+  {
+   "key": "st_lat_lich",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "calendar",
+    "flipping pages",
+    "clock time lapse"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: lịch lật nhanh qua nhiều ngày"
+  },
+  {
+   "key": "mk_man_van_sang",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_man_van_sang",
+   "giay": 2.1,
+   "can": "Câu 5: màn hình gập mở phẳng vẫn sáng, chạm có gợn sóng"
+  },
+  {
+   "key": "st_cham_man",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "finger touching smartphone screen",
+    "hand scrolling smartphone close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: ngón tay người thật chạm, vuốt màn hình"
+  },
+  {
+   "key": "mk_ban_le_400",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_ban_le_400",
+   "giay": 4.1,
+   "can": "Câu 6: thanh 0 tới 1 triệu, mốc ~400 nghìn đỏ \"Bản lề yếu đi\""
+  },
+  {
+   "key": "st_ban_le_cua",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "folding glasses",
+    "eyeglasses hands",
+    "glasses"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: cận cảnh bản lề kim loại thật đóng mở (ẩn dụ)"
+  },
+  {
+   "key": "st_dong_mo_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "wallet hands",
+    "opening box hands",
+    "hands holding phone close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7: tay người thật đóng nắp máy (máy gập hoặc laptop)",
+   "tranh": "logo hãng to (Samsung, Huawei...) chiếm khung; chữ nước ngoài to"
+  },
+  {
+   "key": "mk_khong_khit",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_khong_khit",
+   "giay": 3.3,
+   "can": "Câu 7: nhìn nghiêng, đóng không khít, mở không phẳng"
+  },
+  {
+   "key": "mk_khop_nho",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_khop_nho",
+   "giay": 2.4,
+   "can": "Câu 8: phóng sát vào bản lề, bánh răng nhỏ xoay"
+  },
+  {
+   "key": "st_tay_gap_cuoi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "folding paper",
+    "bending paper crease",
+    "folding paper hands"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: lại là tay người thật gập một vật (giấy), gần giống hình đầu",
+   "tranh": "logo hãng to (Samsung, Huawei...) chiếm khung; chữ nước ngoài to"
+  },
+  {
+   "key": "mk_hoi_may_gap",
+   "loai": "clip",
+   "nguon": "mockup",
+   "canh": "dg_hoi_may_gap",
+   "giay": 2.7,
+   "can": "Thẻ cuối: máy gập mở chậm, vòng sáng"
+  }
+ ]
+}

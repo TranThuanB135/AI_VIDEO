@@ -9,7 +9,7 @@ dạng beat"). Mẫu đầy đủ: `photo-reel/script.py`.
 shot('Câu một. Câu hai.', show='Câu một. Câu hai.',
      beats=[dict(k='photo', img='r_sunset', head='Dòng một\n[[chữ vàng]]'),
             dict(k='lens', img='c4_flash', point=(0.4, 0.56), lens='cage', head='...', label='...')])
-outro('Câu hỏi?', title='', kicker='', sub='', beats=[dict(k='ask', img='r_sunset', gather=True, head='...')])
+outro('Câu chốt.', title='', kicker='', sub='', beats=[dict(k='ask', img='r_sunset', gather=True, head='...')])
 ```
 
 **Mỗi câu một beat**, theo dấu chấm của `show`. Ảnh trong `img` khai ở `media({...})` như phim dài.
@@ -18,13 +18,19 @@ outro('Câu hỏi?', title='', kicker='', sub='', beats=[dict(k='ask', img='r_su
 
 Layout dựng sẵn bên dưới đã bị chủ chê: chuyển cảnh nhạt, một ảnh đứng quá lâu. Video mới viết
 `<chu-de>/scene.js` đặt `window.SCENE = { draw(g, {i, list, tau, t}) }`; `reel.js` vẫn lo tiêu đề,
-phụ đề, thanh tiến độ. Chuẩn:
+phụ đề, logo Dealy (không còn thanh tiến độ). Chuẩn:
 
 - **Mỗi câu một ảnh nhận ra ngay** (đồ vật, nơi chốn). Không hoa văn mịn: ảnh đế chip sọc làm nhức mắt.
 - **Một vật đi xuyên suốt** (tấm ảnh bay từ chỗ cũ sang chỗ mới) và cảnh mới **đẩy** cảnh cũ. Không chớp trắng.
 - Hoạt hình **dính vào vật thật trong ảnh**: vẽ lên màn hình điện thoại, dán vào tấm ảnh in. Đo tọa độ
   bằng ảnh kẻ lưới, ghi theo tỉ lệ 0..1.
-- Tìm ảnh đẹp: thêm chữ `Unsplash` vào từ khóa Commons, phần lớn là CC0.
+- **Từ 17/12/2026 hình chính có ba nguồn** (khối "Chủ chốt 17/12/2026" trong SKILL.md): ảnh/clip thật trên Commons,
+  hình vẽ bằng code (sơ đồ, chữ chạy, mô phỏng, biểu đồ; không vẽ người, không vẽ lại giao diện thật), hình AI
+  (`hinh_ai.py`, `tao_hinh.py`) cho minh họa, không làm bằng chứng. Các layout dưới đây dùng với ảnh thật.
+- **Ảnh kho chỉ làm nền.** Mẹo cũ "thêm chữ Unsplash vào từ khóa Commons" cho ra ảnh chung chung
+  (cái giường, cái gối, đồng hồ báo thức ở reel sạc pin). Ảnh kho phủ chữ là đúng thứ Meta gọi là
+  thiếu độc đáo và đề xuất ít đi. Cần ảnh thật thì ưu tiên ảnh **chụp đúng vật, đúng nơi** (máy bay
+  Vietnam Airlines, trạm sóng, buồng lái), không phải ảnh tâm trạng.
 
 ## Các layout dựng sẵn
 
@@ -34,7 +40,7 @@ phụ đề, thanh tiến độ. Chuẩn:
 | `lens` | Giải thích cơ chế bên trong một vật thật | `point=(u,v)` điểm trên ảnh để kính nở ra; `lens` = `cage` `levels` `error` `leak`; `label` |
 | `versus` | Lật ý, so hai con số | `cards=[dict(big, small, cue, shake)]`, thẻ thứ hai viền đỏ |
 | `rows` | Việc làm được, quy tắc mấy bước | `rows=[dict(n, text, img, copies, cue)]`, hiện mờ rồi sáng theo giọng |
-| `ask` | Câu hỏi cuối | `gather=True`: hạt ghép lại thành ảnh |
+| `ask` | Câu chốt cuối (không hỏi người xem) | `gather=True`: hạt ghép lại thành ảnh |
 
 Khóa chung: `img`, `head`, `kick`, `frm`/`to` = `(x, y, phóng)` cho chuyển động máy, `dim` làm tối 0–0.55.
 Các beat `lens` liền nhau cùng một ảnh thì kính đứng yên, chỉ đổi ruột — không chớp trắng.
@@ -44,7 +50,10 @@ Các beat `lens` liền nhau cùng một ảnh thì kính đứng yên, chỉ đ
 Không đặt chữ ở **270 px trên**, **từ y=1248 trở xuống** và **65 px hai bên**; ảnh thì tràn kín.
 Các trang bên thứ ba đưa số khác nhau (có nơi chỉ chừa 210 px trên, 290 px dưới); đây là mức chặt nhất,
 chưa xác nhận trên trang của Meta. Đăng bài đầu thì xem trên điện thoại.
-Phụ đề kết thúc ở y=1236. Thanh tiến độ ở y=262, dòng ghi nguồn ảnh ở y=280.
+Từ 16/12/2026: **phụ đề ở phần tư dưới** (đáy chữ cách đáy khung 430 px, khối chữ y≈1330–1490, tức dưới mốc 1248
+vì chủ muốn chữ rời khỏi vùng giữa hình; nút và mô tả Facebook nằm thấp hơn, nên xem lại trên điện thoại).
+**Không còn thanh tiến độ vàng.** Góc trên phải (right 56 px, top 282 px, rộng 170 px) là **logo Dealy**:
+chỉ chữ "d" quay chậm 45°/giây, chữ "dealy" đứng yên. Không có dòng ghi nguồn trên hình.
 
 ## Chữ
 

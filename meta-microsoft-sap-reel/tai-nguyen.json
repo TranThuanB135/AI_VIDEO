@@ -1,0 +1,269 @@
+{
+ "ghi_chu": "Hình của reel meta-microsoft-sap. az_* là ảnh chụp THẬT trang Azure status history (sự cố YG6T-SK8) do Dealy chụp 16/12/2026 bằng Playwright, cuộn trang, không vẽ lại; nguon \"thu-cong\" (không tự tải). st_* là clip kho Pixabay, chỉ làm hình PHỤ (người, máy chủ, sân bay chung chung), chọn bằng --xem/--chon rồi XEM assets/_sheet.jpg. Không có ảnh/clip báo chí của sự cố được dùng.",
+ "muc": [
+  {
+   "key": "st_mo_dau",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "vietnam woman phone cafe"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1, GIÂY 0: người phụ nữ thật đứng bên xe đạp điện trên phố Việt Nam (Nha Trang), xe máy chạy ngang, cô nhìn điện thoại bực bội (cut nguoi=True); KHÁC kiểu tay cầm điện thoại cận cảnh các reel trước",
+   "tranh": "tay cầm điện thoại cận cảnh (đã dùng quá nhiều); chữ nước ngoài to"
+  },
+  {
+   "key": "st_anh_quay",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone loading screen",
+    "waiting phone loading"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1: màn hình điện thoại đang tải/quay mãi",
+   "tranh": "logo lạ to"
+  },
+  {
+   "key": "st_nhin_dt",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "frustrated looking at phone",
+    "man annoyed smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 1: người thật nhìn điện thoại bực bội, chờ"
+  },
+  {
+   "key": "st_hang_cho",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "airport passengers luggage",
+    "airport terminal people walking"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: hành khách chờ ở sân bay",
+   "tranh": "chữ nước ngoài to"
+  },
+  {
+   "key": "st_bang_bay",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "airport departure board",
+    "flight information display"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 2: bảng chuyến bay ở sân bay (phụ, hãng bay không cần đúng IndiGo)"
+  },
+  {
+   "key": "az_ds",
+   "loai": "clip",
+   "nguon": [
+    "thu-cong"
+   ],
+   "tim": [],
+   "can": "Câu 2: THẬT, trang Azure status history (azure.status.microsoft), mục 13/12 \"Azure Storage experiencing issues across multiple regions\", cuộn trang, chụp bằng Playwright 16/12/2026"
+  },
+  {
+   "key": "st_facebook",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "facebook app",
+    "social media app smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: sản phẩm Facebook/mạng xã hội trên điện thoại (hình thật của sản phẩm, không phải của sự cố)"
+  },
+  {
+   "key": "st_nghi_ngo",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "worried man laptop",
+    "office worker computer problem"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 3: người thật nhìn màn hình, nghi ngờ (ý \"chưa công bố\")"
+  },
+  {
+   "key": "az_host",
+   "loai": "clip",
+   "nguon": [
+    "thu-cong"
+   ],
+   "tim": [],
+   "can": "Câu 4: THẬT, đoạn \"What we know so far?\" của trang Azure: Host Agent (RDAgent) tự tắt"
+  },
+  {
+   "key": "st_bat_tat",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "power button press",
+    "turning off switch"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: ngón tay bấm công tắc tắt (ý \"tự tắt\")"
+  },
+  {
+   "key": "st_ma_nguon",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "programmer typing code screen",
+    "code scrolling monitor"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 5: mã chương trình cuộn trên màn hình (ý \"chương trình\", \"lỗi bộ nhớ\")"
+  },
+  {
+   "key": "az_bonho",
+   "loai": "clip",
+   "nguon": [
+    "thu-cong"
+   ],
+   "tim": [],
+   "can": "Câu 5: THẬT, đoạn \"memory corruption ... investigation remains ongoing\" của trang Azure"
+  },
+  {
+   "key": "st_may_chu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "data center servers",
+    "server room corridor"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: hành lang phòng máy chủ"
+  },
+  {
+   "key": "st_den_may_chu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "server rack blinking lights",
+    "network server lights"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 6: tủ máy chủ nhấp nháy đèn"
+  },
+  {
+   "key": "az_what",
+   "loai": "clip",
+   "nguon": [
+    "thu-cong"
+   ],
+   "tim": [],
+   "can": "Câu 7: THẬT, đoạn \"What happened?\" của trang Azure: máy ảo, cơ sở dữ liệu bị gián đoạn"
+  },
+  {
+   "key": "st_trung_tam",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "data center",
+    "server room building"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 7: tòa nhà trung tâm dữ liệu"
+  },
+  {
+   "key": "az_gio",
+   "loai": "clip",
+   "nguon": [
+    "thu-cong"
+   ],
+   "tim": [],
+   "can": "Câu 8: THẬT, mốc 19:15-20:11 UTC trên trang Azure: xóa trạng thái agent, khởi động lại agent"
+  },
+  {
+   "key": "st_nut_bat_lai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand pressing power button computer",
+    "restart computer power on"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: tay bấm nút nguồn bật lại"
+  },
+  {
+   "key": "az_xong",
+   "loai": "clip",
+   "nguon": [
+    "thu-cong"
+   ],
+   "tim": [],
+   "can": "Thẻ cuối: THẬT, mốc 04:30 UTC 14/12 trên trang Azure: phục hồi xong"
+  },
+  {
+   "key": "st_ket",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand holding smartphone typing",
+    "woman holding smartphone"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Thẻ cuối: người thật cầm điện thoại, gần giống hình đầu"
+  },
+  {
+   "key": "st_phong_may",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "server hardware close up",
+    "rack mount server"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 4: máy chủ lưu trữ trong tủ rack (ý \"trên máy chủ lưu trữ\")"
+  },
+  {
+   "key": "st_go_phim",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hands typing laptop keyboard",
+    "typing keyboard close up"
+   ],
+   "giay_toi_thieu": 3,
+   "can": "Câu 8: tay kỹ sư gõ lệnh trên bàn phím (ý \"xóa trạng thái, bật lại\")"
+  }
+ ]
+}

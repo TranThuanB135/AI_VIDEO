@@ -22,15 +22,45 @@ from concurrent.futures import ProcessPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..'))
-CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
+
+
+def find_chrome():
+    """Đường dẫn Chrome/Chromium/Edge. Đặt DOC_CHROME để chọn tay.
+    Không thấy thì trả None: Playwright dùng Chromium của chính nó (`playwright install chromium`)."""
+    env = os.environ.get('DOC_CHROME')
+    if env:
+        return env
+    if os.name == 'nt':
+        for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+                  r'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe',
+                  r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'):
+            if os.path.exists(p):
+                return p
+        return None
+    if sys.platform == 'darwin':
+        p = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+        if os.path.exists(p):
+            return p
+    for name in ('google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser'):
+        p = shutil.which(name)
+        if p:
+            return p
+    return None
+
+
+CHROME = find_chrome()
 W, H = 1920, 1080
 NW = int(os.environ.get('DOC_WORKERS', '2'))   # số trình duyệt song song (2 để máy đỡ nóng)
 
 
 def ff(name):
-    hits = glob.glob(os.path.expandvars(
-        r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
-    return hits[0] if hits else name
+    """FFmpeg cài qua winget trên Windows nằm ngoài PATH; Linux/macOS thì lấy trong PATH."""
+    if os.name == 'nt':
+        hits = glob.glob(os.path.expandvars(
+            r'%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg*\*\bin\\' + name + '.exe'))
+        if hits:
+            return hits[0]
+    return shutil.which(name) or name
 
 
 def prepare_site(topic, work):
@@ -81,7 +111,7 @@ def worker(args):
     qs = '?v=9' if vert else ''
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
-        br = pw.chromium.launch(executable_path=CHROME,
+        br = pw.chromium.launch(executable_path=CHROME,   # None = Chromium của Playwright
                                 args=['--disable-gpu', '--font-render-hinting=none', '--hide-scrollbars'])
         pg = br.new_page(viewport={'width': w, 'height': h}, device_scale_factor=1)
         for attempt in range(4):
@@ -97,7 +127,8 @@ def worker(args):
         if bad:
             raise RuntimeError('không nạp được ảnh: ' + ', '.join(bad))
         for name, t in frames:
-            pg.evaluate('t => window.draw(t)', t)
+            # drawAsync nạp trước khung của đoạn video (nếu có) rồi mới vẽ
+            pg.evaluate('async t => { if (window.drawAsync) await window.drawAsync(t); else window.draw(t); }', t)
             path = os.path.join(outdir, name)
             if fmt == 'png':
                 pg.screenshot(path=path, type='png')
@@ -120,6 +151,9 @@ def main():
     tl = json.load(open(os.path.join(work, 'timeline.json'), encoding='utf-8'))
     cfg = json.load(open(os.path.join(work, 'cfg.json'), encoding='utf-8'))
     fps = cfg.get('fps', 24)
+    if any(it.get('clips') for it in tl['items']):
+        import clips                                   # đoạn video -> khung JPG cho reel.js
+        cfg['clipn'] = clips.extract(topic, site, tl['items'], fps)
     port = serve(site)
 
     if prev:
@@ -139,7 +173,7 @@ def main():
     # nên sửa ảnh rồi dựng lại vẫn ra phim y hệt — mà cổng kiểm tra không bắt được, vì nó đo
     # chính những khung cũ đó. Gặp thật 2026-12-07 khi hạ sáng 10 ảnh nền trắng.
     newest = 0.0
-    for pat in ('*.js', '*.html', '*.json', 'assets/*', 'fonts/*'):
+    for pat in ('*.js', '*.html', '*.json', 'assets/*', 'assets/clips/*', 'fonts/*'):
         for p in glob.glob(os.path.join(site, pat)):
             newest = max(newest, os.path.getmtime(p))
     for p in (os.path.join(work, 'cfg.json'), os.path.join(work, 'timeline.json')):
@@ -184,7 +218,9 @@ def main():
                            '-framerate', str(fps), '-i', os.path.join(fr, 'f_%06d.jpg'),
                            '-i', os.path.join(work, 'audio_mix.wav'),
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '24', '-pix_fmt', 'yuv420p',
-                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out])
+                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart',
+                           # chỉ lấy n khung: khung sót của bản dựng cũ dài hơn không được lọt vào phim
+                           '-frames:v', str(n), out])
     print('xong', out, round(os.path.getsize(out) / 1e6, 1), 'MB')
 
 

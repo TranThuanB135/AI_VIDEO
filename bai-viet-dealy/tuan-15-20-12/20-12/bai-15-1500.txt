@@ -1,0 +1,29 @@
+Có thể bạn chưa biết: chiếc máy báo khói trên trần nhà có thể chứa một chút chất phóng xạ, an toàn đến mức dùng không cần giấy phép, và chính chất đó giúp nó "ngửi" ra khói.
+
+Đó là loại máy báo khói ion hóa.
+Bên trong có một nguồn americium-241 rất nhỏ, thường 1 microcurie hoặc ít hơn.
+Chất này phát ra hạt alpha.
+Hạt alpha tách electron khỏi phân tử không khí trong một buồng nhỏ, tạo ra ion.
+Nhờ vậy có một dòng điện yếu và đều chạy giữa hai điện cực.
+
+Khi khói lọt vào buồng, hạt khói làm gián đoạn dòng điện ấy.
+Dòng điện vừa bị ngắt là còi kêu.
+
+Vậy có đáng lo không?
+Theo Ủy ban Điều tiết Hạt nhân Mỹ (NRC), loại này an toàn đến mức người dân dùng không cần giấy phép.
+Chỉ nhà sản xuất và nhà phân phối mới phải có giấy phép.
+Nghiên cứu của NRC cho thấy nhà có hai máy loại này chỉ nhận liều dưới 0,002 millirem mỗi năm.
+
+Điều duy nhất cần nhớ: hạt alpha chỉ gây hại khi chất phóng xạ vào bên trong cơ thể.
+Vì vậy đừng bao giờ tháo nguồn bên trong máy ra.
+Nghiên cứu ước tính người lỡ nuốt phải nguồn đã tháo có thể nhận khoảng 600 millirem.
+Máy cứ nằm yên trên trần thì không sao.
+
+Còn 0,002 millirem nhỏ cỡ nào?
+Người sống ở bờ Đông nước Mỹ nhận đúng liều đó từ phóng xạ tự nhiên chỉ trong khoảng 12 giờ.
+Ở thành phố Denver, chỉ mất 3 giờ.
+
+Nghĩa là cả năm sống dưới hai chiếc máy báo khói, bạn nhận ít phóng xạ hơn nửa ngày sống bình thường ở bờ Đông nước Mỹ.
+
+Nguồn: U.S. NRC – Backgrounder on Smoke Detectors (truy cập 14/12/2026)
+#Dealy #BanCoBiet

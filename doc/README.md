@@ -8,9 +8,56 @@ doc/          <- engine (chỗ này)
 keyboard/     <- chủ đề 1: Hành trình của bàn phím
   script.py                   kịch bản + cấu hình + danh sách ảnh
   assets/                     ảnh tải về + credits.json (nguồn, giấy phép)
-  out/                        phim và phụ đề xuất ra
   research.md                 kiểm chứng từng mốc lịch sử
+  build/                      file tạm, không cần mở (không theo git)
+    ban-dung/                 .srt và .mp4 vừa dựng, trước khi giao
+    tts11max/                 giọng 11max đã trả tiền, ĐỪNG XÓA
+output/       <- MỌI THỨ CẦN MỞ (không theo git)
+  _nhap/keyboard/             nhap.mp4 + xem-thu.jpg của preview.py
+  keyboard-20261213/          một lần dựng xong: <slug>.mp4, <slug>.srt, title.txt, info.txt
+  keyboard-20261213-2/        dựng lại trong cùng ngày, không đè bản trước
 ```
+
+Mọi đường dẫn nằm trong `paths.py`. Muốn `output/` ở ổ khác thì đặt biến môi trường
+`DOC_OUTPUT` (PowerShell: `$env:DOC_OUTPUT = "D:\Video\output"`).
+
+## Dựng một video hoàn chỉnh có tiếng trên máy Windows
+
+Cài một lần (PowerShell):
+
+```powershell
+winget install Gyan.FFmpeg            # mở lại cửa sổ PowerShell sau khi cài
+cd C:\Users\<ban>\source\repos\AI_VIDEO\doc
+pip install -r requirements.txt       # edge-tts, playwright, pillow, numpy
+```
+
+Chrome hoặc Edge cài sẵn là đủ, không cần `playwright install`. Rồi mỗi video:
+
+```powershell
+git pull
+python tai_nguyen.py ..\<ten-reel> --du-hinh  # trước khi viết lời: đủ hình chưa (THIẾU HÌNH thì đổi đề tài)
+python tai_nguyen.py ..\<ten-reel> --gemini   # in câu lệnh cho ảnh Gemini (nếu có), tạo xong lưu vào assets\gemini\
+python tai_nguyen.py ..\an-danh-reel --tat-ca   # vẽ hình code + tải ảnh Commons + nhập ảnh Gemini + clip kho -> mở assets\_sheet.jpg xem
+python preview.py ..\an-danh-reel --video   # nháp không tiếng, không tốn credit -> output\_nhap\an-danh-reel\nhap.mp4
+python run.py ..\an-danh-reel               # giọng + phụ đề + dựng + kiểm + giao -> output\an-danh-reel-<ngày>\
+```
+
+Hình của reel khai trong `<chu-de>\tai-nguyen.json` (mẫu `mau-tai-nguyen.json`; luật ở `nguon_hinh.py`). Từ 17/12/2026
+chỉ còn một hướng: chọn đề tài theo hình. `"cau"` là kế hoạch hình từng câu; hình chính là ảnh Commons đúng tệp
+(`"file"`), hình vẽ bằng code (`"nguon": "code"`, `mockup.py`) hoặc hình AI (`hinh_ai.py`, `tao_hinh.py`; nguồn chính cho minh họa, không làm bằng chứng; hình AI mặc định giống ảnh thật, chỉ cảnh chung, và khi đăng phải BẬT nhãn AI, xem QUY-TRINH.md). Clip Pixabay/Pexels chỉ làm phụ. Clip Pexels/Pixabay cần khóa
+API miễn phí trong `Keys\pexels.txt`, `Keys\pixabay.txt` (thiếu thì chỉ tìm ở Commons). `preview.py` và
+`run.py` tự gọi bước này và dừng trước khi tốn credit nếu còn thiếu hình. Clip nằm ở
+`<chu-de>\assets\clips\` (không theo git); `render.py` tự tách khung bằng FFmpeg (`clips.py`).
+
+Cảnh có người dùng clip người thật: `tai_nguyen.py <chu-de> --xem <khoa>` ghép bảng ứng viên,
+`--chon <khoa> <so>` tải một clip. Bộ tìm chờ giữa các lần gọi và đệm kết quả 24 giờ (`.cache\`).
+Giữa hai hình, `reel.js` tự mờ chồng 0,3 giây.
+
+`run.py` làm hết: giọng đọc, nhạc nền, phụ đề, dựng 1080x1920, `check.py`, rồi giao vào `output\`
+và tự chạy `fbcheck.py`. Giọng mặc định là Cừu Ngộ Đạo qua 11max (tốn credit, cần `Keys\key.txt`).
+Muốn giọng máy edge-tts miễn phí thì phải đặt cả `voice='vi-VN-NamMinhNeural'` lẫn `giong_mien_phi=True`
+trong `conf()`; thiếu cờ đó `run.py` dừng trước khi dựng.
+Đăng xong thì đổi tên thư mục thêm `-done` để `fbcheck.py` chặn đăng lại.
 
 ## Chạy
 
@@ -21,15 +68,18 @@ python run.py ../keyboard --only audio    # một bước: media|audio|srt|video
 python run.py ../keyboard --ngang         # thêm khổ ngang, chỉ khi được yêu cầu
 ```
 
-- Chủ đề cần có `title.txt` (tiêu đề + mô tả + tối đa 5 hashtag, không link, không xin thích/chia sẻ).
-- Giao hàng: `story/out/<slug>_<yyyymmdd>/` gồm video, phụ đề, `title.txt`.
-  Bản đã giao mà bị thay thì chuyển sang `story/out/_cu/`.
+- Chủ đề cần có `title.txt` (dòng 1 là tiêu đề ngắn, rồi mô tả, tối đa 5 hashtag, không link, không xin thích/chia sẻ). Ngưỡng độ dài, số hashtag và thời lượng reel nằm ở một file: `quydinh.py`.
+- Giao hàng: `output/<chu-de>-<yyyymmdd>/` gồm video, phụ đề, `title.txt`, `info.txt`.
+  Dựng lại trong ngày thì ra `-2`, `-3`, không đè. Giao lại đúng bản cũ thì không tạo thư mục thừa.
+  Video giao trước 13/12/2026 nằm ở `story/out/`: `python chuyen_output.py` in ra sẽ chuyển gì,
+  `python chuyen_output.py --chuyen` chuyển thật sang `output/` (không đè, giữ đuôi `-done`, sửa link trong VIDEOS.md).
 - `run.py` giới hạn 2/3 số luồng CPU và ưu tiên thấp; số trình duyệt đổi bằng `DOC_WORKERS` (mặc định 2).
 
 Xem thử hình **trước khi tốn credit giọng đọc**:
 
 ```sh
-python preview.py ../intro                   # 9 khung rải đều -> <chu-de>/out/_xem-thu.jpg
+python preview.py ../intro                   # 9 khung rải đều -> output/_nhap/intro/xem-thu.jpg
+python preview.py ../intro --video           # nháp chuyển động không tiếng -> output/_nhap/intro/nhap.mp4
 python preview.py ../intro --at 2,7,12       # xem đúng mấy giây đang nghi
 python preview.py ../intro --n 16
 ```
@@ -38,6 +88,18 @@ python preview.py ../intro --n 16
 nên **không gửi gì lên 11max**. Bố cục, màu và hình động đúng như bản thật; chỉ mốc phụ đề là gần đúng.
 Nó đo sẵn hai ngưỡng hay làm hỏng bản dựng thật: độ sáng trung bình > 45 (cổng của `check.py`)
 và hai mép sáng hơn 24 (ngưỡng dò viền của `fbcheck.py`).
+
+Ảnh minh họa AI (khi Commons không có ảnh hợp), cần khóa `GEMINI_API_KEY` đặt bằng `setx`:
+
+```sh
+python tao_hinh.py ../keyboard c3_chip "a glowing silicon chip on a dark desk, macro"
+python tao_hinh.py ../keyboard --file ../keyboard/hinh_ai.json   # {"khoa": "mô tả", ...}
+python tao_hinh.py ../keyboard c3_chip "..." --nhap --lai         # nháp rẻ, làm lại
+python tao_hinh.py ../keyboard --file ../keyboard/hinh_ai.json --batch   # nửa giá, chờ tới 24 giờ
+```
+
+Ảnh ra `assets/<khóa>.jpg`, nguồn ghi vào `credits.json` là ảnh AI. Không cho AI viết chữ trong ảnh.
+Ảnh AI mặc định giống ảnh thật (chỉ cảnh chung) nên khi đăng phải bật nhãn "Thông tin về AI" (QUY-TRINH.md mục "Hình AI"); ảnh kiểu tranh phẳng (`--tranh`) không bắt buộc.
 
 Từng bước chạy riêng được:
 
@@ -49,11 +111,17 @@ python fetch_media.py ../keyboard --search "từ khóa"       # tìm thử trên
 python build_audio.py ../keyboard <lam-viec>
 python prefill.py ../keyboard <lam-viec> 0 3               # chạy 3 cửa sổ cho nhanh
 python render.py ../keyboard <lam-viec> [--vert] [--preview 10,60,120]
-python make_srt.py <lam-viec> ../keyboard/out/keyboard.srt
+python make_srt.py <lam-viec> ../keyboard/build/ban-dung/keyboard.srt
 python check.py ../keyboard <lam-viec> [--vert]            # CỔNG KIỂM CHỨNG
 ```
 
-Cần: FFmpeg (`winget install Gyan.FFmpeg`), Chrome, `pip install edge-tts playwright pillow numpy`.
+Cần: FFmpeg, Chrome và `pip install -r requirements.txt` (edge-tts, playwright, pillow, numpy).
+
+- **Windows:** `winget install Gyan.FFmpeg`; Chrome hoặc Edge cài sẵn là được.
+- **Linux / macOS / máy chủ đám mây:** FFmpeg trong PATH (`apt install ffmpeg`). Không có Chrome thì
+  `python -m playwright install --with-deps chromium`, `render.py` tự dùng Chromium của Playwright.
+- Chọn tay trình duyệt: đặt biến `DOC_CHROME=<đường dẫn>`.
+- Giới hạn CPU (2/3 số luồng, ưu tiên thấp) chạy trên cả Windows và Linux; macOS chỉ hạ ưu tiên.
 
 ## Giọng đọc 11max (mặc định, TỐN CREDIT)
 
@@ -101,12 +169,12 @@ card('chapter', 1, 'Giai đoạn một. ...', title='...', kicker='GIAI ĐOẠN 
 sc(1, 'GIAI ĐOẠN 1 · ...', '1946', 'ENIAC', 'chú thích dưới tên',
    'lời đọc của cảnh...', ['dữ kiện 1', 'dữ kiện 2', 'dữ kiện 3'],
    ['c1_eniac', 'c1_eniac2'], 1946)
-outro('lời kêu gọi...', title='Bạn nghĩ sao?', sub='câu hỏi mở của phim', media=[...])
+outro('câu chốt của phim, khẳng định, không hỏi...', title='Dealy', sub='ý chính của phim', media=[...])
 ```
 
 Rồi copy logo vào `<ten>/assets/`, viết `<ten>/title.txt` và chạy `python run.py ../<ten>`.
 
-## Video ngắn (10–90 giây)
+## Video ngắn (10–140 giây)
 
 ```python
 from docfilm import conf, shot, outro
@@ -119,7 +187,7 @@ outro('lời đọc kết...', title='Dealy', kicker='...', sub='...')
 video 25 giây không có chỗ cho chúng. Thẻ cuối để trong suốt nên hình động vẫn chạy phía sau;
 đuôi mờ về đen rút từ 1,6 giây xuống 0,5 giây.
 
-Cổng kiểm chứng đổi theo: không đòi 8 mục mà đòi **thời lượng 10–90 giây** (dưới 10 giây
+Cổng kiểm chứng đổi theo: không đòi 8 mục mà đòi **thời lượng 10–140 giây** (ngưỡng ở `quydinh.py`; dưới 10 giây
 Facebook không tính tiền), không đòi khối dữ kiện mà đòi **cảnh nào cũng có hình**, và bỏ
 qua bảng ảnh khi phim không dùng ảnh tư liệu. Các cổng còn lại giữ nguyên, kể cả **độ sáng
 trung bình phải trên 45** — hình động nền tối sẽ trượt y như ảnh không nạp được.

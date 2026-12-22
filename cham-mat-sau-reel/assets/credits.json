@@ -1,0 +1,134 @@
+{
+ "mk_go_lung": {
+  "title": "mockup.py: cm_go_lung",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_chup_man_hinh": {
+  "title": "mockup.py: cm_chup_man_hinh",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hai_nut": {
+  "title": "mockup.py: cm_hai_nut",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_ios14": {
+  "title": "mockup.py: cm_ios14",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_khong_camera": {
+  "title": "mockup.py: cm_khong_camera",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_duong_dan": {
+  "title": "mockup.py: cm_duong_dan",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_chon_chup": {
+  "title": "mockup.py: cm_chon_chup",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_lung_la_nut": {
+  "title": "mockup.py: cm_lung_la_nut",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_ba_lan": {
+  "title": "mockup.py: cm_hoi_ba_lan",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_cam_iphone": {
+  "title": "smartphone, mobile phone, hand, holding, touchscreen, tapping, communication, technology, device, mobile communication, close-up, isolated, white background, minimalism, lifestyle, wireless, connection, message, mobile device, silver",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-168343/",
+  "url": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4"
+ },
+ "st_vuot_man_hinh": {
+  "title": "man, smartphone, mobile-phone, texting, typing, hand, touchscreen, communication, technology, coat, beige, wristwatch, close-up, outdoors, urban, glass-building, business, messaging, digital-device, finger, browsing",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_etjkkdz15b",
+  "page": "https://pixabay.com/videos/id-142641/",
+  "url": "https://cdn.pixabay.com/video/2022/12/12/142641-780599369_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/12/12/142641-780599369_large.mp4"
+ },
+ "st_luot_dien_thoai": {
+  "title": "businessman, smartphone, mobile phone, texting, typing, communication, technology, internet, cafe, coffee, croissant, breakfast, business, professional, suit, office, window, digital, workplace, messaging, man",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214734/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4"
+ },
+ "st_tim_trong_may": {
+  "title": "man, smartphone, mobile-phone, portrait, close-up, bald, beard, adult, male, expression, frown, confusion, disgust, surprise, looking, screen, technology, communication, black-background, studio-lighting, reaction, selfie",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-61298/",
+  "url": "https://cdn.pixabay.com/video/2021/01/06/61298-498228506_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/01/06/61298-498228506_large.mp4"
+ },
+ "st_cam_may_cuoi": {
+  "title": "woman, smartphone, texting, sitting, smiling, communication, social-media, technology, outdoors, modern-architecture, concrete-bench, casual-clothing, striped-shirt, blue-jeans, lifestyle, internet, digital-connection, leisure, mobile-technology, looking-at-phone, modern-building, smiling-while-texting",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-130213/",
+  "url": "https://cdn.pixabay.com/video/2022/09/04/130213-748134209_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/09/04/130213-748134209_large.mp4"
+ },
+ "st_up_may": {
+  "title": "woman, smartphone, mobile phone, texting, hand, fingernail, red nail polish, communication, technology, touchscreen, close-up, shallow depth of field, indoors, blonde hair, black shirt, messaging, wireless, cellphone, portrait, digital device",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "mephala1980",
+  "page": "https://pixabay.com/videos/id-38084/",
+  "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4"
+ }
+}

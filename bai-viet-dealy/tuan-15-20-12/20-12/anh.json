@@ -1,0 +1,91 @@
+[
+ {
+  "file": "bai-12-0700.png",
+  "mau": "cam",
+  "nhan_de": "Mẹo du lịch",
+  "motif": "c_dich_offline",
+  "tieu_de": "Google Dịch vẫn dịch được khi [[không có Internet]]",
+  "phu": "Chỉ cần tải sẵn gói ngôn ngữ về máy lúc còn mạng.",
+  "nguon": "Trợ giúp Google Dịch"
+ },
+ {
+  "file": "bai-13-0930.png",
+  "mau": "xanh",
+  "nhan_de": "Bạn có biết",
+  "motif": "c_may_chu_bien",
+  "tieu_de": "Máy chủ dưới đáy biển [[hỏng ít hơn khoảng 8 lần]] máy y hệt trên đất liền",
+  "phu": "864 máy chủ của Microsoft nằm 2 năm ngoài khơi Orkney, Scotland, trong ống thép chứa nitơ khô.",
+  "nguon": "Microsoft, 14/9/2020",
+  "co_chu": 72
+ },
+ {
+  "file": "bai-14-1200.png",
+  "mau": "tim",
+  "nhan_de": "Đố vui",
+  "motif": "c_bep_tu",
+  "cao_hinh": 440,
+  "tieu_de": "Cuộn dây bếp từ [[không tự nóng]]. Vậy nhiệt sinh ra ở đâu?",
+  "lua_chon": [
+   "A. Ở mặt kính của bếp",
+   "B. Ngay trong đáy nồi",
+   "C. Trong lớp không khí giữa bếp và nồi"
+  ],
+  "nguon": "PBS NOVA",
+  "co_chu": 60,
+  "so_dong": 3
+ },
+ {
+  "file": "bai-15-1500.png",
+  "mau": "do",
+  "nhan_de": "Bạn có biết",
+  "motif": "c_bao_khoi",
+  "tieu_de": "Máy báo khói có thể chứa [[chất phóng xạ]], an toàn đến mức không cần giấy phép",
+  "phu": "Một chút americium-241 giúp máy phát hiện khói. Đừng tháo nguồn bên trong ra.",
+  "nguon": "U.S. NRC",
+  "co_chu": 72
+ },
+ {
+  "file": "bai-16-1730.png",
+  "mau": "xanhla",
+  "nhan_de": "Mẹo iPhone",
+  "motif": "c_tai_song_am",
+  "tieu_de": "iPhone học được cả [[tiếng chuông cửa]] nhà bạn",
+  "phu": "Nhận biết âm thanh: dạy máy tiếng chuông riêng, máy báo mỗi khi nó reo.",
+  "nguon": "Apple",
+  "co_chu": 72
+ },
+ {
+  "file": "bai-17-2130.png",
+  "mau": "den",
+  "nhan_de": "Mẹo iPhone",
+  "motif": "c_sos",
+  "tieu_de": "Giữ [[nút sườn + nút âm lượng]]: iPhone tự gọi khẩn cấp",
+  "phu": "Gọi xong, máy nhắn tin kèm vị trí cho liên hệ khẩn cấp. Đừng bấm thử cho vui.",
+  "nguon": "Apple Support",
+  "co_chu": 66
+ },
+ {
+  "file": "tin-5-1300.png",
+  "loai": "tin",
+  "mau": "tim",
+  "nhan_de": "Sự thật 1 dòng",
+  "motif": "c_qr_rach",
+  "cao_hinh": 760,
+  "tieu_de": "Mã QR [[rách, bẩn]] vẫn quét được",
+  "phu": "Mức sửa lỗi Q khôi phục được tới 25% dữ liệu.",
+  "nguon": "QRcode.com (DENSO WAVE)",
+  "co_chu": 84
+ },
+ {
+  "file": "tin-6-1930.png",
+  "loai": "tin",
+  "mau": "den",
+  "nhan_de": "Sự thật 1 dòng",
+  "motif": "c_phu_de",
+  "cao_hinh": 680,
+  "tieu_de": "Android tự hiện [[phụ đề]] cho video, cuộc gọi, không cần Internet",
+  "phu": "Có tiếng Việt trên Pixel 6 trở lên và một số máy Android 14 trở lên.",
+  "nguon": "Trợ giúp Android",
+  "co_chu": 76
+ }
+]

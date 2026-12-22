@@ -1,0 +1,455 @@
+[
+ {
+  "key": "mt_status_ads",
+  "file": "assets/mt_status_ads.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (trang Meta Status, đúng ngày 14/12/2026)",
+  "mo_ta_hinh_thay_gi": "Trang Meta Status, Facebook Ads Manager History: hai thẻ \"Ads Creation and Editing\" và \"Ads Reporting\" ngày Dec 14, 2026, mở ra thấy \"10:50 AM GMT+7: High disruptions\" rồi \"Resolved\" 2:19 PM và 1:54 PM GMT+7",
+  "cau_phu_hop": [
+   15,
+   19,
+   20
+  ],
+  "nguon_trang": "https://metastatus.com/ads-manager/history",
+  "url_tep": "https://metastatus.com/ads-manager/history (ảnh chụp màn hình khung dọc 540x960 css px, x2)",
+  "giay_phep_dieu_khoan_that": "Ảnh chụp màn hình trang công khai metastatus.com (Meta Status) do mình chụp bằng Edge không đăng nhập, không vượt chặn. Nội dung/giao diện thuộc Meta; trang không nêu giấy phép riêng. Là hình thật của đúng sự kiện (mục lịch sử có ghi 14/12/2026, giờ GMT+7).",
+  "ngay_dang_nguon": "Mục sự cố 14/12/2026; chụp 16/12/2026",
+  "do_phan_giai": "1080x1920",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Khớp câu 15 (10:50 sáng giờ VN ~ \"gần 11 giờ\"), 19 (quản lý quảng cáo), 20 (khắc phục ~3 giờ sau). Ảnh tĩnh, dùng ≤1,5 s với zoom/lia."
+ },
+ {
+  "key": "mt_status_wa_list",
+  "file": "assets/mt_status_wa_list.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (trang Meta Status, đúng ngày 14/12/2026)",
+  "mo_ta_hinh_thay_gi": "Meta Status, lịch sử WhatsApp Business Platform: danh sách các sự cố \"Resolved\" cùng ngày Dec 14, 2026 (Business Agent Platform, Marketing Messages API, Cloud API - Calling, Coexistence - Messaging, Cloud API...)",
+  "cau_phu_hop": [
+   15,
+   19
+  ],
+  "nguon_trang": "https://metastatus.com/whatsapp-business-api/history",
+  "url_tep": "https://metastatus.com/whatsapp-business-api/history (ảnh chụp màn hình khung dọc 540x960 css px, x2)",
+  "giay_phep_dieu_khoan_that": "Ảnh chụp màn hình trang công khai metastatus.com (Meta Status) do mình chụp bằng Edge không đăng nhập, không vượt chặn. Nội dung/giao diện thuộc Meta; trang không nêu giấy phép riêng. Là hình thật của đúng sự kiện (mục lịch sử có ghi 14/12/2026, giờ GMT+7).",
+  "ngay_dang_nguon": "Mục sự cố 14/12/2026; chụp 16/12/2026",
+  "do_phan_giai": "1080x1920",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Cho thấy nhiều dịch vụ cùng gián đoạn trong một ngày."
+ },
+ {
+  "key": "mt_status_wa_loi",
+  "file": "assets/mt_status_wa_loi.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (trang Meta Status, đúng ngày 14/12/2026)",
+  "mo_ta_hinh_thay_gi": "Meta Status, WhatsApp Cloud API ngày Dec 14, 2026 mở ra: \"12:24 PM GMT+7: High disruptions ... WhatsApp Business API\" và \"2:07 PM GMT+7: Resolved ... sending messages on WhatsApp Cloud API\"",
+  "cau_phu_hop": [
+   19,
+   20
+  ],
+  "nguon_trang": "https://metastatus.com/whatsapp-business-api/history",
+  "url_tep": "https://metastatus.com/whatsapp-business-api/history (ảnh chụp màn hình khung dọc 540x960 css px, x2)",
+  "giay_phep_dieu_khoan_that": "Ảnh chụp màn hình trang công khai metastatus.com (Meta Status) do mình chụp bằng Edge không đăng nhập, không vượt chặn. Nội dung/giao diện thuộc Meta; trang không nêu giấy phép riêng. Là hình thật của đúng sự kiện (mục lịch sử có ghi 14/12/2026, giờ GMT+7).",
+  "ngay_dang_nguon": "Mục sự cố 14/12/2026; chụp 16/12/2026",
+  "do_phan_giai": "1080x1920",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Lưu ý: giờ báo lỗi của WhatsApp Business là 12:24 GMT+7, KHÔNG phải ~11 giờ. Mốc \"gần 11 giờ\" chỉ đúng với Ads Manager (10:50) và báo chí."
+ },
+ {
+  "key": "mt_status_wa_bar",
+  "file": "assets/mt_status_wa_bar.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (trang Meta Status, đúng ngày 14/12/2026)",
+  "mo_ta_hinh_thay_gi": "Meta Status, trang chính WhatsApp Business Platform: Cloud API \"No known issues\" lúc chụp, thanh Availability 99,64% 31 ngày có ô đỏ và cam ở cuối",
+  "cau_phu_hop": [
+   15,
+   20
+  ],
+  "nguon_trang": "https://metastatus.com/whatsapp-business-api",
+  "url_tep": "https://metastatus.com/whatsapp-business-api (ảnh chụp màn hình khung dọc 540x960 css px, x2)",
+  "giay_phep_dieu_khoan_that": "Ảnh chụp màn hình trang công khai metastatus.com (Meta Status) do mình chụp bằng Edge không đăng nhập, không vượt chặn. Nội dung/giao diện thuộc Meta; trang không nêu giấy phép riêng. Là hình thật của đúng sự kiện (mục lịch sử có ghi 14/12/2026, giờ GMT+7).",
+  "ngay_dang_nguon": "Mục sự cố 14/12/2026; chụp 16/12/2026",
+  "do_phan_giai": "1080x1920",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ô đỏ/cam không ghi ngày trên hình; chỉ dùng để gợi \"trang trạng thái\". Cuối trang là \"No known issues\" (tức đã khắc phục) nên hợp câu 20. Dễ bị hiểu sai là ngày 14/12 nếu viết lời quá chắc."
+ },
+ {
+  "key": "mt_cl_ads_scroll",
+  "file": "assets/clips/mt_cl_ads_scroll.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (trang Meta Status, đúng ngày 14/12/2026)",
+  "mo_ta_hinh_thay_gi": "Cuộn chậm lịch sử Facebook Ads Manager trên Meta Status: hai sự cố 14/12 mở sẵn, thấy giờ 10:50 AM High disruptions, 1:54 PM và 2:19 PM Resolved",
+  "cau_phu_hop": [
+   15,
+   19,
+   20
+  ],
+  "nguon_trang": "https://metastatus.com/ads-manager/history",
+  "url_tep": "https://metastatus.com/ads-manager/history (ảnh chụp màn hình khung dọc 540x960 css px, x2)",
+  "giay_phep_dieu_khoan_that": "Ảnh chụp màn hình trang công khai metastatus.com (Meta Status) do mình chụp bằng Edge không đăng nhập, không vượt chặn. Nội dung/giao diện thuộc Meta; trang không nêu giấy phép riêng. Là hình thật của đúng sự kiện (mục lịch sử có ghi 14/12/2026, giờ GMT+7).",
+  "ngay_dang_nguon": "Mục sự cố 14/12/2026; chụp 16/12/2026",
+  "do_phan_giai": "1080x1920",
+  "thoi_luong_neu_la_clip": "3,5 s, 24 fps",
+  "ghi_chu": "Dựng từ 84 ảnh chụp khi cuộn thật trang (từng khung là trang thật), ghép ffmpeg. Không có âm thanh. Không đặt cut dài hơn 3,5 s."
+ },
+ {
+  "key": "mt_cl_wa_scroll",
+  "file": "assets/clips/mt_cl_wa_scroll.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (trang Meta Status, đúng ngày 14/12/2026)",
+  "mo_ta_hinh_thay_gi": "Cuộn lịch sử WhatsApp Business Platform trên Meta Status, thẻ Cloud API 14/12 mở: High disruptions 12:24 PM rồi Resolved 2:07 PM GMT+7",
+  "cau_phu_hop": [
+   15,
+   19,
+   20
+  ],
+  "nguon_trang": "https://metastatus.com/whatsapp-business-api/history",
+  "url_tep": "https://metastatus.com/whatsapp-business-api/history (ảnh chụp màn hình khung dọc 540x960 css px, x2)",
+  "giay_phep_dieu_khoan_that": "Ảnh chụp màn hình trang công khai metastatus.com (Meta Status) do mình chụp bằng Edge không đăng nhập, không vượt chặn. Nội dung/giao diện thuộc Meta; trang không nêu giấy phép riêng. Là hình thật của đúng sự kiện (mục lịch sử có ghi 14/12/2026, giờ GMT+7).",
+  "ngay_dang_nguon": "Mục sự cố 14/12/2026; chụp 16/12/2026",
+  "do_phan_giai": "1080x1920",
+  "thoi_luong_neu_la_clip": "3,5 s, 24 fps",
+  "ghi_chu": "Dựng từ 84 ảnh chụp khi cuộn thật trang. Không âm thanh."
+ },
+ {
+  "key": "mt_cl_wa_expand",
+  "file": "assets/clips/mt_cl_wa_expand.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "thật (trang Meta Status, đúng ngày 14/12/2026)",
+  "mo_ta_hinh_thay_gi": "Trên lịch sử WhatsApp Business Meta Status: bấm mở thẻ \"Resolved: Cloud API\" ngày 14/12, nội dung báo lỗi hiện ra rồi cuộn xuống",
+  "cau_phu_hop": [
+   15,
+   19
+  ],
+  "nguon_trang": "https://metastatus.com/whatsapp-business-api/history",
+  "url_tep": "https://metastatus.com/whatsapp-business-api/history (ảnh chụp màn hình khung dọc 540x960 css px, x2)",
+  "giay_phep_dieu_khoan_that": "Ảnh chụp màn hình trang công khai metastatus.com (Meta Status) do mình chụp bằng Edge không đăng nhập, không vượt chặn. Nội dung/giao diện thuộc Meta; trang không nêu giấy phép riêng. Là hình thật của đúng sự kiện (mục lịch sử có ghi 14/12/2026, giờ GMT+7).",
+  "ngay_dang_nguon": "Mục sự cố 14/12/2026; chụp 16/12/2026",
+  "do_phan_giai": "1080x1920",
+  "thoi_luong_neu_la_clip": "3,33 s, 24 fps",
+  "ghi_chu": "Dựng từ 80 ảnh chụp lúc bấm và cuộn thật. Không âm thanh. Hợp làm hình \"trang trạng thái báo lỗi\" (câu 15)."
+ },
+ {
+  "key": "mt_dc_may_chu",
+  "file": "assets/mt_dc_may_chu.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Ngăn máy chủ rút ra, bo mạch GPU màu xanh lá, mũi tên AIR FLOW (phần cứng \"Big Sur\" của Meta)",
+  "cau_phu_hop": [
+   21,
+   22
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/2090477838378409/big-sur-hardware.zip/)",
+  "url_tep": "https://www.meta.com/file/2090477838378409/big-sur-hardware.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2560x1708",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'.Hợp câu 21 \"hệ thống bên trong\". Ảnh ngang, cần lia/zoom."
+ },
+ {
+  "key": "mt_dc_tu_may",
+  "file": "assets/mt_dc_tu_may.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Dãy tủ máy chủ ánh sáng xanh, đèn xanh lá (Cold Storage)",
+  "cau_phu_hop": [
+   21,
+   22,
+   15
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/1394289505389316/cold-storage.zip/)",
+  "url_tep": "https://www.meta.com/file/1394289505389316/cold-storage.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2560x1708",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'."
+ },
+ {
+  "key": "mt_dc_lam_mat",
+  "file": "assets/mt_dc_lam_mat.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Hành lang trong trung tâm dữ liệu trắng với dãy quạt tròn lớn bên phải (Controlling Temperature and Humidity)",
+  "cau_phu_hop": [
+   21,
+   22
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/24827432106959418/controlling-temperature.zip/)",
+  "url_tep": "https://www.meta.com/file/24827432106959418/controlling-temperature.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2560x1920",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'."
+ },
+ {
+  "key": "mt_dc_quat",
+  "file": "assets/mt_dc_quat.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Quạt công nghiệp lớn trong nhà máy chủ Luleå, hàng quạt kéo dài",
+  "cau_phu_hop": [
+   21,
+   22
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/3693677954102890/lulea-facebook-data.zip/)",
+  "url_tep": "https://www.meta.com/file/3693677954102890/lulea-facebook-data.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2048x1366",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'."
+ },
+ {
+  "key": "mt_dc_clonee",
+  "file": "assets/mt_dc_clonee.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Nhìn từ trên cao toàn khu trung tâm dữ liệu Clonee (Ireland) giữa đồng cỏ",
+  "cau_phu_hop": [
+   21,
+   22
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/785515314512111/clonee-data-center.zip/)",
+  "url_tep": "https://www.meta.com/file/785515314512111/clonee-data-center.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2048x1152",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'."
+ },
+ {
+  "key": "mt_dc_prineville",
+  "file": "assets/mt_dc_prineville.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Mặt tiền trung tâm dữ liệu Prineville lúc chạng vạng, đèn vàng trong tòa nhà",
+  "cau_phu_hop": [
+   21,
+   22
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/753975616994466/prineville-data-center.zip/)",
+  "url_tep": "https://www.meta.com/file/753975616994466/prineville-data-center.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2560x1280",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'."
+ },
+ {
+  "key": "mt_dc_odense",
+  "file": "assets/mt_dc_odense.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Trung tâm dữ liệu Odense (Đan Mạch) bên hồ nước, trời xanh",
+  "cau_phu_hop": [
+   21,
+   22
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/1503470684275416/odense-data-center.zip/)",
+  "url_tep": "https://www.meta.com/file/1503470684275416/odense-data-center.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2048x1365",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'."
+ },
+ {
+  "key": "mt_dc_ky_su_odense",
+  "file": "assets/mt_dc_ky_su_odense.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Hai kỹ sư (nam, nữ) nhìn màn hình laptop có dán sticker, nền hàng máy chủ đèn xanh lá",
+  "cau_phu_hop": [
+   20,
+   21
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/800494449679360/working-at-odense.zip/)",
+  "url_tep": "https://www.meta.com/file/800494449679360/working-at-odense.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2048x1365",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'.. Hợp câu 20/21 (kỹ sư xử lý). Laptop có dán sticker/logo Facebook, Instagram, WhatsApp nhỏ (xem ảnh)."
+ },
+ {
+  "key": "mt_dc_ky_su_papillion",
+  "file": "assets/mt_dc_ky_su_papillion.jpg",
+  "loai": "anh",
+  "thuc_hay_kho": "thật (ảnh báo chí Meta, chung chung, không phải ảnh sự cố)",
+  "mo_ta_hinh_thay_gi": "Hai kỹ thuật viên đứng giữa dãy máy chủ, một người tháo bo mạch trên bàn xanh, laptop Apple trên giá",
+  "cau_phu_hop": [
+   20,
+   21
+  ],
+  "nguon_trang": "https://about.meta.com/media-gallery/ (https://www.meta.com/file/1212105857457971/working-at-papillion.zip/)",
+  "url_tep": "https://www.meta.com/file/1212105857457971/working-at-papillion.zip/",
+  "giay_phep_dieu_khoan_that": "Ảnh báo chí chính thức của Meta, tải công khai từ Media Gallery (nút 'Media download', gói zip). Trang KHÔNG nêu điều khoản/giấy phép riêng cho ảnh; không phải CC0/CC BY. Ngầm hiểu là dùng cho báo chí/biên tập. Chủ cần xác nhận quyền dùng (đã ghi chủ chốt 16/12: các nguồn đã được phép).",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "2012x1341",
+  "thoi_luong_neu_la_clip": null,
+  "ghi_chu": "Ảnh tư liệu CHUNG của trung tâm dữ liệu Meta, KHÔNG phải ảnh của sự cố 14/12 và không phải hệ thống bị lỗi; lời đọc không được nói 'đây là hệ thống bị lỗi'."
+ },
+ {
+  "key": "st_mt_phone_ket",
+  "file": "assets/clips/st_mt_phone_ket.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Hai tay (nữ, móng đỏ) cầm điện thoại bạc, nền mờ; không thấy màn hình, gần như đứng yên",
+  "cau_phu_hop": [
+   14,
+   15,
+   16
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-38084/",
+  "url_tep": "qua API Pixabay, id 38084",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "1920x1080",
+  "thoi_luong_neu_la_clip": "8,0 s",
+  "ghi_chu": "Ngang, bị cắt giữa; ít chuyển động, dùng ≤3 s cho câu mở phần Meta."
+ },
+ {
+  "key": "st_mt_quay",
+  "file": "assets/clips/st_mt_quay.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Ngón tay chạm lên màn hình điện thoại đặt trên bàn trắng, cận cảnh",
+  "cau_phu_hop": [
+   16,
+   18
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-3176/",
+  "url_tep": "qua API Pixabay, id 3176",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "1920x1080",
+  "thoi_luong_neu_la_clip": "11,0 s",
+  "ghi_chu": "Không có biểu tượng đang quay như mong muốn; chỉ là bấm điện thoại (phụ cho \"không đăng nhập/đăng bài được\")."
+ },
+ {
+  "key": "st_mt_mxh",
+  "file": "assets/clips/st_mt_mxh.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Nhìn từ trên xuống: tay cầm điện thoại cuộn bảng tin (màn hình mờ), chân đi giày, sàn gạch",
+  "cau_phu_hop": [
+   17
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-3180/",
+  "url_tep": "qua API Pixabay, id 3180",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "1920x1080 (50 fps)",
+  "thoi_luong_neu_la_clip": "13,0 s",
+  "ghi_chu": "Tối, màn hình mờ không thấy rõ ứng dụng."
+ },
+ {
+  "key": "st_mt_mxh2",
+  "file": "assets/clips/st_mt_mxh2.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Tay cầm điện thoại Android có nhiều biểu tượng ứng dụng màu; sau đó chạm mở một ứng dụng, hiện màn hình khởi động trắng có logo tròn xanh nhỏ (đang tải)",
+  "cau_phu_hop": [
+   14,
+   16,
+   17
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-145608/",
+  "url_tep": "qua API Pixabay, id 145608",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "1920x1080",
+  "thoi_luong_neu_la_clip": "13,5 s",
+  "ghi_chu": "Khung 3 giây: ứng dụng đang tải, hợp ý \"không tải được\". Logo nhỏ có thể gần giống logo Facebook, không đọc rõ."
+ },
+ {
+  "key": "st_mt_chat",
+  "file": "assets/clips/st_mt_chat.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Cận cảnh bàn phím điện thoại tối, ngón tay gõ chữ (\"how\", \"hi how are you\")",
+  "cau_phu_hop": [
+   18
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-169446/",
+  "url_tep": "qua API Pixabay, id 169446",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "4096x2160",
+  "thoi_luong_neu_la_clip": "16,9 s",
+  "ghi_chu": "Chữ trên bàn phím tiếng Anh; hợp \"nhắn chữ vẫn được\"."
+ },
+ {
+  "key": "st_mt_chup",
+  "file": "assets/clips/st_mt_chup.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Ứng dụng máy ảnh trên điện thoại cầm ngang, chụp toàn cảnh thành phố, ngón cái bấm chụp, ảnh nhòe",
+  "cau_phu_hop": [
+   17,
+   18
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-8255/",
+  "url_tep": "qua API Pixabay, id 8255",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "1920x1080",
+  "thoi_luong_neu_la_clip": "15,1 s",
+  "ghi_chu": "Điện thoại ngang, bị cắt giữa; hợp \"ảnh và video\"."
+ },
+ {
+  "key": "st_mt_phong_may",
+  "file": "assets/clips/st_mt_phong_may.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Cận cảnh dây mạng xanh dương và đèn LED xanh lá nhấp nháy ở thiết bị chuyển mạch trong phòng máy",
+  "cau_phu_hop": [
+   20,
+   21
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-14900/",
+  "url_tep": "qua API Pixabay, id 14900",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "3840x2160",
+  "thoi_luong_neu_la_clip": "23,6 s",
+  "ghi_chu": "Rất nhiều chuyển động nhẹ, 4K nặng. Agent Microsoft đã có st_ms_switch (id 14907), tránh trùng."
+ },
+ {
+  "key": "st_mt_ky_su",
+  "file": "assets/clips/st_mt_ky_su.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Văn phòng lập trình: tay gõ bàn phím cơ, laptop hiện mã nguồn phía sau",
+  "cau_phu_hop": [
+   20,
+   21
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-136283/",
+  "url_tep": "qua API Pixabay, id 136283",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "3840x2160",
+  "thoi_luong_neu_la_clip": "11,7 s",
+  "ghi_chu": "Là văn phòng, không phải phòng máy; chỉ gợi \"kỹ sư xử lý\"."
+ },
+ {
+  "key": "st_mt_quang_cao",
+  "file": "assets/clips/st_mt_quang_cao.mp4",
+  "loai": "clip",
+  "thuc_hay_kho": "kho (chỉ làm phụ)",
+  "mo_ta_hinh_thay_gi": "Laptop hiển thị bảng biểu đồ số liệu, tay đặt trên bàn di chuột, cửa sổ nhìn ra thành phố",
+  "cau_phu_hop": [
+   19
+  ],
+  "nguon_trang": "https://pixabay.com/videos/id-148596/",
+  "url_tep": "qua API Pixabay, id 148596",
+  "giay_phep_dieu_khoan_that": "Pixabay Content License (https://pixabay.com/service/license-summary/), dùng thương mại được, không bắt buộc ghi tên",
+  "ngay_dang_nguon": null,
+  "do_phan_giai": "1920x1080",
+  "thoi_luong_neu_la_clip": "21,3 s",
+  "ghi_chu": "Bảng biểu đồ chung chung, không phải Ads Manager."
+ }
+]

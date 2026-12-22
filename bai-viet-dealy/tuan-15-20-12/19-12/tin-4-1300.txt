@@ -1,0 +1,4 @@
+Chữ trên tin: Gặp trang báo "404", nghĩa là gì?
+Thăm dò trên Facebook (nhãn dán, không vẽ lên ảnh): [Máy chủ bị sập] [Không tìm thấy trang]
+Khung sau (tin-4b): Không tìm thấy trang bạn yêu cầu. Thường do gõ sai địa chỉ, hoặc trang đã bị chuyển, bị xóa.
+Nguồn: MDN Web Docs (Mozilla) – 404 Not Found (truy cập 14/12/2026) – https://developer.mozilla.org/docs/Web/HTTP/Reference/Status/404

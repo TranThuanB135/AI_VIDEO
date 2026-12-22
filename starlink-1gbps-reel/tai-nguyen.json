@@ -1,0 +1,836 @@
+{
+ "ghi_chu": "Kế hoạch hình reel starlink-1gbps (21/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 6 video Gemini Pro 10 giây (s_ban, s_bc, s_troi, s_cs, s_hai, s_pho) cắt 25 khóa, mỗi khóa 2 giây (khe tạm, sửa theo lời đọc đã thu); s_hai chỉ dùng 4 cửa sổ đầu, s_pho 4 cửa sổ đầu. Nhân vật: Nhi và Khoa (references/nhan-vat.md); BỘ ĐỒ REEL NÀY: Nhi mặc áo len cardigan dệt dày xanh xô mở khuy ngoài áo thun kem trơn; Khoa mặc sơ mi denim xanh navy cài cúc, ngoài áo thun trắng trơn. Reel 6G dùng bộ đồ khác. Cảnh giải thích ít lộ mặt (lưng, tay, qua vai). KHÔNG vẽ vệ tinh, tên lửa Starship hay đĩa Starlink bằng AI (sản phẩm thật chỉ dùng hình chính thức; chưa có hình chính thức đọc được license): bầu trời đêm tổng quát (s_troi) thay thế. Không nhãn minh họa. Khi tạo: đính ảnh tham chiếu 10-nhi.png / 5-khoa.png, KHÔNG nói 'same outfit'; cắt logo ngôi sao Gemini. | 21/12/2026 (chủ chê hình không khớp lời): các hình v_* là đồ họa vẽ bằng code (phu_hinh.py, khóa \"phu\") chồng lên clip AI; số liệu đọc được trên hình.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): Starlink nhắm tới 1 gigabit, vệ tinh thế hệ ba khác gì (thẻ chữ chồng lên clip Nhi bên cửa sổ)",
+   "hinh": [
+    "s_cs0",
+    "v_mo0",
+    "v_mo1"
+   ]
+  },
+  {
+   "y": "Câu 2: theo bản tin về thư SpaceX gửi thượng nghị sĩ Mỹ, thế hệ ba có thể đem tốc độ tối đa 1 gigabit tới toàn nước Mỹ, sớm nhất 2029 (thẻ chữ hiện từng cụm, huy hiệu sớm nhất 2029)",
+   "hinh": [
+    "v_thu0",
+    "v_thu1",
+    "v_thu2",
+    "v_thu3",
+    "v_thu4"
+   ]
+  },
+  {
+   "y": "Câu 3: hiện nay Starlink ở Mỹ tải xuống khoảng 70 đến hơn 300 megabit (thanh 70–300+ Mbit/s so với mục tiêu 1.000 Mbit/s)",
+   "hinh": [
+    "v_now0",
+    "v_now1",
+    "v_now2"
+   ]
+  },
+  {
+   "y": "Câu 4 (bất ngờ): theo các bản tin về kế hoạch vệ tinh thế hệ ba của SpaceX, mỗi vệ tinh được thiết kế để tải xuống tổng 1 terabit mỗi giây, dự kiến gấp khoảng 10 lần thế hệ hai (thanh 1 Tbit/s, thế hệ hai ×1, thế hệ ba ×10)",
+   "hinh": [
+    "v_v30",
+    "v_v31",
+    "v_v32",
+    "v_v33",
+    "v_v34"
+   ]
+  },
+  {
+   "y": "Câu 5: nhưng 1 terabit, tức 1.000 gigabit, là tổng của cả vệ tinh, không phải tốc độ mỗi người (hình vệ tinh, tia xuống nhiều nhà, dấu gạch)",
+   "hinh": [
+    "v_chung0",
+    "v_chung1",
+    "v_chung2",
+    "v_chung3"
+   ]
+  },
+  {
+   "y": "Kết: tóm lại 1 gigabit là mục tiêu tối đa sớm nhất 2029, còn 1 terabit là tổng dung lượng của cả vệ tinh (hai cột)",
+   "hinh": [
+    "v_chot0",
+    "v_chot1",
+    "v_chot2",
+    "s_chao"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "s_cs0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "flow"
+   ],
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Man's hands at a dark wooden desk with a plain laptop and a plain phone. PURPOSE: show a person using the internet at home, the viewer's own situation. SCENE: a dark wooden desk with a warm desk lamp, a thin plain dark laptop with no logo, a plain phone with no logo, a mug, a window with soft evening light. KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a navy denim button-up shirt worn over a plain white t-shirt. SEGMENTS (one continuous take, about 2 s each): 0-2 s top-down view of Khoa's hands setting a plain phone down beside the dark laptop; 2-4 s over-the-shoulder view from behind Khoa toward the dark laptop screen, no face visible; 4-6 s his hand taps the plain phone's side and lifts it slightly, the back plain; 6-8 s he rests both hands flat on the desk for a moment then slides the laptop slightly forward; 8-10 s slow wide over-the-shoulder shot of the desk under the warm lamp. CAMERA: one continuous vertical 9:16 take, smooth gimbal or slider movement, people only act and never speak, no face is shown unless stated. LIGHT AND COLOR: warm desk lamp as the key light, soft cool window light behind. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "Nhi quay lưng bên cửa sổ, tay đặt điện thoại lên bệ (màn hình điện thoại xem từ xa)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/s_ban.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "s_cs.mp4",
+    "tu": 0.0,
+    "den": 1.83
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "s_chao",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "flow"
+   ],
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (21/12/2026): không có clip kho Pixabay/Pexels khớp hai nhân vật cố định Nhi và Khoa (luật nhân vật 21/12/2026); cảnh người chỉ làm được bằng AI. Cảnh không người (trạm phát, bầu trời đêm) CHƯA tìm trong kho Pixabay và Pexels (công cụ tìm không vào được hai trang); người có truy cập cần tìm trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video), tiêu đề: Man's hands at a dark wooden desk with a plain laptop and a plain phone. PURPOSE: show a person using the internet at home, the viewer's own situation. SCENE: a dark wooden desk with a warm desk lamp, a thin plain dark laptop with no logo, a plain phone with no logo, a mug, a window with soft evening light. KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a navy denim button-up shirt worn over a plain white t-shirt. SEGMENTS (one continuous take, about 2 s each): 0-2 s top-down view of Khoa's hands setting a plain phone down beside the dark laptop; 2-4 s over-the-shoulder view from behind Khoa toward the dark laptop screen, no face visible; 4-6 s his hand taps the plain phone's side and lifts it slightly, the back plain; 6-8 s he rests both hands flat on the desk for a moment then slides the laptop slightly forward; 8-10 s slow wide over-the-shoulder shot of the desk under the warm lamp. CAMERA: one continuous vertical 9:16 take, smooth gimbal or slider movement, people only act and never speak, no face is shown unless stated. LIGHT AND COLOR: warm desk lamp as the key light, soft cool window light behind. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: real fabric, skin, glass and metal with accurate reflections, no melting, warping or flicker between frames. LIGHT: one clear light source with soft natural shadows and gentle falloff, believable reflections on glass and metal, no glowing halos. MUST NOT APPEAR: logos or brand marks, readable text or letters or digits, fake or garbled text, Chinese characters, watermark, interface icons, UI overlays, a visible face unless this prompt says so, people speaking or lip-syncing, extra fingers, distorted hands, floating or duplicated objects, distorted or melting objects, flicker, sudden jumps between frames. DURATION: 10 seconds in total, one continuous shot, the action starts at once, no cut, no fade.",
+   "minh_hoa": "Nhi và Khoa ngồi quay lưng bên bàn, kết video",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): đính ảnh tham chiếu nhân vật (nếu có người), dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định (đúng yêu cầu, không sai bối cảnh, chuyển động tự nhiên, đồng nhất nhân vật và ánh sáng, đủ nét, không logo, không chữ đọc được), tải về assets/gemini/s_ban.mp4, cắt khung bỏ logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86, phóng 1080x1920, tắt tiếng), rồi `tai_nguyen.py --tat-ca` cắt từng khóa theo tu/den",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt trong ngày: bỏ khóa đó, báo chủ, không giữ clip lỗi. Không dùng Google Flow trừ khi chủ cho phép.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "s_cs.mp4",
+    "tu": 7.5,
+    "den": 9.99
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_mo0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Starlink mục tiêu 1 gigabit",
+   "minh_hoa": "Thẻ chữ: Starlink mục tiêu 1 gigabit",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_mo.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_mo.mp4",
+    "tu": 0.0,
+    "den": 1.33
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_mo1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: vệ tinh thế hệ ba khác gì?",
+   "minh_hoa": "Thẻ chữ: vệ tinh thế hệ ba khác gì?",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_mo.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_mo.mp4",
+    "tu": 1.38,
+    "den": 3.6
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_thu0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Thư SpaceX",
+   "minh_hoa": "Thẻ chữ: Thư SpaceX",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_thu.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_thu.mp4",
+    "tu": 0.0,
+    "den": 1.6
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_thu1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: gửi thượng nghị sĩ Mỹ",
+   "minh_hoa": "Thẻ chữ: gửi thượng nghị sĩ Mỹ",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_thu.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_thu.mp4",
+    "tu": 1.65,
+    "den": 2.95
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_thu2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: vệ tinh thế hệ ba",
+   "minh_hoa": "Thẻ chữ: vệ tinh thế hệ ba",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_thu.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_thu.mp4",
+    "tu": 3.0,
+    "den": 3.95
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_thu3",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: tối đa 1 Gbit/s toàn nước Mỹ",
+   "minh_hoa": "Thẻ chữ: tối đa 1 Gbit/s toàn nước Mỹ",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_thu.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_thu.mp4",
+    "tu": 4.0,
+    "den": 7.13
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_thu4",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Huy hiệu: sớm nhất 2029",
+   "minh_hoa": "Huy hiệu: sớm nhất 2029",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_thu.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_thu.mp4",
+    "tu": 7.18,
+    "den": 9.54
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_now0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ: Starlink ở Mỹ hiện nay",
+   "minh_hoa": "Thẻ: Starlink ở Mỹ hiện nay",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_now.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_now.mp4",
+    "tu": 0.0,
+    "den": 1.99
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_now1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thanh: hiện nay 70 đến hơn 300 Mbit/s",
+   "minh_hoa": "Thanh: hiện nay 70 đến hơn 300 Mbit/s",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_now.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_now.mp4",
+    "tu": 2.04,
+    "den": 3.16
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_now2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thanh so với mục tiêu tối đa 1.000 Mbit/s",
+   "minh_hoa": "Thanh so với mục tiêu tối đa 1.000 Mbit/s",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_now.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_now.mp4",
+    "tu": 3.21,
+    "den": 4.96
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_v30",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ: vệ tinh thế hệ ba (V3)",
+   "minh_hoa": "Thẻ: vệ tinh thế hệ ba (V3)",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_v3.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_v3.mp4",
+    "tu": 0.0,
+    "den": 3.39
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_v31",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thanh: mỗi vệ tinh tổng 1 Tbit/s",
+   "minh_hoa": "Thanh: mỗi vệ tinh tổng 1 Tbit/s",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_v3.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_v3.mp4",
+    "tu": 3.44,
+    "den": 5.63
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_v32",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Ghi chú: tổng của cả vệ tinh",
+   "minh_hoa": "Ghi chú: tổng của cả vệ tinh",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_v3.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_v3.mp4",
+    "tu": 5.68,
+    "den": 7.49
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_v33",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thanh: thế hệ hai x1, thế hệ ba x10",
+   "minh_hoa": "Thanh: thế hệ hai x1, thế hệ ba x10",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_v3.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_v3.mp4",
+    "tu": 7.54,
+    "den": 8.69
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_v34",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Huy hiệu: gấp khoảng 10 lần",
+   "minh_hoa": "Huy hiệu: gấp khoảng 10 lần",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_v3.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_v3.mp4",
+    "tu": 8.74,
+    "den": 9.99
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_chung0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Vệ tinh 1 Tbit/s",
+   "minh_hoa": "Vệ tinh 1 Tbit/s",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_chung.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chung.mp4",
+    "tu": 0.0,
+    "den": 1.24
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_chung1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): = 1.000 Gbit/s dùng chung",
+   "minh_hoa": "= 1.000 Gbit/s dùng chung",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_chung.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chung.mp4",
+    "tu": 1.29,
+    "den": 2.91
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_chung2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Tia xuống nhiều nhà: chia cho cả vệ tinh",
+   "minh_hoa": "Tia xuống nhiều nhà: chia cho cả vệ tinh",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_chung.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chung.mp4",
+    "tu": 2.96,
+    "den": 4.26
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_chung3",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Dấu gạch: không phải tốc độ mỗi người",
+   "minh_hoa": "Dấu gạch: không phải tốc độ mỗi người",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_chung.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chung.mp4",
+    "tu": 4.31,
+    "den": 6.96
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_chot0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ: Tóm lại",
+   "minh_hoa": "Thẻ: Tóm lại",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_chot.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chot.mp4",
+    "tu": 0.0,
+    "den": 0.81
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_chot1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Cột trái: 1 Gbit/s mục tiêu tối đa sớm nhất 2029",
+   "minh_hoa": "Cột trái: 1 Gbit/s mục tiêu tối đa sớm nhất 2029",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_chot.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chot.mp4",
+    "tu": 0.86,
+    "den": 5.55
+   },
+   "trang_thai": "co"
+  },
+  {
+   "key": "v_chot2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI đã tạo.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Cột phải: 1 Tbit/s tổng dung lượng cả vệ tinh",
+   "minh_hoa": "Cột phải: 1 Tbit/s tổng dung lượng cả vệ tinh",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code (Pillow) chồng lên clip AI đã có (assets/phu/v_chot.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chot.mp4",
+    "tu": 5.6,
+    "den": 9.24
+   },
+   "trang_thai": "co"
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_mo.mp4",
+   "nen": {
+    "tep": "s_cs.mp4",
+    "nguon": "flow",
+    "tu": 1.9
+   },
+   "canh": "chu",
+   "cat": [
+    "v_mo0",
+    "v_mo1"
+   ],
+   "tham_so": {
+    "tieu_de": "Câu hỏi hôm nay",
+    "dong": [
+     {
+      "text": "Starlink",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 70,
+      "hien_cut": 0
+     },
+     {
+      "text": "mục tiêu 1 gigabit",
+      "co": 56,
+      "hien_cut": 0
+     },
+     {
+      "text": "Vệ tinh thế hệ ba",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 62,
+      "hien_cut": 1
+     },
+     {
+      "text": "khác gì?",
+      "co": 62,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_thu.mp4",
+   "nen": {
+    "tep": "s_pho.mp4",
+    "nguon": "flow",
+    "tu": 0.0
+   },
+   "canh": "chu",
+   "cat": [
+    "v_thu0",
+    "v_thu1",
+    "v_thu2",
+    "v_thu3",
+    "v_thu4"
+   ],
+   "tham_so": {
+    "tieu_de": "Theo các bản tin",
+    "dong": [
+     {
+      "text": "Thư SpaceX",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 74,
+      "hien_cut": 0
+     },
+     {
+      "text": "gửi thượng nghị sĩ Mỹ",
+      "co": 50,
+      "hien_cut": 1
+     },
+     {
+      "text": "Vệ tinh thế hệ ba (V3)",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 54,
+      "hien_cut": 2
+     },
+     {
+      "text": "tối đa 1 Gbit/s",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 64,
+      "hien_cut": 3
+     },
+     {
+      "text": "cho toàn nước Mỹ",
+      "co": 50,
+      "hien_cut": 3
+     }
+    ],
+    "huy_hieu": "sớm nhất 2029",
+    "huy_hieu_cut": 4
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_now.mp4",
+   "nen": {
+    "tep": "s_ban.mp4",
+    "nguon": "flow",
+    "tu": 1.9
+   },
+   "canh": "thanh",
+   "cat": [
+    "v_now0",
+    "v_now1",
+    "v_now2"
+   ],
+   "tham_so": {
+    "tieu_de": "Starlink ở Mỹ hiện nay",
+    "phu": "Tốc độ tải xuống, theo các bản tin",
+    "dong": [
+     {
+      "nhan": "Hiện nay",
+      "gia_tri": "70–300+ Mbit/s",
+      "frac": 0.07,
+      "frac2": 0.3,
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "hien_cut": 1
+     },
+     {
+      "nhan": "Mục tiêu tối đa",
+      "gia_tri": "1.000 Mbit/s",
+      "frac": 1.0,
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "hien_cut": 2
+     }
+    ],
+    "ghi_chu": "1 Gbit/s = 1.000 Mbit/s",
+    "ghi_chu_cut": 2
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_v3.mp4",
+   "nen": {
+    "tep": "s_troi.mp4",
+    "nguon": "gemini",
+    "tu": 0.0
+   },
+   "canh": "thanh",
+   "cat": [
+    "v_v30",
+    "v_v31",
+    "v_v32",
+    "v_v33",
+    "v_v34"
+   ],
+   "tham_so": {
+    "tieu_de": "Vệ tinh thế hệ ba (V3)",
+    "phu": "Theo các bản tin về kế hoạch của SpaceX",
+    "dong": [
+     {
+      "nhan": "Mỗi vệ tinh, tổng",
+      "gia_tri": "1 Tbit/s",
+      "frac": 1.0,
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "hien_cut": 1
+     },
+     {
+      "nhan": "Thế hệ hai (mốc)",
+      "gia_tri": "×1",
+      "frac": 0.1,
+      "mau": [
+       100,
+       116,
+       139
+      ],
+      "hien_cut": 3
+     },
+     {
+      "nhan": "Thế hệ ba (dự kiến)",
+      "gia_tri": "×10",
+      "frac": 1.0,
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "hien_cut": 3
+     }
+    ],
+    "huy_hieu": "gấp khoảng 10 lần",
+    "huy_hieu_cut": 4,
+    "ghi_chu": "Tổng của cả vệ tinh, không phải mỗi người dùng",
+    "ghi_chu_cut": 2,
+    "ghi_chu_het": 4
+   },
+   "cham": 1.1,
+   "lia": 0.005,
+   "sang": 0.06,
+   "nhoe": 1.5
+  },
+  {
+   "tep": "v_chung.mp4",
+   "nen": {
+    "tep": "s_hai.mp4",
+    "nguon": "flow",
+    "tu": 0.0
+   },
+   "canh": "ve_tinh",
+   "cat": [
+    "v_chung0",
+    "v_chung1",
+    "v_chung2",
+    "v_chung3"
+   ],
+   "tham_so": {
+    "tieu_de": "Dung lượng của cả vệ tinh",
+    "nhan_tong": "1 Tbit/s",
+    "nhan_chia": "= 1.000 Gbit/s, dùng chung",
+    "nhan_khong": "Không phải tốc độ mỗi người",
+    "hien_cut": [
+     2,
+     1,
+     3
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_chot.mp4",
+   "nen": {
+    "tep": "s_bc.mp4",
+    "nguon": "flow",
+    "tu": 0.0
+   },
+   "canh": "hai_cot",
+   "cat": [
+    "v_chot0",
+    "v_chot1",
+    "v_chot2"
+   ],
+   "tham_so": {
+    "tieu_de": "Tóm lại",
+    "cot": [
+     {
+      "tieu": "1 Gbit/s",
+      "dong": [
+       "Mục tiêu tối đa",
+       "sớm nhất 2029"
+      ]
+     },
+     {
+      "tieu": "1 Tbit/s",
+      "dong": [
+       "Tổng dung lượng",
+       "của cả vệ tinh"
+      ],
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     }
+    ],
+    "hien_cut": [
+     1,
+     2
+    ]
+   },
+   "sang": 0.06
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Bạn tải một app ngoài Google Play về máy Android.
+Nếu nhà phát triển của app đã được Google xác minh, bạn cài như cũ.
+Chỉ app của nhà phát triển chưa xác minh mới đòi thêm một bước.
+Bước đó là bật chế độ nhà phát triển, xác nhận mình không bị ai dẫn dắt, rồi khởi động lại máy.
+Sau đó bạn chờ đúng một ngày.
+Rồi bạn xác nhận lại bằng vân tay, khuôn mặt hoặc mã PIN.
+Google nói thời gian chờ là lớp phòng thủ chống lừa đảo dẫn dắt người dùng, vì nó phá cảm giác gấp gáp.
+Chờ xong, bạn chọn mở trong bảy ngày hoặc không giới hạn.
+Bạn vẫn thấy cảnh báo, và vẫn bấm Install Anyway để cài.
+Chỉ app chưa xác minh phải chờ, và chỉ một lần.
+
+[Thẻ cuối]
+App đã xác minh đi thẳng, app chưa xác minh đi qua một ngày chờ.

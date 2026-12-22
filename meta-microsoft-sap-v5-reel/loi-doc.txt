@@ -1,0 +1,22 @@
+Hãng bay lớn nhất Ấn Độ phải cấp thẻ bằng tay.
+Rạng sáng 14/12, lỗi không nằm ở sân bay, mà ở kho dữ liệu đám mây của Microsoft, tên là Azure Storage.
+Rất nhiều công ty thuê kho này để chứa dữ liệu cho máy chủ và cơ sở dữ liệu của họ.
+Trên các máy trong kho có một phần mềm tên Host Agent, lo quản lý từng máy chủ.
+Đêm đó, phần mềm này bị lỗi bộ nhớ, tự tắt hoặc không bật lên được, và máy chủ ngừng hoạt động bình thường.
+Lỗi xảy ra cùng lúc ở nhiều khu vực của Azure trên thế giới.
+Hai tiếng sau, Microsoft tìm ra Host Agent là nghi phạm và dừng mọi đợt triển khai mới để lỗi không lan thêm.
+Họ phải dọn trạng thái và khởi động lại phần mềm này trên từng cụm máy.
+Tới 7 giờ 28 sáng giờ Việt Nam, khoảng 97,8% máy đã chạy lại.
+Khách muốn chuyển gấp sang kho dự phòng cũng có rủi ro, vì phần dữ liệu chưa kịp sao chép có thể mất.
+Ở Ấn Độ, 287 trên 2.253 chuyến IndiGo bị hủy, hơn năm mươi mốt nghìn khách bị ảnh hưởng.
+Tới 11 giờ 30 trưa, sau hơn mười một tiếng, Microsoft mới báo xử lý xong.
+Microsoft nói không thấy dấu hiệu tấn công mạng, và vẫn đang tìm thay đổi nào gây ra lỗi.
+Cùng ngày, Facebook, Instagram và WhatsApp cũng gặp sự cố, nhưng là một vụ hoàn toàn khác.
+Gần 11 giờ trưa giờ Việt Nam, trang trạng thái của Meta bắt đầu báo lỗi.
+Trên Facebook, nhiều người không đăng nhập được hoặc không đăng được bài mới.
+Instagram báo lỗi khi tải bảng tin, ảnh và video không tải lên được.
+WhatsApp thì nhiều người không gửi được ảnh và video, dù có người vẫn nhắn chữ được.
+Trình quản lý quảng cáo của Facebook và WhatsApp Business cũng bị gián đoạn.
+Khoảng ba tiếng sau, Meta báo đã khắc phục.
+Meta nói đây là lỗi kỹ thuật ở một hệ thống nội bộ, không phải tấn công mạng, nhưng chưa nói là hệ thống nào.
+Hai sự cố riêng, cùng một ngày, đều bắt đầu từ một hệ thống bên trong mà người dùng không nhìn thấy.

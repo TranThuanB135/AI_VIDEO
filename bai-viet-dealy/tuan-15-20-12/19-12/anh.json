@@ -1,0 +1,109 @@
+[
+ {
+  "file": "bai-6-0700.png",
+  "mau": "xanhla",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_xe_khach",
+  "cao_hinh": 480,
+  "tieu_de": "VNeID 2.3.0 thêm [[vé xe khách]], bỏ [[thông tin hôn nhân, đất đai]]",
+  "phu": "Cập nhật qua CH Play hoặc App Store. Nhà phát triển: Trung tâm dữ liệu quốc gia về dân cư.",
+  "nguon": "CafeF, 1/12/2026",
+  "co_chu": 72
+ },
+ {
+  "file": "bai-7-0930.png",
+  "mau": "xanh",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_song_nguoc",
+  "cao_hinh": 480,
+  "tieu_de": "Tai nghe chống ồn dập ồn bằng [[một tiếng ồn ngược]]",
+  "phu": "Hiệu quả nhất với âm trầm đều đều như máy lạnh, kém hơn với còi xe, chó sủa.",
+  "nguon": "Bose",
+  "co_chu": 70
+ },
+ {
+  "file": "bai-8-1200.png",
+  "mau": "tim",
+  "nhan_de": "Đố vui",
+  "motif": "b_dong_ho_thach_anh",
+  "cao_hinh": 370,
+  "tieu_de": "Đồng hồ không biết 1 giây dài bao lâu. Nó [[đếm thạch anh rung]]. Mấy lần?",
+  "lua_chon": [
+   "A. 60",
+   "B. 1.000",
+   "C. 32.768",
+   "D. 1.000.000"
+  ],
+  "nguon": "NIST",
+  "co_chu": 60,
+  "so_dong": 3
+ },
+ {
+  "file": "bai-9-1500.png",
+  "mau": "den",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_khong_lam_phien",
+  "cao_hinh": 500,
+  "tieu_de": "Đang Không làm phiền, gọi [[lần 2 trong 3 phút]] vẫn [[đổ chuông]]",
+  "phu": "Cài đặt > Tập trung > chọn chế độ > Mọi người > bật Cho phép cuộc gọi lặp lại.",
+  "nguon": "Apple – Hướng dẫn sử dụng iPhone",
+  "co_chu": 74
+ },
+ {
+  "file": "bai-10-1730.png",
+  "mau": "cam",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_binh_ca_phe",
+  "cao_hinh": 520,
+  "tieu_de": "Webcam đầu tiên thế giới chỉ để [[canh một bình cà phê]]",
+  "phu": "Cambridge, 1991. Lên web năm 1993. Tắt lúc 10:54 ngày 22/8/2001.",
+  "nguon": "Đại học Cambridge",
+  "co_chu": 80
+ },
+ {
+  "file": "bai-11-2130.png",
+  "mau": "xanh",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_dns",
+  "cao_hinh": 380,
+  "tieu_de": "Máy tính không hiểu [[\"google.com\"]], chúng chỉ tìm nhau bằng [[dãy số]]",
+  "phu": "DNS là danh bạ của Internet: đổi tên trang web thành địa chỉ IP trong tích tắc.",
+  "nguon": "Cloudflare",
+  "co_chu": 76
+ },
+ {
+  "file": "tin-3-0800.png",
+  "loai": "tin",
+  "mau": "tim",
+  "nhan_de": "Có thể bạn chưa biết",
+  "motif": "b_sim_esim",
+  "cao_hinh": 620,
+  "tieu_de": "eSIM là SIM [[gắn sẵn trong máy]], không cần lắp thẻ",
+  "nguon": "GSMA",
+  "co_chu": 80,
+  "phu": "Nhà mạng tải hồ sơ từ xa."
+ },
+ {
+  "file": "tin-4-1300.png",
+  "loai": "tin",
+  "mau": "cam",
+  "nhan_de": "Đố nhanh",
+  "motif": "b_404",
+  "cao_hinh": 640,
+  "tieu_de": "Gặp trang báo [[404]], nghĩa là gì?",
+  "nguon": "MDN Web Docs",
+  "co_chu": 88
+ },
+ {
+  "file": "tin-4b-1300-dap-an.png",
+  "loai": "tin",
+  "mau": "cam",
+  "nhan_de": "Đáp án",
+  "motif": "b_404",
+  "cao_hinh": 640,
+  "tieu_de": "[[Không tìm thấy trang]] bạn yêu cầu",
+  "phu": "Thường do gõ sai địa chỉ, hoặc trang đã bị chuyển, bị xóa.",
+  "nguon": "MDN Web Docs",
+  "co_chu": 84
+ }
+]

@@ -1,0 +1,474 @@
+{
+ "ghi_chu": "Kế hoạch hình reel remote-camera-hong-ngoai (18/12/2026): ảnh chụp trang chính thức Samsung (VN, DE) và Wikipedia làm bằng chứng, clip kho Pixabay (tối đa 1/3), ảnh AI giống thật cho cảnh chung, hình vẽ bằng code chỉ 2 cảnh.",
+ "cau": [
+  {
+   "y": "Câu 1: mỗi lần bấm remote TV phát ánh sáng mắt không thấy",
+   "hinh": [
+    "ai_remote_toi",
+    "st_remote_bam",
+    "ad_dau_remote"
+   ]
+  },
+  {
+   "y": "Câu 2: mở camera selfie, chĩa đầu remote vào ống kính, giữ một nút",
+   "hinh": [
+    "st_selfie",
+    "ai_tay_chi",
+    "ad_huong_tv"
+   ]
+  },
+  {
+   "y": "Câu 3: màn hình hiện đốm sáng tím hoặc trắng nhấp nháy, đó là tia hồng ngoại",
+   "hinh": [
+    "ad_dom_sang",
+    "st_phone_toi"
+   ]
+  },
+  {
+   "y": "Câu 4: mắt không thấy nhưng cảm biến camera thấy được",
+   "hinh": [
+    "st_mat",
+    "ad_cam_bien"
+   ]
+  },
+  {
+   "y": "Câu 5: một số điện thoại có kính lọc hồng ngoại ở camera sau nên không thấy gì",
+   "hinh": [
+    "st_phone_sau",
+    "ad_kinh_loc",
+    "ad_man_den"
+   ]
+  },
+  {
+   "y": "Câu 6: thấy đèn nháy là remote vẫn phát tín hiệu, kiểm tra xem có vật che đầu thu trên TV",
+   "hinh": [
+    "ai_tv",
+    "ad_remote_phat",
+    "ai_tv_cam_bien",
+    "ad_che"
+   ]
+  },
+  {
+   "y": "Câu 7: camera selfie không thấy đèn nháy dù pin đã thay mới thì nhiều khả năng remote có vấn đề",
+   "hinh": [
+    "ad_thay_pin",
+    "ai_remote_pin",
+    "ai_selfie_toi",
+    "ad_remote_hong"
+   ]
+  },
+  {
+   "y": "Câu 8: lưu video, lần sau remote không ăn thì soi bằng camera selfie trước khi mua cái mới",
+   "hinh": [
+    "st_luu",
+    "ai_remote_ban",
+    "st_soi",
+    "ai_remote_moi"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "ai_remote_toi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a hand pressing a button on a plain black TV remote control in a dim living room at night, television glow in the background, shallow depth of field, vertical composition",
+   "minh_hoa": "tay bấm remote TV trong phòng tối (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "st_remote_bam",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "watching television couch",
+    "man watching tv living room",
+    "television living room evening"
+   ],
+   "can": "người xem TV trên ghế, cảnh chung cho câu 1"
+  },
+  {
+   "key": "st_selfie",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "selfie smartphone front camera",
+    "woman holding phone selfie",
+    "man selfie phone"
+   ],
+   "can": "người cầm điện thoại nhìn camera trước, cảnh chung cho câu 2"
+  },
+  {
+   "key": "ai_tay_chi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "close up of one hand holding a plain black TV remote control pointing its tip toward a smartphone front camera held in the other hand, dim room, shallow depth of field, vertical composition",
+   "minh_hoa": "chĩa đầu remote vào camera trước (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "st_phone_toi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand holding smartphone dark room",
+    "smartphone screen glowing dark room",
+    "phone camera screen night"
+   ],
+   "can": "tay cầm điện thoại trong phòng tối, cảnh chung cho câu 3"
+  },
+  {
+   "key": "st_mat",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "eye close up iris",
+    "woman eye macro",
+    "eyeball macro"
+   ],
+   "can": "mắt người cận cảnh, cảnh chung cho câu 4"
+  },
+  {
+   "key": "st_phone_sau",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone camera lens macro",
+    "phone rear camera",
+    "mobile phone back camera"
+   ],
+   "can": "mặt sau điện thoại có cụm camera, cảnh chung cho câu 5"
+  },
+  {
+   "key": "ai_tv",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a living room in the evening with a flat screen television turned on and a TV remote control lying on a sofa armrest, warm lamp light, shallow depth of field, vertical composition",
+   "minh_hoa": "phòng khách có TV và remote (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "ai_tv_cam_bien",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "close up of the bottom edge of a black flat screen television showing a tiny dark sensor window and a small standby light, no text, shallow depth of field, vertical composition",
+   "minh_hoa": "mép dưới TV có cửa sổ cảm biến nhỏ (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "ai_selfie_toi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "close up of the front camera lens of a smartphone with a dark screen, tiny reflection of light, shallow depth of field, vertical composition",
+   "minh_hoa": "camera trước điện thoại, màn hình tối (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "st_luu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "thumb scrolling smartphone",
+    "hand holding smartphone vertical",
+    "finger tapping phone screen"
+   ],
+   "can": "tay cầm điện thoại, cảnh chung cho câu 8"
+  },
+  {
+   "key": "ai_remote_ban",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a plain black TV remote control and a smartphone lying side by side on a wooden coffee table, soft daylight, shallow depth of field, vertical composition",
+   "minh_hoa": "remote và điện thoại cạnh nhau (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "ai_remote_pin",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a plain black TV remote control with its back battery cover removed and two AA batteries lying beside it on a wooden table, shallow depth of field, vertical composition",
+   "minh_hoa": "remote mở nắp pin cùng hai viên pin (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "ai_remote_moi",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a new plain black TV remote control lying on a clean shelf in a small electronics shop, soft light, shallow depth of field, vertical composition",
+   "minh_hoa": "remote mới trên kệ cửa hàng (cảnh chung, ảnh AI giống thật)"
+  },
+  {
+   "key": "st_soi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "hand holding smartphone close up",
+    "person holding smartphone camera",
+    "finger tapping phone screen"
+   ],
+   "can": "tay cầm điện thoại, cảnh chung cho câu 8"
+  },
+  {
+   "key": "ad_dau_remote",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "extreme close up of the front end of a black TV remote control held in a hand in a dark room, the plastic tip pointing toward the camera, soft cool light, shallow depth of field, vertical composition",
+   "minh_hoa": "đầu remote cầm trong tay, phòng tối (câu 1)",
+   "dong": {
+    "khung": [
+     230,
+     0,
+     576
+    ],
+    "khung_den": [
+     260,
+     170,
+     440
+    ],
+    "giay": 3.0,
+    "rung": 2.0,
+    "chop": {
+     "x": 473,
+     "y": 405,
+     "r": 45,
+     "nhip": 0.3,
+     "mau": [
+      190,
+      120,
+      255
+     ]
+    }
+   }
+  },
+  {
+   "key": "ad_huong_tv",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "a person sitting on a sofa in a dim living room pointing a black TV remote control toward a large flat screen television that is turned on, seen over the shoulder, warm lamp light, vertical composition",
+   "minh_hoa": "người ngồi ghế hướng remote về TV (câu 2)",
+   "dong": {
+    "khung": [
+     90,
+     0,
+     576
+    ],
+    "khung_den": [
+     200,
+     200,
+     400
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_dom_sang",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "first person view of two hands holding a smartphone with a dark screen in a dark room, a black TV remote control held up in front of the phone, close up, night, vertical composition",
+   "minh_hoa": "màn hình điện thoại tối, remote đưa trước ống kính, đốm sáng nhấp nháy (câu 3)",
+   "dong": {
+    "khung": [
+     200,
+     0,
+     576
+    ],
+    "khung_den": [
+     330,
+     120,
+     380
+    ],
+    "giay": 3.0,
+    "rung": 2.0,
+    "chop": {
+     "x": 486,
+     "y": 380,
+     "r": 60,
+     "nhip": 0.3,
+     "mau": [
+      190,
+      120,
+      255
+     ]
+    }
+   }
+  },
+  {
+   "key": "ad_cam_bien",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "macro close up of a smartphone front camera lens on a dark phone, a tiny purple reflection in the glass, shallow depth of field",
+   "minh_hoa": "ống kính camera điện thoại cận cảnh, ánh tím phản chiếu (câu 4)",
+   "dong": {
+    "khung": [
+     300,
+     150,
+     500
+    ],
+    "khung_den": [
+     350,
+     300,
+     300
+    ],
+    "giay": 3.0,
+    "rung": 2.0,
+    "chop": {
+     "x": 512,
+     "y": 525,
+     "r": 40,
+     "nhip": 0.4,
+     "mau": [
+      190,
+      120,
+      255
+     ]
+    }
+   }
+  },
+  {
+   "key": "ad_kinh_loc",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "macro close up of the rear camera lenses of a smartphone with a faint amber tinted glass coating, dark background, shallow depth of field",
+   "minh_hoa": "camera sau điện thoại cận cảnh, kính phủ màu hổ phách (câu 5)",
+   "dong": {
+    "khung": [
+     250,
+     100,
+     500
+    ],
+    "khung_den": [
+     330,
+     250,
+     320
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_man_den",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "over the shoulder view of a hand holding a smartphone toward a black TV remote control lying on a table, the phone screen is completely black, dim room",
+   "minh_hoa": "tay cầm điện thoại màn hình đen hướng về remote (câu 5)",
+   "dong": {
+    "khung": [
+     150,
+     0,
+     576
+    ],
+    "khung_den": [
+     180,
+     150,
+     400
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_remote_phat",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "two hands in a dark living room, one holding a smartphone and the other holding a black TV remote control, aimed at each other, side view, dramatic low light",
+   "minh_hoa": "tay cầm điện thoại và remote hướng vào nhau, remote phát tín hiệu (câu 6)",
+   "dong": {
+    "khung": [
+     250,
+     60,
+     520
+    ],
+    "khung_den": [
+     330,
+     160,
+     380
+    ],
+    "giay": 3.0,
+    "rung": 2.0,
+    "chop": {
+     "x": 589,
+     "y": 422,
+     "r": 38,
+     "nhip": 0.3,
+     "mau": [
+      190,
+      120,
+      255
+     ]
+    }
+   }
+  },
+  {
+   "key": "ad_che",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "close up of the lower edge of a flat screen television in a living room with a small decorative vase standing in front of it and a hand moving the vase away",
+   "minh_hoa": "tay dời vật che trước mép dưới TV (câu 6)",
+   "dong": {
+    "khung": [
+     300,
+     0,
+     576
+    ],
+    "khung_den": [
+     330,
+     150,
+     420
+    ],
+    "giay": 4.5,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_thay_pin",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "hands opening the battery cover on the back of a black TV remote control and inserting a new AA battery, close up, wooden table, vertical composition",
+   "minh_hoa": "tay lắp pin mới vào remote (câu 7)",
+   "dong": {
+    "khung": [
+     180,
+     0,
+     576
+    ],
+    "khung_den": [
+     330,
+     200,
+     380
+    ],
+    "giay": 3.0,
+    "rung": 2.0
+   }
+  },
+  {
+   "key": "ad_remote_hong",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "a frowning man in a living room holding a black TV remote control in one hand and a smartphone in the other, looking at the dark phone screen, evening light, vertical composition",
+   "minh_hoa": "người cau mày cầm remote và điện thoại màn hình tối (câu 7)",
+   "dong": {
+    "khung": [
+     400,
+     0,
+     576
+    ],
+    "khung_den": [
+     450,
+     150,
+     420
+    ],
+    "giay": 5.0,
+    "rung": 2.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+Sáng 18/12, OpenAI báo ChatGPT có thể trả lời cụt giữa chừng #ChatGPT #OpenAI
+
+Sự cố nằm ở mục trò chuyện của ChatGPT và lúc báo đang ở trạng thái theo dõi; hãng chưa nêu nguyên nhân. Sự cố cùng tên hôm 7/12 từng kéo dài hơn mười bốn tiếng rưỡi.
+
+Gặp câu trả lời cụt giữa chừng thì bấm Regenerate, không được thì tải lại trang.
+
+#CongNghe #AI

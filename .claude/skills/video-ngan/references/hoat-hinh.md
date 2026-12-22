@@ -90,7 +90,7 @@ python preview.py ../<ten>              # 9 khung rải đều + đo sẵn hai n
 python preview.py ../<ten> --at 2,7,12  # xem đúng mấy giây đang nghi
 ```
 
-Ra `<chu-de>/out/_xem-thu.jpg`. **Ghép bảng rồi xem một lần**, đừng mở từng ảnh —
+Ra `output/_nhap/<chu-de>/xem-thu.jpg`. **Ghép bảng rồi xem một lần**, đừng mở từng ảnh —
 mỗi ảnh Claude xem tốn khoảng 1.500 token.
 
 Máy đo được độ sáng nhưng **không đọc được chữ bị đè lên nhau**. Phải tự nhìn:

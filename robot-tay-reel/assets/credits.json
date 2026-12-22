@@ -1,0 +1,210 @@
+{
+ "mk_doan": {
+  "title": "mockup.py: rt_doan",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_nhay_xa": {
+  "title": "mockup.py: rt_nhay_xa",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_bi_da": {
+  "title": "mockup.py: rt_bi_da",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_dam_boc": {
+  "title": "mockup.py: rt_dam_boc",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_kep_coc": {
+  "title": "mockup.py: rt_kep_coc",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_moravec": {
+  "title": "mockup.py: rt_moravec",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_tay_cham": {
+  "title": "mockup.py: rt_tay_cham",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_cham_chua": {
+  "title": "mockup.py: rt_cham_chua",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_luc_bop": {
+  "title": "mockup.py: rt_luc_bop",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_lon_nhao": {
+  "title": "mockup.py: rt_lon_nhao",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_viec_nha": {
+  "title": "mockup.py: rt_hoi_viec_nha",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_cam_coc": {
+  "title": "coffee, beverage, cup, spoon, stirring, hand, marshmallow, cookie, chocolate-chip, biscuit, nougat, nut, snack, breakfast, dessert, coffee-bean, tableware, ceramic, close-up, food-styling",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "xBriantcx",
+  "page": "https://pixabay.com/videos/id-238823/",
+  "url": "https://cdn.pixabay.com/video/2024/10/29/238823_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/10/29/238823_large.mp4"
+ },
+ "anh_robot_g1": {
+  "title": "File:Unitree G1 Humanoid Robot - Goodwood Festival of Speed (55631834179).jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Mark",
+  "page": "https://commons.wikimedia.org/wiki/File:Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_(55631834179).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_%2855631834179%29.jpg/1920px-Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_%2855631834179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_%2855631834179%29.jpg/1920px-Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_%2855631834179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "st_tham_quyen": {
+  "title": "Shenzhen, China, city, street, road, night, urban, high-rise, building, traffic, light-trail, streetlight, tree, foliage, plant, avenue, illumination, cityscape, long-exposure, skyline, nightscape",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "胡佳恒",
+  "page": "https://pixabay.com/videos/id-112505/",
+  "url": "https://cdn.pixabay.com/video/2022/03/31/112505-694704682_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/03/31/112505-694704682_large.mp4"
+ },
+ "anh_robot_trien_lam": {
+  "title": "File:Humanoid Robot at International Exhibitions.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Om Umekar",
+  "page": "https://commons.wikimedia.org/wiki/File:Humanoid_Robot_at_International_Exhibitions.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Humanoid_Robot_at_International_Exhibitions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/56/Humanoid_Robot_at_International_Exhibitions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "anh_agibot": {
+  "title": "File:AGIBOT-X2- by JxFile MWC26.jpg",
+  "src": "Wikimedia Commons",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jorge Jaramillo",
+  "page": "https://commons.wikimedia.org/wiki/File:AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/AGIBOT-X2-_by_JxFile_MWC26.jpg/1920px-AGIBOT-X2-_by_JxFile_MWC26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/AGIBOT-X2-_by_JxFile_MWC26.jpg/1920px-AGIBOT-X2-_by_JxFile_MWC26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "st_viet_nam": {
+  "title": "night traffic, motorcycle, scooter, car, street, road, city, Ho Chi Minh City, Vietnam, urban, intersection, traffic congestion, headlight, taillight, skyscraper, billboard, commute, cityscape, rush hour, night scene, city traffic",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "thuanvo",
+  "page": "https://pixabay.com/videos/id-188591/",
+  "url": "https://cdn.pixabay.com/video/2023/11/10/188591-883402144_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/11/10/188591-883402144_large.mp4"
+ },
+ "st_coc_ban": {
+  "title": "apple pie, pie, dessert, fruit pie, coffee, coffee cup, serving, slice, pastry, apple, cinnamon, walnut, autumn, homemade, baking, food, overhead, table, plate, knife",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "xBriantcx",
+  "page": "https://pixabay.com/videos/id-233024/",
+  "url": "https://cdn.pixabay.com/video/2024/09/24/233024_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/09/24/233024_large.mp4"
+ },
+ "st_co_vua": {
+  "title": "chess, chessboard, chess piece, chess game, strategy, move, hand, player, competition, thinking, decision, king, knight, rook, bishop, pawn, opponent, board game, concentration, indoor, close-up, challenge",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "OrcaTec",
+  "page": "https://pixabay.com/videos/id-19600/",
+  "url": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_large.mp4"
+ },
+ "st_ngon_tay": {
+  "title": "tailor, fashion designer, tailor shop, pattern making, fabric, garment, clothing, menswear, sewing, fabric cutting, measuring tape, dress form, workshop, craftsmanship, textile, fashion design, sewing pattern, cutting table, handmade, professional",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Tailorcafe",
+  "page": "https://pixabay.com/videos/id-206029/",
+  "url": "https://cdn.pixabay.com/video/2024/03/29/206029_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/03/29/206029_large.mp4"
+ },
+ "st_kep_robot": {
+  "title": "robot, robotic arm, automation, industrial, manufacturing, factory, cleanroom, laboratory, machine, technology, precision, production line, packaging, conveyor, robotic gripper, worker, protective clothing, glass enclosure, motion, sterile, engineering",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Digital_Expert",
+  "page": "https://pixabay.com/videos/id-88223/",
+  "url": "https://cdn.pixabay.com/video/2021/09/11/88223-606079076_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/09/11/88223-606079076_large.mp4"
+ },
+ "st_cam_trung": {
+  "title": "couple, holding hands, love, romance, relationship, affection, walk, street, city, sunset, backlight, lens flare, silhouette, hand, finger, togetherness, outdoors, urban, sunlight, golden hour, warm light",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "ghasoub",
+  "page": "https://pixabay.com/videos/id-152798/",
+  "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4"
+ },
+ "st_rua_coc": {
+  "title": "dishwashing, dish, washing, hand, sponge, suds, sink, kitchen, glass, cup, bowl, spoon, fork, cutlery, detergent, soap, water, cleaning, household, dirty, hygiene",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-38116/",
+  "url": "https://cdn.pixabay.com/video/2020/05/04/38116-415315967_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/05/04/38116-415315967_large.mp4"
+ }
+}

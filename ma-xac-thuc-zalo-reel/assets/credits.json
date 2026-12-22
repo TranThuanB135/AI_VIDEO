@@ -1,0 +1,158 @@
+{
+ "mk_tin_binh_chon": {
+  "title": "mockup.py: zl_tin_binh_chon",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_trang_binh_chon": {
+  "title": "mockup.py: zl_trang_binh_chon",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_ma_den": {
+  "title": "mockup.py: zl_ma_den",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_nhap_ma": {
+  "title": "mockup.py: zl_nhap_ma",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_khong_phai": {
+  "title": "mockup.py: zl_khong_phai",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_bao_canh_bao": {
+  "title": "mockup.py: zl_bao_canh_bao",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_may_khac": {
+  "title": "mockup.py: zl_may_khac",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_chia_khoa": {
+  "title": "mockup.py: zl_chia_khoa",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_thiet_bi": {
+  "title": "mockup.py: zl_thiet_bi",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_doi_mat_khau": {
+  "title": "mockup.py: zl_doi_mat_khau",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_tin_tu_ban": {
+  "title": "mockup.py: zl_tin_tu_ban",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "mk_hoi_binh_chon": {
+  "title": "mockup.py: zl_hoi_binh_chon",
+  "src": "tự làm",
+  "lic": "Tự làm (giao diện vẽ lại)",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "st_doc_tin_nhan": {
+  "title": "woman, smartphone, texting, smile, reading, phone use, portrait, white shirt, looking down, cheerful, communication, technology, mobile phone, message, social media, studio, white background, copy space, casual, female",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "SYG_Anime",
+  "page": "https://pixabay.com/videos/id-129426/",
+  "url": "https://cdn.pixabay.com/video/2022/08/28/129426-744370614_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/08/28/129426-744370614_large.mp4"
+ },
+ "st_bam_link": {
+  "title": "smartphone, mobile phone, touchscreen, tapping, typing, finger, hand, close-up, technology, communication, mobile device, user, screen, wireless, indoor, blurred background, bokeh, shallow depth of field, gesture, phone use",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214736/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4"
+ },
+ "st_go_ma": {
+  "title": "woman, smartphone, mobile-phone, texting, typing, touchscreen, communication, social-media, internet, online, technology, application, browsing, connection, yellow, blouse, hand, close-up, outdoor, lifestyle",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-174003/",
+  "url": "https://cdn.pixabay.com/video/2023/07/31/174003-850361299_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/07/31/174003-850361299_large.mp4"
+ },
+ "st_doc_bao": {
+  "title": "man, smartphone, mobile phone, checking phone, texting, city, city street, sidewalk, pedestrian, traffic light, intersection, waiting, sunglasses, man bun, plaid shirt, casual wear, urban life, urban architecture, shallow depth of field, city traffic, daylight",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Yoniteck",
+  "page": "https://pixabay.com/videos/id-6590/",
+  "url": "https://cdn.pixabay.com/video/2016/11/29/6590-193729460_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2016/11/29/6590-193729460_large.mp4"
+ },
+ "st_may_tinh_la": {
+  "title": "laptop, computer, keyboard, typing, hand, finger, screen, notebook computer, technology, work, office, internet, digital, portable, close-up, monochrome, black and white, side view, data entry, productivity, electronics",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-4731/",
+  "url": "https://cdn.pixabay.com/video/2016/08/22/4731-179738656_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2016/08/22/4731-179738656_large.mp4"
+ },
+ "st_lo_lang": {
+  "title": "man, surprise, thinking, contemplation, confusion, astonishment, hand-on-chin, facial-expression, portrait, studio, gray-background, blue-shirt, gesture, emotion, reaction, introspection, concern, mouth-open, close-up, looking-at-camera",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_n92ynpt32e",
+  "page": "https://pixabay.com/videos/id-122389/",
+  "url": "https://cdn.pixabay.com/video/2022/06/28/122389-725067792_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/06/28/122389-725067792_large.mp4"
+ }
+}

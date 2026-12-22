@@ -1,0 +1,384 @@
+{
+ "ghi_chu": "Kế hoạch hình reel gia-dien-thoai-1983 (19/12/2026): 15 clip + 1 ảnh Google Flow (aiv_*, ai_can_bep; clip cắt khung bỏ dấu sao, tắt tiếng), 5 clip Pixabay (st_*, ≤ 1/3), 5 ảnh Commons (cm_*: 3 khung cắt từ MỘT ảnh VOA phạm vi công cộng, 2 ảnh Yugo CC0/phạm vi công cộng; KHÔNG dùng CC BY-SA, chủ chọn cách 1 ngày 18/12/2026), 2 hình code (cd_*).",
+ "cau": [
+  {
+   "y": "Câu 1: chào các bạn, chiếc điện thoại di động đầu tiên được bán ra có đắt hơn một chiếc ô tô không? (ảnh thật DynaTAC, tủ kính, mác giá, chìa khóa ô tô)",
+   "hinh": [
+    "cm_dynatac_dung",
+    "aiv_tu_kinh",
+    "aiv_ke_hang",
+    "aiv_chia_khoa"
+   ],
+   "k": true
+  },
+  {
+   "y": "Câu 2: Motorola DynaTAC còn đắt hơn chiếc ô tô rẻ nhất nước Mỹ năm 1985: giá lên kệ ở Mỹ 3.995 đô la",
+   "hinh": [
+    "aiv_van_phong_80",
+    "cm_dynatac_nghieng",
+    "aiv_bai_xe",
+    "st_pho_my",
+    "st_tien_do",
+    "cd_hai_gia"
+   ]
+  },
+  {
+   "y": "Câu 3: ô tô rẻ nhất nước Mỹ năm 1985 là Yugo, giá 3.990 đô la, rẻ hơn DynaTAC đúng 5 đô",
+   "hinh": [
+    "st_xe_cu",
+    "cm_yugo",
+    "aiv_tra_tien_xe",
+    "cm_yugo_2",
+    "aiv_nam_to_tien"
+   ]
+  },
+  {
+   "y": "Câu 4: quy ra tiền hôm nay, giá DynaTAC hơn 12.000 đô la, đủ mua 10 chiếc iPhone 18 Pro",
+   "hinh": [
+    "aiv_lich_bay",
+    "aiv_dem_tien",
+    "cd_muoi_iphone"
+   ]
+  },
+  {
+   "y": "Câu 5: DynaTAC nặng gần tám lạng, gọi 30 phút là hết pin, sạc đầy khoảng 10 tiếng",
+   "hinh": [
+    "aiv_cuc_gach",
+    "cm_dynatac_canh_moi",
+    "ai_can_bep",
+    "aiv_dong_ho_cat",
+    "aiv_o_cam_dem"
+   ]
+  },
+  {
+   "y": "Câu 6: nên nhớ, tính theo tiền hôm nay điện thoại di động đầu tiên đắt hơn 10 chiếc iPhone 18 Pro mà gọi 30 phút đã hết pin",
+   "hinh": [
+    "st_luot_smartphone",
+    "aiv_goi_dien_pho",
+    "aiv_hop_dien_thoai",
+    "st_sac_dien_thoai",
+    "aiv_bao_tang"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "aiv_chia_khoa",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand placing car key on table",
+   "minh_hoa": "tay đặt chìa khóa ô tô xuống bàn cạnh xấp tiền",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_chia_khoa.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_o_cam_dem",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Red charging light glowing",
+   "minh_hoa": "đèn sạc đỏ sáng trong đêm (sạc máy)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_o_cam_dem.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_goi_dien_pho",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Man walking and talking on smartphone",
+   "minh_hoa": "người đàn ông vừa đi vừa gọi điện thoại thông minh",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_goi_dien_pho.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_tu_kinh",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Empty glass display case",
+   "minh_hoa": "tủ kính trưng bày trống trong cửa hàng",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_tu_kinh.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_dem_tien",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand stacking US dollar banknotes",
+   "minh_hoa": "tay xếp chồng tiền đô la Mỹ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_dem_tien.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_dong_ho_cat",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hourglass sand running out",
+   "minh_hoa": "đồng hồ cát chảy cạn (pin hết)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_dong_ho_cat.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_bai_xe",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hatchback cars in dealership lot",
+   "minh_hoa": "bãi xe hatchback nhỏ ở đại lý",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_bai_xe.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_tra_tien_xe",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hands passing envelope of cash",
+   "minh_hoa": "hai tay đưa phong bì tiền mặt (trả tiền mua xe)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_tra_tien_xe.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_nam_to_tien",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand laying banknotes on table",
+   "minh_hoa": "tay đặt từng tờ tiền xuống bàn",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_nam_to_tien.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_lich_bay",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Calendar pages tearing in breeze",
+   "minh_hoa": "những tờ lịch bay trong gió (năm tháng trôi)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_lich_bay.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_hop_dien_thoai",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Smartphone boxes on wooden table",
+   "minh_hoa": "hộp điện thoại thông minh trên bàn gỗ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_hop_dien_thoai.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_van_phong_80",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Businessman looking out window",
+   "minh_hoa": "người đàn ông công sở nhìn ra cửa sổ (không khí thập niên 1980)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_van_phong_80.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_cuc_gach",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand lifting red clay brick",
+   "minh_hoa": "bàn tay nhấc viên gạch đất nung đỏ (độ nặng)",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_cuc_gach.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_ke_hang",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Hand hanging paper price tag",
+   "minh_hoa": "tay treo mác giá giấy lên kệ",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_ke_hang.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "aiv_bao_tang",
+   "loai": "clip",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), tiêu đề clip: Empty museum display case spotlit",
+   "minh_hoa": "tủ trưng bày bảo tàng trống, đèn rọi, không có hiện vật",
+   "hinh_lay_tu": "Google Flow trong Chrome của chủ, tải 720p 3 giây; cắt khung bỏ dấu sao, tắt tiếng",
+   "video": {
+    "tep": "aiv_bao_tang.mp4",
+    "tu": 0,
+    "den": 3
+   }
+  },
+  {
+   "key": "ai_can_bep",
+   "loai": "anh",
+   "nguon": "gemini",
+   "prompt": "Google Flow (Omni 1.2 Flash), ảnh tĩnh 2K, tiêu đề: Sugar bag on kitchen scale",
+   "minh_hoa": "bao đường đặt trên cân bếp: so sánh độ nặng (ảnh AI, minh họa)"
+  },
+  {
+   "key": "st_tien_do",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "counting dollars",
+    "money counting hands",
+    "dollar bills"
+   ],
+   "can": "tay đếm tiền đô la, không mặt"
+  },
+  {
+   "key": "st_xe_cu",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "old cars parked street",
+    "classic cars 1980s",
+    "vintage car driving road"
+   ],
+   "can": "phố có xe cũ, chung (không phải Yugo)"
+  },
+  {
+   "key": "st_luot_smartphone",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "woman walking using smartphone",
+    "man texting on smartphone",
+    "hand holding smartphone"
+   ],
+   "can": "tay lướt điện thoại thông minh, không chữ đọc được, không logo"
+  },
+  {
+   "key": "st_pho_my",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "new york street traffic",
+    "american city street"
+   ],
+   "can": "phố Mỹ, không biển quảng cáo chữ lớn"
+  },
+  {
+   "key": "st_sac_dien_thoai",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "charging smartphone cable",
+    "phone plugged in charger",
+    "smartphone charger cable"
+   ],
+   "can": "cắm sạc điện thoại, không logo"
+  },
+  {
+   "key": "cm_dynatac_dung",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Motorola DynaTAC and Samsung Galaxy Note Edge.jpg",
+   "minh_hoa": "ảnh thật Motorola DynaTAC cầm đứng trước tường điện thoại (cắt khung đứng, phạm vi công cộng VOA, Umut Çolak)"
+  },
+  {
+   "key": "cm_dynatac_nghieng",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Motorola DynaTAC and Samsung Galaxy Note Edge.jpg",
+   "minh_hoa": "cận bàn phím và màn hình của chính chiếc DynaTAC (cắt khung cận từ cùng ảnh)"
+  },
+  {
+   "key": "cm_dynatac_canh_moi",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Motorola DynaTAC and Samsung Galaxy Note Edge.jpg",
+   "minh_hoa": "DynaTAC đặt cạnh điện thoại thông minh hiện đại (cắt khung đôi từ cùng ảnh)"
+  },
+  {
+   "key": "cm_yugo",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Yugo Koral in Montenegro.jpg",
+   "minh_hoa": "xe Yugo Koral trắng ba cửa (CC0). Bản Koral bán ở châu Âu, không phải Yugo GV bán ở Mỹ: lời đọc không nói bản Mỹ"
+  },
+  {
+   "key": "cm_yugo_2",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Yugo Koral red 65 EFI.JPG",
+   "minh_hoa": "xe Yugo Koral đỏ nhìn chéo phía sau (phạm vi công cộng). Bản bán ở châu Âu, như trên"
+  },
+  {
+   "key": "cd_hai_gia",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "gia_hai_cot",
+   "ve": "bieu-do",
+   "minh_hoa": "hai cột cùng thang: \"Điện thoại DynaTAC 3.995 USD\" và \"Ô tô Yugo (1985) 3.990 USD\", cột trái cao hơn đúng 5 USD, nhãn \"+5 USD\""
+  },
+  {
+   "key": "cd_muoi_iphone",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "gia_muoi_dien_thoai",
+   "ve": "bieu-do",
+   "minh_hoa": "thanh dài \"hơn 12.000 USD tiền hôm nay\" lấp bằng mười hình điện thoại trơn, mỗi chiếc 1.199 USD (đúng thang: 11.990 < 12.400)"
+  }
+ ]
+}

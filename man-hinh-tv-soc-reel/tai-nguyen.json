@@ -1,0 +1,559 @@
+{
+ "ghi_chu": "Kế hoạch hình reel man-hinh-tv-soc, 18/12/2026, luật mới như usb-16tb: clip kho Pixabay ≤ 1/3 thời lượng; ảnh AI tĩnh ≤ 1/4, mỗi ảnh ≤ 1,5 giây; clip AI chuyển động (aiv_*, \"loai\": \"clip\"); đúng 2 cảnh vẽ code; không ảnh chụp màn hình chữ; không hình toàn chữ, chữ chỉ ở phụ đề; hình AI không chữ, không menu trên màn, không logo, không tên hãng. Sọc và vân trong clip AI là minh họa. Ảnh Commons (cm_*) chưa có tên tệp: máy chọn tệp CC0/phạm vi công cộng, ghi \"file\"; nếu không có tệp hợp thì báo; không thêm cảnh vẽ code (đã đủ 2).",
+ "cau": [
+  {
+   "y": "Câu 1: chào các bạn, có bao giờ quay TV thấy vệt đen chạy ngang màn hình không",
+   "hinh": [
+    "aiv_quay_tv",
+    "aiv_soc_can"
+   ],
+   "k": true
+  },
+  {
+   "y": "Câu 2: mắt nhìn vẫn bình thường thì đừng vội gọi thợ, sọc chỉ có trong video",
+   "hinh": [
+    "st_xem_tv",
+    "aiv_hai_ben"
+   ]
+  },
+  {
+   "y": "Câu 3: màn hình làm mới hình liên tục, hàng chục lần mỗi giây",
+   "hinh": [
+    "cm_den_nen_led",
+    "aiv_den_chop"
+   ]
+  },
+  {
+   "y": "Câu 4: camera đọc từng hàng từ trên xuống",
+   "hinh": [
+    "cm_cam_bien",
+    "aiv_camera_macro",
+    "aiv_quet_xuong"
+   ]
+  },
+  {
+   "y": "Câu 5: hàng trúng lúc màn tắt thành vệt tối, lệch nhịp nên vệt trôi",
+   "hinh": [
+    "cd_quet_hang"
+   ]
+  },
+  {
+   "y": "Câu 6: ví von chụp ảnh cả lớp từng hàng",
+   "hinh": [
+    "ai_lop_anh",
+    "aiv_chup_lop"
+   ],
+   "k": true
+  },
+  {
+   "y": "Câu 7: chế độ chuyên nghiệp của camera, chỉnh tốc độ chụp chậm lại",
+   "hinh": [
+    "st_remote_tv",
+    "aiv_tang_sang",
+    "aiv_xoay_nut"
+   ]
+  },
+  {
+   "y": "Câu 8: vân gợn do hai lưới chồng nhau, lùi ra xa hơn",
+   "hinh": [
+    "aiv_van_goi",
+    "cd_hai_luoi",
+    "aiv_nghieng"
+   ]
+  },
+  {
+   "y": "Câu cuối: lưu video, lần sau chỉnh tốc độ chụp chậm lại trước",
+   "hinh": [
+    "st_gia_dinh_tv",
+    "aiv_quay_sach"
+   ],
+   "k": true
+  }
+ ],
+ "muc": [
+  {
+   "key": "aiv_quay_tv",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "over-the-shoulder shot in a Vietnamese-style living room, a man's hand holds a smartphone up recording a large flat TV showing a football match; on the phone's screen the TV image has dark horizontal bands slowly rolling downward while the real TV behind looks perfectly normal, slow push-in, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 1, giây 0: sọc chỉ có trên màn điện thoại, TV thật bình thường (minh họa)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     60,
+     40,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "aiv_soc_can",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "extreme close-up of a smartphone screen displaying a recorded TV picture with soft dark horizontal bands drifting slowly from top to bottom, shallow depth of field, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 1, từ chữ \"vệt đen\" (khoảng giây 4): cận vệt đen trôi ngang",
+   "dong": {
+    "khung": [
+     70,
+     150,
+     640
+    ],
+    "khung_den": [
+     0,
+     0,
+     756
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "st_xem_tv",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "man watching tv living room",
+    "family watching television"
+   ],
+   "can": "câu 2: người xem TV, hình bình thường (không thấy logo kênh rõ)"
+  },
+  {
+   "key": "aiv_hai_ben",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "smartphone held in the foreground recording a TV; the TV in the background looks clean and normal, but the phone screen shows dark rolling bands, rack focus from TV to phone screen, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 2: cùng một TV, mắt thấy sạch, điện thoại thấy sọc",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     30,
+     160,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "cm_den_nen_led",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:IPS LCD panel.jpg",
+   "minh_hoa": "câu 3: ảnh thật cạnh tấm nền màn hình LCD IPS (Commons CC0, không tên hãng, không chữ)"
+  },
+  {
+   "key": "aiv_den_chop",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "macro slow-motion shot of a row of small white LEDs behind a disassembled TV panel blinking on and off very rapidly in a regular rhythm, dark workshop, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 3 (đã đổi ý: màn hình làm mới liên tục): dải đèn nền nhấp nháy, quay chậm (minh họa)",
+   "dong": {
+    "khung": [
+     110,
+     200,
+     620
+    ],
+    "khung_den": [
+     0,
+     0,
+     756
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "cm_cam_bien",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Sweex USB webcam PCB with without lens close up.jpg",
+   "minh_hoa": "câu 4: ảnh thật bảng mạch camera nhỏ, lộ chip cảm biến (Commons, phạm vi công cộng; tên hãng chỉ ở tên tệp, không thấy trong ảnh)"
+  },
+  {
+   "key": "aiv_camera_macro",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "macro shot of the rear camera lens of an unbranded smartphone, slow orbit, glints of light on the glass, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 4: camera điện thoại",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     100,
+     100,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "aiv_quet_xuong",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "abstract close-up of a glowing image sensor surface, a thin bright line sweeps steadily from the top edge to the bottom edge, row by row, repeated, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 4: đọc từng hàng từ trên xuống (minh họa)",
+   "dong": {
+    "khung": [
+     60,
+     250,
+     600
+    ],
+    "khung_den": [
+     0,
+     0,
+     756
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "cd_quet_hang",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "tv_quet_hang",
+   "ve": "mo-phong",
+   "minh_hoa": "câu 5, BẰNG CHỨNG: bên trái một ô màn hình chớp sáng tắt đều đặn; bên phải lưới 12 hàng là khung hình camera, một con trỏ đọc lần lượt từng hàng từ trên xuống, hàng đọc trúng lúc màn tắt tô tối; khung sau nhịp lệch một chút nên dải tối dịch xuống dần, thành vệt trôi. Không chữ ngoài phụ đề; không ghi số Hz."
+  },
+  {
+   "key": "ai_lop_anh",
+   "loai": "anh",
+   "nguon": "cloudflare",
+   "prompt": "a school class lined up in four rows on steps for a group photo in a Vietnamese schoolyard, smiling, daylight, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 6: ảnh cả lớp xếp hàng (≤ 1,5 giây)",
+   "hinh_lay_tu": "Gemini app qua Chrome (cắt bỏ logo ngôi sao)"
+  },
+  {
+   "key": "aiv_chup_lop",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "a school class group photo on steps, a bright scanning line passes over the rows from top to bottom, and the students in the third row blink exactly as the line passes over them, playful mood, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 6: chụp từng hàng, hàng trúng lúc chớp mắt thì hỏng (ví von)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     110,
+     120,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "st_remote_tv",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "person recording tv with smartphone",
+    "hand holding smartphone filming screen",
+    "smartphone camera pro settings"
+   ],
+   "can": "câu 7 (đã đổi): tay cầm điện thoại quay, chỉnh camera; thay cảnh bấm remote vì ý tăng sáng TV đã bỏ"
+  },
+  {
+   "key": "aiv_tang_sang",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "close-up of a thumb tapping a mode switch on a smartphone camera screen filming a TV in a living room, no words or numbers shown on the screen, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 7: bật chế độ chuyên nghiệp của camera khi quay TV (giao diện không chữ)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     90,
+     60,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "aiv_xoay_nut",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "close-up of a thumb sliding along an abstract wheel on a smartphone camera screen with no words or numbers, the dark bands on the recorded TV image fade away, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 7: chỉnh tốc độ chụp chậm lại, vệt mờ đi (giao diện không chữ)",
+   "dong": {
+    "khung": [
+     90,
+     150,
+     640
+    ],
+    "khung_den": [
+     0,
+     0,
+     756
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "aiv_van_goi",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "smartphone screen recording a TV, the image on the phone shows rainbow-colored wavy moire ripples like water over the TV picture, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 8: vân gợn sóng nước (minh họa)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     40,
+     200,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "cd_hai_luoi",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "tv_hai_luoi",
+   "ve": "mo-phong",
+   "minh_hoa": "câu 8, BẰNG CHỨNG: hai lưới chấm đều nhau (lưới điểm ảnh TV và lưới cảm biến) chồng lên nhau, hiện vân gợn lớn; lưới trên xoay vài độ và thu nhỏ dần (như nghiêng máy, lùi ra), vân đổi hình rồi mịn đi. Không chữ."
+  },
+  {
+   "key": "aiv_nghieng",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "person holding a smartphone recording a TV, slowly stepping backward away from the TV, the rainbow moire ripples on the phone screen fade as they move back, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu 8: lùi ra xa TV, vân bớt (minh họa)",
+   "dong": {
+    "khung": [
+     70,
+     60,
+     660
+    ],
+    "khung_den": [
+     0,
+     0,
+     756
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "st_gia_dinh_tv",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "family watching tv sofa",
+    "friends watching football on tv"
+   ],
+   "can": "câu kết: cảnh gia đình ấm cúng (cha bế con); Pixabay không có clip cả nhà xem TV đủ tốt, chấp nhận cảnh chung"
+  },
+  {
+   "key": "aiv_quay_sach",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "a hand holds a smartphone recording a TV showing a football match, the phone screen shows a clean picture with no bands, warm living room light, photorealistic, no text, no on-screen menus, no logo, no brand marks",
+   "minh_hoa": "câu kết: quay TV, màn điện thoại sạch sọc",
+   "dong": {
+    "khung": [
+     20,
+     80,
+     640
+    ],
+    "khung_den": [
+     0,
+     0,
+     756
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   },
+   "hinh_lay_tu": "Gemini app qua Chrome (ảnh tĩnh dọc, cắt bỏ logo ngôi sao, dựng chuyển động máy)"
+  },
+  {
+   "key": "st_man_hinh_toi",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "tv screen dark room glow",
+    "television static noise screen",
+    "flat screen tv close up"
+   ],
+   "can": "câu 5: màn hình TV sáng trong phòng tối (cảnh chung)"
+  },
+  {
+   "key": "aiv_van_goi_cu",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "(cắt khung cận từ ảnh aiv_van_goi, không tạo mới)",
+   "minh_hoa": "câu 8: cận màn điện thoại có vân gợn",
+   "hinh_lay_tu": "Gemini app qua Chrome: khung cận cắt từ ảnh aiv_van_goi (đã cắt bỏ logo ngôi sao)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     60,
+     80,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   }
+  },
+  {
+   "key": "aiv_xoay_nut_cu",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "(cắt khung cận từ ảnh aiv_xoay_nut, không tạo mới)",
+   "minh_hoa": "câu 7: cận ngón tay chỉnh thanh trượt",
+   "hinh_lay_tu": "Gemini app qua Chrome: khung cận cắt từ ảnh aiv_xoay_nut (đã cắt bỏ logo ngôi sao)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     60,
+     80,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   }
+  },
+  {
+   "key": "aiv_hai_ben_cu",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "(cắt khung cận từ ảnh aiv_hai_ben, không tạo mới)",
+   "minh_hoa": "câu 2: cận màn điện thoại quay TV",
+   "hinh_lay_tu": "Gemini app qua Chrome: khung cận cắt từ ảnh aiv_hai_ben (đã cắt bỏ logo ngôi sao)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     60,
+     80,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   }
+  },
+  {
+   "key": "aiv_chup_lop_cu",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "(cắt khung cận từ ảnh aiv_chup_lop, không tạo mới)",
+   "minh_hoa": "câu 6: cận hàng học sinh, vạch sáng quét ngang",
+   "hinh_lay_tu": "Gemini app qua Chrome: khung cận cắt từ ảnh aiv_chup_lop (đã cắt bỏ logo ngôi sao)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     60,
+     80,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   }
+  },
+  {
+   "key": "aiv_quay_sach_cu",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "(cắt khung cận từ ảnh aiv_quay_sach, không tạo mới)",
+   "minh_hoa": "câu kết: cận màn điện thoại sạch sọc",
+   "hinh_lay_tu": "Gemini app qua Chrome: khung cận cắt từ ảnh aiv_quay_sach (đã cắt bỏ logo ngôi sao)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     60,
+     80,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   }
+  },
+  {
+   "key": "aiv_nghieng_cu",
+   "loai": "clip",
+   "nguon": "cloudflare",
+   "prompt": "(cắt khung cận từ ảnh aiv_nghieng, không tạo mới)",
+   "minh_hoa": "câu 8: cận người cầm điện thoại quay TV",
+   "hinh_lay_tu": "Gemini app qua Chrome: khung cận cắt từ ảnh aiv_nghieng (đã cắt bỏ logo ngôi sao)",
+   "dong": {
+    "khung": [
+     0,
+     0,
+     756
+    ],
+    "khung_den": [
+     60,
+     80,
+     640
+    ],
+    "giay": 3.0,
+    "rung": 1.5
+   }
+  }
+ ]
+}

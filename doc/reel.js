@@ -3,10 +3,10 @@
    không dùng ngẫu nhiên hay đồng hồ, nên nhiều tiến trình dựng ra khung hình y hệt.
    Dùng lại hàm của player.js: clamp, ease, easeIO, bob, rrect, stRand, stGlowDot.
 
-   VÙNG AN TOÀN Reels (1080×1920): không đặt chữ ở 270 px trên, từ y=1248 trở xuống,
+   VÙNG AN TOÀN Reels (1080×1920; từ 16/12/2026 riêng phụ đề được hạ xuống phần tư dưới, y≈1330–1490): không đặt chữ khác ở 270 px trên, từ y=1248 trở xuống,
    và 65 px hai bên — giao diện Facebook đè lên đó. Ảnh thì tràn kín khung. */
 
-const RL = { list: null, built: -1 };
+const RL = { list: null, sents: null, built: -1, cred: -1, cache: new Map(), frame: null };
 const RL_LENS = { x: 540, y: 800, r: 236 };
 
 /* câu = các từ tới khi gặp . ? ! (giống tdSent) */
@@ -20,21 +20,90 @@ function rlSentences(it) {
   return out;
 }
 
+/* Danh sách hình theo thời gian. Mỗi câu là một beat (RL.sents, scene.js dùng danh sách này);
+   beat có `cuts` thì tách thành nhiều hình trong cùng câu. Mỗi phần tử:
+   b = beat (chữ của câu), v = hình đang chiếu (cut, hoặc chính beat), si = số thứ tự câu,
+   from/to = thời gian của hình, sfrom/sto = thời gian của cả câu. */
 function rlList() {
   if (RL.list) return RL.list;
-  const list = [];
+  const sents = [];
   TL.items.forEach(it => {
     if (!it.beats) return;
     const sent = rlSentences(it);
     it.beats.forEach((b, i) => {
       const words = sent[Math.min(i, sent.length - 1)] || [];
-      list.push({ b, words, from: list.length ? words[0].a - 0.12 : 0 });
+      sents.push({ b, words, from: sents.length ? words[0].a - 0.12 : 0 });
+    });
+  });
+  sents.forEach((x, i) => { x.to = sents[i + 1] ? sents[i + 1].from : TL.total; });
+  const list = [];
+  sents.forEach((s, si) => {
+    const cuts = s.b.cuts && s.b.cuts.length ? s.b.cuts : [s.b];
+    let last = s.from;
+    cuts.forEach((c, k) => {
+      let from = s.from;
+      if (k) {
+        from = c.at ? rlCue(s, c.at, -1, 0) - 0.06 : NaN;      // không thấy cụm từ: chia đều
+        if (!(from > last + 0.3 && from < s.to - 0.3)) from = s.from + (s.to - s.from) * k / cuts.length;
+        from = Math.max(from, last + 0.3);
+      }
+      last = from;
+      list.push({ b: s.b, v: c, words: s.words, from, sfrom: s.from, sto: s.to, si, ci: k });
     });
   });
   list.forEach((x, i) => { x.to = list[i + 1] ? list[i + 1].from : TL.total; });
+  RL.sents = sents;
   RL.list = list;
   return list;
 }
+
+function rlAt(list, t) {
+  for (let k = 0; k < list.length; k++) if (t < list[k].to) return k;
+  return list.length - 1;
+}
+
+/* ── đoạn video: khung JPG do clips.py tách sẵn (assets/clips/<khóa>/00001.jpg) ── */
+function rlClipUrl(x, t) {
+  const v = x.v, n = v && v.clip ? (CFG.clipn || {})[v.clip] || 0 : 0;
+  if (!n) return '';
+  const k = Math.min(n, 1 + Math.floor(Math.max(0, t - x.from) * (CFG.fps || 24) + 1e-6));
+  return 'assets/clips/' + v.clip + '/' + String(k).padStart(5, '0') + '.jpg';
+}
+
+function rlLoad(url) {
+  return new Promise(res => {
+    const im = new Image();
+    im.onload = () => res(im.naturalWidth > 0 ? im : null);
+    im.onerror = () => res(null);
+    im.src = url;
+  });
+}
+
+async function rlFetch(url) {
+  let im = RL.cache.get(url);
+  for (let a = 0; !im && a < 5; a++) {
+    im = await rlLoad(url + (a ? '?r=' + a : ''));
+    if (!im) await new Promise(r => setTimeout(r, 200 * (a + 1)));
+  }
+  if (!im) throw new Error('không nạp được khung ' + url);
+  RL.cache.set(url, im);
+  if (RL.cache.size > 48) RL.cache.delete(RL.cache.keys().next().value);
+  return im;
+}
+
+/* chuyển cảnh: hình mới chồng mờ dần lên hình cũ (hình cũ vẫn chạy), không chớp trắng, không giật zoom */
+const RL_MO = 0.3;
+
+/* render.py gọi hàm này thay cho draw(t): nạp xong khung video cần dùng rồi mới vẽ */
+window.drawAsync = async t => {
+  if (TL.items.some(i => i.beats)) {
+    const list = rlList(), i = list.length ? rlAt(list, t) : -1, url = i >= 0 ? rlClipUrl(list[i], t) : '';
+    if (url) RL.frame = await rlFetch(url);
+    const old = i > 0 && t - list[i].from < RL_MO ? rlClipUrl(list[i - 1], t) : '';
+    if (old) RL.prev = await rlFetch(old);
+  }
+  return window.draw(t);
+};
 
 /* mốc đọc tới cụm `cue` trong câu; không thấy thì chia đều theo thứ tự `k` */
 function rlCue(x, cue, k, n) {
@@ -55,13 +124,20 @@ function rlEl(id, parent, tag) {
   return e;
 }
 
+const RL_LOGO = '<svg style="overflow:visible" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 152" role="img" aria-label="Dealy"><g id="rlicon" transform="rotate(0 135 41)"><g transform="translate(90.0 0) scale(1.25)"><g transform="translate(6 0) skewX(-10)"><circle cx="34" cy="38" r="15" fill="none" stroke="#fff" stroke-width="8"/><path d="M53 8V56" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M4 27H14M0 38H10M6 49H14" stroke="#F97316" stroke-width="5" stroke-linecap="round"/></g></g></g><path fill="#fff" d="M76.06084570312501 132.0 74.80325390625 121.708798828125 76.4832421875 118.377603515625 74.822455078125 114.13442578125 77.126443359375 95.03999999999999H87.302291015625L84.47990625 117.542419921875L86.2174921875 132.0ZM78.172833984375 118.3008046875Q77.5200234375 122.659201171875 75.53761816406251 125.91839941406249Q73.555212890625 129.17759765625 70.48801171875 130.982396484375Q67.420810546875 132.7871953125 63.5424140625 132.7871953125Q59.529615234375 132.7871953125 56.4720146484375 130.97279589843748Q53.4144140625 129.158396484375 51.7008134765625 125.884798828125Q49.987212890625 122.611201171875 49.987212890625 118.3008046875Q49.987212890625 113.942408203125 51.7008134765625 110.6784111328125Q53.4144140625 107.4144140625 56.4720146484375 105.60001464843751Q59.529615234375 103.785615234375 63.5424140625 103.785615234375Q67.420810546875 103.785615234375 70.48801171875 105.5760146484375Q73.555212890625 107.3664140625 75.56161816406251 110.61601171875Q77.5680234375 113.86560937499999 78.172833984375 118.3008046875ZM59.894267578125 118.3008046875Q59.894267578125 120.3456328125 60.734279296875 121.91525390625Q61.574291015625 123.484875 63.067110351562505 124.3872861328125Q64.5599296875 125.289697265625 66.499154296875 125.289697265625Q68.48637890625 125.289697265625 70.262396484375 124.3872861328125Q72.03841406250001 123.484875 73.39682812500001 121.91525390625Q74.7552421875 120.3456328125 75.41765625000001 118.3008046875Q74.7552421875 116.2559765625 73.39682812500001 114.6719560546875Q72.03841406250001 113.087935546875 70.262396484375 112.1855244140625Q68.48637890625 111.28311328125 66.499154296875 111.28311328125Q64.5599296875 111.28311328125 63.067110351562505 112.1855244140625Q61.574291015625 113.087935546875 60.734279296875 114.6719560546875Q59.894267578125 116.2559765625 59.894267578125 118.3008046875Z"/><path fill="#fff" d="M105.924775390625 132.7871953125Q100.94238476562501 132.7871953125 97.0303935546875 130.958396484375Q93.11840234375 129.12959765625 90.862408203125 125.8416005859375Q88.60641406250001 122.553603515625 88.60641406250001 118.19520703124999Q88.60641406250001 113.884810546875 90.77120703125001 110.64961230468751Q92.936 107.4144140625 96.7087900390625 105.60001464843751Q100.481580078125 103.785615234375 105.243171875 103.785615234375Q110.14875781250001 103.785615234375 113.6431513671875 105.91201171875Q117.137544921875 108.038408203125 119.01914257812501 111.92160058593751Q120.90074023437501 115.80479296875001 120.90074023437501 121.08478124999999H96.55508984375V115.180828125H115.3904375L112.184041015625 117.24481640625Q112.0112421875 115.161591796875 111.142431640625 113.702373046875Q110.27362109375 112.24315429687499 108.8528017578125 111.47034375Q107.431982421875 110.697533203125 105.473556640625 110.697533203125Q103.313533203125 110.697533203125 101.76311328125001 111.55674316406251Q100.21269335937501 112.415953125 99.36308105468751 113.9327724609375Q98.51346875 115.449591796875 98.51346875 117.436822265625Q98.51346875 120.02883984375 99.679876953125 121.8480556640625Q100.84628515625 123.667271484375 103.1214951171875 124.62728027343749Q105.396705078125 125.5872890625 108.7087109375 125.5872890625Q111.742314453125 125.5872890625 114.74712500000001 124.79048144531251Q117.751935546875 123.993673828125 120.190337890625 122.5344609375V128.774390625Q117.348751953125 130.694390625 113.743953125 131.74079296875Q110.139154296875 132.7871953125 105.924775390625 132.7871953125Z"/><path fill="#fff" d="M148.85444921875 132.0 147.596857421875 122.121591796875 148.93125390625 118.3008046875 147.596857421875 114.528017578125 148.85444921875 104.572810546875H159.030296875L157.30230859375 118.272005859375L159.030296875 132.0ZM151.14883398437502 118.3008046875Q150.4960234375 122.659201171875 148.5136181640625 125.91839941406249Q146.531212890625 129.17759765625 143.46401171875 130.982396484375Q140.396810546875 132.7871953125 136.5184140625 132.7871953125Q132.505615234375 132.7871953125 129.4480146484375 130.97279589843748Q126.3904140625 129.158396484375 124.6768134765625 125.884798828125Q122.963212890625 122.611201171875 122.963212890625 118.3008046875Q122.963212890625 113.942408203125 124.6768134765625 110.6784111328125Q126.3904140625 107.4144140625 129.4480146484375 105.60001464843751Q132.505615234375 103.785615234375 136.5184140625 103.785615234375Q140.396810546875 103.785615234375 143.46401171875 105.5760146484375Q146.531212890625 107.3664140625 148.5376181640625 110.61601171875Q150.54402343750002 113.86560937499999 151.14883398437502 118.3008046875ZM132.870267578125 118.3008046875Q132.870267578125 120.3456328125 133.710279296875 121.91525390625Q134.550291015625 123.484875 136.04311035156252 124.3872861328125Q137.53592968750002 125.289697265625 139.475154296875 125.289697265625Q141.46237890625 125.289697265625 143.23839648437502 124.3872861328125Q145.0144140625 123.484875 146.372828125 121.91525390625Q147.73124218750002 120.3456328125 148.39365625 118.3008046875Q147.73124218750002 116.2559765625 146.372828125 114.6719560546875Q145.0144140625 113.087935546875 143.23839648437502 112.1855244140625Q141.46237890625 111.28311328125 139.475154296875 111.28311328125Q137.53592968750002 111.28311328125 136.04311035156252 112.1855244140625Q134.550291015625 113.087935546875 133.710279296875 114.6719560546875Q132.870267578125 116.2559765625 132.870267578125 118.3008046875Z"/><path fill="#fff" d="M162.76322460937502 95.03999999999999H172.574279296875V132.0H162.76322460937502Z"/><path fill="#F97316" d="M185.98392382812503 140.7071953125Q182.95034960937502 140.7071953125 180.60316601562502 139.963201171875Q178.25598242187502 139.21920703125 176.0288046875 137.644828125V130.848111328125Q178.28478710937503 132.288099609375 180.25757421875002 132.9168955078125Q182.230361328125 133.54569140625 184.58234960937503 133.54569140625Q186.5791484375 133.54569140625 188.10074902343752 132.68649023437501 189.62234960937502 131.8272890625 190.60155078125 129.50409375L201.11362109375003 104.572810546875H211.53906640625002L198.36783007812502 132.53765625Q196.95664062500003 135.57123046875 194.96465820312503 137.3664169921875Q192.97267578125002 139.161603515625 190.67829394531253 139.9343994140625Q188.38391210937502 140.7071953125 185.98392382812503 140.7071953125ZM186.31043750000003 129.436869140625 174.665603515625 104.572810546875H185.47504296875002L195.756705078125 129.436869140625Z"/></svg>';
+const RL_LOGO_DPS = 45;   /* độ/giây, quay chậm liên tục, tính theo t nên mỗi lần dựng giống nhau */
+
 function rlHost() {
   const root = rlEl('reel', $('cv'));
   const cv = rlEl('rlbg', root, 'canvas');
   if (cv.width !== VW) { cv.width = VW; cv.height = VH; }
   rlEl('rlui', root); rlEl('rlcap', root); rlEl('rlcredit', root);
-  rlEl('rlprog', root).innerHTML || ($('rlprog').innerHTML = '<i></i>');
+  /* Logo Dealy góc trên phải: chỉ biểu tượng "d" quay chậm, chữ đứng yên. Tệp gốc: doc/assets/dealy-stacked-dark.svg */
+  rlEl('rllogo', root).innerHTML || ($('rllogo').innerHTML = RL_LOGO);
   rlEl('rlflash', root);
+  /* Thẻ cuối chuẩn (21/12/2026): logo Dealy lớn + một dòng chữ trong khoảng lặng cuối phim */
+  const en = rlEl('rlend', root);
+  if (!en.innerHTML) en.innerHTML = '<div class="rlend-logo">' + RL_LOGO.replace('id="rlicon"', 'id="rlicon2"') + '</div><div class="rlend-txt"></div>';
   return root;
 }
 
@@ -82,11 +158,12 @@ function rlPhoto(g, key, view, extra, scaleOut) {
 const rlMix = (a, b, p) => [0, 1, 2].map(i => (a[i] === undefined ? 1 : a[i]) +
   ((b[i] === undefined ? 1 : b[i]) - (a[i] === undefined ? 1 : a[i])) * p);
 
+/* mép trên che nhẹ: che đậm thì nền tối thành gần đen ở mọi khung, fbcheck.py báo video có viền */
 function rlScrim(g, dim) {
   g.fillStyle = 'rgba(6,9,16,' + dim + ')';
   g.fillRect(0, 0, VW, VH);
   const top = g.createLinearGradient(0, 0, 0, 720);
-  top.addColorStop(0, 'rgba(4,6,12,.80)'); top.addColorStop(0.55, 'rgba(4,6,12,.55)');
+  top.addColorStop(0, 'rgba(4,6,12,.22)'); top.addColorStop(0.42, 'rgba(4,6,12,.55)');
   top.addColorStop(1, 'rgba(4,6,12,0)');
   g.fillStyle = top; g.fillRect(0, 0, VW, 720);
   const mid = g.createLinearGradient(0, 920, 0, VH);
@@ -279,15 +356,14 @@ function rlBuild(x) {
       c.strokeStyle = '#fff'; c.lineWidth = 5; rrect(c, ox + 2, oy + 2, w - 4, h - 4, 16); c.stroke();
     }
   });
-  const keys = [...new Set([b.img].concat(b.imgs || [], (b.rows || []).map(r => r.img)).filter(Boolean))];
-  $('rlcredit').textContent = keys.map(k => {
-    const c = (CFG.credits || {})[k];
-    if (!c) return '';
-    const lic = c.lic || '', free = /cc0|public domain|^pd/i.test(lic);
-    const who = (c.artist || '').split(/[,(]| from /)[0].trim().slice(0, 26);
-    return free ? '' : (who ? who + ' · ' : '') + lic;
-  }).filter(Boolean).join('  |  ');
-  if ($('rlcredit').textContent) $('rlcredit').textContent = 'Ảnh: ' + $('rlcredit').textContent;
+}
+
+/* Tên tác giả (chủ chốt 18/12/2026, thay luật 16/12/2026 "không hiện tên tác giả"): CHỈ ảnh có trường "hien"
+   trong credits.json (ảnh CC BY chủ cho phép kèm tên tác giả) mới hiện dòng nhỏ dưới chân hình khi ảnh đó đang
+   trên màn hình. Ảnh không có "hien" thì không vẽ gì như cũ; nguồn vẫn ghi ở credits.json và research.md. */
+function rlCredit(x) {
+  const k = x.v && x.v.img, c = k && CFG.credits && CFG.credits[k];
+  $('rlcredit').textContent = (c && c.hien) || '';
 }
 
 /* hiện: trồi lên + mờ dần vào */
@@ -316,7 +392,7 @@ function rlCaption(x, t) {
   let gi = -1;
   chunks.forEach((c, i) => { if (t >= c[0].a - 0.05) gi = i; });
   if (gi < 0) { cap.innerHTML = ''; cap.dataset.k = ''; return; }
-  const key = x.from.toFixed(2) + ':' + gi;
+  const key = x.sfrom.toFixed(2) + ':' + gi;
   if (cap.dataset.k !== key) {
     cap.dataset.k = key;
     cap.innerHTML = chunks[gi].map(w => '<span>' + w.w + '</span>').join(' ');
@@ -331,39 +407,62 @@ function drawReel(t) {
   const list = rlList();
   if (!list.length) return;
   rlHost();
-  let i = list.length - 1;
-  for (let k = 0; k < list.length; k++) if (t < list[k].to) { i = k; break; }
-  const x = list[i], b = x.b, prev = list[i - 1];
+  const i = rlAt(list, t);
+  const x = list[i], b = x.b, v = x.v, prev = list[i - 1];
   const tau = Math.max(0, t - x.from), dur = x.to - x.from, p = clamp(tau / dur);
-  if (RL.built !== i) { RL.built = i; rlBuild(x); $('rlcap').dataset.k = ''; }
+  const stau = Math.max(0, t - x.sfrom), first = x.si === 0;   // chữ tính theo cả câu, không nhảy ở mỗi cut
+  if (RL.built !== x.si) { RL.built = x.si; rlBuild(x); $('rlcap').dataset.k = ''; }
+  if (RL.cred !== i) { RL.cred = i; rlCredit(x); }
 
-  const own = typeof SCENE !== 'undefined';             // chủ đề có scene.js thì nó tự vẽ hình
-  const prevLens = prev && prev.b.k === 'lens' && b.k === 'lens' && prev.b.img === b.img;
+  // chủ đề có scene.js thì nó tự vẽ hình; cut có clip/img riêng thì vẫn vẽ bằng ảnh/video
+  const own = typeof SCENE !== 'undefined' && v === b && !v.clip;
+  const prevLens = prev && prev.v.k === 'lens' && v.k === 'lens' && prev.v.img === v.img;
   const cut = i > 0 && !prevLens && !own;
-  const punch = cut ? 0.14 * (1 - ease(clamp(tau / 0.4))) : 0;
-  const view = rlMix(b.frm || [0.5, 0.5, 1], b.to || [0.5, 0.5, 1.12], p);
+  const mo = cut && tau < RL_MO ? easeIO(clamp(tau / RL_MO)) : 1;   // 0 = còn hình cũ, 1 = hình mới
+  const punch = 0;
+  const view = rlMix(v.frm || [0.5, 0.5, 1], v.to || (v.clip ? [0.5, 0.5, 1.04] : [0.5, 0.5, 1.12]), p);
   const g = $('rlbg').getContext('2d');
   if (own) {
-    SCENE.draw(g, { i, list, tau, t });
+    const sents = RL.sents;
+    SCENE.draw(g, { i: x.si, list: sents, tau: stau, t });
   } else {
   g.fillStyle = '#0b1220'; g.fillRect(0, 0, VW, VH);
-  const map = rlPhoto(g, b.img, view, punch);
-
-  if (b.shatter !== undefined) {
-    const c = rlCue(x, b.shatter, 0, 1);
-    rlShatter(g, b.img, view, punch, 0.7 * easeIO(clamp((t - c) / 1.1)), t);
+  let key = v.img;
+  if (v.clip) {                       // khung video: drawAsync đã nạp; xem trực tiếp thì nạp dần
+    const url = rlClipUrl(x, t), im = RL.cache.get(url) || RL.frame;
+    if (url && !RL.cache.has(url)) rlFetch(url).catch(() => {});
+    if (im) { photos.__clip = im; key = '__clip'; } else key = '';
   }
-  if (b.gather !== undefined) rlShatter(g, b.img, view, punch, 1 - easeIO(clamp((tau - 0.15) / 1.3)), t);
-  rlScrim(g, b.dim || 0);
-  if (b.k === 'lens') rlLens(g, x, prevLens, map(b.point[0], b.point[1]), tau, t);
+  let dim = v.dim || 0;
+  if (mo < 1) {                       // vẽ hình cũ trước, tiếp tục đúng chuyển động của nó
+    const o = prev.v, q = clamp((t - prev.from) / (prev.to - prev.from));
+    let old = o.img;
+    if (o.clip) {
+      const url = rlClipUrl(prev, t), im = RL.cache.get(url) || RL.prev;
+      if (im) { photos.__prev = im; old = '__prev'; } else old = '';
+    }
+    rlPhoto(g, old, rlMix(o.frm || [0.5, 0.5, 1], o.to || (o.clip ? [0.5, 0.5, 1.04] : [0.5, 0.5, 1.12]), q), 0);
+    dim = (o.dim || 0) + (dim - (o.dim || 0)) * mo;
+    g.globalAlpha = mo;
+  }
+  const map = rlPhoto(g, key, view, punch);
+  g.globalAlpha = 1;
+
+  if (v.shatter !== undefined) {
+    const c = rlCue(x, v.shatter, 0, 1);
+    rlShatter(g, key, view, punch, 0.7 * easeIO(clamp((t - c) / 1.1)), t);
+  }
+  if (v.gather !== undefined) rlShatter(g, key, view, punch, 1 - easeIO(clamp((tau - 0.15) / 1.3)), t);
+  rlScrim(g, dim);
+  if (v.k === 'lens') rlLens(g, x, prevLens, map(v.point[0], v.point[1]), tau, t);
   }
 
   /* chữ */
   const ui = $('rlui');
   const kick = ui.querySelector('.rlkick'), label = ui.querySelector('.rllabel');
-  if (kick) rlPop(kick, tau, i ? 0.05 : -1, 20);
-  ui.querySelectorAll('.rlhead .ln').forEach((e, k) => rlPop(e, tau, i ? 0.08 + k * 0.16 : -1 + k * 0.4, 46));
-  if (label) rlPop(label, tau, prevLens ? 0.35 : 0.8, 30);
+  if (kick) rlPop(kick, stau, first ? -1 : 0.05, 20);
+  ui.querySelectorAll('.rlhead .ln').forEach((e, k) => rlPop(e, stau, first ? -1 + k * 0.4 : 0.08 + k * 0.16, 46));
+  if (label) rlPop(label, stau, prevLens ? 0.35 : 0.8, 30);
   ui.querySelectorAll('.rlcard').forEach((e, k) => {
     const c = rlCue(x, b.cards[k].cue, k, b.cards.length);
     rlPop(e, t, c - 0.1, 60);
@@ -372,13 +471,19 @@ function drawReel(t) {
   });
   ui.querySelectorAll('.rlrow').forEach((e, k) => {          // hiện mờ sẵn, sáng lên đúng lúc đọc tới
     const c = rlCue(x, b.rows[k].cue, k, b.rows.length) - 0.1;
-    const inn = ease(clamp((tau - 0.2 - k * 0.12) / 0.3)), lit = ease(clamp((t - c) / 0.25));
+    const inn = ease(clamp((stau - 0.2 - k * 0.12) / 0.3)), lit = ease(clamp((t - c) / 0.25));
     e.style.opacity = inn * (0.38 + 0.62 * lit);
     e.style.transform = 'translateX(' + (1 - inn) * -60 + 'px) scale(' +
       (1 + 0.05 * Math.sin(Math.PI * clamp((t - c) / 0.4))) + ')';
   });
 
   rlCaption(x, t);
-  $('rlflash').style.opacity = cut ? 0.55 * (1 - clamp(tau / 0.2)) : 0;
-  $('rlprog').firstChild.style.width = (100 * clamp(t / TL.total)) + '%';
+  $('rlflash').style.opacity = 0;
+  { // thẻ cuối: hiện dần trong the_cuoi_giay giây cuối của phim
+    const D = (CFG.the_cuoi && CFG.the_cuoi_giay) || 0, en = $('rlend');
+    const k = D ? clamp((t - (TL.total - D)) / 0.3) : 0;
+    en.style.opacity = easeIO(k);
+    if (k > 0) en.querySelector('.rlend-txt').textContent = CFG.the_cuoi_chu || '';
+  }
+  const ic = $('rlicon'); if (ic) ic.setAttribute('transform', 'rotate(' + (t * RL_LOGO_DPS).toFixed(2) + ' 135 41)');
 }

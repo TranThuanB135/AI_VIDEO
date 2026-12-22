@@ -1,0 +1,35 @@
+App "chỉnh ảnh AI" mà xin quyền đọc tin nhắn thì thứ nó muốn xem không phải ảnh của bạn.
+
+Nó muốn mã OTP ngân hàng của bạn.
+
+Đây là chiêu mã độc đội lốt app AI, được cơ quan an ninh mạng và công an cảnh báo trong tháng 11/2026.
+Kẻ gian phát tán file cài đặt nằm ngoài kho ứng dụng chính thức.
+File được làm giống app tạo ảnh AI, app lọc giọng nói hoặc trợ lý công việc.
+Link thường đến qua mạng xã hội hoặc nhóm chat.
+
+Cài xong, app xin ba quyền:
+❌ Đọc tin nhắn
+❌ Trợ năng (Accessibility)
+❌ Truy cập bộ nhớ
+
+Có những quyền này, mã độc ngân hàng có thể theo dõi thao tác trên màn hình.
+Nó đọc trộm tin nhắn chứa mã OTP.
+Nó chiếm quyền điều khiển app ngân hàng ngay trên điện thoại của bạn.
+Mục tiêu cuối cùng là âm thầm rút tiền.
+
+Con số đáng lo:
+Theo nền tảng nTrust của Hiệp hội An ninh mạng quốc gia, được Kaspersky dẫn lại, tỷ lệ người dùng Việt Nam gặp ít nhất một sự cố mã độc đã tăng từ 23,40% lên 34,13%.
+Tức là cứ 3 người thì có hơn 1 người đã gặp.
+Trong năm qua, hệ thống giám sát còn ghi nhận hơn 62.000 loại mã độc di động mới.
+
+Cách tự bảo vệ:
+✅ Chỉ tải app từ Google Play hoặc App Store, của nhà phát triển uy tín.
+✅ Không cài file APK nhận qua link trên mạng xã hội hay nhóm chat.
+✅ App xin quyền vượt quá việc nó làm thì gỡ ngay.
+✅ Không tải ảnh chân dung hay ảnh căn cước lên các trang web AI lạ.
+
+Một app chỉnh ảnh thật chỉ cần ảnh của bạn.
+Nó không cần biết ngân hàng vừa nhắn gì cho bạn.
+
+Nguồn: Vietbao (tổng hợp từ Tuổi Trẻ), 27/11/2026
+#AnToanSo #Dealy

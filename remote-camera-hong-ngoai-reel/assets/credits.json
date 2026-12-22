@@ -1,0 +1,364 @@
+{
+ "ai_remote_toi": {
+  "title": "a hand pressing a button on a plain black TV remote control in a dim living room at night, television glow in the background, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_tay_chi": {
+  "title": "close up of one hand holding a plain black TV remote control pointing its tip toward a smartphone front camera held in the other hand, dim room, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_tv": {
+  "title": "a living room in the evening with a flat screen television turned on and a TV remote control lying on a sofa armrest, warm lamp light, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_tv_cam_bien": {
+  "title": "close up of the bottom bezel of a black flat screen television with a small dark rectangular infrared sensor window, matte plastic, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_selfie_toi": {
+  "title": "close up of the front camera lens of a smartphone with a dark screen, tiny reflection of light, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_remote_ban": {
+  "title": "a plain black TV remote control and a smartphone lying side by side on a wooden coffee table, soft daylight, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "chup_vn_c4": {
+  "title": "Ảnh chụp trang công khai: https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "src": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working"
+ },
+ "chup_vn_c4g": {
+  "title": "Ảnh chụp trang công khai: https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "src": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working"
+ },
+ "cd_dom_sang": {
+  "title": "mockup.py: dom_sang_remote",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "mo-phong",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "chup_wiki_c4": {
+  "title": "Ảnh chụp trang công khai: https://en.wikipedia.org/wiki/Infrared_cut-off_filter",
+  "src": "https://en.wikipedia.org/wiki/Infrared_cut-off_filter",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://en.wikipedia.org/wiki/Infrared_cut-off_filter",
+  "url": "https://en.wikipedia.org/wiki/Infrared_cut-off_filter"
+ },
+ "cd_loc_hong_ngoai": {
+  "title": "mockup.py: loc_hong_ngoai",
+  "src": "tự làm",
+  "lic": "Tự làm (vẽ bằng code)",
+  "ve": "so-do",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "chup_de_tip": {
+  "title": "Ảnh chụp trang công khai: https://www.samsung.com/de/support/problembehebung-tv-fernbedienung/samsung-fernbedienung-ir-signal-pruefen",
+  "src": "https://www.samsung.com/de/support/problembehebung-tv-fernbedienung/samsung-fernbedienung-ir-signal-pruefen",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://www.samsung.com/de/support/problembehebung-tv-fernbedienung/samsung-fernbedienung-ir-signal-pruefen",
+  "url": "https://www.samsung.com/de/support/problembehebung-tv-fernbedienung/samsung-fernbedienung-ir-signal-pruefen"
+ },
+ "chup_vn_c3": {
+  "title": "Ảnh chụp trang công khai: https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "src": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working"
+ },
+ "chup_vn_c4b": {
+  "title": "Ảnh chụp trang công khai: https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "src": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working"
+ },
+ "st_remote_bam": {
+  "title": "woman, television, watching, home, evening, darkness, screen, light, thoughtful, solitude, relaxation, sofa, blanket, sweater, portrait, indoors, warm-light, comfort, profile, quiet",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Engin_Akyurt",
+  "page": "https://pixabay.com/videos/id-61702/",
+  "url": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4"
+ },
+ "st_selfie": {
+  "title": "woman, selfie, smartphone, phone, photography, pose, smile, portrait, outdoor, brick wall, yellow shirt, casual, social media, self-portrait, mobile phone, standing, urban, fashion, happiness, arm extension",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-174004/",
+  "url": "https://cdn.pixabay.com/video/2023/07/31/174004-850361301_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/07/31/174004-850361301_large.mp4"
+ },
+ "st_phone_toi": {
+  "title": "phone, smartphone, mobile, hands, typing, texting, digital, screen, communication, portable, device, touchscreen, technology, person, interaction, keyboard, closeup, finger, input, handheld",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-202987/",
+  "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4"
+ },
+ "st_mat": {
+  "title": "eye, close-up, macro, iris, pupil, eyelash, eyebrow, gaze, vision, eyesight, human, woman, face, skin, beauty, detail, hazel, golden, warm-light, anatomy",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "MaxWdhs",
+  "page": "https://pixabay.com/videos/id-41073/",
+  "url": "https://cdn.pixabay.com/video/2020/06/04/41073-427854766_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/06/04/41073-427854766_large.mp4"
+ },
+ "st_phone_sau": {
+  "title": "woman, smartphone, mobile phone, texting, hand, fingernail, red nail polish, communication, technology, touchscreen, close-up, shallow depth of field, indoors, blonde hair, black shirt, messaging, wireless, cellphone, portrait, digital device",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "mephala1980",
+  "page": "https://pixabay.com/videos/id-38084/",
+  "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4"
+ },
+ "st_pin": {
+  "title": "drone, quadcopter, camera drone, aerial photography, flying, hovering, propeller, camera, gimbal, lake, water, sky, sunset, landscape, remote control, technology, unmanned aircraft, outdoors, flight, aerial filming, white, calm water",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "EliasW98",
+  "page": "https://pixabay.com/videos/id-119278/",
+  "url": "https://cdn.pixabay.com/video/2022/06/04/119278-717347141_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2022/06/04/119278-717347141_large.mp4"
+ },
+ "st_luu": {
+  "title": "iphone, scrolling, technology, touchscreen, cellphone, digital, smartphone, communication, mobile, screen, device, display",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "elchao",
+  "page": "https://pixabay.com/videos/id-735/",
+  "url": "https://cdn.pixabay.com/video/2015/09/09/735-138808018_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2015/09/09/735-138808018_large.mp4"
+ },
+ "ai_remote_pin": {
+  "title": "a plain black TV remote control with its back battery cover removed and two AA batteries lying beside it on a wooden table, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_tay_soi": {
+  "title": "a hand holding a smartphone above a plain black TV remote control lying on a table, the phone camera facing down toward the remote, soft indoor light, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "ai_remote_moi": {
+  "title": "a new plain black TV remote control lying on a plain light gray surface, soft studio light, minimal background, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật"
+ },
+ "chup_vn_c3b": {
+  "title": "Ảnh chụp trang công khai: https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "src": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working"
+ },
+ "st_soi": {
+  "title": "smartphone, mobile phone, hand, holding, touchscreen, tapping, communication, technology, device, mobile communication, close-up, isolated, white background, minimalism, lifestyle, wireless, connection, message, mobile device, silver",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-168343/",
+  "url": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4"
+ },
+ "chup_vn_c4v": {
+  "title": "Ảnh chụp trang công khai: https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "src": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "lic": "Ảnh chụp màn hình trang công khai chính thức, dùng làm bằng chứng sự kiện (không logo thêm vào)",
+  "artist": "",
+  "page": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working",
+  "url": "https://www.samsung.com/vn/support/tv-audio-video/how-to-troubleshoot-a-remote-control-that-is-not-working"
+ },
+ "ad_dau_remote": {
+  "title": "extreme close up of the front end of a black TV remote control held in a hand in a dark room, the plastic tip pointing toward the camera, soft cool light, shallow depth of field, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_huong_tv": {
+  "title": "a person sitting on a sofa in a dim living room pointing a black TV remote control toward a large flat screen television that is turned on, seen over the shoulder, warm lamp light, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_dom_sang": {
+  "title": "first person view of two hands holding a smartphone with a dark screen in a dark room, a black TV remote control held up in front of the phone, close up, night, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_cam_bien": {
+  "title": "macro close up of a smartphone front camera lens on a dark phone, a tiny purple reflection in the glass, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_kinh_loc": {
+  "title": "macro close up of the rear camera lenses of a smartphone with a faint amber tinted glass coating, dark background, shallow depth of field, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_man_den": {
+  "title": "over the shoulder view of a hand holding a smartphone toward a black TV remote control lying on a table, the phone screen is completely black, dim room, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_remote_phat": {
+  "title": "two hands in a dark living room, one holding a smartphone and the other holding a black TV remote control, aimed at each other, side view, dramatic low light, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_che": {
+  "title": "close up of the lower edge of a flat screen television in a living room with a small decorative vase standing in front of it and a hand moving the vase away, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_thay_pin": {
+  "title": "two hands holding the back of a black TV remote control and sliding the plain battery cover closed, the back of the remote is smooth plastic, close up, wooden table, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ },
+ "ad_remote_hong": {
+  "title": "a frowning man in a living room holding a black TV remote control in one hand and a smartphone in the other, looking at the dark phone screen, evening light, vertical composition, photorealistic photograph, natural lighting, realistic details, shallow depth of field, no text, no letters, no logos, no watermark",
+  "src": "AI",
+  "lic": "AI: FLUX.1 [schnell] trên Cloudflare Workers AI (giấy phép mô hình Apache-2.0)",
+  "ai": true,
+  "trong_nhu_that": true,
+  "seed": null,
+  "steps": 4,
+  "note": "hình AI cảnh chung, không phải ảnh thật của sản phẩm, sự kiện hay người có thật",
+  "dong": true
+ }
+}

@@ -69,6 +69,10 @@ window.setup = async (tl, cfg) => {
     }
     if (!ok) window.__loadError.push(k);
   }
+  // đoạn video: clips.py đã tách khung, số khung nằm trong cfg.clipn
+  [...new Set(tl.items.flatMap(i => i.clips || []))].forEach(k => {
+    if (!(cfg.clipn || {})[k]) window.__loadError.push('clip ' + k);
+  });
   await Promise.all([400, 600, 800].map(w => document.fonts.load(w + ' 40px InterX', 'mức 16')));
   await document.fonts.ready;
   return tl.total;
