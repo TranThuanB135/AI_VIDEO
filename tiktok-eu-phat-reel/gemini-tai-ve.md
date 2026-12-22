@@ -21,4 +21,4 @@ Lý do: phiên dựng thấy màn hình ở t_dem0, t_dem1, t_dem1b của bản 
 - Prompt mới: màn hình chỉ có mảng màu nhòe, cấm mọi giao diện (tab, cột nút, thanh dưới, chữ, số); phòng không có biển, tranh, chữ ở bất kỳ ngôn ngữ nào. Kế hoạch cảnh giữ nguyên.
 - Đã xem từng khung: 0-1,4 Khoa trên giường cầm máy, màn hình mảng màu nhòe; 1,4-2,4 ngón cái lưỡng lự; 2,4-4,0 vuốt, mảng màu đổi; 4,0-7,9 thẻ xanh navy với đồng hồ cát trắng, không chữ; 7,9-10 đặt máy xuống tủ đầu giường, đèn tối dần ở cuối. Không giao diện, không chữ trên màn hình hay trong phòng: khớp.
 - Lưu ý: mặt trước máy có tai thỏ (giống iPhone đời cũ, không logo); Khoa tựa nghiêng, lộ mặt nghiêng; đoạn đặt máy xuống thì máy ra sát mép phải khung, đèn chỉ tối hẳn ở khoảng giây 9,9.
-- Chưa xử lý: lỗi chữ Hán trên biển neon trong màn hình của t_ban.mp4 (giây 7,0 đến 8,6, dùng cho t_tu1, t_tu2) vẫn còn; chủ chưa quyết tạo lại t_ban.
+- t_ban.mp4: còn biển neon chữ Hán trong màn hình ở giây 7,0 đến 8,6 (dùng cho t_tu1, t_tu2). Chủ quyết giữ nguyên t_ban, không tạo lại (22/12/2026, tin nhắn "Giữ t_ban").
