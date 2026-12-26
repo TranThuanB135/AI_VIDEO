@@ -1,0 +1,812 @@
+{
+ "ghi_chu": "Kế hoạch hình reel amd-hoan-tang-gia (25/12/2026, sửa theo duyệt đề tài). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow (máy này không có Claude in Chrome). 4 video Gemini Pro 10 giây (g_card, g_noel, g_chip, g_ke), 0 credit Flow dự kiến. Tin về giá nên không có vật hay sự kiện để chụp: chỉ cảnh chung do AI tạo và thẻ chữ/thanh số vẽ bằng code. Điều kiện hình của de-tai.md (phải có chữ trong prompt từng clip): 1 card đồ họa đen trơn, vỏ quạt, mặt lưng, bo mạch không logo, không chữ, không họa tiết hãng (không AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor), lời đọc không nói hình là loại card nào; 2 cảnh chip nhớ: cận các chip chữ nhật đen trơn quanh một chip vuông lớn, không in chữ, không logo, không họa tiết; 3 hộp card đen trơn, không chữ, không hình, không nhãn giá, không màn hình, không trang cửa hàng; 4 không giá, số hay chữ do AI vẽ; chữ, số (6%, 50%, GDDR6, Radeon) chỉ vẽ bằng code và KHÔNG có chữ dẫn nguồn (ChannelGate, PC Gamer, NoobFeed) trên hình; không nhãn minh họa; 5 không nhân vật cố định, không mặt: chỉ bàn tay và cánh tay; 17 khung 0 sáng, thấy rõ card đồ họa, có chuyển động, không tối đứng yên (đèn dây Giáng sinh chỉ là điểm sáng phía sau). Khi tạo: cắt logo ngôi sao Gemini.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): giá card đồ họa Radeon có còn tăng nữa không (giây 0: card đen trơn trong bàn tay, đèn dây Giáng sinh mờ phía sau, sáng và chuyển động; chữ to Radeon tăng giá?)",
+   "hinh": [
+    "g_card0",
+    "g_card1",
+    "g_card2"
+   ]
+  },
+  {
+   "y": "Câu 2: theo PC Gamer, đợt tăng giá card Radeon dự kiến tháng 12 được cho là đã hoãn (phòng đèn dây Giáng sinh, thùng máy sáng dịu; thẻ hai dòng được cho là hoãn)",
+   "hinh": [
+    "g_noel0",
+    "v_hoan0",
+    "v_hoan1"
+   ]
+  },
+  {
+   "y": "Câu 3 (bất ngờ): hoãn chưa phải hết tăng, đầu năm sau giá vẫn được cho là sẽ tăng, PC Gamer nhận định mức tăng có thể mạnh hơn đợt vừa hoãn (hộp card trên kệ; thẻ mốc ba dòng)",
+   "hinh": [
+    "g_ke0",
+    "v_dau0",
+    "v_dau1",
+    "v_dau2"
+   ]
+  },
+  {
+   "y": "Câu 4: lý do, theo PC Gamer, là giá chip nhớ GDDR6 đang tăng lại, gần mức cao nhất hồi tháng ba (cận chip nhớ trơn; thẻ hai dòng)",
+   "hinh": [
+    "g_chip0",
+    "g_chip1",
+    "v_nho0",
+    "v_nho1"
+   ]
+  },
+  {
+   "y": "Câu 5: giá card đang bán vẫn tăng: theo NoobFeed, ở nhiều thị trường, giá nói chung tháng này tăng khoảng 6%, cả năm nay khoảng 50% (card đen trơn; thẻ thanh +6% và +50%)",
+   "hinh": [
+    "g_card3",
+    "v_gia0",
+    "v_gia1",
+    "v_gia2"
+   ]
+  },
+  {
+   "y": "Câu 6: riêng giá card nói chung, NoobFeed cho là đầu năm sau có thể dịu bớt (hộp card trên kệ; thẻ chữ hai dòng)",
+   "hinh": [
+    "g_ke1",
+    "v_giam0",
+    "v_giam1"
+   ]
+  },
+  {
+   "y": "Câu 7 (kết chot): tin hoãn chưa được xác nhận, còn theo hai trang tin giá chip nhớ vẫn đẩy giá card lên (thẻ ba dòng)",
+   "hinh": [
+    "v_ket0",
+    "v_ket1",
+    "v_ket2"
+   ]
+  },
+  {
+   "y": "Câu 8 (chào kết): Hẹn gặp lại các bạn nhé (bàn tay đặt lên thùng máy, lùi nhẹ)",
+   "hinh": [
+    "g_noel1"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "g_card0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A plain black graphics card on a dark desk, a hand rotating it under warm lamp light, soft Christmas string lights glowing behind. PURPOSE: câu 1 (card đồ họa có còn tăng giá không: cảnh mở), câu 5 (giá card đang bán vẫn tăng) và nền thẻ câu 5. It is a generic black graphics card, NOT a depiction of any named product, and the narration never says which card it is. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a tidy dark wooden desk in a dim room, a small warm desk lamp at the left edge of the frame lighting the desk, far soft bokeh of Christmas string lights in warm white and amber behind (a background accent, NOT the only light source); no faces. SUBJECT AND ACTION: one plain matte-black PC graphics card with two plain fans, a plain black backplate and a plain black circuit board edge, NO logo, NO emblem, NO text, NO pattern, NO colored lighting strip on it. ACTION: a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) holds the card by its edges and slowly rotates it so the fans and then the backplate turn into view; the first frame is already bright, the card clearly visible and already moving. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-1.2 s the hand already holds the card in bright light, the fans toward the camera, the card starts to rotate and the camera starts a slow push-in; 1.2-3.1 s the rotation continues, the fans turn away and the plain backplate comes into view, the camera keeps pushing in; 3.1-5.0 s the camera drifts to the right, the string lights twinkle behind the card; 5.0-7.6 s close-up along the plain black backplate, lamp light sliding across it; 7.6-10.0 s the hand slowly lowers the card to the desk and lets go, the camera holds on the card. CAMERA: one continuous vertical 9:16 take, slow steady push-in then drift to the right. LIGHT AND COLOR: warm lamp key light on the card, soft amber highlights from the string lights behind, gentle cool fill; bright enough to see every detail of the card from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, a computer case, a monitor, a keyboard. ",
+   "minh_hoa": "card đồ họa đen trơn trong bàn tay dưới đèn bàn ấm, đèn dây Giáng sinh mờ phía sau, đã sáng và chuyển động từ khung đầu (cảnh chung, không logo)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_card.mp4",
+    "tu": 0.0,
+    "den": 1.15
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_card1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A plain black graphics card on a dark desk, a hand rotating it under warm lamp light, soft Christmas string lights glowing behind. PURPOSE: câu 1 (card đồ họa có còn tăng giá không: cảnh mở), câu 5 (giá card đang bán vẫn tăng) và nền thẻ câu 5. It is a generic black graphics card, NOT a depiction of any named product, and the narration never says which card it is. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a tidy dark wooden desk in a dim room, a small warm desk lamp at the left edge of the frame lighting the desk, far soft bokeh of Christmas string lights in warm white and amber behind (a background accent, NOT the only light source); no faces. SUBJECT AND ACTION: one plain matte-black PC graphics card with two plain fans, a plain black backplate and a plain black circuit board edge, NO logo, NO emblem, NO text, NO pattern, NO colored lighting strip on it. ACTION: a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) holds the card by its edges and slowly rotates it so the fans and then the backplate turn into view; the first frame is already bright, the card clearly visible and already moving. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-1.2 s the hand already holds the card in bright light, the fans toward the camera, the card starts to rotate and the camera starts a slow push-in; 1.2-3.1 s the rotation continues, the fans turn away and the plain backplate comes into view, the camera keeps pushing in; 3.1-5.0 s the camera drifts to the right, the string lights twinkle behind the card; 5.0-7.6 s close-up along the plain black backplate, lamp light sliding across it; 7.6-10.0 s the hand slowly lowers the card to the desk and lets go, the camera holds on the card. CAMERA: one continuous vertical 9:16 take, slow steady push-in then drift to the right. LIGHT AND COLOR: warm lamp key light on the card, soft amber highlights from the string lights behind, gentle cool fill; bright enough to see every detail of the card from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, a computer case, a monitor, a keyboard. ",
+   "minh_hoa": "bàn tay xoay card, quạt rồi mặt lưng hiện ra, camera tiến vào (cảnh chung)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_card.mp4",
+    "tu": 1.15,
+    "den": 2.52
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_card2",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A plain black graphics card on a dark desk, a hand rotating it under warm lamp light, soft Christmas string lights glowing behind. PURPOSE: câu 1 (card đồ họa có còn tăng giá không: cảnh mở), câu 5 (giá card đang bán vẫn tăng) và nền thẻ câu 5. It is a generic black graphics card, NOT a depiction of any named product, and the narration never says which card it is. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a tidy dark wooden desk in a dim room, a small warm desk lamp at the left edge of the frame lighting the desk, far soft bokeh of Christmas string lights in warm white and amber behind (a background accent, NOT the only light source); no faces. SUBJECT AND ACTION: one plain matte-black PC graphics card with two plain fans, a plain black backplate and a plain black circuit board edge, NO logo, NO emblem, NO text, NO pattern, NO colored lighting strip on it. ACTION: a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) holds the card by its edges and slowly rotates it so the fans and then the backplate turn into view; the first frame is already bright, the card clearly visible and already moving. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-1.2 s the hand already holds the card in bright light, the fans toward the camera, the card starts to rotate and the camera starts a slow push-in; 1.2-3.1 s the rotation continues, the fans turn away and the plain backplate comes into view, the camera keeps pushing in; 3.1-5.0 s the camera drifts to the right, the string lights twinkle behind the card; 5.0-7.6 s close-up along the plain black backplate, lamp light sliding across it; 7.6-10.0 s the hand slowly lowers the card to the desk and lets go, the camera holds on the card. CAMERA: one continuous vertical 9:16 take, slow steady push-in then drift to the right. LIGHT AND COLOR: warm lamp key light on the card, soft amber highlights from the string lights behind, gentle cool fill; bright enough to see every detail of the card from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, a computer case, a monitor, a keyboard. ",
+   "minh_hoa": "camera trôi sang phải, đèn dây Giáng sinh lấp lánh phía sau card (cảnh chung)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_card.mp4",
+    "tu": 2.52,
+    "den": 4.2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_noel0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A dark room at night with a glowing PC case on a desk and Christmas string lights, slow camera slide, a hand entering from the right and resting on the case after about a second. PURPOSE: câu 2 (đợt tăng giá được cho là hoãn: cảnh dịp cuối năm), nền thẻ câu 2 và câu 7 (tóm lại), câu 8 (chào kết). Generic scene, no named product. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a dim living-room corner at night, a desk with a plain black PC case with a side window showing a softly glowing interior (plain white-blue internal light, no colored brand lighting, no visible parts with markings), a string of warm Christmas lights draped on the wall behind; no faces. SUBJECT AND ACTION: one plain black PC tower with a tinted side window, the inside lit by a soft white-blue glow, nothing readable on it, standing on the desk beside a small lamp. ACTION: the Christmas lights twinkle softly; from about 1.2 s a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) enter from the right, rest flat on top of the case and stay still for the rest of the clip. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-1.2 s slow slide from left to right across the dim corner toward the PC case, the string lights twinkling; 1.2-3.5 s a hand enters from the right and rests flat on top of the case, then stays still while the camera pulls back slightly; 3.5-10.0 s the camera keeps a slow gentle rise and slide with the hand still resting on the case and the lights twinkling. CAMERA: one continuous vertical 9:16 take, slow steady slide from left to right and a gentle rise. LIGHT AND COLOR: dim room, warm twinkling string lights and a soft white-blue glow from the case window, a small warm lamp rim light; bright enough to see the case from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, a graphics card with visible markings, a keyboard with letters, a monitor. ",
+   "minh_hoa": "phòng tối đèn dây Giáng sinh, thùng máy tính đen có cửa sổ sáng dịu, camera trượt (cảnh chung)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_noel.mp4",
+    "tu": 0.0,
+    "den": 1.35
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_hoan0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Đợt tăng tháng mười hai; giá card Radeon (nền: g_noel, chậm lại)",
+   "minh_hoa": "Thẻ chữ: Đợt tăng tháng mười hai; giá card Radeon (nền: g_noel, chậm lại)",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_hoan.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_hoan.mp4",
+    "tu": 0.0,
+    "den": 3.53
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_hoan1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng được cho là hoãn",
+   "minh_hoa": "Thẻ chữ: thêm dòng được cho là hoãn",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_hoan.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_hoan.mp4",
+    "tu": 3.58,
+    "den": 5.18
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_ke0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A plain black graphics card box on a store-style shelf, a hand reaching to touch it then pulling back, then the same hand sliding it. PURPOSE: câu 3 (hoãn chưa phải hết tăng), câu 6 (đầu năm sau giá có thể dịu bớt) và nền thẻ câu 3. Generic plain box, NOT any real product box. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a plain metal shelf in a dim storeroom, a few identical plain black cardboard boxes in a row, soft overhead light, a hint of warm Christmas lights far out of focus at the edge of the frame; no faces, no shop sign, no price tags. SUBJECT AND ACTION: one plain matte-black rectangular cardboard box with NO printing at all (no text, no picture, no logo, no price label, no barcode) standing on the shelf among other identical plain black boxes. ACTION: a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) reaches in, touches the box, hesitates, and pulls back; later the hand slides the box a few centimeters along the shelf. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-2.3 s the hand reaches in from the right, touches the plain black box, hesitates and pulls back; 2.3-5.3 s the hand is gone, the camera pulls back slowly along the shelf to show the row of identical plain black boxes; 5.3-7.0 s the hand returns and slides the box a few centimeters along the shelf; 7.0-10.0 s the hand withdraws, the camera makes a slow push-in toward the row of plain black boxes and holds. CAMERA: one continuous vertical 9:16 take, slow steady movement. LIGHT AND COLOR: soft overhead light with warm amber accents from the far Christmas lights, gentle shadows; bright enough to see the box from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, any printing on the boxes, a cash register, a computer, a graphics card outside the box. ",
+   "minh_hoa": "hộp card đen trơn trên kệ, bàn tay chạm vào rồi rút về (cảnh chung, không chữ)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_ke.mp4",
+    "tu": 0.0,
+    "den": 2.3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_dau0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ mốc: Tháng mười hai, được cho là hoãn (nền: g_ke, chậm lại)",
+   "minh_hoa": "Thẻ mốc: Tháng mười hai, được cho là hoãn (nền: g_ke, chậm lại)",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_dau.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_dau.mp4",
+    "tu": 0.0,
+    "den": 0.92
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_dau1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ mốc: thêm Đầu năm sau, vẫn được cho là tăng",
+   "minh_hoa": "Thẻ mốc: thêm Đầu năm sau, vẫn được cho là tăng",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_dau.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_dau.mp4",
+    "tu": 0.97,
+    "den": 3.47
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_dau2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ mốc: thêm Có thể mạnh hơn đợt vừa hoãn",
+   "minh_hoa": "Thẻ mốc: thêm Có thể mạnh hơn đợt vừa hoãn",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_dau.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_dau.mp4",
+    "tu": 3.52,
+    "den": 6.78
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_chip0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Macro close-up of rectangular black memory chips surrounding a large square chip on a graphics card circuit board. PURPOSE: câu 4 (giá chip nhớ GDDR6 đang tăng lại) và nền các thẻ câu 4 và câu 6. Generic unmarked chips, NOT any real named memory. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: the bare circuit board of a graphics card on a clean bench, dark green-black board, tiny capacitors and a copper heat plate at the edge, cool blue-white light. SUBJECT AND ACTION: one large square chip in the center with a plain unmarked metal surface (NO print, NO logo, NO text, NO pattern) and several small rectangular plain black memory chips arranged around it (NO print, NO text on them), all soldered on the board. ACTION: only the camera and the light move. SEGMENTS (one continuous take, no cut, no fade): 0-2.0 s macro slide from left to right toward the large square chip and the rectangular memory chips around it; 2.0-3.2 s the camera pushes in to the chips, cool reflections sliding across; 3.2-6.5 s the camera holds close on the chips with a hairline of light sweeping slowly across; 6.5-10.0 s slow pull-back and rise to show the whole board. CAMERA: one continuous vertical 9:16 take, macro lens feel, steady slow movement. LIGHT AND COLOR: cool blue-white key light from the left, soft reflections on the metal, dark background; bright enough to see the chips from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, printed chip markings, engraved patterns, people, hands. ",
+   "minh_hoa": "cận bo mạch card, trượt về phía chip lớn và các chip nhớ đen trơn quanh nó (cảnh chung, không chữ)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_chip.mp4",
+    "tu": 0.0,
+    "den": 2.05
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_chip1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Macro close-up of rectangular black memory chips surrounding a large square chip on a graphics card circuit board. PURPOSE: câu 4 (giá chip nhớ GDDR6 đang tăng lại) và nền các thẻ câu 4 và câu 6. Generic unmarked chips, NOT any real named memory. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: the bare circuit board of a graphics card on a clean bench, dark green-black board, tiny capacitors and a copper heat plate at the edge, cool blue-white light. SUBJECT AND ACTION: one large square chip in the center with a plain unmarked metal surface (NO print, NO logo, NO text, NO pattern) and several small rectangular plain black memory chips arranged around it (NO print, NO text on them), all soldered on the board. ACTION: only the camera and the light move. SEGMENTS (one continuous take, no cut, no fade): 0-2.0 s macro slide from left to right toward the large square chip and the rectangular memory chips around it; 2.0-3.2 s the camera pushes in to the chips, cool reflections sliding across; 3.2-6.5 s the camera holds close on the chips with a hairline of light sweeping slowly across; 6.5-10.0 s slow pull-back and rise to show the whole board. CAMERA: one continuous vertical 9:16 take, macro lens feel, steady slow movement. LIGHT AND COLOR: cool blue-white key light from the left, soft reflections on the metal, dark background; bright enough to see the chips from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, printed chip markings, engraved patterns, people, hands. ",
+   "minh_hoa": "đẩy vào các chip nhớ đen trơn, ánh sáng lạnh trượt qua (cảnh chung)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_chip.mp4",
+    "tu": 2.05,
+    "den": 3.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_nho0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Chip nhớ GDDR6, giá đang tăng lại (nền: g_chip, chậm lại)",
+   "minh_hoa": "Thẻ chữ: Chip nhớ GDDR6, giá đang tăng lại (nền: g_chip, chậm lại)",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_nho.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nho.mp4",
+    "tu": 0.0,
+    "den": 2.15
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_nho1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng gần mức cao nhất hồi tháng ba",
+   "minh_hoa": "Thẻ chữ: thêm dòng gần mức cao nhất hồi tháng ba",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_nho.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nho.mp4",
+    "tu": 2.2,
+    "den": 4.77
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_card3",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A plain black graphics card on a dark desk, a hand rotating it under warm lamp light, soft Christmas string lights glowing behind. PURPOSE: câu 1 (card đồ họa có còn tăng giá không: cảnh mở), câu 5 (giá card đang bán vẫn tăng) và nền thẻ câu 5. It is a generic black graphics card, NOT a depiction of any named product, and the narration never says which card it is. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a tidy dark wooden desk in a dim room, a small warm desk lamp at the left edge of the frame lighting the desk, far soft bokeh of Christmas string lights in warm white and amber behind (a background accent, NOT the only light source); no faces. SUBJECT AND ACTION: one plain matte-black PC graphics card with two plain fans, a plain black backplate and a plain black circuit board edge, NO logo, NO emblem, NO text, NO pattern, NO colored lighting strip on it. ACTION: a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) holds the card by its edges and slowly rotates it so the fans and then the backplate turn into view; the first frame is already bright, the card clearly visible and already moving. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-1.2 s the hand already holds the card in bright light, the fans toward the camera, the card starts to rotate and the camera starts a slow push-in; 1.2-3.1 s the rotation continues, the fans turn away and the plain backplate comes into view, the camera keeps pushing in; 3.1-5.0 s the camera drifts to the right, the string lights twinkle behind the card; 5.0-7.6 s close-up along the plain black backplate, lamp light sliding across it; 7.6-10.0 s the hand slowly lowers the card to the desk and lets go, the camera holds on the card. CAMERA: one continuous vertical 9:16 take, slow steady push-in then drift to the right. LIGHT AND COLOR: warm lamp key light on the card, soft amber highlights from the string lights behind, gentle cool fill; bright enough to see every detail of the card from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, a computer case, a monitor, a keyboard. ",
+   "minh_hoa": "cận mặt lưng card đen trơn, ánh đèn bàn trượt qua (cảnh chung, câu giá card đang bán vẫn tăng)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_card.mp4",
+    "tu": 5.0,
+    "den": 7.15
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_gia0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ thanh: Giá card đồ họa nói chung (nền: g_card, chậm lại)",
+   "minh_hoa": "Thẻ thanh: Giá card đồ họa nói chung (nền: g_card, chậm lại)",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_gia.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_gia.mp4",
+    "tu": 0.0,
+    "den": 2.45
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_gia1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ thanh: Tháng này +6%",
+   "minh_hoa": "Thẻ thanh: Tháng này +6%",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_gia.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_gia.mp4",
+    "tu": 2.5,
+    "den": 4.99
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_gia2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ thanh: Cả năm nay +50%",
+   "minh_hoa": "Thẻ thanh: Cả năm nay +50%",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_gia.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_gia.mp4",
+    "tu": 5.04,
+    "den": 7.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_ke1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A plain black graphics card box on a store-style shelf, a hand reaching to touch it then pulling back, then the same hand sliding it. PURPOSE: câu 3 (hoãn chưa phải hết tăng), câu 6 (đầu năm sau giá có thể dịu bớt) và nền thẻ câu 3. Generic plain box, NOT any real product box. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a plain metal shelf in a dim storeroom, a few identical plain black cardboard boxes in a row, soft overhead light, a hint of warm Christmas lights far out of focus at the edge of the frame; no faces, no shop sign, no price tags. SUBJECT AND ACTION: one plain matte-black rectangular cardboard box with NO printing at all (no text, no picture, no logo, no price label, no barcode) standing on the shelf among other identical plain black boxes. ACTION: a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) reaches in, touches the box, hesitates, and pulls back; later the hand slides the box a few centimeters along the shelf. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-2.3 s the hand reaches in from the right, touches the plain black box, hesitates and pulls back; 2.3-5.3 s the hand is gone, the camera pulls back slowly along the shelf to show the row of identical plain black boxes; 5.3-7.0 s the hand returns and slides the box a few centimeters along the shelf; 7.0-10.0 s the hand withdraws, the camera makes a slow push-in toward the row of plain black boxes and holds. CAMERA: one continuous vertical 9:16 take, slow steady movement. LIGHT AND COLOR: soft overhead light with warm amber accents from the far Christmas lights, gentle shadows; bright enough to see the box from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, any printing on the boxes, a cash register, a computer, a graphics card outside the box. ",
+   "minh_hoa": "hộp card đen trơn trên kệ, camera lùi nhẹ, bàn tay đã rút (cảnh chung)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_ke.mp4",
+    "tu": 7.4,
+    "den": 9.96
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_giam0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Giá card đồ họa nói chung, đầu năm sau (nền: g_chip, chậm lại)",
+   "minh_hoa": "Thẻ chữ: Giá card đồ họa nói chung, đầu năm sau (nền: g_chip, chậm lại)",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_giam.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_giam.mp4",
+    "tu": 0.0,
+    "den": 1.08
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_giam1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng có thể dịu bớt",
+   "minh_hoa": "Thẻ chữ: thêm dòng có thể dịu bớt",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_giam.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_giam.mp4",
+    "tu": 1.13,
+    "den": 2.44
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_ket0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Tóm lại, dòng Tin hoãn tăng giá (nền: g_noel, chậm lại)",
+   "minh_hoa": "Thẻ chữ: Tóm lại, dòng Tin hoãn tăng giá (nền: g_noel, chậm lại)",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_ket.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_ket.mp4",
+    "tu": 0.0,
+    "den": 2.74
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_ket1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng chưa được xác nhận",
+   "minh_hoa": "Thẻ chữ: thêm dòng chưa được xác nhận",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_ket.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_ket.mp4",
+    "tu": 2.79,
+    "den": 5.72
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_ket2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng Giá chip nhớ vẫn đẩy giá card lên",
+   "minh_hoa": "Thẻ chữ: thêm dòng Giá chip nhớ vẫn đẩy giá card lên",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_ket.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_ket.mp4",
+    "tu": 5.77,
+    "den": 8.13
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "g_noel1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (25/12/2026, phiên viết): tin về giá, không có vật hay sự kiện cụ thể để chụp; công cụ tìm của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho. Cảnh card đồ họa đen trơn không logo, cận chip nhớ trơn, hộp card trơn trên kệ, phòng tối đèn dây Giáng sinh khó có sẵn đúng không logo: làm bằng AI. Người có truy cập nên tìm nhanh trên pixabay.com/videos và pexels.com/search/videos trước khi bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A dark room at night with a glowing PC case on a desk and Christmas string lights, slow camera slide, a hand entering from the right and resting on the case after about a second. PURPOSE: câu 2 (đợt tăng giá được cho là hoãn: cảnh dịp cuối năm), nền thẻ câu 2 và câu 7 (tóm lại), câu 8 (chào kết). Generic scene, no named product. DURATION: the whole take lasts exactly 10 seconds; every segment below is used in the edit. SCENE: a dim living-room corner at night, a desk with a plain black PC case with a side window showing a softly glowing interior (plain white-blue internal light, no colored brand lighting, no visible parts with markings), a string of warm Christmas lights draped on the wall behind; no faces. SUBJECT AND ACTION: one plain black PC tower with a tinted side window, the inside lit by a soft white-blue glow, nothing readable on it, standing on the desk beside a small lamp. ACTION: the Christmas lights twinkle softly; from about 1.2 s a person's hand and forearm (a Vietnamese adult, light-tan skin, plain dark long sleeve, no watch, no jewelry) enter from the right, rest flat on top of the case and stay still for the rest of the clip. DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements; only the hand and forearm are ever in frame (no head, no shoulders, no torso). SKIN: visible pores, natural skin-tone variation, matte skin (never plastic or waxy). SLEEVE: plain dark cotton with a visible fabric weave and natural folds. SEGMENTS (one continuous take, no cut, no fade): 0-1.2 s slow slide from left to right across the dim corner toward the PC case, the string lights twinkling; 1.2-3.5 s a hand enters from the right and rests flat on top of the case, then stays still while the camera pulls back slightly; 3.5-10.0 s the camera keeps a slow gentle rise and slide with the hand still resting on the case and the lights twinkling. CAMERA: one continuous vertical 9:16 take, slow steady slide from left to right and a gentle rise. LIGHT AND COLOR: dim room, warm twinkling string lights and a soft white-blue glow from the case window, a small warm lamp rim light; bright enough to see the case from the first frame. STYLE (always): photorealistic live-action footage, real materials and real hardware, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a screen capture or game capture. MUST NOT APPEAR: any logos or brand marks (no AMD, Radeon, NVIDIA, Sapphire, ASRock, PowerColor, Intel), readable letters or digits anywhere, price tags, Chinese characters, watermarks, faces, extra fingers or distorted hands, floating or duplicated objects, screens, shop pages, twisted or bent wrists, missing or fused fingers, extra people, subtitles, a graphics card with visible markings, a keyboard with letters, a monitor. ",
+   "minh_hoa": "bàn tay đặt phẳng lên thùng máy đen trong phòng đèn dây Giáng sinh, camera lùi nhẹ (chào kết)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 5 của prompt-video-chi-tiet, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_noel.mp4",
+    "tu": 7.41,
+    "den": 9.96
+   },
+   "trang_thai": "chua_tao"
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_hoan.mp4",
+   "nen": {
+    "tep": "g_noel.mp4",
+    "nguon": "gemini",
+    "tu": 1.34,
+    "prompt": "cùng clip g_noel.mp4, xem prompt ở các mục g_ dùng trực tiếp clip này"
+   },
+   "canh": "chu",
+   "cat": [
+    "v_hoan0",
+    "v_hoan1"
+   ],
+   "tham_so": {
+    "tieu_de": "Đợt tăng tháng mười hai",
+    "y1": 900,
+    "dong": [
+     {
+      "text": "giá card Radeon",
+      "co": 64,
+      "hien_cut": 0
+     },
+     {
+      "text": "được cho là hoãn",
+      "co": 76,
+      "hien_cut": 1,
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 2.11
+  },
+  {
+   "tep": "v_dau.mp4",
+   "nen": {
+    "tep": "g_ke.mp4",
+    "nguon": "gemini",
+    "tu": 2.13,
+    "prompt": "cùng clip g_ke.mp4, xem prompt ở các mục g_ dùng trực tiếp clip này"
+   },
+   "canh": "moc",
+   "cat": [
+    "v_dau0",
+    "v_dau1",
+    "v_dau2"
+   ],
+   "tham_so": {
+    "tieu_de": "Giá card Radeon",
+    "y1": 1120,
+    "moc": [
+     {
+      "ngay": "Tháng mười hai",
+      "noi_dung": "được cho là hoãn",
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     },
+     {
+      "ngay": "Đầu năm sau",
+      "noi_dung": "vẫn được cho là tăng",
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     },
+     {
+      "ngay": "↑ Có thể mạnh hơn",
+      "noi_dung": "so với đợt vừa hoãn",
+      "mau": [
+       248,
+       113,
+       113
+      ]
+     }
+    ],
+    "hien_cut": [
+     0,
+     0,
+     2
+    ]
+   },
+   "sang": 0.06,
+   "cham": 1.65,
+   "lia": 0.0016
+  },
+  {
+   "tep": "v_nho.mp4",
+   "nen": {
+    "tep": "g_chip.mp4",
+    "nguon": "gemini",
+    "tu": 3.23,
+    "prompt": "cùng clip g_chip.mp4, xem prompt ở các mục g_ dùng trực tiếp clip này"
+   },
+   "canh": "chu",
+   "cat": [
+    "v_nho0",
+    "v_nho1"
+   ],
+   "tham_so": {
+    "tieu_de": "Chip nhớ GDDR6",
+    "y1": 900,
+    "dong": [
+     {
+      "text": "giá đang tăng lại",
+      "co": 62,
+      "hien_cut": 0,
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     },
+     {
+      "text": "gần mức cao nhất hồi tháng ba",
+      "co": 44,
+      "hien_cut": 1,
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 1.2
+  },
+  {
+   "tep": "v_gia.mp4",
+   "nen": {
+    "tep": "g_card.mp4",
+    "nguon": "gemini",
+    "tu": 7.1,
+    "prompt": "cùng clip g_card.mp4, xem prompt ở các mục g_ dùng trực tiếp clip này"
+   },
+   "canh": "thanh",
+   "cat": [
+    "v_gia0",
+    "v_gia1",
+    "v_gia2"
+   ],
+   "tham_so": {
+    "tieu_de": "Giá card đồ họa nói chung",
+    "y1": 1080,
+    "co_gia_tri": 96,
+    "dong": [
+     {
+      "nhan": "Tháng này, khoảng",
+      "gia_tri": "+6%",
+      "frac": 0.12,
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "hien_cut": 0
+     },
+     {
+      "nhan": "Cả năm nay, khoảng",
+      "gia_tri": "+50%",
+      "frac": 1.0,
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "hien_cut": 2
+     }
+    ],
+    "phu": "Ở nhiều thị trường"
+   },
+   "sang": 0.06,
+   "cham": 3.18,
+   "lia": 0.0005
+  },
+  {
+   "tep": "v_giam.mp4",
+   "nen": {
+    "tep": "g_chip.mp4",
+    "nguon": "gemini",
+    "tu": 7.9,
+    "prompt": "cùng clip g_chip.mp4, xem prompt ở các mục g_ dùng trực tiếp clip này"
+   },
+   "canh": "chu",
+   "cat": [
+    "v_giam0",
+    "v_giam1"
+   ],
+   "tham_so": {
+    "tieu_de": "Giá card đồ họa nói chung",
+    "y1": 900,
+    "dong": [
+     {
+      "text": "đầu năm sau",
+      "co": 56,
+      "hien_cut": 0
+     },
+     {
+      "text": "↓ có thể dịu bớt",
+      "co": 76,
+      "hien_cut": 1,
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 1.7
+  },
+  {
+   "tep": "v_ket.mp4",
+   "nen": {
+    "tep": "g_noel.mp4",
+    "nguon": "gemini",
+    "tu": 4.2,
+    "prompt": "cùng clip g_noel.mp4, xem prompt ở các mục g_ dùng trực tiếp clip này"
+   },
+   "canh": "chu",
+   "cat": [
+    "v_ket0",
+    "v_ket1",
+    "v_ket2"
+   ],
+   "tham_so": {
+    "tieu_de": "Tóm lại",
+    "y1": 960,
+    "dong": [
+     {
+      "text": "Tin hoãn tăng giá Radeon",
+      "co": 54,
+      "hien_cut": 0
+     },
+     {
+      "text": "chưa được xác nhận",
+      "co": 64,
+      "hien_cut": 1,
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     },
+     {
+      "text": "Giá chip nhớ vẫn đẩy giá card lên",
+      "co": 52,
+      "hien_cut": 2,
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 2.55
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Từ điển phát âm cho 11max (21/12/2026, chủ: 11max đọc 'AI' thành 'ai' chứ không phải 'ây ai'). Chỉ đổi LỜI ĐỌC gửi 11max; phụ đề và chữ trên hình giữ nguyên chữ gốc. Khóa là chữ viết hoa đúng như trong say (phân biệt hoa thường, đủ từ); giá trị là cách đọc viết theo âm tiếng Việt. TẤT CẢ giá trị CHƯA NGHE THỬ bằng 11max thật (thử tốn credit): nghe lại khi có reel đầu tiên dùng, sửa giá trị ở đây, không sửa script.py.",
+  "_ghi_chu": "Từ điển phát âm cho 11max (21/12/2026, chủ: 11max đọc 'AI' thành 'ai' chứ không phải 'ây ai'). Chỉ đổi LỜI ĐỌC gửi 11max; phụ đề và chữ trên hình giữ nguyên chữ gốc. Khóa là chữ viết hoa đúng như trong say (phân biệt hoa thường, đủ từ); giá trị là cách đọc viết theo âm tiếng Việt. TẤT CẢ giá trị CHƯA NGHE THỬ bằng 11max thật (thử tốn credit): nghe lại khi có reel đầu tiên dùng, sửa giá trị ở đây, không sửa script.py. | 23/12/2026 (chủ đồng ý): thêm VAI -> 'vi ây ai', NVIDIA -> 'en vi đi a' cho reel viettel-vai-1-3; CHƯA nghe thử, nghe ở lần thu đầu. | 24/12/2026: thêm Auracast -> \"ô ra cát\" cho reel auracast-android-17; CHƯA nghe thử, nghe ở lần thu đầu. | 25/12/2026: thêm Gigabyte, Notebookcheck, RTX, Aero, Aion, Spark, CES cho reel gigabyte-aero-aion và AMD, Radeon, GDDR, ChannelGate, NoobFeed, Gamer cho reel amd-hoan-tang-gia; CHƯA nghe thử, nghe ở lần thu đầu.",
   "tu": {
     "AI": "ây ai",
     "IDC": "ai đi xi",
@@ -42,11 +42,35 @@
     "LED": "lét",
     "OLED": "ô lét",
     "USD": "đô la mỹ",
-    "NASA": "na xa"
+    "NASA": "na xa",
+    "VAI": "vi ây ai",
+    "NVIDIA": "en vi đi a",
+    "Auracast": "ô ra cát",
+    "Gigabyte": "gi ga bai",
+    "Notebookcheck": "nốt búc chếc",
+    "RTX": "a ti ích",
+    "Aero": "e rô",
+    "Aion": "ây ôn",
+    "Spark": "xpác",
+    "CES": "xi i ét",
+    "AMD": "ây em đi",
+    "Radeon": "ra đi ôn",
+    "GDDR": "gi đi đi a",
+    "ChannelGate": "chan nồ ghết",
+    "NoobFeed": "núp phít",
+    "Gamer": "ghêm mơ"
   },
   "so_G": {
     "_ghi_chu": "Thế hệ mạng (chủ chốt 21/12/2026: 5G đọc thành 'năm Gờ'): 'năm G' -> 'năm Gờ', 'sáu G' -> 'sáu Gờ', 'bốn G' -> 'bốn Gờ'. Chưa nghe thử.",
     "G": "Gờ",
-    "dung_sau": ["hai", "ba", "bốn", "năm", "sáu", "bảy", "tám"]
+    "dung_sau": [
+      "hai",
+      "ba",
+      "bốn",
+      "năm",
+      "sáu",
+      "bảy",
+      "tám"
+    ]
   }
 }

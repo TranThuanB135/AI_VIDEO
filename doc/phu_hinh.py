@@ -76,8 +76,9 @@ def pill(d, cx, cy, s, size, col, fg=INK):
 # ── cảnh: thanh so sánh ───────────────────────────────────────────────────────────────────────────────────────────
 
 def canh_thanh(t, ev, p):
-    """p: tieu_de, phu, dong=[{nhan, gia_tri, frac, frac2?, mau}], huy_hieu, huy_hieu_cut (chỉ số hình bật huy hiệu), ghi_chu."""
-    img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t)
+    """p: tieu_de, phu, dong=[{nhan, gia_tri, frac, frac2?, mau}], huy_hieu, huy_hieu_cut (chỉ số hình bật huy hiệu), ghi_chu,
+    y1 (đáy thẻ, mặc định 1250: hạ xuống cho thẻ thấp, để lộ cảnh AI phía dưới), co_gia_tri (cỡ số lớn bên phải, mặc định 54)."""
+    img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t, y1=p.get('y1', 1250))
     rows = p['dong']
     top = 650 + off
     gap = min(235, 470 / max(1, len(rows)))
@@ -99,7 +100,7 @@ def canh_thanh(t, ev, p):
         if r.get('frac2') and w2 > w1:
             d.rounded_rectangle((x0, by, x0 + max(78, w2), by + 78), 39, fill=col + (110,))
         d.rounded_rectangle((x0, by, x0 + max(78, w1), by + 78), 39, fill=col + (255,))
-        tx(d, r['gia_tri'], x1, y, 54, col + (int(255 * a),), 'ExtraBold', 'rm')
+        tx(d, r['gia_tri'], x1, y, p.get('co_gia_tri', 54), col + (int(255 * a),), 'ExtraBold', 'rm')
     hh = p.get('huy_hieu')
     if hh:
         ci = p.get('huy_hieu_cut', 0)
@@ -123,8 +124,8 @@ def canh_thanh(t, ev, p):
 # ── cảnh: dòng mốc thời gian ─────────────────────────────────────────────────────────────────────────────────────
 
 def canh_moc(t, ev, p):
-    """p: tieu_de, phu, moc=[{ngay, noi_dung, mau}], hien_cut=[chỉ số hình lúc mốc i hiện]."""
-    img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t)
+    """p: tieu_de, phu, moc=[{ngay, noi_dung, mau}], hien_cut=[chỉ số hình lúc mốc i hiện], y1 (đáy thẻ, mặc định 1250)."""
+    img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t, y1=p.get('y1', 1250))
     ms = p['moc']
     hc = p.get('hien_cut') or list(range(len(ms)))
     top = 690 + off
@@ -219,8 +220,8 @@ def canh_ve_tinh(t, ev, p):
 
 
 def canh_chu(t, ev, p):
-    """p: tieu_de, phu, dong=[{text, mau?, co?, hien_cut}] (chữ lớn hiện lần lượt), huy_hieu, huy_hieu_cut."""
-    img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t)
+    """p: tieu_de, phu, dong=[{text, mau?, co?, hien_cut}] (chữ lớn hiện lần lượt), huy_hieu, huy_hieu_cut, y1 (đáy thẻ, mặc định 1250)."""
+    img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t, y1=p.get('y1', 1250))
     y = 690 + off
     for r in p['dong']:
         hc = r.get('hien_cut', 0)
@@ -263,7 +264,10 @@ def dung(topic, spec, ev, total):
         vf = vf.replace(',eq=', ",zoompan=z='1+%.5f*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=%dx%d:fps=%d,eq=" % (spec['lia'], W, H, FPS), 1)
     cham = float(spec.get('cham') or 1.0)                # >1: chiếu nền chậm lại (nền chỉ có 10 giây mà thẻ dài hơn)
     if cham != 1.0:
-        vf = 'setpts=%.4f*PTS,' % cham + vf
+        # 24/12/2026: làm chậm PHẢI nội suy khung. Trước đây chỉ setpts rồi fps=24 nên mỗi khung gốc bị lặp cham lần: nền chậm 2,4 đến 3 lần
+        # chỉ còn 8 đến 10 khung thật mỗi giây, người xem thấy "dựt, không mượt" suốt các thẻ chữ (reel Auracast: giây 5 đến 14 và 31 đến 52).
+        # Nội suy chạy ở độ phân giải video gốc (trước crop/scale) cho nhanh; nền vốn đã tối và nhòe nên vệt nội suy không lộ.
+        vf = ('setpts=%.4f*PTS,minterpolate=fps=%d:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,' % (cham, FPS)) + vf
     cmd = [_ff('ffmpeg'), '-v', 'error', '-y', '-ss', '%.3f' % nen.get('tu', 0), '-t', '%.3f' % (total / cham + 0.1), '-i', src,
            '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (W, H), '-r', str(FPS), '-i', '-',
            '-filter_complex', '[0:v]%s[b];[b][1:v]overlay=0:0:format=auto,format=yuv420p[o]' % vf,
