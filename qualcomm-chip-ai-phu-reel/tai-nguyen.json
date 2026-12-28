@@ -151,7 +151,7 @@
    "video": {
     "tep": "v_phu.mp4",
     "tu": 0.0,
-    "den": 3.2
+    "den": 2.34
    }
   },
   {
@@ -168,7 +168,7 @@
    "video": {
     "tep": "v_can.mp4",
     "tu": 0.0,
-    "den": 3.8
+    "den": 1.89
    }
   },
   {
@@ -185,7 +185,7 @@
    "video": {
     "tep": "v_100.mp4",
     "tu": 0.0,
-    "den": 3.6
+    "den": 2.83
    }
   },
   {
@@ -201,8 +201,8 @@
    "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
    "video": {
     "tep": "v_100.mp4",
-    "tu": 3.6,
-    "den": 7.3
+    "tu": 2.88,
+    "den": 5.83
    }
   },
   {
@@ -218,8 +218,8 @@
    "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
    "video": {
     "tep": "v_100.mp4",
-    "tu": 7.3,
-    "den": 9.9
+    "tu": 5.88,
+    "den": 7.48
    }
   },
   {
@@ -236,7 +236,7 @@
    "video": {
     "tep": "v_mwc.mp4",
     "tu": 0.0,
-    "den": 4.0
+    "den": 3.28
    }
   },
   {
@@ -322,8 +322,8 @@
    "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
    "video": {
     "tep": "v_phu.mp4",
-    "tu": 3.2,
-    "den": 6.4
+    "tu": 2.39,
+    "den": 3.63
    }
   },
   {
@@ -547,7 +547,7 @@
     ]
    },
    "sang": 0.06,
-   "cham": 1.2
+   "cham": 1.0
   },
   {
    "tep": "v_mwc.mp4",

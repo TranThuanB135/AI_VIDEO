@@ -27,8 +27,8 @@ conf(kind='short',
 TINH = [0.5, 0.5, 1]
 
 
-LECH = {'k_t0': 0.76, 'k_t2': 0.85, 'k_tab0': 0.32, 'k_pin0': 0.60, 'k_vi0': 0.65, 'k_dt0': 0.42}   # clip kho quay ngang: vị trí khung cắt 9:16
-TU = {'k_tab0': 3.0, 'k_pin0': 4.0}   # giây bắt đầu trong clip kho (đoạn đầu mất nét)
+LECH = {'k_t0': 0.76, 'k_t2': 0.85, 'k_tab0': 0.22, 'k_pin0': 0.77, 'k_vi0': 0.65, 'k_dt0': 0.42, 'k_t3': 0.88}   # clip kho quay ngang: vị trí khung cắt 9:16
+TU = {'k_tab0': 3.0, 'k_pin0': 1.8, 'k_t3': 2.0}   # giây bắt đầu trong clip kho (đoạn đầu mất nét)
 
 
 def c(k, at=None, vat=False):
@@ -73,5 +73,5 @@ shot(SAY, show=SHOW,
 outro('Tóm lại: <#0.3#> Qualcomm muốn thêm chip phụ để điện thoại tự chạy được mô hình AI lớn hơn mà vẫn tiết kiệm điện, <#0.2#> và sẽ công bố chip tại triển lãm di động MWC. <#0.3#> Hẹn gặp lại các bạn nhé.',
       title='', kicker='', sub='',
       show='Tóm lại: Qualcomm muốn thêm chip phụ để điện thoại tự chạy được mô hình AI lớn hơn mà vẫn tiết kiệm điện, và sẽ công bố chip tại triển lãm di động MWC. Hẹn gặp lại các bạn nhé.',
-      beats=[dict(k='chot', cuts=[c('k_t0'), c('s_cs0', at='điện'), c('u_ban0', at='AI'), c('t_dem0', at='mà'), c('v_mwc0', at='công')]),
+      beats=[dict(k='chot', cuts=[c('k_t0'), c('s_cs0', at='điện'), c('u_ban0', at='mô'), c('t_dem0', at='mà'), c('v_mwc0', at='công')]),
              dict(k='chao', cuts=[c('s_bc0')])])
