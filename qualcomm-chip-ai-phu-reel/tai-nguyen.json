@@ -1,0 +1,566 @@
+{
+ "ghi_chu": "Kế hoạch hình reel qualcomm-chip-ai-phu (28/12/2026). Cảnh người dùng điện thoại (clip AI dùng lại 0 credit, clip kho Pixabay), 2 sơ đồ code (doc/canh/qualcomm_chip.py), thẻ chữ. Không logo, không dùng hình chip máy tính làm chip điện thoại.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): sao Qualcomm còn làm thêm chip riêng cho AI trên điện thoại",
+   "hinh": [
+    "g_mic0",
+    "k_t0",
+    "s_pho0",
+    "g_pho0"
+   ]
+  },
+  {
+   "y": "Câu 2: hãng AI muốn 2028 điện thoại chạy mô hình 100 tỷ tham số, pin cả ngày",
+   "hinh": [
+    "k_t1",
+    "k_t2",
+    "v_100a",
+    "v_100b",
+    "v_100c"
+   ]
+  },
+  {
+   "y": "Câu 3: cần tính nhiều, dữ liệu nhanh, tiết kiệm điện",
+   "hinh": [
+    "k_t3",
+    "v_can0",
+    "q_xa",
+    "t_luot0"
+   ]
+  },
+  {
+   "y": "Câu 4: chồng bộ nhớ lên chip",
+   "hinh": [
+    "r_wafer0",
+    "q_chong"
+   ]
+  },
+  {
+   "y": "Câu 5: chip rất nhỏ, làm bộ xử lý phụ cho điện thoại hoặc máy tính bảng",
+   "hinh": [
+    "v_phu0",
+    "v_phu1",
+    "k_tab0"
+   ]
+  },
+  {
+   "y": "Câu 6 (kết): muốn thêm chip phụ để điện thoại tự chạy AI lớn hơn, tiết kiệm điện, sẽ công bố tại MWC",
+   "hinh": [
+    "s_pho1",
+    "s_cs0",
+    "g_mic1",
+    "t_dem0",
+    "v_mwc0"
+   ]
+  },
+  {
+   "y": "Câu 7 (chào kết): Hẹn gặp lại các bạn nhé",
+   "hinh": [
+    "g_pho1"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "g_mic0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người nói vào điện thoại",
+   "prompt": "Gemini Pro video, photorealistic live-action, a woman speaks into her phone in a warm cafe, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
+   "video": {
+    "tep": "g_mic.mp4",
+    "tu": 0.0,
+    "den": 3.0
+   }
+  },
+  {
+   "key": "s_pho0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người cầm điện thoại đi trên phố đêm",
+   "prompt": "Gemini Pro video, photorealistic live-action, man seen from behind walking on an evening street holding a plain phone, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
+   "video": {
+    "tep": "s_pho.mp4",
+    "tu": 0.0,
+    "den": 2.8
+   }
+  },
+  {
+   "key": "q_xa",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "qc_xa",
+   "ve": "so-do",
+   "giay": 4.0,
+   "minh_hoa": "sơ đồ: dữ liệu đi lại giữa bộ nhớ và chip"
+  },
+  {
+   "key": "t_dem0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người đặt điện thoại xuống lúc đi ngủ (màn hình không có giao diện app)",
+   "prompt": "Gemini Pro video, photorealistic live-action, a man on a bed at night using a lit plain phone, no logos, no readable text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
+   "video": {
+    "tep": "t_dem.mp4",
+    "tu": 7.6,
+    "den": 10.0
+   }
+  },
+  {
+   "key": "g_pho0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người cầm điện thoại ngoài phố",
+   "prompt": "Gemini Pro video, photorealistic live-action, woman seen from behind on a city street at dusk raising a plain phone, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
+   "video": {
+    "tep": "g_pho.mp4",
+    "tu": 0.0,
+    "den": 2.6
+   }
+  },
+  {
+   "key": "r_wafer0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "tấm wafer silicon",
+   "prompt": "Gemini Pro video, photorealistic live-action, slow camera move over a polished silicon wafer with a grid of chips, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
+   "video": {
+    "tep": "r_wafer.mp4",
+    "tu": 0.0,
+    "den": 3.6
+   }
+  },
+  {
+   "key": "q_chong",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "qc_chong",
+   "ve": "so-do",
+   "giay": 5.0,
+   "minh_hoa": "sơ đồ: bộ nhớ chồng lên chip"
+  },
+  {
+   "key": "v_phu0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ vẽ: điện thoại có chip chính và chip phụ rất nhỏ",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: bộ xử lý phụ cho điện thoại hoặc máy tính bảng",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_phu.mp4",
+    "tu": 0.0,
+    "den": 3.2
+   }
+  },
+  {
+   "key": "v_can0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ chữ: AI cần tính toán rất nhiều",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: AI cần tính toán rất nhiều",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_can.mp4",
+    "tu": 0.0,
+    "den": 3.8
+   }
+  },
+  {
+   "key": "v_100a",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ chữ: mục tiêu năm 2028",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: mục tiêu năm 2028",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_100.mp4",
+    "tu": 0.0,
+    "den": 3.6
+   }
+  },
+  {
+   "key": "v_100b",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ chữ: mô hình 100 tỷ tham số",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: mô hình 100 tỷ tham số",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_100.mp4",
+    "tu": 3.6,
+    "den": 7.3
+   }
+  },
+  {
+   "key": "v_100c",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ chữ: pin dùng cả ngày",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: pin dùng cả ngày",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_100.mp4",
+    "tu": 7.3,
+    "den": 9.9
+   }
+  },
+  {
+   "key": "s_pho1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "bàn tay cầm điện thoại",
+   "prompt": "Gemini Pro video, photorealistic live-action, close view of a man holding a plain phone on an evening street, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
+   "video": {
+    "tep": "s_pho.mp4",
+    "tu": 3.0,
+    "den": 5.8
+   }
+  },
+  {
+   "key": "v_mwc0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ chữ: chờ công bố tại MWC",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: chờ công bố tại MWC",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_mwc.mp4",
+    "tu": 0.0,
+    "den": 4.0
+   }
+  },
+  {
+   "key": "g_pho1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người cầm điện thoại đi trên phố, lùi ra",
+   "prompt": "Gemini Pro video, photorealistic live-action, woman walking away on a city street at dusk holding a phone, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
+   "video": {
+    "tep": "g_pho.mp4",
+    "tu": 6.5,
+    "den": 10.0
+   }
+  },
+  {
+   "key": "t_luot0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người dùng điện thoại lâu trên ghế (ý: pin phải bền)",
+   "prompt": "Gemini Pro video, photorealistic live-action, a man on a sofa in the evening using a plain phone showing a kitten video, no app interface, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "t_luot.mp4",
+    "tu": 2.0,
+    "den": 4.6
+   }
+  },
+  {
+   "key": "g_mic1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người nói vào điện thoại (ý: AI chạy ngay trên điện thoại)",
+   "prompt": "Gemini Pro video, photorealistic live-action, a woman speaks into her phone in a warm cafe, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "g_mic.mp4",
+    "tu": 3.5,
+    "den": 6.5
+   }
+  },
+  {
+   "key": "k_t0",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone repair motherboard",
+    "mobile phone repair",
+    "phone circuit board repair"
+   ],
+   "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
+   "giay_toi_thieu": 4
+  },
+  {
+   "key": "k_t1",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone repair motherboard",
+    "mobile phone repair",
+    "phone circuit board repair"
+   ],
+   "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
+   "giay_toi_thieu": 4
+  },
+  {
+   "key": "k_t2",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone repair motherboard",
+    "mobile phone repair",
+    "phone circuit board repair"
+   ],
+   "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
+   "giay_toi_thieu": 4
+  },
+  {
+   "key": "k_t3",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone repair motherboard",
+    "mobile phone repair",
+    "phone circuit board repair"
+   ],
+   "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
+   "giay_toi_thieu": 4
+  },
+  {
+   "key": "k_tab0",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "tablet hands",
+    "using tablet"
+   ],
+   "can": "tay cầm máy tính bảng, không logo",
+   "giay_toi_thieu": 4
+  },
+  {
+   "key": "v_phu1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ vẽ: chip phụ làm bộ xử lý phụ",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: bộ xử lý phụ cho điện thoại hoặc máy tính bảng",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_phu.mp4",
+    "tu": 3.2,
+    "den": 6.4
+   }
+  },
+  {
+   "key": "s_cs0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "flow"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "tay người chạm điện thoại đặt trên bậu cửa sổ buổi tối",
+   "prompt": "Google Flow video, photorealistic live-action, a woman by a window at dusk tapping a plain phone on the sill, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "s_cs.mp4",
+    "tu": 5.4,
+    "den": 8.4
+   }
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_can.mp4",
+   "nen": {
+    "tep": "g_pho.mp4",
+    "nguon": "gemini",
+    "tu": 2.7
+   },
+   "canh": "chu",
+   "cat": [
+    "v_can0"
+   ],
+   "tham_so": {
+    "tieu_de": "Điện thoại cần",
+    "y1": 1100,
+    "dong": [
+     {
+      "text": "Tính toán rất nhiều",
+      "co": 62,
+      "hien_cut": 0
+     },
+     {
+      "text": "Dữ liệu thật nhanh",
+      "co": 62,
+      "hien_cut": 0,
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     },
+     {
+      "text": "Tốn ít điện",
+      "co": 62,
+      "hien_cut": 0,
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 1.2
+  },
+  {
+   "tep": "v_phu.mp4",
+   "nen": {
+    "tep": "g_mic.mp4",
+    "nguon": "gemini",
+    "tu": 6.6
+   },
+   "canh": "chip_phu",
+   "cat": [
+    "v_phu0",
+    "v_phu1"
+   ],
+   "tham_so": {
+    "tieu_de": "Chip phụ rất nhỏ",
+    "phu": "hình vẽ minh họa theo lời CEO Qualcomm",
+    "huy_hieu": "bộ xử lý phụ",
+    "y1": 1250
+   },
+   "sang": 0.06,
+   "cham": 2.1
+  },
+  {
+   "tep": "v_100.mp4",
+   "nen": {
+    "tep": "t_dem.mp4",
+    "nguon": "gemini",
+    "tu": 4.0
+   },
+   "canh": "chu",
+   "cat": [
+    "v_100a",
+    "v_100b",
+    "v_100c"
+   ],
+   "tham_so": {
+    "tieu_de": "Hãng AI muốn",
+    "phu": "theo lời CEO Qualcomm",
+    "y1": 1150,
+    "dong": [
+     {
+      "text": "Năm 2028",
+      "co": 70,
+      "hien_cut": 0,
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     },
+     {
+      "text": "100 tỷ tham số",
+      "co": 100,
+      "hien_cut": 1,
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     },
+     {
+      "text": "pin dùng cả ngày",
+      "co": 64,
+      "hien_cut": 2
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 1.75
+  },
+  {
+   "tep": "v_mwc.mp4",
+   "nen": {
+    "tep": "s_pho.mp4",
+    "nguon": "gemini",
+    "tu": 6.0
+   },
+   "canh": "chu",
+   "cat": [
+    "v_mwc0"
+   ],
+   "tham_so": {
+    "tieu_de": "Còn chờ",
+    "y1": 1050,
+    "dong": [
+     {
+      "text": "công bố tại triển lãm",
+      "co": 58,
+      "hien_cut": 0
+     },
+     {
+      "text": "MWC",
+      "co": 130,
+      "hien_cut": 0,
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 1.3
+  }
+ ]
+}
