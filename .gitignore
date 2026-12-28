@@ -18,3 +18,7 @@ output/
 *.pyc
 __pycache__/
 *.bak
+mac-mini-houston-reel/assets/chup/
+mac-mini-houston-reel/khop-hinh/
+mac-mini-houston-reel/assets/_sheet.jpg
+*/assets/_ung_vien.json

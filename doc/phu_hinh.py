@@ -124,7 +124,7 @@ def canh_thanh(t, ev, p):
 # ── cảnh: dòng mốc thời gian ─────────────────────────────────────────────────────────────────────────────────────
 
 def canh_moc(t, ev, p):
-    """p: tieu_de, phu, moc=[{ngay, noi_dung, mau}], hien_cut=[chỉ số hình lúc mốc i hiện], y1 (đáy thẻ, mặc định 1250)."""
+    """p: tieu_de, phu, moc=[{ngay, noi_dung, mau}], hien_cut=[chỉ số hình lúc mốc i hiện], huy_hieu, huy_hieu_cut, y1 (đáy thẻ, mặc định 1250)."""
     img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t, y1=p.get('y1', 1250))
     ms = p['moc']
     hc = p.get('hien_cut') or list(range(len(ms)))
@@ -144,6 +144,14 @@ def canh_moc(t, ev, p):
         tx(d, m['ngay'], lx + 70, y - 30, 66, col + (int(255 * a),), 'ExtraBold', 'lm')
         for j, ln in enumerate(m['noi_dung'].split('\n')):
             tx(d, ln, lx + 70, y + 30 + 46 * j, 42, (255, 255, 255, int(235 * a)), 'SemiBold', 'lm')
+    hh = p.get('huy_hieu')                          # điều không phải một mốc thời gian thì để riêng thành huy hiệu dưới đường mốc
+    if hh:
+        ci = p.get('huy_hieu_cut', 0)
+        tt = t - (ev[ci] if ci < len(ev) else 0)
+        a = ease(tt / 0.35)
+        if a > 0:
+            pop = 1 + 0.12 * math.sin(clamp(tt / 0.5) * math.pi)
+            pill(d, W / 2, top + gap * len(ms) - 10, hh, int(54 * pop), AMBER)
     return img
 
 
@@ -242,7 +250,35 @@ def canh_chu(t, ev, p):
     return img
 
 
-CANH = dict(thanh=canh_thanh, moc=canh_moc, hai_cot=canh_hai_cot, ve_tinh=canh_ve_tinh, chu=canh_chu)
+# ── cảnh: chip phụ rất nhỏ cạnh chip chính trong điện thoại (hình vẽ minh họa, không phải hình chip thật) ───────
+
+def canh_chip_phu(t, ev, p):
+    """p: tieu_de, phu, nhan_chinh, nhan_phu, huy_hieu (hiện từ hình thứ 2), y1. Điện thoại vẽ nét, chip chính to, chip phụ bé sáng lên."""
+    img, d, off = khung(p.get('tieu_de', ''), p.get('phu', ''), t, y1=p.get('y1', 1250))
+    cx, top = W // 2, 615 + off
+    d.rounded_rectangle((cx - 170, top, cx + 170, top + 500), 52, outline=(148, 163, 184, 255), width=9)
+    d.rounded_rectangle((cx - 50, top + 22, cx + 50, top + 44), 11, fill=(51, 65, 85, 255))
+    d.rounded_rectangle((cx - 105, top + 90, cx + 105, top + 290), 24, fill=(51, 65, 85, 255), outline=(100, 116, 139, 255), width=4)
+    tx(d, p.get('nhan_chinh', 'chip chính'), cx, top + 190, 36, (226, 232, 240, 255), 'SemiBold')
+    a = ease((t - 0.45) / 0.45)
+    if a > 0:
+        k = 1 + 0.16 * math.sin(t * 5.2)                      # chip phụ đập nhẹ để mắt bám vào và thẻ không đứng yên
+        r = 34 * a * k
+        cy = top + 370
+        d.line((cx, top + 290, cx, cy - r), fill=AMBER + (int(255 * a),), width=6)
+        d.rounded_rectangle((cx - r, cy - r, cx + r, cy + r), 10, fill=AMBER + (int(255 * a),))
+        tx(d, p.get('nhan_phu', 'chip phụ'), cx, top + 448, 42, AMBER + (int(255 * a),), 'ExtraBold')
+    hh = p.get('huy_hieu')
+    if hh and len(ev) > 1:
+        tt = t - ev[1]
+        b = ease(tt / 0.35)
+        if b > 0:
+            pop = 1 + 0.12 * math.sin(clamp(tt / 0.5) * math.pi)
+            pill(d, W / 2, 1182 + off, hh, int(48 * pop), BLUE)
+    return img
+
+
+CANH = dict(thanh=canh_thanh, moc=canh_moc, hai_cot=canh_hai_cot, ve_tinh=canh_ve_tinh, chu=canh_chu, chip_phu=canh_chip_phu)
 
 
 # ── dựng ─────────────────────────────────────────────────────────────────────────────────────────────────────────

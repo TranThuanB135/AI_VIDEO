@@ -1,0 +1,440 @@
+{
+ "ghi_chu": "Kế hoạch hình reel mac-mini-houston (28/12/2026). Ảnh báo chí chính thức của Apple (giữ nguyên, dung_anh.py), clip AI dùng lại cho cảnh chung (0 credit), 2 clip Pixabay, đồ họa vẽ bằng code.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): máy tính Mac mini lắp ở Mỹ có phải toàn linh kiện Mỹ không",
+   "hinh": [
+    "a_hand",
+    "a_desk",
+    "a_aerial",
+    "a_m6"
+   ]
+  },
+  {
+   "y": "Câu 2: máy lắp ráp ở Houston còn linh kiện lấy từ khắp thế giới",
+   "hinh": [
+    "a_front",
+    "a_rear",
+    "g_lab0",
+    "k_cang0"
+   ]
+  },
+  {
+   "y": "Câu 3: lần đầu Mac mini xuất xưởng từ nhà máy ở Houston, giao cho khách ở Mỹ",
+   "hinh": [
+    "a_aerial2",
+    "k_xe"
+   ]
+  },
+  {
+   "y": "Câu 4: nhà máy công bố tháng hai, nay hoạt động, khu sản xuất rộng gấp đôi",
+   "hinh": [
+    "v_moc0",
+    "v_moc1",
+    "v_moc2"
+   ]
+  },
+  {
+   "y": "Câu 5: cùng khu đó lắp máy chủ AI cho trung tâm dữ liệu của Apple",
+   "hinh": [
+    "a_line1",
+    "a_line3",
+    "a_line2",
+    "a_line5"
+   ]
+  },
+  {
+   "y": "Câu 6: việc lắp Mac mini ở Houston nằm trong cam kết đầu tư 600 tỷ đô la tại Mỹ",
+   "hinh": [
+    "v_tien0",
+    "v_tien1"
+   ]
+  },
+  {
+   "y": "Câu 7 (kết): Mac mini lắp ở Houston vẫn dùng linh kiện từ khắp thế giới",
+   "hinh": [
+    "a_desk2",
+    "g_lab1",
+    "k_cang1"
+   ]
+  },
+  {
+   "y": "Câu 8 (chào kết): Hẹn gặp lại các bạn nhé",
+   "hinh": [
+    "a_hand2"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "a_hand",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "anh": "d_hero",
+   "co_chu": false,
+   "can": "bàn tay cầm đúng chiếc Mac mini mới"
+  },
+  {
+   "key": "a_aerial",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "anh": "d_aerial",
+   "co_chu": false,
+   "can": "khu nhà máy Apple ở Houston nhìn từ trên cao"
+  },
+  {
+   "key": "a_front",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
+   "anh": "m_Mac-mini-front-ports-260825",
+   "co_chu": false,
+   "can": "mặt trước Mac mini mới"
+  },
+  {
+   "key": "a_desk",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
+   "anh": "m_Mac-mini-lifestyle-productivity-260825",
+   "co_chu": false,
+   "can": "Mac mini đang dùng trên bàn làm việc"
+  },
+  {
+   "key": "a_rear",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
+   "anh": "m_Mac-mini-rear-ports-260825",
+   "co_chu": false,
+   "can": "mặt sau Mac mini mới"
+  },
+  {
+   "key": "a_line1",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+   "anh": "f_line01",
+   "co_chu": false,
+   "can": "dây chuyền máy chủ AI của Apple ở Houston"
+  },
+  {
+   "key": "a_line3",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+   "anh": "f_line03",
+   "co_chu": false,
+   "can": "hàng tủ máy chủ trong nhà máy Houston"
+  },
+  {
+   "key": "a_line2",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+   "anh": "f_line02",
+   "co_chu": false,
+   "can": "công nhân lắp khay máy chủ có bo mạch"
+  },
+  {
+   "key": "a_line5",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+   "anh": "f_line05",
+   "co_chu": false,
+   "can": "công nhân kiểm tra thiết bị máy chủ"
+  },
+  {
+   "key": "a_m6",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
+   "anh": "m_M6-chip-260825",
+   "co_chu": false,
+   "can": "hình chip M6 chính thức"
+  },
+  {
+   "key": "a_hand2",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "anh": "d_hero",
+   "co_chu": false,
+   "can": "Mac mini trên tay, lùi ra để chào kết"
+  },
+  {
+   "key": "g_lab0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "bàn tay người thợ đặt bo mạch trên bàn điện tử (lắp ráp chung)",
+   "prompt": "Gemini Pro video, photorealistic live-action of a man's hands moving a plain green circuit board across an electronics lab bench, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "g_lab.mp4",
+    "tu": 0.0,
+    "den": 2.0
+   }
+  },
+  {
+   "key": "g_lab1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "cận bo mạch xanh có linh kiện nhỏ",
+   "prompt": "Gemini Pro video, photorealistic live-action macro of a plain green circuit board with tiny components, no printed text, no logos.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "g_lab.mp4",
+    "tu": 2.0,
+    "den": 4.0
+   }
+  },
+  {
+   "key": "k_cang0",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "container port crane aerial",
+    "shipping containers port"
+   ],
+   "can": "cảng container cho thấy hàng hóa, linh kiện đến từ khắp thế giới",
+   "giay_toi_thieu": 4
+  },
+  {
+   "key": "k_cang1",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "container ship sea",
+    "cargo ship containers ocean"
+   ],
+   "can": "tàu chở container trên biển, linh kiện đi khắp thế giới",
+   "giay_toi_thieu": 4
+  },
+  {
+   "key": "v_moc0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "mốc tháng hai: Apple công bố nhà máy",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): mốc tháng hai: Apple công bố nhà máy",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 0.0,
+    "den": 2.28
+   }
+  },
+  {
+   "key": "v_moc1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "mốc tháng mười hai: nhà máy đã hoạt động",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): mốc tháng mười hai: nhà máy đã hoạt động",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 2.33,
+    "den": 5.86
+   }
+  },
+  {
+   "key": "v_moc2",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "khu sản xuất ở Houston rộng gấp đôi",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): khu sản xuất ở Houston rộng gấp đôi",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_moc.mp4",
+    "tu": 5.91,
+    "den": 6.86
+   }
+  },
+  {
+   "key": "v_tien0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ chữ: lời cam kết của Apple cho nước Mỹ",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: lời cam kết của Apple cho nước Mỹ",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_tien.mp4",
+    "tu": 0.0,
+    "den": 4.02
+   }
+  },
+  {
+   "key": "v_tien1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "thẻ chữ: con số 600 tỷ đô la",
+   "prompt": "Đồ họa tự làm chồng lên clip AI photorealistic (phu_hinh.py): thẻ chữ: con số 600 tỷ đô la",
+   "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
+   "video": {
+    "tep": "v_tien.mp4",
+    "tu": 4.07,
+    "den": 6.37
+   }
+  },
+  {
+   "key": "a_aerial2",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "anh": "d_aerial",
+   "co_chu": false,
+   "can": "khu nhà máy Houston, lùi dần"
+  },
+  {
+   "key": "a_desk2",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
+   "anh": "m_Mac-mini-lifestyle-productivity-260825",
+   "co_chu": false,
+   "can": "Mac mini trên bàn, phóng nhẹ"
+  },
+  {
+   "key": "k_xe",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "delivery truck highway",
+    "truck driving highway"
+   ],
+   "can": "xe tải chở hàng chạy trên đường, không logo đọc được: việc giao máy cho khách",
+   "giay_toi_thieu": 4
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_moc.mp4",
+   "nen": {
+    "tep": "g_chip.mp4",
+    "nguon": "gemini",
+    "tu": 2.5
+   },
+   "canh": "moc",
+   "cat": [
+    "v_moc0",
+    "v_moc1",
+    "v_moc2"
+   ],
+   "tham_so": {
+    "tieu_de": "Nhà máy Mac mini",
+    "y1": 1200,
+    "moc": [
+     {
+      "ngay": "Tháng 2",
+      "noi_dung": "công bố nhà máy",
+      "mau": [
+       56,
+       189,
+       248
+      ]
+     },
+     {
+      "ngay": "Tháng 12",
+      "noi_dung": "đã hoạt động",
+      "mau": [
+       74,
+       222,
+       128
+      ]
+     }
+    ],
+    "hien_cut": [
+     0,
+     1,
+     2
+    ],
+    "huy_hieu": "Khu Houston rộng × 2",
+    "huy_hieu_cut": 2
+   },
+   "sang": 0.06,
+   "cham": 1.3,
+   "nhoe": 9
+  },
+  {
+   "tep": "v_tien.mp4",
+   "nen": {
+    "tep": "r_may_chu.mp4",
+    "nguon": "gemini",
+    "tu": 2.0
+   },
+   "canh": "chu",
+   "cat": [
+    "v_tien0",
+    "v_tien1"
+   ],
+   "tham_so": {
+    "tieu_de": "Cam kết của Apple",
+    "y1": 1150,
+    "dong": [
+     {
+      "text": "Lắp Mac mini ở Houston",
+      "co": 56,
+      "hien_cut": 0
+     },
+     {
+      "text": "nằm trong cam kết đầu tư",
+      "co": 46,
+      "hien_cut": 0
+     },
+     {
+      "text": "",
+      "co": 24,
+      "hien_cut": 0
+     },
+     {
+      "text": "600 tỷ đô la",
+      "co": 108,
+      "hien_cut": 1,
+      "mau": [
+       251,
+       191,
+       36
+      ]
+     },
+     {
+      "text": "cho cả nước Mỹ",
+      "co": 46,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06,
+   "cham": 1.2
+  }
+ ]
+}
