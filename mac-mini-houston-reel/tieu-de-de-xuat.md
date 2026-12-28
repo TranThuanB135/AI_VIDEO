@@ -1,34 +1,35 @@
 # Đề xuất tiêu đề: Apple bắt đầu lắp ráp Mac mini ở Houston (tin 15/12/2026)
 
-- Làm ngày 16/12/2026 theo skill `tieu-de`, từ `research.md` cạnh tệp này (mức T qua subagent, xem ghi chú xuất xứ trong đó). Chưa có `script.py` nên chưa đối chiếu lời đọc.
-- Chưa viết kịch bản, chưa gen gì, chưa tốn credit.
-
+- Làm lại ngày 28/12/2026 theo skill `tieu-de`, thay bản 16/12/2026 (bản cũ còn trong git). Đầu vào: `research.md` (16/12/2026). **Chưa có `script.py`** nên chưa đối chiếu lời đọc.
+- Đã mở lại thông cáo của Apple ngày 28/12/2026 (qua subagent): các câu dùng dưới đây vẫn đúng, trang không có đính chính.
+- Bỏ mọi chữ "tuần sau": thông cáo viết theo mốc 15/12, và chưa có nguồn xác nhận máy đã tới tay khách.
+- Tin đã 13 ngày, không nên viết như tin mới trong ngày.
 
 ## Phương án A
 
-**Tiêu đề:** Apple lần đầu giao Mac mini lắp ráp tại Houston, khách hàng ở Mỹ nhận được từ tuần sau
+**Tiêu đề:** Apple lần đầu giao máy Mac mini từ cơ sở lắp ráp ở Houston, Mỹ
 **Kiểu:** sự việc
-**Căn cứ:** “begun shipping Mac mini from its Houston facility for the first time.”; “units reaching U.S. customers next week.”
-**Vì sao:** việc chính là "lần đầu" và có địa danh cụ thể; "tuần sau" tính từ ngày thông cáo 15/12, nên khi đăng cần đổi thành mốc đúng.
+**Căn cứ:** “begun shipping Mac mini from its Houston facility for the first time.”
+**Vì sao:** câu kể thẳng, có "lần đầu" và địa danh.
 
 ## Phương án B
 
-**Tiêu đề:** Nhà máy Mac mini Apple công bố từ tháng 2 nay đã chạy ở Houston, nhân đôi diện tích cơ sở
+**Tiêu đề:** Mac mini lắp ráp ở Houston là một phần cam kết 600 tỷ đô la của Apple với Mỹ
 **Kiểu:** con số
-**Căn cứ:** “The Mac mini factory, announced in February and now operational, doubles the site's footprint.”
-**Vì sao:** một mốc thời gian và một con số (gấp đôi) cho thấy tiến độ; không nói diện tích cụ thể vì trang không nêu.
+**Căn cứ:** “Mac mini assembly in Houston delivers on Apple's $600 billion U.S. commitment.”
+**Vì sao:** con số lớn đặt cạnh một chiếc máy nhỏ. Lưu ý: nguồn viết "commitment" (cam kết), chưa phải tiền đã chi.
 
 ## Phương án C
 
-**Tiêu đề:** Mac mini dùng chip M6 và M5 Pro, lắp ráp ở Houston, sẽ tới khách hàng Mỹ vào tuần sau
+**Tiêu đề:** Apple lắp ráp Mac mini ở Houston, Mỹ, nhưng linh kiện vẫn lấy từ khắp thế giới
 **Kiểu:** điều người xem cần biết
-**Căn cứ:** “Featuring M6 and M5 Pro.”; “units reaching U.S. customers next week.”
-**Vì sao:** đáp câu người mua hỏi (máy nào, chip gì, khi nào). Lưu ý: nguồn viết "Featuring M6 and M5 Pro", chưa nói rõ M6 và M5 Pro là hai mẫu hay hai cấu hình; nên để người viết kịch bản đọc lại trang trước khi dùng.
+**Căn cứ:** “Assembled in Houston with components sourced from around the world.”
+**Vì sao:** nói rõ "lắp ráp ở Mỹ" không có nghĩa linh kiện làm ở Mỹ; không phụ thuộc thời điểm đăng.
 
 ## Khuyến nghị
 
-Khuyến nghị: phương án A (hoặc B nếu chủ muốn nhấn tiến độ nhà máy). Lý do: A là câu kể đơn giản nhất, mọi vế T. Cảnh báo ngoài tiêu đề: tin này chỉ có 2 ảnh chính chủ và 0 video, chủ yếu nói về khách hàng Mỹ, nên khả năng lặp lại tình trạng thiếu hình của SMS và Bluetooth.
+Khuyến nghị: phương án C. Lý do: điều người xem cần biết, nghe tự nhiên, và ít bị cũ nhất. Ngoài tiêu đề: thông cáo chỉ có 2 ảnh, không có video (kiểm nhanh 16/12/2026), khó đủ hình để dựng.
 
 ## Chủ dự án chọn
 
-
+(chưa chọn)
