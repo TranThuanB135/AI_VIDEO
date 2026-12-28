@@ -21,7 +21,7 @@ conf(kind='short',
      hook_q='Máy tính Mac mini của Apple lắp ở Mỹ có phải toàn linh kiện Mỹ không?',
      ket='chot',
      mo_dau='dang-xay-ra',
-     mo_dau_canh='giây 0: ảnh Mac mini chính thức của Apple (bàn tay cầm máy), phóng dần; chữ to "Linh kiện [[Mỹ]]?"; giây 1,2: Mac mini trên bàn làm việc; giây 3: khu nhà máy Houston từ trên cao; giây 4,5: hình chip chính thức',
+     mo_dau_canh='giây 0: ảnh Mac mini chính thức của Apple (bàn tay cầm máy), phóng dần; chữ to "Linh kiện [[Mỹ]]?"; giây 1,2: Mac mini trên bàn làm việc; giây 3: cờ Mỹ trong khu nhà máy ở Houston; giây 4,5: hình chip chính thức',
      payoff_2s='giây 0-2: thấy đúng chiếc Mac mini và nơi lắp ở Houston; câu 2 trả lời ngay: linh kiện lấy từ khắp thế giới')
 
 TINH = [0.5, 0.5, 1]
@@ -29,6 +29,8 @@ TINH = [0.5, 0.5, 1]
 
 def c(k, at=None, vat=False):
     d = dict(clip=k, frm=TINH, to=TINH)
+    if k == 'k_cang1':
+        d['cx'] = 0.56   # lệch khung để không lộ tên hãng tàu trên thùng hàng
     if at:
         d['at'] = at
     if vat:
@@ -53,21 +55,21 @@ SHOW = ('Chào các bạn, máy tính Mac mini của Apple lắp ở Mỹ có ph
 shot(SAY, show=SHOW,
      beats=[
          dict(k='mo', head='Linh kiện [[Mỹ]]?',
-              cuts=[c('a_hand', vat=True), c('a_desk', at='máy'), c('a_aerial', at='lắp'), c('a_m6', at='linh')]),
+              cuts=[c('a_hand', vat=True), c('a_desk', at='máy'), c('a_flag', at='lắp'), c('a_m6', at='linh')]),
          dict(k='khong', head='[[Khắp thế giới]]',
-              cuts=[c('a_front'), c('a_rear', at='lắp'), c('g_lab0', at='linh'), c('k_cang0', at='khắp')]),
+              cuts=[c('a_front'), c('a_line4', at='lắp'), c('g_lab0', at='linh'), c('k_cang0', at='khắp')]),
          dict(k='dau', head='Lần [[đầu tiên]]',
               cuts=[c('a_aerial2'), c('k_xe', at='giao')]),
          dict(k='to', head='',
               cuts=[c('v_moc0'), c('v_moc1', at='nay'), c('v_moc2', at='gấp')]),
          dict(k='server', head='Máy chủ [[AI]]',
-              cuts=[c('a_line1'), c('a_line3', at='máy'), c('a_line2', at='bo'), c('a_line5', at='trung')]),
+              cuts=[c('a_line1'), c('a_line5', at='máy'), c('a_line2', at='bo'), c('a_line3', at='trung')]),
          dict(k='tien', head='',
-              cuts=[c('v_tien0'), c('v_tien1', at='600')]),
+              cuts=[c('a_floor1'), c('v_tien0', at='nằm'), c('v_tien1', at='600')]),
      ])
 
 outro('Tóm lại: <#0.3#> Mac mini lắp ở Houston vẫn dùng linh kiện lấy từ khắp thế giới. <#0.3#> Hẹn gặp lại các bạn nhé.',
       title='', kicker='', sub='',
       show='Tóm lại: Mac mini lắp ở Houston vẫn dùng linh kiện lấy từ khắp thế giới. Hẹn gặp lại các bạn nhé.',
-      beats=[dict(k='chot', cuts=[c('a_desk2'), c('g_lab1', at='linh'), c('k_cang1', at='khắp')]),
-             dict(k='chao', cuts=[c('a_hand2')])])
+      beats=[dict(k='chot', cuts=[c('a_rear'), c('a_m5', at='linh'), c('k_cang1', at='khắp')]),
+             dict(k='chao', cuts=[c('a_floor2')])])

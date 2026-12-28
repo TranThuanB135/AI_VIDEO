@@ -6,7 +6,7 @@
    "hinh": [
     "a_hand",
     "a_desk",
-    "a_aerial",
+    "a_flag",
     "a_m6"
    ]
   },
@@ -14,7 +14,7 @@
    "y": "Câu 2: máy lắp ráp ở Houston còn linh kiện lấy từ khắp thế giới",
    "hinh": [
     "a_front",
-    "a_rear",
+    "a_line4",
     "g_lab0",
     "k_cang0"
    ]
@@ -38,14 +38,15 @@
    "y": "Câu 5: cùng khu đó lắp máy chủ AI cho trung tâm dữ liệu của Apple",
    "hinh": [
     "a_line1",
-    "a_line3",
+    "a_line5",
     "a_line2",
-    "a_line5"
+    "a_line3"
    ]
   },
   {
    "y": "Câu 6: việc lắp Mac mini ở Houston nằm trong cam kết đầu tư 600 tỷ đô la tại Mỹ",
    "hinh": [
+    "a_floor1",
     "v_tien0",
     "v_tien1"
    ]
@@ -53,15 +54,15 @@
   {
    "y": "Câu 7 (kết): Mac mini lắp ở Houston vẫn dùng linh kiện từ khắp thế giới",
    "hinh": [
-    "a_desk2",
-    "g_lab1",
+    "a_rear",
+    "a_m5",
     "k_cang1"
    ]
   },
   {
    "y": "Câu 8 (chào kết): Hẹn gặp lại các bạn nhé",
    "hinh": [
-    "a_hand2"
+    "a_floor2"
    ]
   }
  ],
@@ -74,15 +75,6 @@
    "anh": "d_hero",
    "co_chu": false,
    "can": "bàn tay cầm đúng chiếc Mac mini mới"
-  },
-  {
-   "key": "a_aerial",
-   "loai": "clip",
-   "nguon": "chup",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-   "anh": "d_aerial",
-   "co_chu": false,
-   "can": "khu nhà máy Apple ở Houston nhìn từ trên cao"
   },
   {
    "key": "a_front",
@@ -157,15 +149,6 @@
    "can": "hình chip M6 chính thức"
   },
   {
-   "key": "a_hand2",
-   "loai": "clip",
-   "nguon": "chup",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-   "anh": "d_hero",
-   "co_chu": false,
-   "can": "Mac mini trên tay, lùi ra để chào kết"
-  },
-  {
    "key": "g_lab0",
    "loai": "clip",
    "nguon": "gemini",
@@ -177,20 +160,6 @@
     "tep": "g_lab.mp4",
     "tu": 0.0,
     "den": 2.0
-   }
-  },
-  {
-   "key": "g_lab1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "credit_flow": 0,
-   "minh_hoa": "cận bo mạch xanh có linh kiện nhỏ",
-   "prompt": "Gemini Pro video, photorealistic live-action macro of a plain green circuit board with tiny components, no printed text, no logos.",
-   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
-   "video": {
-    "tep": "g_lab.mp4",
-    "tu": 2.0,
-    "den": 4.0
    }
   },
   {
@@ -284,7 +253,7 @@
    "video": {
     "tep": "v_tien.mp4",
     "tu": 0.0,
-    "den": 4.02
+    "den": 1.42
    }
   },
   {
@@ -300,8 +269,8 @@
    "tim_co_san": "Không cần: đồ họa tự làm, nền là clip AI dùng lại.",
    "video": {
     "tep": "v_tien.mp4",
-    "tu": 4.07,
-    "den": 6.37
+    "tu": 1.47,
+    "den": 3.78
    }
   },
   {
@@ -312,15 +281,6 @@
    "anh": "d_aerial",
    "co_chu": false,
    "can": "khu nhà máy Houston, lùi dần"
-  },
-  {
-   "key": "a_desk2",
-   "loai": "clip",
-   "nguon": "chup",
-   "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
-   "anh": "m_Mac-mini-lifestyle-productivity-260825",
-   "co_chu": false,
-   "can": "Mac mini trên bàn, phóng nhẹ"
   },
   {
    "key": "k_xe",
@@ -334,6 +294,51 @@
    ],
    "can": "xe tải chở hàng chạy trên đường, không logo đọc được: việc giao máy cho khách",
    "giay_toi_thieu": 4
+  },
+  {
+   "key": "a_flag",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+   "anh": "f_amc01",
+   "co_chu": false,
+   "can": "cờ Mỹ trong khu nhà ở Houston (ý: lắp ở Mỹ)"
+  },
+  {
+   "key": "a_floor1",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/",
+   "anh": "a_factory-floor-01",
+   "co_chu": false,
+   "can": "người đứng trong xưởng ở Houston"
+  },
+  {
+   "key": "a_floor2",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/",
+   "anh": "a_factory-floor-02",
+   "co_chu": false,
+   "can": "hai người cười trong xưởng ở Houston (chào kết)"
+  },
+  {
+   "key": "a_m5",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
+   "anh": "m_M5-Pro-chip-260825",
+   "co_chu": false,
+   "can": "hình chip M5 Pro chính thức (một linh kiện của máy)"
+  },
+  {
+   "key": "a_line4",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+   "anh": "f_line04",
+   "co_chu": false,
+   "can": "công nhân bên màn hình ở dây chuyền Houston (ý: lắp ráp ở Houston)"
   }
  ],
  "phu": [

@@ -7,22 +7,6 @@
   "page": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
  },
- "a_hand2": {
-  "title": "Apple Newsroom: d_hero",
-  "src": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-  "lic": "Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.",
-  "artist": "Apple",
-  "page": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-  "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
- },
- "a_aerial": {
-  "title": "Apple Newsroom: d_aerial",
-  "src": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-  "lic": "Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.",
-  "artist": "Apple",
-  "page": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-  "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
- },
  "a_front": {
   "title": "Apple Newsroom: m_Mac-mini-front-ports-260825",
   "src": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
@@ -119,18 +103,6 @@
   "page": "",
   "url": ""
  },
- "g_lab1": {
-  "title": "Gemini (video): cận bo mạch xanh có linh kiện nhỏ",
-  "src": "Gemini app",
-  "lic": "Ảnh AI tự tạo",
-  "ai": true,
-  "cat_logo": true,
-  "trong_nhu_that": true,
-  "prompt": "Gemini Pro video, photorealistic live-action macro of a plain green circuit board with tiny components, no printed text, no logos.",
-  "artist": "",
-  "page": "",
-  "url": ""
- },
  "k_cang0": {
   "title": "bridge, terminal, architecture, traffic, cargo, lights, city, container, evening, port, shipping, ship, sea, aerial, cranes, transport, urban, water, infrastructure, logistics",
   "src": "Pixabay",
@@ -158,14 +130,6 @@
   "artist": "Apple",
   "page": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
- },
- "a_desk2": {
-  "title": "Apple Newsroom: m_Mac-mini-lifestyle-productivity-260825",
-  "src": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
-  "lic": "Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.",
-  "artist": "Apple",
-  "page": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
-  "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/"
  },
  "v_moc0": {
   "title": "Đồ họa tự làm chồng lên clip AI: mốc tháng hai: Apple công bố nhà máy",
@@ -236,5 +200,37 @@
   "page": "https://pixabay.com/videos/id-180618/",
   "url": "https://cdn.pixabay.com/video/2023/09/14/180618-864656629_large.mp4",
   "full": "https://cdn.pixabay.com/video/2023/09/14/180618-864656629_large.mp4"
+ },
+ "a_flag": {
+  "title": "Apple Newsroom: f_amc01",
+  "src": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+  "lic": "Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.",
+  "artist": "Apple",
+  "page": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+  "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/"
+ },
+ "a_floor1": {
+  "title": "Apple Newsroom: a_factory-floor-01",
+  "src": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/",
+  "lic": "Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.",
+  "artist": "Apple",
+  "page": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/",
+  "url": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/"
+ },
+ "a_floor2": {
+  "title": "Apple Newsroom: a_factory-floor-02",
+  "src": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/",
+  "lic": "Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.",
+  "artist": "Apple",
+  "page": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/",
+  "url": "https://www.apple.com/newsroom/2026/08/apple-opens-advanced-manufacturing-center-in-houston/"
+ },
+ "a_line4": {
+  "title": "Apple Newsroom: f_line04",
+  "src": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+  "lic": "Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.",
+  "artist": "Apple",
+  "page": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/",
+  "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/"
  }
 }

@@ -16,11 +16,12 @@ from PIL import Image
 W, H, FPS, GIAY = 1080, 1920, 24, 4.0
 TAM_Y = 860                       # tâm ảnh: giữa vùng tiêu đề trên và phụ đề dưới
 # hai hình chip đặt lệch nhau theo chiều dọc: lúc chuyển cảnh chồng mờ không ghép thành chữ "M6 PRO" (không có chip đó)
-TAM_RIENG = {'a_m6': 760, 'a_m5': 1080}
+TAM_RIENG = {'a_m6': 760}
 ROOT = 'https://www.apple.com/newsroom/'
 P1215 = ROOT + '2026/12/apple-begins-mac-mini-final-assembly-in-houston/'
 P0224 = ROOT + '2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/'
 P0825 = ROOT + '2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/'
+P0813 = ROOT + '2026/08/apple-opens-advanced-manufacturing-center-in-houston/'
 DIEU_KHOAN = ('Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý trong gói tải của Apple chỉ cho dùng cá nhân hoặc biên tập, '
               'phi thương mại, và không được sửa ảnh. Dùng theo xác nhận chung của chủ dự án cho tư liệu chính thức (16/12/2026); '
               'video giữ nguyên toàn bộ ảnh. CHỦ CẦN QUYẾT TRƯỚC KHI ĐĂNG: trang Dealy có thể bị coi là dùng thương mại; máy kiểm không bắt điều này.')
@@ -28,19 +29,20 @@ DIEU_KHOAN = ('Ảnh báo chí © Apple (Apple Newsroom). Thông báo pháp lý 
 # khóa: (ảnh trong assets/chup, trang công bố, kiểu chuyển động: 'vao' phóng vào, 'ra' lùi ra)
 ANH = {
     'a_hand':   ('d_hero', P1215, 'vao'),
-    'a_hand2':  ('d_hero', P1215, 'ra'),
-    'a_aerial': ('d_aerial', P1215, 'vao'),
     'a_aerial2': ('d_aerial', P1215, 'ra'),
     'a_front':  ('m_Mac-mini-front-ports-260825', P0825, 'ra'),
     'a_rear':   ('m_Mac-mini-rear-ports-260825', P0825, 'vao'),
     'a_desk':   ('m_Mac-mini-lifestyle-productivity-260825', P0825, 'ra'),
-    'a_desk2':  ('m_Mac-mini-lifestyle-productivity-260825', P0825, 'vao'),
     'a_line1':  ('f_line01', P0224, 'vao'),
     'a_line2':  ('f_line02', P0224, 'ra'),
     'a_line3':  ('f_line03', P0224, 'vao'),
     'a_line5':  ('f_line05', P0224, 'ra'),
+    'a_line4':  ('f_line04', P0224, 'vao'),
     'a_m6':     ('m_M6-chip-260825', P0825, 'vao'),
     'a_m5':     ('m_M5-Pro-chip-260825', P0825, 'ra'),
+    'a_flag':   ('f_amc01', P0224, 'vao'),
+    'a_floor1': ('a_factory-floor-01', P0813, 'ra'),
+    'a_floor2': ('a_factory-floor-02', P0813, 'vao'),
 }
 
 
