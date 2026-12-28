@@ -32,4 +32,4 @@ Khuyến nghị: phương án C. Lý do: điều người xem cần biết, nghe
 
 ## Chủ dự án chọn
 
-(chưa chọn)
+A  (chủ dự án chọn ngày 28/12/2026, tin nhắn chuyển từ phiên khác: "Mac mini Houston: 1", số 1 là phương án A; đã ghi vào title.txt)

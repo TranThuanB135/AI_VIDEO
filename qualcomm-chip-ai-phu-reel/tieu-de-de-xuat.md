@@ -31,4 +31,4 @@ Khuyến nghị: phương án A. Lý do: việc chính nằm trong 60 ký tự �
 
 ## Chủ dự án chọn
 
-(chưa chọn)
+A  (chủ dự án chọn ngày 28/12/2026, tin nhắn chuyển từ phiên khác: "Qualcomm chip AI phụ: 1", số 1 là phương án A; đã ghi vào title.txt)
