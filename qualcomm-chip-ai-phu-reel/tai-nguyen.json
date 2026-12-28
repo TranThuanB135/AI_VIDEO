@@ -5,8 +5,7 @@
    "y": "Câu 1 (mở): sao Qualcomm còn làm thêm chip riêng cho AI trên điện thoại",
    "hinh": [
     "g_mic0",
-    "k_t0",
-    "s_pho0",
+    "u_chip0",
     "g_pho0"
    ]
   },
@@ -26,13 +25,14 @@
     "k_t3",
     "v_can0",
     "q_xa",
-    "t_luot0"
+    "k_pin0"
    ]
   },
   {
    "y": "Câu 4: chồng bộ nhớ lên chip",
    "hinh": [
     "r_wafer0",
+    "k_vi0",
     "q_chong"
    ]
   },
@@ -41,15 +41,16 @@
    "hinh": [
     "v_phu0",
     "v_phu1",
+    "k_dt0",
     "k_tab0"
    ]
   },
   {
    "y": "Câu 6 (kết): muốn thêm chip phụ để điện thoại tự chạy AI lớn hơn, tiết kiệm điện, sẽ công bố tại MWC",
    "hinh": [
-    "s_pho1",
+    "k_t0",
     "s_cs0",
-    "g_mic1",
+    "u_ban0",
     "t_dem0",
     "v_mwc0"
    ]
@@ -57,7 +58,7 @@
   {
    "y": "Câu 7 (chào kết): Hẹn gặp lại các bạn nhé",
    "hinh": [
-    "g_pho1"
+    "s_bc0"
    ]
   }
  ],
@@ -74,20 +75,6 @@
     "tep": "g_mic.mp4",
     "tu": 0.0,
     "den": 3.0
-   }
-  },
-  {
-   "key": "s_pho0",
-   "loai": "clip",
-   "nguon": "gemini",
-   "credit_flow": 0,
-   "minh_hoa": "người cầm điện thoại đi trên phố đêm",
-   "prompt": "Gemini Pro video, photorealistic live-action, man seen from behind walking on an evening street holding a plain phone, no logos, no text.",
-   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
-   "video": {
-    "tep": "s_pho.mp4",
-    "tu": 0.0,
-    "den": 2.8
    }
   },
   {
@@ -123,8 +110,8 @@
    "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
    "video": {
     "tep": "g_pho.mp4",
-    "tu": 0.0,
-    "den": 2.6
+    "tu": 0.6,
+    "den": 3.2
    }
   },
   {
@@ -236,20 +223,6 @@
    }
   },
   {
-   "key": "s_pho1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "credit_flow": 0,
-   "minh_hoa": "bàn tay cầm điện thoại",
-   "prompt": "Gemini Pro video, photorealistic live-action, close view of a man holding a plain phone on an evening street, no logos, no text.",
-   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
-   "video": {
-    "tep": "s_pho.mp4",
-    "tu": 3.0,
-    "den": 5.8
-   }
-  },
-  {
    "key": "v_mwc0",
    "loai": "clip",
    "nguon": [
@@ -267,48 +240,6 @@
    }
   },
   {
-   "key": "g_pho1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "credit_flow": 0,
-   "minh_hoa": "người cầm điện thoại đi trên phố, lùi ra",
-   "prompt": "Gemini Pro video, photorealistic live-action, woman walking away on a city street at dusk holding a phone, no logos, no text.",
-   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Chip Qualcomm chưa công bố, không có ảnh chính thức.",
-   "video": {
-    "tep": "g_pho.mp4",
-    "tu": 6.5,
-    "den": 10.0
-   }
-  },
-  {
-   "key": "t_luot0",
-   "loai": "clip",
-   "nguon": "gemini",
-   "credit_flow": 0,
-   "minh_hoa": "người dùng điện thoại lâu trên ghế (ý: pin phải bền)",
-   "prompt": "Gemini Pro video, photorealistic live-action, a man on a sofa in the evening using a plain phone showing a kitten video, no app interface, no logos, no text.",
-   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
-   "video": {
-    "tep": "t_luot.mp4",
-    "tu": 2.0,
-    "den": 4.6
-   }
-  },
-  {
-   "key": "g_mic1",
-   "loai": "clip",
-   "nguon": "gemini",
-   "credit_flow": 0,
-   "minh_hoa": "người nói vào điện thoại (ý: AI chạy ngay trên điện thoại)",
-   "prompt": "Gemini Pro video, photorealistic live-action, a woman speaks into her phone in a warm cafe, no logos, no text.",
-   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
-   "video": {
-    "tep": "g_mic.mp4",
-    "tu": 3.5,
-    "den": 6.5
-   }
-  },
-  {
    "key": "k_t0",
    "loai": "clip",
    "nguon": [
@@ -320,7 +251,8 @@
     "phone circuit board repair"
    ],
    "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
-   "giay_toi_thieu": 4
+   "giay_toi_thieu": 4,
+   "minh_hoa": "tay cầm điện thoại nhắn tin"
   },
   {
    "key": "k_t1",
@@ -410,15 +342,105 @@
     "tu": 5.4,
     "den": 8.4
    }
+  },
+  {
+   "key": "k_pin0",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "phone charging",
+    "smartphone battery charging",
+    "plugging charger into phone"
+   ],
+   "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
+   "giay_toi_thieu": 4,
+   "minh_hoa": "cắm dây sạc vào điện thoại (chuyện pin, điện)"
+  },
+  {
+   "key": "u_chip0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "cận một con chip nhỏ trên bo mạch (cảnh chung, không phải chip Qualcomm)",
+   "prompt": "Gemini video, photorealistic macro shot of a small black chip on a green circuit board, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "gv3.mp4",
+    "tu": 4.6,
+    "den": 7.6
+   }
+  },
+  {
+   "key": "u_ban0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "credit_flow": 0,
+   "minh_hoa": "người ngồi ở bàn cầm điện thoại lên xem",
+   "prompt": "Gemini video, photorealistic, a woman at a desk picks up a plain phone, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "r_ban.mp4",
+    "tu": 3.8,
+    "den": 6.6
+   }
+  },
+  {
+   "key": "s_bc0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "flow"
+   ],
+   "credit_flow": 0,
+   "minh_hoa": "người đứng nhìn bầu trời buổi tối (cảnh chào kết)",
+   "prompt": "Gemini video, photorealistic, a woman seen from behind looking at the evening sky, no logos, no text.",
+   "tim_co_san": "Clip AI đã tạo cho reel trước, dùng lại (0 credit). Cảnh chung, không có ảnh chính thức nào cho đúng ý này.",
+   "video": {
+    "tep": "s_bc.mp4",
+    "tu": 2.0,
+    "den": 6.0
+   }
+  },
+  {
+   "key": "k_vi0",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "microchip",
+    "silicon chip macro",
+    "semiconductor chip close up"
+   ],
+   "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
+   "giay_toi_thieu": 4,
+   "minh_hoa": "cận một con chip (cảnh chung)"
+  },
+  {
+   "key": "k_dt0",
+   "loai": "clip",
+   "nguon": [
+    "pixabay"
+   ],
+   "tim": [
+    "smartphone repair motherboard",
+    "mobile phone repair",
+    "phone circuit board repair"
+   ],
+   "can": "người dùng đang cầm điện thoại, không logo, không chữ đọc được",
+   "giay_toi_thieu": 4,
+   "minh_hoa": "người đàn ông ngồi bàn cà phê dùng điện thoại"
   }
  ],
  "phu": [
   {
    "tep": "v_can.mp4",
    "nen": {
-    "tep": "g_pho.mp4",
+    "tep": "g_san.mp4",
     "nguon": "gemini",
-    "tu": 2.7
+    "tu": 0.5
    },
    "canh": "chu",
    "cat": [
@@ -456,14 +478,14 @@
     ]
    },
    "sang": 0.06,
-   "cham": 1.2
+   "cham": 1.0
   },
   {
    "tep": "v_phu.mp4",
    "nen": {
-    "tep": "g_mic.mp4",
+    "tep": "g_lab.mp4",
     "nguon": "gemini",
-    "tu": 6.6
+    "tu": 0.0
    },
    "canh": "chip_phu",
    "cat": [
@@ -472,19 +494,19 @@
    ],
    "tham_so": {
     "tieu_de": "Chip phụ rất nhỏ",
-    "phu": "hình vẽ minh họa theo lời CEO Qualcomm",
+    "phu": "theo lời CEO Qualcomm",
     "huy_hieu": "bộ xử lý phụ",
     "y1": 1250
    },
    "sang": 0.06,
-   "cham": 2.1
+   "cham": 1.0
   },
   {
    "tep": "v_100.mp4",
    "nen": {
-    "tep": "t_dem.mp4",
+    "tep": "g_tay.mp4",
     "nguon": "gemini",
-    "tu": 4.0
+    "tu": 0.5
    },
    "canh": "chu",
    "cat": [
@@ -525,14 +547,14 @@
     ]
    },
    "sang": 0.06,
-   "cham": 1.75
+   "cham": 1.2
   },
   {
    "tep": "v_mwc.mp4",
    "nen": {
-    "tep": "s_pho.mp4",
+    "tep": "g_ga.mp4",
     "nguon": "gemini",
-    "tu": 6.0
+    "tu": 0.0
    },
    "canh": "chu",
    "cat": [
@@ -560,7 +582,7 @@
     ]
    },
    "sang": 0.06,
-   "cham": 1.3
+   "cham": 1.0
   }
  ]
 }

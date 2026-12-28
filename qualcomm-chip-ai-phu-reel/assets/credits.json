@@ -376,5 +376,71 @@
   "artist": "",
   "page": "",
   "url": ""
+ },
+ "k_pin0": {
+  "title": "charge, power, mobile, smartphone, energy, cellphone, digital, equipment, phone, battery, cable, device, gadget, technology, charging, electricity, plug, current, socket, modern",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "aghyadnajjar",
+  "page": "https://pixabay.com/videos/id-44082/",
+  "url": "https://cdn.pixabay.com/video/2020/07/07/44082-438195529_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/07/07/44082-438195529_large.mp4"
+ },
+ "u_chip0": {
+  "title": "Gemini (video): cận một con chip nhỏ trên bo mạch (cảnh chung, không phải chip Qualcomm)",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "cat_logo": true,
+  "trong_nhu_that": true,
+  "prompt": "Gemini video, photorealistic macro shot of a small black chip on a green circuit board, no logos, no text.",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "u_ban0": {
+  "title": "Gemini (video): người ngồi ở bàn cầm điện thoại lên xem",
+  "src": "Gemini app",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "cat_logo": true,
+  "trong_nhu_that": true,
+  "prompt": "Gemini video, photorealistic, a woman at a desk picks up a plain phone, no logos, no text.",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "s_bc0": {
+  "title": "Google Flow (video): người đứng nhìn bầu trời buổi tối (cảnh chào kết)",
+  "src": "Google Flow (Omni Flash 1.2)",
+  "lic": "Ảnh AI tự tạo",
+  "ai": true,
+  "cat_logo": true,
+  "trong_nhu_that": true,
+  "prompt": "Gemini video, photorealistic, a woman seen from behind looking at the evening sky, no logos, no text.",
+  "artist": "",
+  "page": "",
+  "url": ""
+ },
+ "k_vi0": {
+  "title": "circuit-board, printed-circuit-board, electronics, microchip, integrated-circuit, semiconductor, processor, resistor, capacitor, transistor, soldering, circuitry, hardware, technology, macro, close-up, green, component, engineering, electronic-device",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "nanoslavic",
+  "page": "https://pixabay.com/videos/id-47214/",
+  "url": "https://cdn.pixabay.com/video/2020/08/14/47214-450995783_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2020/08/14/47214-450995783_large.mp4"
+ },
+ "k_dt0": {
+  "title": "businessman, smartphone, mobile phone, texting, typing, communication, technology, internet, cafe, coffee, croissant, breakfast, business, professional, suit, office, window, digital, workplace, messaging, man",
+  "src": "Pixabay",
+  "lic": "Pixabay Content License",
+  "licurl": "https://pixabay.com/service/license-summary/",
+  "artist": "u_l60ths3fo3",
+  "page": "https://pixabay.com/videos/id-214734/",
+  "url": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4",
+  "full": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4"
  }
 }

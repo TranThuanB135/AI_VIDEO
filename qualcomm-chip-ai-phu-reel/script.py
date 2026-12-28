@@ -27,12 +27,16 @@ conf(kind='short',
 TINH = [0.5, 0.5, 1]
 
 
-LECH = {'k_t0': 0.68, 'k_t2': 0.70, 'k_tab0': 0.32}   # clip kho quay ngang: vật chính lệch khỏi giữa khung
+LECH = {'k_t0': 0.76, 'k_t2': 0.85, 'k_tab0': 0.32, 'k_pin0': 0.60, 'k_vi0': 0.65, 'k_dt0': 0.42}   # clip kho quay ngang: vị trí khung cắt 9:16
+TU = {'k_tab0': 3.0, 'k_pin0': 4.0}   # giây bắt đầu trong clip kho (đoạn đầu mất nét)
 
 
 def c(k, at=None, vat=False):
-    khung = [LECH[k], 0.5, 1] if k in LECH else TINH
-    d = dict(clip=k, frm=khung, to=khung)
+    d = dict(clip=k, frm=TINH, to=TINH)
+    if k in LECH:
+        d['cx'] = LECH[k]
+    if k in TU:
+        d['ss'] = TU[k]
     if at:
         d['at'] = at
     if vat:
@@ -55,19 +59,19 @@ SHOW = ('Chào các bạn, sao Qualcomm còn định làm thêm chip riêng cho 
 shot(SAY, show=SHOW,
      beats=[
          dict(k='mo', head='Thêm [[chip riêng]]?',
-              cuts=[c('g_mic0', vat=True), c('k_t0', at='Qualcomm'), c('s_pho0', at='AI'), c('g_pho0', at='điện')]),
+              cuts=[c('g_mic0', vat=True), c('u_chip0', at='sao'), c('g_pho0', at='cho')]),
          dict(k='so', head='',
               cuts=[c('k_t1'), c('k_t2', at='có'), c('v_100a', at='đến'), c('v_100b', at='mô'), c('v_100c', at='pin')]),
          dict(k='can', head='',
-              cuts=[c('k_t3'), c('v_can0', at='vừa'), c('q_xa', at='đưa'), c('t_luot0', at='lại')]),
+              cuts=[c('k_t3'), c('v_can0', at='vừa'), c('q_xa', at='đưa'), c('k_pin0', at='lại')]),
          dict(k='chong', head='Chồng [[bộ nhớ]]',
-              cuts=[c('r_wafer0'), c('q_chong', at='chồng')]),
+              cuts=[c('r_wafer0'), c('k_vi0', at='làm'), c('q_chong', at='chồng')]),
          dict(k='chip', head='',
-              cuts=[c('v_phu0'), c('v_phu1', at='sẽ'), c('k_tab0', at='máy')]),
+              cuts=[c('v_phu0'), c('v_phu1', at='sẽ'), c('k_dt0', at='cho'), c('k_tab0', at='máy')]),
      ])
 
-outro('Tóm lại: <#0.3#> Qualcomm muốn thêm chip phụ để điện thoại tự chạy được AI lớn hơn mà vẫn tiết kiệm điện, <#0.2#> và sẽ công bố chip tại triển lãm di động MWC. <#0.3#> Hẹn gặp lại các bạn nhé.',
+outro('Tóm lại: <#0.3#> Qualcomm muốn thêm chip phụ để điện thoại tự chạy được mô hình AI lớn hơn mà vẫn tiết kiệm điện, <#0.2#> và sẽ công bố chip tại triển lãm di động MWC. <#0.3#> Hẹn gặp lại các bạn nhé.',
       title='', kicker='', sub='',
-      show='Tóm lại: Qualcomm muốn thêm chip phụ để điện thoại tự chạy được AI lớn hơn mà vẫn tiết kiệm điện, và sẽ công bố chip tại triển lãm di động MWC. Hẹn gặp lại các bạn nhé.',
-      beats=[dict(k='chot', cuts=[c('s_pho1'), c('s_cs0', at='điện'), c('g_mic1', at='AI'), c('t_dem0', at='mà'), c('v_mwc0', at='công')]),
-             dict(k='chao', cuts=[c('g_pho1')])])
+      show='Tóm lại: Qualcomm muốn thêm chip phụ để điện thoại tự chạy được mô hình AI lớn hơn mà vẫn tiết kiệm điện, và sẽ công bố chip tại triển lãm di động MWC. Hẹn gặp lại các bạn nhé.',
+      beats=[dict(k='chot', cuts=[c('k_t0'), c('s_cs0', at='điện'), c('u_ban0', at='AI'), c('t_dem0', at='mà'), c('v_mwc0', at='công')]),
+             dict(k='chao', cuts=[c('s_bc0')])])
