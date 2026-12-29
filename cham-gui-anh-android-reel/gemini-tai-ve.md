@@ -18,3 +18,5 @@ Cài đặt mỗi lần: Tạo video, Dọc (9:16), định dạng Video, không
 Theo quy định (`du_phong`): Gemini không đạt sau 2 lần thì dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày). Hai lựa chọn:
 - Dùng `c_cham_lan1.mp4` (đổi tên thành `c_cham.mp4` khi chép vào `assets/gemini/`), chấp nhận đoạn b_sang 1,6-3,6 là hai máy chạm góc, không có viền sáng.
 - Chủ cho phép tạo lại riêng c_cham bằng Flow.
+
+**Chủ chọn (29/12/2026, tin nhắn "Dùng bản lần 1"):** dùng `c_cham_lan1.mp4`, đổi tên thành `c_cham.mp4` khi chép vào `assets/gemini/`. Không tạo lại bằng Flow.
