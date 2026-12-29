@@ -1,0 +1,628 @@
+{
+ "ghi_chu": "Kế hoạch hình reel cham-gui-anh-android (29/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 4 video Gemini Pro 10 giây (c_cham, c_thu, c_the, c_quan), mỗi video dùng đủ 10 giây (gồm phần làm nền thẻ chữ), 0 credit Flow dự kiến. Khe tu/den là tạm theo thời lượng ước. Nhân vật: Nhi và Khoa chỉ ở c_quan (hai người gửi ảnh cho nhau); BỘ ĐỒ REEL NÀY: Nhi áo cardigan len gân màu hồng đất mặc ngoài áo hai dây màu kem; Khoa áo sơ mi oxford xanh nhạt xắn tay. Đính ảnh tham chiếu 10-nhi.png và 5-khoa.png cho c_quan, KHÔNG nói 'same outfit'. Điện thoại, thẻ, đầu đọc trơn, không logo, không chữ; không biểu tượng Bluetooth (chữ B lồng), NFC (chữ N), Quick Share, ngân hàng, mạng thẻ (điều kiện duyệt đề tài 6, 7, 9). Màn cài đặt và sơ đồ đường truyền vẽ bằng code (doc/canh/cham_gui_anh.py) với chữ thường. Số và chữ (106 kilobit, khoảng 5 phút, tính nhẩm) vẽ bằng code. Không cảnh công tắc dữ liệu di động. Không nhãn minh họa. Khi đăng bật nhãn Thông tin về AI. Cắt logo ngôi sao Gemini.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): chạm hai máy Android là ảnh bay sang, tấm ảnh đi đường nào (giây 0: hai tay đưa hai máy lại; mép trên chồng, viền sáng; ảnh hiện trên máy nhận)",
+   "hinh": [
+    "b_dua",
+    "b_sang",
+    "b_anh",
+    "b_quay"
+   ]
+  },
+  {
+   "y": "Câu 2: cú chạm dùng NFC; theo NFC Forum, chuẩn NFC loại A và B chỉ chạy 106 kilobit mỗi giây (thẻ trơn chạm đầu đọc; thẻ chữ số)",
+   "hinh": [
+    "t_the",
+    "t_mep",
+    "v_nfc0",
+    "v_nfc1"
+   ]
+  },
+  {
+   "y": "Câu 3 (bất ngờ, khoảng giây 10-13): tính nhẩm, ảnh 4 MB đi qua NFC mất khoảng năm phút (thẻ chữ tính nhẩm)",
+   "hinh": [
+    "v_5phut0",
+    "v_5phut1"
+   ]
+  },
+  {
+   "y": "Câu 4: vì vậy Google đòi bật cả Bluetooth, Wi-Fi và NFC (màn cài đặt vẽ bằng code, ba công tắc bật)",
+   "hinh": [
+    "s_caidat"
+   ]
+  },
+  {
+   "y": "Câu 5: theo Google, Bluetooth chỉ để tìm máy ở gần, ảnh đi thẳng qua Wi-Fi cục bộ (sơ đồ: vòng sóng Bluetooth dò tìm máy ở gần, rồi đường Wi-Fi cục bộ nối thẳng hai máy, nhãn không cần dữ liệu di động)",
+   "hinh": [
+    "s_noi"
+   ]
+  },
+  {
+   "y": "Câu 6: hai máy không cần chung mạng Wi-Fi, không cần dữ liệu di động (Nhi, Khoa chạm máy ở quán; ảnh hiện trên máy Khoa)",
+   "hinh": [
+    "q_cham",
+    "q_anh"
+   ]
+  },
+  {
+   "y": "Câu 7: muốn thử, hai máy phải chạy Android 17 trở lên: mở khóa, để màn hình ngửa, chạm mép trên, giữ tới khi máy sáng lên (thẻ chữ Android 17; rồi từng bước)",
+   "hinh": [
+    "v_and",
+    "b_mokhoa",
+    "b_mep",
+    "b_giu"
+   ]
+  },
+  {
+   "y": "Câu 8 (kết chot): cú chạm thay bước tìm và ghép đôi máy, tấm ảnh đi qua Wi-Fi nối thẳng hai máy (hai máy nằm cạnh nhau cùng tấm ảnh; thẻ chữ)",
+   "hinh": [
+    "b_ban",
+    "v_chot0",
+    "v_chot1"
+   ]
+  },
+  {
+   "y": "Câu 9: Hẹn gặp lại các bạn nhé (hai người mỉm cười, cất máy)",
+   "hinh": [
+    "q_chao"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "b_dua",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Two hands bring two plain smartphones together, screens facing up, top edges overlapping, both screens glow at the edges and a photo appears on the receiving phone. PURPOSE: câu 1 (chạm hai máy là ảnh bay sang, tấm ảnh đi bằng đường nào), câu 2 (cú chạm dùng NFC: mép trên máy, chỗ hai máy chạm). SCENE: a light wooden table indoors, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark on either phone. Screens when lit show simple colorful content: the sending phone shows the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text); the receiving phone shows a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps. When the phones touch, a soft white light runs around the edges of both screens (a glow along the screen border), no icons, no letters. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s close-up from above: the two hands bring the two phones toward each other, screens facing up and lit; 1.6-3.6 s the top edges of the two phones overlap, both screens glow with a soft light running around their edges; 3.6-6.6 s the photo slides slowly from the sending phone and appears full-screen on the receiving phone; 6.6-8.0 s close-up of the receiving phone alone in a hand, the photo filling its lit screen, slight turn toward camera; 8.0-10 s slow macro along the top edge of one phone held flat, screen lit, light gliding over the thin top edge where the phones touched. CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft warm indoor daylight, clean natural tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "hai tay đưa hai điện thoại trơn lại gần, màn hình ngửa, đang sáng (giây 0)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_cham.mp4",
+    "tu": 0.0,
+    "den": 1.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "b_sang",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Two hands bring two plain smartphones together, screens facing up, top edges overlapping, both screens glow at the edges and a photo appears on the receiving phone. PURPOSE: câu 1 (chạm hai máy là ảnh bay sang, tấm ảnh đi bằng đường nào), câu 2 (cú chạm dùng NFC: mép trên máy, chỗ hai máy chạm). SCENE: a light wooden table indoors, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark on either phone. Screens when lit show simple colorful content: the sending phone shows the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text); the receiving phone shows a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps. When the phones touch, a soft white light runs around the edges of both screens (a glow along the screen border), no icons, no letters. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s close-up from above: the two hands bring the two phones toward each other, screens facing up and lit; 1.6-3.6 s the top edges of the two phones overlap, both screens glow with a soft light running around their edges; 3.6-6.6 s the photo slides slowly from the sending phone and appears full-screen on the receiving phone; 6.6-8.0 s close-up of the receiving phone alone in a hand, the photo filling its lit screen, slight turn toward camera; 8.0-10 s slow macro along the top edge of one phone held flat, screen lit, light gliding over the thin top edge where the phones touched. CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft warm indoor daylight, clean natural tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "mép trên hai máy chồng lên nhau, viền hai màn hình sáng lên",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_cham.mp4",
+    "tu": 1.6,
+    "den": 3.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "b_anh",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Two hands bring two plain smartphones together, screens facing up, top edges overlapping, both screens glow at the edges and a photo appears on the receiving phone. PURPOSE: câu 1 (chạm hai máy là ảnh bay sang, tấm ảnh đi bằng đường nào), câu 2 (cú chạm dùng NFC: mép trên máy, chỗ hai máy chạm). SCENE: a light wooden table indoors, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark on either phone. Screens when lit show simple colorful content: the sending phone shows the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text); the receiving phone shows a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps. When the phones touch, a soft white light runs around the edges of both screens (a glow along the screen border), no icons, no letters. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s close-up from above: the two hands bring the two phones toward each other, screens facing up and lit; 1.6-3.6 s the top edges of the two phones overlap, both screens glow with a soft light running around their edges; 3.6-6.6 s the photo slides slowly from the sending phone and appears full-screen on the receiving phone; 6.6-8.0 s close-up of the receiving phone alone in a hand, the photo filling its lit screen, slight turn toward camera; 8.0-10 s slow macro along the top edge of one phone held flat, screen lit, light gliding over the thin top edge where the phones touched. CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft warm indoor daylight, clean natural tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tấm ảnh trượt sang và hiện trên máy nhận",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_cham.mp4",
+    "tu": 3.6,
+    "den": 6.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "b_quay",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Two hands bring two plain smartphones together, screens facing up, top edges overlapping, both screens glow at the edges and a photo appears on the receiving phone. PURPOSE: câu 1 (chạm hai máy là ảnh bay sang, tấm ảnh đi bằng đường nào), câu 2 (cú chạm dùng NFC: mép trên máy, chỗ hai máy chạm). SCENE: a light wooden table indoors, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark on either phone. Screens when lit show simple colorful content: the sending phone shows the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text); the receiving phone shows a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps. When the phones touch, a soft white light runs around the edges of both screens (a glow along the screen border), no icons, no letters. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s close-up from above: the two hands bring the two phones toward each other, screens facing up and lit; 1.6-3.6 s the top edges of the two phones overlap, both screens glow with a soft light running around their edges; 3.6-6.6 s the photo slides slowly from the sending phone and appears full-screen on the receiving phone; 6.6-8.0 s close-up of the receiving phone alone in a hand, the photo filling its lit screen, slight turn toward camera; 8.0-10 s slow macro along the top edge of one phone held flat, screen lit, light gliding over the thin top edge where the phones touched. CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft warm indoor daylight, clean natural tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận máy nhận trên tay, tấm ảnh đầy màn hình",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_cham.mp4",
+    "tu": 6.6,
+    "den": 8.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "t_mep",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Two hands bring two plain smartphones together, screens facing up, top edges overlapping, both screens glow at the edges and a photo appears on the receiving phone. PURPOSE: câu 1 (chạm hai máy là ảnh bay sang, tấm ảnh đi bằng đường nào), câu 2 (cú chạm dùng NFC: mép trên máy, chỗ hai máy chạm). SCENE: a light wooden table indoors, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark on either phone. Screens when lit show simple colorful content: the sending phone shows the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text); the receiving phone shows a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps. When the phones touch, a soft white light runs around the edges of both screens (a glow along the screen border), no icons, no letters. SEGMENTS (one continuous take, no cut, no fade): 0-1.6 s close-up from above: the two hands bring the two phones toward each other, screens facing up and lit; 1.6-3.6 s the top edges of the two phones overlap, both screens glow with a soft light running around their edges; 3.6-6.6 s the photo slides slowly from the sending phone and appears full-screen on the receiving phone; 6.6-8.0 s close-up of the receiving phone alone in a hand, the photo filling its lit screen, slight turn toward camera; 8.0-10 s slow macro along the top edge of one phone held flat, screen lit, light gliding over the thin top edge where the phones touched. CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft warm indoor daylight, clean natural tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận mép trên điện thoại, chỗ hai máy chạm nhau",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_cham.mp4",
+    "tu": 8.0,
+    "den": 10.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "b_mokhoa",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Step by step: two hands unlock two plain smartphones, hold them screens up, overlap their top edges and hold still until both screens glow. PURPOSE: câu 7 (muốn thử: mở khóa hai máy, màn hình ngửa, chạm mép trên, giữ tới khi máy sáng lên), câu 8 (cú chạm thay bước tìm và ghép đôi: hai máy nằm cạnh nhau cùng một tấm ảnh). SCENE: a light wooden table indoors near a window, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark. Screens show a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps; when the phones touch, a soft white light runs around the edges of both screens. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: each thumb presses the side button and swipes up, both phones wake and unlock; the lock screen is only a plain soft color with NO clock, NO digits, NO text, then the lit home screens appear; 2.4-4.8 s both phones held flat, screens facing up and lit, the top edges slide over each other and overlap; 4.8-7.4 s the hands hold the overlapped phones still; a soft glow runs around the edges of both lit screens; 7.4-10 s calm top-down shot of the two phones lying side by side on the table, both lit screens showing the same photo (a family meal on a table, seen from above, no faces, no text). CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft natural window daylight, clean tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "ngón cái mở khóa hai máy, màn hình bật sáng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_thu.mp4",
+    "tu": 0.0,
+    "den": 2.4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "b_mep",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Step by step: two hands unlock two plain smartphones, hold them screens up, overlap their top edges and hold still until both screens glow. PURPOSE: câu 7 (muốn thử: mở khóa hai máy, màn hình ngửa, chạm mép trên, giữ tới khi máy sáng lên), câu 8 (cú chạm thay bước tìm và ghép đôi: hai máy nằm cạnh nhau cùng một tấm ảnh). SCENE: a light wooden table indoors near a window, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark. Screens show a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps; when the phones touch, a soft white light runs around the edges of both screens. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: each thumb presses the side button and swipes up, both phones wake and unlock; the lock screen is only a plain soft color with NO clock, NO digits, NO text, then the lit home screens appear; 2.4-4.8 s both phones held flat, screens facing up and lit, the top edges slide over each other and overlap; 4.8-7.4 s the hands hold the overlapped phones still; a soft glow runs around the edges of both lit screens; 7.4-10 s calm top-down shot of the two phones lying side by side on the table, both lit screens showing the same photo (a family meal on a table, seen from above, no faces, no text). CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft natural window daylight, clean tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "hai máy màn hình ngửa, mép trên trượt chồng lên nhau",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_thu.mp4",
+    "tu": 2.4,
+    "den": 4.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "b_giu",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Step by step: two hands unlock two plain smartphones, hold them screens up, overlap their top edges and hold still until both screens glow. PURPOSE: câu 7 (muốn thử: mở khóa hai máy, màn hình ngửa, chạm mép trên, giữ tới khi máy sáng lên), câu 8 (cú chạm thay bước tìm và ghép đôi: hai máy nằm cạnh nhau cùng một tấm ảnh). SCENE: a light wooden table indoors near a window, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark. Screens show a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps; when the phones touch, a soft white light runs around the edges of both screens. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: each thumb presses the side button and swipes up, both phones wake and unlock; the lock screen is only a plain soft color with NO clock, NO digits, NO text, then the lit home screens appear; 2.4-4.8 s both phones held flat, screens facing up and lit, the top edges slide over each other and overlap; 4.8-7.4 s the hands hold the overlapped phones still; a soft glow runs around the edges of both lit screens; 7.4-10 s calm top-down shot of the two phones lying side by side on the table, both lit screens showing the same photo (a family meal on a table, seen from above, no faces, no text). CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft natural window daylight, clean tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "giữ yên hai máy, viền hai màn hình sáng lên",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_thu.mp4",
+    "tu": 4.8,
+    "den": 7.4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "b_ban",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Step by step: two hands unlock two plain smartphones, hold them screens up, overlap their top edges and hold still until both screens glow. PURPOSE: câu 7 (muốn thử: mở khóa hai máy, màn hình ngửa, chạm mép trên, giữ tới khi máy sáng lên), câu 8 (cú chạm thay bước tìm và ghép đôi: hai máy nằm cạnh nhau cùng một tấm ảnh). SCENE: a light wooden table indoors near a window, soft neutral background out of focus. SUBJECT AND ACTION: only two people's hands and forearms (no faces): left hand with a light-grey knit sleeve, right hand with a navy cotton sleeve. Two plain generic modern smartphones, NO logo, NO brand name, NO brand mark. Screens show a plain soft-colored home screen with a few plain rounded color tiles, no readable text, no icons of real apps; when the phones touch, a soft white light runs around the edges of both screens. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: each thumb presses the side button and swipes up, both phones wake and unlock; the lock screen is only a plain soft color with NO clock, NO digits, NO text, then the lit home screens appear; 2.4-4.8 s both phones held flat, screens facing up and lit, the top edges slide over each other and overlap; 4.8-7.4 s the hands hold the overlapped phones still; a soft glow runs around the edges of both lit screens; 7.4-10 s calm top-down shot of the two phones lying side by side on the table, both lit screens showing the same photo (a family meal on a table, seen from above, no faces, no text). CAMERA: one continuous vertical 9:16 take, top-down and low angle close-up, slow gentle handheld drift. LIGHT AND COLOR: soft natural window daylight, clean tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO Bluetooth symbol, NO NFC symbol, NO share icon of any real app, NO readable text on the screens. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "hai máy nằm cạnh nhau trên bàn, cùng một tấm ảnh",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_thu.mp4",
+    "tu": 7.4,
+    "den": 10.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "t_the",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A plain single-color card is tapped on a plain payment reader, then a slow close-up of the top edge of a plain smartphone. PURPOSE: câu 2 (cú chạm dùng NFC: kiểu chạm quen thuộc), nền thẻ chữ câu 2 (106 kilobit mỗi giây) và câu 3 (tính nhẩm khoảng năm phút). SCENE: a small café counter, warm light, background out of focus, NO signs or readable text. SUBJECT AND ACTION: a hand (no face) with a plain matte dark-teal card with NO logo, NO chip pattern of a real brand, NO numbers, NO text; a plain dark-grey contactless reader with a small plain glass top, NO brand name, NO logo, NO symbols. Later a plain generic smartphone lying on the counter, NO logo, NO brand name. SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s close-up: the hand taps the plain card flat on top of the plain reader, holds it a moment, a small green light on the reader blinks; 2.6-7.6 s slow calm push-in on a plain smartphone lying on the counter, its lit screen showing a soft blue wallpaper, top edge toward camera (this part becomes the blurred backdrop for a number card); 7.6-10 s the hand slowly picks the phone up and turns it, top edge catching the light, screen still lit (this part becomes the blurred backdrop for a second number card). CAMERA: one continuous vertical 9:16 take, close-up, slow push-in and gentle handheld drift. LIGHT AND COLOR: warm café light, soft contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO logo of any bank or card network, NO contactless symbol, NO readable text or numbers on card or reader. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "thẻ trơn một màu chạm lên đầu đọc trơn, đèn xanh nhấp nháy",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_the.mp4",
+    "tu": 0.0,
+    "den": 2.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "q_cham",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Nhi and Khoa sit at a café table and tap their two plain phones together to share a photo, then smile and put the phones away. PURPOSE: nền thẻ chữ câu 7 (cần Android 17 trở lên), câu 6 (hai máy không cần chung mạng Wi-Fi, không dùng dữ liệu di động: hai người gửi ảnh cho nhau ngay tại chỗ), nền thẻ chữ câu 8 (tóm lại), câu 9 (lời chào kết). SCENE: a bright small Vietnamese café by a window in the afternoon, wooden table, two iced coffees in plain glasses, plants, background out of focus, NO signs or readable text. SUBJECT AND ACTION: NHI (recurring character): young pretty Vietnamese woman, about 24 years old, fresh youthful soft oval face with full cheeks, bright dark-brown eyes, natural straight brows, dark-brown almost black hair pulled into a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dusty-rose ribbed knit cardigan over a cream camisole. KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a light-blue oxford cotton shirt with the sleeves rolled up. They do not speak. Two plain generic modern smartphones, NO logo, NO brand name; screens show the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text) or a plain soft-colored home screen, no readable text. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s calm wide shot of the two at the table by the window, both phones lying in front of them with lit screens, relaxed, almost still (this part becomes the blurred backdrop for a text card); 2.4-4.8 s medium close shot over the table: Nhi and Khoa each hold a phone screen up and touch the top edges of the phones together; 4.8-6.6 s close-up on Khoa's phone in his hand: the photo appears on his screen, he looks at it with a small smile; 6.6-8.4 s calm wide shot of the two at the table by the window, relaxed (this part becomes the blurred backdrop for a text card); 8.4-10 s they smile at each other, Nhi puts her phone into her bag, Khoa picks up his iced coffee, relaxed. CAMERA: one continuous vertical 9:16 take, medium and close shots, over-the-shoulder, slow gentle handheld drift; faces calm, not talking. LIGHT AND COLOR: soft warm afternoon window light, natural skin tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO lip movement as if talking, NO readable text on screens, cups or walls. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "Nhi và Khoa ở quán chạm mép trên hai máy",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu 10-nhi.png và 5-khoa.png, KHÔNG nói \"same outfit\"), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_quan.mp4",
+    "tu": 2.4,
+    "den": 4.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "q_anh",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Nhi and Khoa sit at a café table and tap their two plain phones together to share a photo, then smile and put the phones away. PURPOSE: nền thẻ chữ câu 7 (cần Android 17 trở lên), câu 6 (hai máy không cần chung mạng Wi-Fi, không dùng dữ liệu di động: hai người gửi ảnh cho nhau ngay tại chỗ), nền thẻ chữ câu 8 (tóm lại), câu 9 (lời chào kết). SCENE: a bright small Vietnamese café by a window in the afternoon, wooden table, two iced coffees in plain glasses, plants, background out of focus, NO signs or readable text. SUBJECT AND ACTION: NHI (recurring character): young pretty Vietnamese woman, about 24 years old, fresh youthful soft oval face with full cheeks, bright dark-brown eyes, natural straight brows, dark-brown almost black hair pulled into a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dusty-rose ribbed knit cardigan over a cream camisole. KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a light-blue oxford cotton shirt with the sleeves rolled up. They do not speak. Two plain generic modern smartphones, NO logo, NO brand name; screens show the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text) or a plain soft-colored home screen, no readable text. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s calm wide shot of the two at the table by the window, both phones lying in front of them with lit screens, relaxed, almost still (this part becomes the blurred backdrop for a text card); 2.4-4.8 s medium close shot over the table: Nhi and Khoa each hold a phone screen up and touch the top edges of the phones together; 4.8-6.6 s close-up on Khoa's phone in his hand: the photo appears on his screen, he looks at it with a small smile; 6.6-8.4 s calm wide shot of the two at the table by the window, relaxed (this part becomes the blurred backdrop for a text card); 8.4-10 s they smile at each other, Nhi puts her phone into her bag, Khoa picks up his iced coffee, relaxed. CAMERA: one continuous vertical 9:16 take, medium and close shots, over-the-shoulder, slow gentle handheld drift; faces calm, not talking. LIGHT AND COLOR: soft warm afternoon window light, natural skin tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO lip movement as if talking, NO readable text on screens, cups or walls. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tấm ảnh hiện trên máy Khoa, Khoa mỉm cười",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu 10-nhi.png và 5-khoa.png, KHÔNG nói \"same outfit\"), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_quan.mp4",
+    "tu": 4.8,
+    "den": 6.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "q_chao",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Nhi and Khoa sit at a café table and tap their two plain phones together to share a photo, then smile and put the phones away. PURPOSE: nền thẻ chữ câu 7 (cần Android 17 trở lên), câu 6 (hai máy không cần chung mạng Wi-Fi, không dùng dữ liệu di động: hai người gửi ảnh cho nhau ngay tại chỗ), nền thẻ chữ câu 8 (tóm lại), câu 9 (lời chào kết). SCENE: a bright small Vietnamese café by a window in the afternoon, wooden table, two iced coffees in plain glasses, plants, background out of focus, NO signs or readable text. SUBJECT AND ACTION: NHI (recurring character): young pretty Vietnamese woman, about 24 years old, fresh youthful soft oval face with full cheeks, bright dark-brown eyes, natural straight brows, dark-brown almost black hair pulled into a high messy bun with a few loose wispy strands, small plain gold hoop earrings, no watch; the same person as in the attached reference image 10-nhi.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a dusty-rose ribbed knit cardigan over a cream camisole. KHOA (recurring character): Vietnamese man, about 27 years old, slim face with a soft jaw, warm light-tan skin, slightly longer black hair swept back loosely, light stubble, no glasses, no watch, no jewelry; the same person as in the attached reference image 5-khoa.png, same face, same hair; OUTFIT FOR THIS REEL ONLY: a light-blue oxford cotton shirt with the sleeves rolled up. They do not speak. Two plain generic modern smartphones, NO logo, NO brand name; screens show the shared photo is a colorful everyday snapshot (a family meal on a table, seen from above, no faces, no text) or a plain soft-colored home screen, no readable text. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s calm wide shot of the two at the table by the window, both phones lying in front of them with lit screens, relaxed, almost still (this part becomes the blurred backdrop for a text card); 2.4-4.8 s medium close shot over the table: Nhi and Khoa each hold a phone screen up and touch the top edges of the phones together; 4.8-6.6 s close-up on Khoa's phone in his hand: the photo appears on his screen, he looks at it with a small smile; 6.6-8.4 s calm wide shot of the two at the table by the window, relaxed (this part becomes the blurred backdrop for a text card); 8.4-10 s they smile at each other, Nhi puts her phone into her bag, Khoa picks up his iced coffee, relaxed. CAMERA: one continuous vertical 9:16 take, medium and close shots, over-the-shoulder, slow gentle handheld drift; faces calm, not talking. LIGHT AND COLOR: soft warm afternoon window light, natural skin tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO lip movement as if talking, NO readable text on screens, cups or walls. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "hai người mỉm cười, Nhi cất máy, Khoa cầm ly cà phê",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt (đính ảnh tham chiếu 10-nhi.png và 5-khoa.png, KHÔNG nói \"same outfit\"), tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "c_quan.mp4",
+    "tu": 8.4,
+    "den": 10.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "s_caidat",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "cg_caidat",
+   "ve": "so-do",
+   "giay": 4.0,
+   "minh_hoa": "màn cài đặt chung vẽ bằng code: ba dòng chữ thường Bluetooth, Wi-Fi, NFC lần lượt bật; chữ bật cả ba"
+  },
+  {
+   "key": "s_noi",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "cg_noi",
+   "ve": "so-do",
+   "giay": 5.0,
+   "minh_hoa": "sơ đồ vẽ bằng code: 0-1,5 giây vòng sóng và chữ Bluetooth tìm máy ở gần; từ 1,3 giây đường sáng Wi-Fi cục bộ nối thẳng hai máy, không qua cột sóng hay bộ phát; từ 2,4 giây nhãn không cần dữ liệu di động"
+  },
+  {
+   "key": "v_and",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: muốn thử, hai máy cần Android 17 trở lên (nền: c_quan.mp4 từ 0.0 giây)",
+   "minh_hoa": "Thẻ chữ: muốn thử, hai máy cần Android 17 trở lên",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_and.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_and.mp4",
+    "tu": 0.0,
+    "den": 3.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_nfc0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: theo NFC Forum, chuẩn NFC loại A và B (nền: c_the.mp4 từ 2.6 giây)",
+   "minh_hoa": "Thẻ chữ: theo NFC Forum, chuẩn NFC loại A và B",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_nfc.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nfc.mp4",
+    "tu": 0.0,
+    "den": 2.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_nfc1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm 106 kilobit mỗi giây (nền: c_the.mp4 từ 2.6 giây)",
+   "minh_hoa": "Thẻ chữ: thêm 106 kilobit mỗi giây",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_nfc.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nfc.mp4",
+    "tu": 2.0,
+    "den": 5.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_5phut0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: tính nhẩm, một ảnh 4 MB đi qua NFC (nền: c_the.mp4 từ 7.6 giây)",
+   "minh_hoa": "Thẻ chữ: tính nhẩm, một ảnh 4 MB đi qua NFC",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_5phut.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_5phut.mp4",
+    "tu": 0.0,
+    "den": 3.2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_5phut1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm khoảng 5 phút (nền: c_the.mp4 từ 7.6 giây)",
+   "minh_hoa": "Thẻ chữ: thêm khoảng 5 phút",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_5phut.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_5phut.mp4",
+    "tu": 3.2,
+    "den": 4.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_chot0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: cú chạm = khỏi tìm, ghép đôi máy (nền: c_quan.mp4 từ 6.6 giây)",
+   "minh_hoa": "Thẻ chữ: cú chạm = khỏi tìm, ghép đôi máy",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_chot.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chot.mp4",
+    "tu": 0.0,
+    "den": 1.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_chot1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm tấm ảnh = Wi-Fi nối thẳng hai máy (nền: c_quan.mp4 từ 6.6 giây)",
+   "minh_hoa": "Thẻ chữ: thêm tấm ảnh = Wi-Fi nối thẳng hai máy",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_chot.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_chot.mp4",
+    "tu": 1.6,
+    "den": 4.0
+   },
+   "trang_thai": "chua_tao"
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_and.mp4",
+   "nen": {
+    "tep": "c_quan.mp4",
+    "nguon": "gemini",
+    "tu": 0.0
+   },
+   "canh": "chu",
+   "cat": [
+    "v_and"
+   ],
+   "cham": 1.25,
+   "tham_so": {
+    "tieu_de": "Muốn thử",
+    "dong": [
+     {
+      "text": "hai máy cần",
+      "co": 58,
+      "hien_cut": 0
+     },
+     {
+      "text": "Android 17",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 88,
+      "hien_cut": 0
+     },
+     {
+      "text": "trở lên",
+      "co": 58,
+      "hien_cut": 0
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_nfc.mp4",
+   "nen": {
+    "tep": "c_the.mp4",
+    "nguon": "gemini",
+    "tu": 2.6
+   },
+   "canh": "chu",
+   "cat": [
+    "v_nfc0",
+    "v_nfc1"
+   ],
+   "tham_so": {
+    "tieu_de": "Theo NFC Forum",
+    "dong": [
+     {
+      "text": "chuẩn NFC loại A và B",
+      "co": 54,
+      "hien_cut": 0
+     },
+     {
+      "text": "106 kilobit",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 88,
+      "hien_cut": 1
+     },
+     {
+      "text": "mỗi giây",
+      "co": 56,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_5phut.mp4",
+   "nen": {
+    "tep": "c_the.mp4",
+    "nguon": "gemini",
+    "tu": 7.6
+   },
+   "canh": "chu",
+   "cat": [
+    "v_5phut0",
+    "v_5phut1"
+   ],
+   "cham": 2.0,
+   "tham_so": {
+    "tieu_de": "Tính nhẩm",
+    "dong": [
+     {
+      "text": "một ảnh 4 MB",
+      "co": 58,
+      "hien_cut": 0
+     },
+     {
+      "text": "đi qua NFC",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 58,
+      "hien_cut": 0
+     },
+     {
+      "text": "khoảng 5 phút",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 88,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_chot.mp4",
+   "nen": {
+    "tep": "c_quan.mp4",
+    "nguon": "gemini",
+    "tu": 6.6
+   },
+   "canh": "chu",
+   "cat": [
+    "v_chot0",
+    "v_chot1"
+   ],
+   "cham": 2.2,
+   "tham_so": {
+    "tieu_de": "Tóm lại",
+    "dong": [
+     {
+      "text": "cú chạm",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 70,
+      "hien_cut": 0
+     },
+     {
+      "text": "= khỏi tìm, ghép đôi máy",
+      "co": 50,
+      "hien_cut": 0
+     },
+     {
+      "text": "tấm ảnh",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 70,
+      "hien_cut": 1
+     },
+     {
+      "text": "= Wi-Fi nối thẳng hai máy",
+      "co": 50,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  }
+ ]
+}

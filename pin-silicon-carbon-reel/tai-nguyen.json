@@ -1,0 +1,591 @@
+{
+ "ghi_chu": "Kế hoạch hình reel pin-silicon-carbon (29/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 4 video Gemini Pro 10 giây (p_may, p_lab, p_bot, p_bb), mỗi video dùng đủ 10 giây (gồm phần làm nền thẻ chữ), 0 credit Flow dự kiến. Khe tu/den là tạm theo thời lượng ước. Không nhân vật Nhi, Khoa (chỉ bàn tay, không câu nào nói về một người dùng cụ thể). Không sản phẩm thật nào trên hình; điện thoại, cục pin, khung máy, đĩa bột, bọt biển đều trơn, không logo, không chữ, không tên hãng (điều kiện duyệt đề tài 7, 8, 10). Tên Honor và Magic V3 chỉ xuất hiện trên thẻ chữ vẽ bằng code (v_honor) trên nền hỗn hợp bột trong đĩa (p_bot), không đặt lên hay cạnh điện thoại AI (điều kiện duyệt đề tài 8, sửa theo doi-chieu-truoc.md vòng 1). Số và chữ (4.200, 372 mAh, 300 đến 400%, 10%, mAh) vẽ bằng code. Hai sơ đồ vẽ bằng code (doc/canh/pin_silicon.py): s_cucam, s_phong. Một ẩn dụ duy nhất: bọt biển. Không nhãn minh họa. Khi đăng bật nhãn Thông tin về AI. Cắt logo ngôi sao Gemini.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): pin silicon-carbon trên điện thoại mới khác pin thường ở đâu (giây 0: tay xoay máy mỏng thấy cạnh bên; cắm sạc; biểu tượng pin đầy)",
+   "hinh": [
+    "a_xoay",
+    "a_sac",
+    "a_pin"
+   ]
+  },
+  {
+   "y": "Câu 2: khác ở cực âm, xưa nay làm bằng than chì (cục pin túi trơn; cận lá đồng phủ lớp đen)",
+   "hinh": [
+    "a_cell",
+    "a_la"
+   ]
+  },
+  {
+   "y": "Câu 3 (bất ngờ, khoảng giây 6-10): vẫn là pin lithium-ion, chỉ thay một phần than chì bằng silicon (lá cực âm đen; sơ đồ hạt đen, một phần mười hạt xám)",
+   "hinh": [
+    "a_la2",
+    "s_cucam"
+   ]
+  },
+  {
+   "y": "Câu 4: trên lý thuyết, mỗi gam silicon nguyên chất 4.200 mAh, gấp hơn mười lần than chì (xúc bột xám; thẻ thanh 4.200 rồi 372 và huy hiệu; đĩa bột than chì đen)",
+   "hinh": [
+    "a_xuc",
+    "v_so0",
+    "v_so1",
+    "a_den"
+   ]
+  },
+  {
+   "y": "Câu 5: silicon như bọt biển, giữ càng nhiều điện càng phồng, thể tích tăng khoảng 300 đến 400% khi nạp (bọt biển thả vào nước, phồng; sơ đồ hạt xám phồng)",
+   "hinh": [
+    "a_bb0",
+    "a_bb1",
+    "s_phong"
+   ]
+  },
+  {
+   "y": "Câu 6: silicon phồng co mãi thì nhanh mất dung lượng, nên hãng chỉ trộn ít; Honor ghi pin thế hệ ba trên Magic V3 tới 10% silicon (bóp bọt biển co, phồng; trộn ít bột xám vào nhiều bột đen; thẻ chữ Honor trên nền hỗn hợp bột)",
+   "hinh": [
+    "a_bb2",
+    "a_tron",
+    "v_honor0",
+    "v_honor1"
+   ]
+  },
+  {
+   "y": "Câu 7 (kết chot): số mAh mới là lượng điện, silicon-carbon cho biết vì sao số lớn mà máy mỏng (thẻ chữ trên nền máy đang sạc; đặt cục pin vào khung máy mỏng)",
+   "hinh": [
+    "v_mah0",
+    "v_mah1",
+    "a_dat"
+   ]
+  },
+  {
+   "y": "Câu 8: Hẹn gặp lại các bạn nhé (máy mỏng nhìn cạnh bên trên bàn)",
+   "hinh": [
+    "a_mong"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "a_xoay",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand turns a very thin plain smartphone to show its slim side, plugs in a charging cable, and the screen shows a large full battery icon. PURPOSE: câu 1 (pin silicon-carbon trên điện thoại mới khác pin thường ở đâu), câu 9 (lời chào kết: máy mỏng nhìn cạnh bên), nền thẻ chữ câu 8 (số mAh là lượng điện). SCENE: a clean light-grey stone table top beside a window in a modern Vietnamese apartment in the late afternoon, a plain white charging cable on the table. SUBJECT AND ACTION: only a person's hand and wrist (no face), sleeve of a plain off-white knit sweater; the phone is a plain generic modern smartphone, very thin, with straight flat metal edges, NO logo and NO brand name anywhere on it. The screen when lit shows ONLY a large simple battery icon (a rounded rectangle outline with a green fill bar) on a deep-blue background, NO digits, NO percentage, NO letters, NO app interface. SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s extreme close-up: the hand slowly rotates the phone from front view to edge view so the very slim side edge faces the camera, screen lit; 1.8-3.6 s the other hand plugs the white cable into the bottom port; the screen stays lit with the large battery icon and a small charging bolt appears beside it; 3.6-5.4 s close-up on the screen: the green bar inside the battery icon fills smoothly to full; 5.4-7.8 s the phone is laid flat on the table edge-on toward the camera, the camera slides low along the table to show how thin the body is; 7.8-10 s calm slow push-in on the phone lying on the table, lit screen with the battery icon, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft warm window daylight from the left, neutral clean tones, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. No readable digits or percentages on the screen (numbers are added in the edit). Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay xoay điện thoại trơn rất mỏng cho thấy cạnh bên (giây 0)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_may.mp4",
+    "tu": 0.0,
+    "den": 1.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_sac",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand turns a very thin plain smartphone to show its slim side, plugs in a charging cable, and the screen shows a large full battery icon. PURPOSE: câu 1 (pin silicon-carbon trên điện thoại mới khác pin thường ở đâu), câu 9 (lời chào kết: máy mỏng nhìn cạnh bên), nền thẻ chữ câu 8 (số mAh là lượng điện). SCENE: a clean light-grey stone table top beside a window in a modern Vietnamese apartment in the late afternoon, a plain white charging cable on the table. SUBJECT AND ACTION: only a person's hand and wrist (no face), sleeve of a plain off-white knit sweater; the phone is a plain generic modern smartphone, very thin, with straight flat metal edges, NO logo and NO brand name anywhere on it. The screen when lit shows ONLY a large simple battery icon (a rounded rectangle outline with a green fill bar) on a deep-blue background, NO digits, NO percentage, NO letters, NO app interface. SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s extreme close-up: the hand slowly rotates the phone from front view to edge view so the very slim side edge faces the camera, screen lit; 1.8-3.6 s the other hand plugs the white cable into the bottom port; the screen stays lit with the large battery icon and a small charging bolt appears beside it; 3.6-5.4 s close-up on the screen: the green bar inside the battery icon fills smoothly to full; 5.4-7.8 s the phone is laid flat on the table edge-on toward the camera, the camera slides low along the table to show how thin the body is; 7.8-10 s calm slow push-in on the phone lying on the table, lit screen with the battery icon, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft warm window daylight from the left, neutral clean tones, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. No readable digits or percentages on the screen (numbers are added in the edit). Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cắm dây sạc, màn hình vẫn sáng biểu tượng pin lớn, hiện dấu tia sạc",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_may.mp4",
+    "tu": 1.8,
+    "den": 3.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_pin",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand turns a very thin plain smartphone to show its slim side, plugs in a charging cable, and the screen shows a large full battery icon. PURPOSE: câu 1 (pin silicon-carbon trên điện thoại mới khác pin thường ở đâu), câu 9 (lời chào kết: máy mỏng nhìn cạnh bên), nền thẻ chữ câu 8 (số mAh là lượng điện). SCENE: a clean light-grey stone table top beside a window in a modern Vietnamese apartment in the late afternoon, a plain white charging cable on the table. SUBJECT AND ACTION: only a person's hand and wrist (no face), sleeve of a plain off-white knit sweater; the phone is a plain generic modern smartphone, very thin, with straight flat metal edges, NO logo and NO brand name anywhere on it. The screen when lit shows ONLY a large simple battery icon (a rounded rectangle outline with a green fill bar) on a deep-blue background, NO digits, NO percentage, NO letters, NO app interface. SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s extreme close-up: the hand slowly rotates the phone from front view to edge view so the very slim side edge faces the camera, screen lit; 1.8-3.6 s the other hand plugs the white cable into the bottom port; the screen stays lit with the large battery icon and a small charging bolt appears beside it; 3.6-5.4 s close-up on the screen: the green bar inside the battery icon fills smoothly to full; 5.4-7.8 s the phone is laid flat on the table edge-on toward the camera, the camera slides low along the table to show how thin the body is; 7.8-10 s calm slow push-in on the phone lying on the table, lit screen with the battery icon, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft warm window daylight from the left, neutral clean tones, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. No readable digits or percentages on the screen (numbers are added in the edit). Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận biểu tượng pin đầy dần",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_may.mp4",
+    "tu": 3.6,
+    "den": 5.4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_mong",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand turns a very thin plain smartphone to show its slim side, plugs in a charging cable, and the screen shows a large full battery icon. PURPOSE: câu 1 (pin silicon-carbon trên điện thoại mới khác pin thường ở đâu), câu 9 (lời chào kết: máy mỏng nhìn cạnh bên), nền thẻ chữ câu 8 (số mAh là lượng điện). SCENE: a clean light-grey stone table top beside a window in a modern Vietnamese apartment in the late afternoon, a plain white charging cable on the table. SUBJECT AND ACTION: only a person's hand and wrist (no face), sleeve of a plain off-white knit sweater; the phone is a plain generic modern smartphone, very thin, with straight flat metal edges, NO logo and NO brand name anywhere on it. The screen when lit shows ONLY a large simple battery icon (a rounded rectangle outline with a green fill bar) on a deep-blue background, NO digits, NO percentage, NO letters, NO app interface. SEGMENTS (one continuous take, no cut, no fade): 0-1.8 s extreme close-up: the hand slowly rotates the phone from front view to edge view so the very slim side edge faces the camera, screen lit; 1.8-3.6 s the other hand plugs the white cable into the bottom port; the screen stays lit with the large battery icon and a small charging bolt appears beside it; 3.6-5.4 s close-up on the screen: the green bar inside the battery icon fills smoothly to full; 5.4-7.8 s the phone is laid flat on the table edge-on toward the camera, the camera slides low along the table to show how thin the body is; 7.8-10 s calm slow push-in on the phone lying on the table, lit screen with the battery icon, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft warm window daylight from the left, neutral clean tones, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. No readable digits or percentages on the screen (numbers are added in the edit). Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "máy nằm nghiêng trên bàn, máy quay lướt thấp cho thấy thân máy rất mỏng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_may.mp4",
+    "tu": 5.4,
+    "den": 7.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_cell",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Gloved hands in a battery laboratory lift a plain silver pouch battery cell, show a black-coated copper electrode sheet, and place the cell into an open phone frame. PURPOSE: câu 2 (cực âm xưa nay làm bằng than chì), câu 3 (vẫn là pin lithium-ion, chỉ thay một phần than chì), câu 8 (vì sao số mAh lớn mà máy vẫn mỏng: đặt cục pin vào khung máy mỏng). SCENE: a clean modern battery research laboratory, white bench, a dry-room look, a glass cabinet and soft background equipment out of focus, NO signs or labels readable. SUBJECT AND ACTION: only gloved hands of a technician (light-blue nitrile gloves, white lab coat sleeve, no face). The battery cell is a plain silver pouch with NO label, NO printed text, NO logo, NO brand name. An electrode sheet: a thin copper-colored metal foil coated on one side with a smooth matte black layer (graphite coating), no text. An open phone frame: a plain empty smartphone chassis with no back cover, NO logo, NO brand name, NO printed text inside. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: gloved hands lift the plain silver pouch cell from the bench and turn it slowly toward camera; 2.4-5.0 s macro: a gloved hand peels back a strip of the copper foil so the matte black coating fills the frame; 5.0-7.4 s the gloved hands raise the black-coated copper sheet to the light, the black layer glinting softly; 7.4-10 s close-up: the gloved hands lower the plain pouch cell neatly into the open empty phone chassis, it fits flat and thin. CAMERA: one continuous vertical 9:16 take, close-up, macro and medium, slow dolly and gentle handheld drift. LIGHT AND COLOR: bright clean cool-white laboratory light, soft shadows, slight blue tint. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO label, NO sticker, NO printed text or numbers on the battery, foil or chassis. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay đeo găng nâng cục pin túi bạc trơn không nhãn",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_lab.mp4",
+    "tu": 0.0,
+    "den": 2.4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_la",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Gloved hands in a battery laboratory lift a plain silver pouch battery cell, show a black-coated copper electrode sheet, and place the cell into an open phone frame. PURPOSE: câu 2 (cực âm xưa nay làm bằng than chì), câu 3 (vẫn là pin lithium-ion, chỉ thay một phần than chì), câu 8 (vì sao số mAh lớn mà máy vẫn mỏng: đặt cục pin vào khung máy mỏng). SCENE: a clean modern battery research laboratory, white bench, a dry-room look, a glass cabinet and soft background equipment out of focus, NO signs or labels readable. SUBJECT AND ACTION: only gloved hands of a technician (light-blue nitrile gloves, white lab coat sleeve, no face). The battery cell is a plain silver pouch with NO label, NO printed text, NO logo, NO brand name. An electrode sheet: a thin copper-colored metal foil coated on one side with a smooth matte black layer (graphite coating), no text. An open phone frame: a plain empty smartphone chassis with no back cover, NO logo, NO brand name, NO printed text inside. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: gloved hands lift the plain silver pouch cell from the bench and turn it slowly toward camera; 2.4-5.0 s macro: a gloved hand peels back a strip of the copper foil so the matte black coating fills the frame; 5.0-7.4 s the gloved hands raise the black-coated copper sheet to the light, the black layer glinting softly; 7.4-10 s close-up: the gloved hands lower the plain pouch cell neatly into the open empty phone chassis, it fits flat and thin. CAMERA: one continuous vertical 9:16 take, close-up, macro and medium, slow dolly and gentle handheld drift. LIGHT AND COLOR: bright clean cool-white laboratory light, soft shadows, slight blue tint. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO label, NO sticker, NO printed text or numbers on the battery, foil or chassis. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận lá đồng phủ lớp đen (cực âm than chì)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_lab.mp4",
+    "tu": 2.4,
+    "den": 5.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_la2",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Gloved hands in a battery laboratory lift a plain silver pouch battery cell, show a black-coated copper electrode sheet, and place the cell into an open phone frame. PURPOSE: câu 2 (cực âm xưa nay làm bằng than chì), câu 3 (vẫn là pin lithium-ion, chỉ thay một phần than chì), câu 8 (vì sao số mAh lớn mà máy vẫn mỏng: đặt cục pin vào khung máy mỏng). SCENE: a clean modern battery research laboratory, white bench, a dry-room look, a glass cabinet and soft background equipment out of focus, NO signs or labels readable. SUBJECT AND ACTION: only gloved hands of a technician (light-blue nitrile gloves, white lab coat sleeve, no face). The battery cell is a plain silver pouch with NO label, NO printed text, NO logo, NO brand name. An electrode sheet: a thin copper-colored metal foil coated on one side with a smooth matte black layer (graphite coating), no text. An open phone frame: a plain empty smartphone chassis with no back cover, NO logo, NO brand name, NO printed text inside. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: gloved hands lift the plain silver pouch cell from the bench and turn it slowly toward camera; 2.4-5.0 s macro: a gloved hand peels back a strip of the copper foil so the matte black coating fills the frame; 5.0-7.4 s the gloved hands raise the black-coated copper sheet to the light, the black layer glinting softly; 7.4-10 s close-up: the gloved hands lower the plain pouch cell neatly into the open empty phone chassis, it fits flat and thin. CAMERA: one continuous vertical 9:16 take, close-up, macro and medium, slow dolly and gentle handheld drift. LIGHT AND COLOR: bright clean cool-white laboratory light, soft shadows, slight blue tint. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO label, NO sticker, NO printed text or numbers on the battery, foil or chassis. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "lá cực âm đen được nâng lên trước ánh sáng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_lab.mp4",
+    "tu": 5.0,
+    "den": 7.4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_dat",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: Gloved hands in a battery laboratory lift a plain silver pouch battery cell, show a black-coated copper electrode sheet, and place the cell into an open phone frame. PURPOSE: câu 2 (cực âm xưa nay làm bằng than chì), câu 3 (vẫn là pin lithium-ion, chỉ thay một phần than chì), câu 8 (vì sao số mAh lớn mà máy vẫn mỏng: đặt cục pin vào khung máy mỏng). SCENE: a clean modern battery research laboratory, white bench, a dry-room look, a glass cabinet and soft background equipment out of focus, NO signs or labels readable. SUBJECT AND ACTION: only gloved hands of a technician (light-blue nitrile gloves, white lab coat sleeve, no face). The battery cell is a plain silver pouch with NO label, NO printed text, NO logo, NO brand name. An electrode sheet: a thin copper-colored metal foil coated on one side with a smooth matte black layer (graphite coating), no text. An open phone frame: a plain empty smartphone chassis with no back cover, NO logo, NO brand name, NO printed text inside. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: gloved hands lift the plain silver pouch cell from the bench and turn it slowly toward camera; 2.4-5.0 s macro: a gloved hand peels back a strip of the copper foil so the matte black coating fills the frame; 5.0-7.4 s the gloved hands raise the black-coated copper sheet to the light, the black layer glinting softly; 7.4-10 s close-up: the gloved hands lower the plain pouch cell neatly into the open empty phone chassis, it fits flat and thin. CAMERA: one continuous vertical 9:16 take, close-up, macro and medium, slow dolly and gentle handheld drift. LIGHT AND COLOR: bright clean cool-white laboratory light, soft shadows, slight blue tint. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO label, NO sticker, NO printed text or numbers on the battery, foil or chassis. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay đặt cục pin túi trơn vào khung máy mở, vừa khít, mỏng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_lab.mp4",
+    "tu": 7.4,
+    "den": 10.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_xuc",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a laboratory, a spatula scoops grey silicon powder and mixes a small amount of it into a large pile of black graphite powder. PURPOSE: câu 4 (một gam silicon giữ nhiều điện hơn than chì), câu 6 (hãng chỉ trộn ít silicon; nền thẻ chữ Honor 10% silicon). SCENE: a white laboratory bench, two shallow clear glass dishes side by side: the left one with a large heap of fine matte black powder (graphite), the right one with a small heap of fine light-grey powder (silicon). SUBJECT AND ACTION: only gloved hands (light-blue nitrile gloves) holding a small stainless steel spatula. NO labels on the dishes, NO text anywhere. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: the spatula scoops a small amount of the light-grey powder from the right dish and lifts it toward the camera; 2.4-4.2 s slow push-in on the left dish: the large heap of matte black graphite powder, the spatula tip touching it; 4.2-6.8 s the spatula tips the small spoon of grey powder onto the large black heap and folds it in gently: mostly black with a little grey; 6.8-10 s calm macro of the mixed powder resting in the dish, mostly black grains with a few grey specks, almost still with a very slow drift (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, macro and top-down, slow smooth movement. LIGHT AND COLOR: bright clean laboratory light, neutral white, high detail on the powder texture. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO labels or text on the dishes. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "thìa xúc bột silicon xám",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_bot.mp4",
+    "tu": 0.0,
+    "den": 2.4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_den",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a laboratory, a spatula scoops grey silicon powder and mixes a small amount of it into a large pile of black graphite powder. PURPOSE: câu 4 (một gam silicon giữ nhiều điện hơn than chì), câu 6 (hãng chỉ trộn ít silicon; nền thẻ chữ Honor 10% silicon). SCENE: a white laboratory bench, two shallow clear glass dishes side by side: the left one with a large heap of fine matte black powder (graphite), the right one with a small heap of fine light-grey powder (silicon). SUBJECT AND ACTION: only gloved hands (light-blue nitrile gloves) holding a small stainless steel spatula. NO labels on the dishes, NO text anywhere. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: the spatula scoops a small amount of the light-grey powder from the right dish and lifts it toward the camera; 2.4-4.2 s slow push-in on the left dish: the large heap of matte black graphite powder, the spatula tip touching it; 4.2-6.8 s the spatula tips the small spoon of grey powder onto the large black heap and folds it in gently: mostly black with a little grey; 6.8-10 s calm macro of the mixed powder resting in the dish, mostly black grains with a few grey specks, almost still with a very slow drift (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, macro and top-down, slow smooth movement. LIGHT AND COLOR: bright clean laboratory light, neutral white, high detail on the powder texture. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO labels or text on the dishes. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "đĩa bột than chì đen",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_bot.mp4",
+    "tu": 2.4,
+    "den": 4.2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_tron",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a laboratory, a spatula scoops grey silicon powder and mixes a small amount of it into a large pile of black graphite powder. PURPOSE: câu 4 (một gam silicon giữ nhiều điện hơn than chì), câu 6 (hãng chỉ trộn ít silicon; nền thẻ chữ Honor 10% silicon). SCENE: a white laboratory bench, two shallow clear glass dishes side by side: the left one with a large heap of fine matte black powder (graphite), the right one with a small heap of fine light-grey powder (silicon). SUBJECT AND ACTION: only gloved hands (light-blue nitrile gloves) holding a small stainless steel spatula. NO labels on the dishes, NO text anywhere. SEGMENTS (one continuous take, no cut, no fade): 0-2.4 s close-up: the spatula scoops a small amount of the light-grey powder from the right dish and lifts it toward the camera; 2.4-4.2 s slow push-in on the left dish: the large heap of matte black graphite powder, the spatula tip touching it; 4.2-6.8 s the spatula tips the small spoon of grey powder onto the large black heap and folds it in gently: mostly black with a little grey; 6.8-10 s calm macro of the mixed powder resting in the dish, mostly black grains with a few grey specks, almost still with a very slow drift (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, macro and top-down, slow smooth movement. LIGHT AND COLOR: bright clean laboratory light, neutral white, high detail on the powder texture. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. NO labels or text on the dishes. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "trộn một thìa nhỏ bột xám vào đống bột đen lớn",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_bot.mp4",
+    "tu": 4.2,
+    "den": 6.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_bb0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A dry compressed sponge is dropped into a glass of water, swells quickly, is squeezed so it shrinks, and swells again. PURPOSE: câu 5 (silicon giống miếng bọt biển: hút càng nhiều càng phồng), câu 6 (phồng rồi co mãi), câu 4 (nền thẻ số 4.200 và 372). SCENE: a clear glass bowl of clean water on a white table, plain light background, soft daylight. SUBJECT AND ACTION: a flat dry compressed beige cellulose sponge (no print, no brand) and a person's hand (no face). SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s close-up: the hand drops the flat dry compressed sponge into the water; 2.6-5.0 s the sponge soaks up water and swells up fast to several times its size; 5.0-7.6 s the hand lifts and squeezes the swollen sponge, it shrinks as water streams out, then it is released and swells again; 7.6-10 s calm close-up of the swollen sponge floating gently in the bowl, slow ripples (this part becomes the blurred backdrop for a number card). CAMERA: one continuous vertical 9:16 take, close-up, slow push-in. LIGHT AND COLOR: soft bright daylight, clean white and beige tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. WATER: real water physics, real droplets and ripples, believable refraction. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "thả miếng bọt biển khô nén vào nước",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_bb.mp4",
+    "tu": 0.0,
+    "den": 2.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_bb1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A dry compressed sponge is dropped into a glass of water, swells quickly, is squeezed so it shrinks, and swells again. PURPOSE: câu 5 (silicon giống miếng bọt biển: hút càng nhiều càng phồng), câu 6 (phồng rồi co mãi), câu 4 (nền thẻ số 4.200 và 372). SCENE: a clear glass bowl of clean water on a white table, plain light background, soft daylight. SUBJECT AND ACTION: a flat dry compressed beige cellulose sponge (no print, no brand) and a person's hand (no face). SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s close-up: the hand drops the flat dry compressed sponge into the water; 2.6-5.0 s the sponge soaks up water and swells up fast to several times its size; 5.0-7.6 s the hand lifts and squeezes the swollen sponge, it shrinks as water streams out, then it is released and swells again; 7.6-10 s calm close-up of the swollen sponge floating gently in the bowl, slow ripples (this part becomes the blurred backdrop for a number card). CAMERA: one continuous vertical 9:16 take, close-up, slow push-in. LIGHT AND COLOR: soft bright daylight, clean white and beige tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. WATER: real water physics, real droplets and ripples, believable refraction. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "bọt biển hút nước, phồng to nhanh",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_bb.mp4",
+    "tu": 2.6,
+    "den": 5.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_bb2",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (29/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thời điểm, đồ vật trơn không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi chủ bấm tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A dry compressed sponge is dropped into a glass of water, swells quickly, is squeezed so it shrinks, and swells again. PURPOSE: câu 5 (silicon giống miếng bọt biển: hút càng nhiều càng phồng), câu 6 (phồng rồi co mãi), câu 4 (nền thẻ số 4.200 và 372). SCENE: a clear glass bowl of clean water on a white table, plain light background, soft daylight. SUBJECT AND ACTION: a flat dry compressed beige cellulose sponge (no print, no brand) and a person's hand (no face). SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s close-up: the hand drops the flat dry compressed sponge into the water; 2.6-5.0 s the sponge soaks up water and swells up fast to several times its size; 5.0-7.6 s the hand lifts and squeezes the swollen sponge, it shrinks as water streams out, then it is released and swells again; 7.6-10 s calm close-up of the swollen sponge floating gently in the bowl, slow ripples (this part becomes the blurred backdrop for a number card). CAMERA: one continuous vertical 9:16 take, close-up, slow push-in. LIGHT AND COLOR: soft bright daylight, clean white and beige tones. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions), with NO logo, NO brand name, NO brand mark anywhere on the front, back or sides, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. WATER: real water physics, real droplets and ripples, believable refraction. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "bóp bọt biển co lại, thả ra lại phồng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "p_bb.mp4",
+    "tu": 5.0,
+    "den": 7.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "s_cucam",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "si_cucam",
+   "ve": "so-do",
+   "giay": 3.6,
+   "minh_hoa": "sơ đồ mặt cắt cực âm: nhiều hạt đen than chì, khoảng một phần mười hạt xám silicon, lá đồng ở đáy"
+  },
+  {
+   "key": "s_phong",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "si_phong",
+   "ve": "so-do",
+   "giay": 3.6,
+   "minh_hoa": "sơ đồ khi nạp điện: hạt xám silicon phồng to, hạt đen giữ nguyên; chữ thể tích tăng khoảng 300 đến 400%"
+  },
+  {
+   "key": "v_so0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ thanh: trên lý thuyết, mỗi gam silicon nguyên chất 4.200 mAh (nền: p_bb.mp4 từ 7.6 giây)",
+   "minh_hoa": "Thẻ thanh: trên lý thuyết, mỗi gam silicon nguyên chất 4.200 mAh",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_so.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_so.mp4",
+    "tu": 0.0,
+    "den": 1.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_so1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ thanh: thêm than chì 372 mAh, huy hiệu hơn 10 lần (nền: p_bb.mp4 từ 7.6 giây)",
+   "minh_hoa": "Thẻ thanh: thêm than chì 372 mAh, huy hiệu hơn 10 lần",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_so.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_so.mp4",
+    "tu": 1.8,
+    "den": 3.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_honor0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Honor ghi, pin thế hệ ba, máy gập Magic V3 (nền: p_bot.mp4 từ 6.8 giây)",
+   "minh_hoa": "Thẻ chữ: Honor ghi, pin thế hệ ba, máy gập Magic V3",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_honor.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_honor.mp4",
+    "tu": 0.0,
+    "den": 3.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_honor1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng tới 10% silicon ở cực âm (nền: p_bot.mp4 từ 6.8 giây)",
+   "minh_hoa": "Thẻ chữ: thêm dòng tới 10% silicon ở cực âm",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_honor.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_honor.mp4",
+    "tu": 3.8,
+    "den": 6.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_mah0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: số mAh = lượng điện (nền: p_may.mp4 từ 7.8 giây)",
+   "minh_hoa": "Thẻ chữ: số mAh = lượng điện",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_mah.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_mah.mp4",
+    "tu": 0.0,
+    "den": 3.2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_mah1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm silicon-carbon = vì sao số lớn mà máy vẫn mỏng (nền: p_may.mp4 từ 7.8 giây)",
+   "minh_hoa": "Thẻ chữ: thêm silicon-carbon = vì sao số lớn mà máy vẫn mỏng",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_mah.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_mah.mp4",
+    "tu": 3.2,
+    "den": 5.0
+   },
+   "trang_thai": "chua_tao"
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_so.mp4",
+   "nen": {
+    "tep": "p_bb.mp4",
+    "nguon": "gemini",
+    "tu": 7.6
+   },
+   "canh": "thanh",
+   "cat": [
+    "v_so0",
+    "v_so1"
+   ],
+   "cham": 1.5,
+   "tham_so": {
+    "tieu_de": "Trên lý thuyết, mỗi gam",
+    "dong": [
+     {
+      "nhan": "silicon nguyên chất",
+      "gia_tri": "4.200 mAh",
+      "frac": 1.0,
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "hien_cut": 0
+     },
+     {
+      "nhan": "than chì",
+      "gia_tri": "372 mAh",
+      "frac": 0.089,
+      "mau": [
+       148,
+       163,
+       184
+      ],
+      "hien_cut": 1
+     }
+    ],
+    "huy_hieu": "hơn 10 lần",
+    "huy_hieu_cut": 1
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_honor.mp4",
+   "nen": {
+    "tep": "p_bot.mp4",
+    "nguon": "gemini",
+    "tu": 6.8
+   },
+   "canh": "chu",
+   "cat": [
+    "v_honor0",
+    "v_honor1"
+   ],
+   "cham": 1.9,
+   "tham_so": {
+    "tieu_de": "Honor ghi",
+    "dong": [
+     {
+      "text": "pin thế hệ ba",
+      "co": 54,
+      "hien_cut": 0
+     },
+     {
+      "text": "máy gập Magic V3",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 54,
+      "hien_cut": 0
+     },
+     {
+      "text": "tới 10% silicon",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 80,
+      "hien_cut": 1
+     },
+     {
+      "text": "ở cực âm",
+      "co": 54,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_mah.mp4",
+   "nen": {
+    "tep": "p_may.mp4",
+    "nguon": "gemini",
+    "tu": 7.8
+   },
+   "canh": "chu",
+   "cat": [
+    "v_mah0",
+    "v_mah1"
+   ],
+   "cham": 2.3,
+   "tham_so": {
+    "tieu_de": "Khi xem máy",
+    "dong": [
+     {
+      "text": "số mAh",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 74,
+      "hien_cut": 0
+     },
+     {
+      "text": "= lượng điện",
+      "co": 56,
+      "hien_cut": 0
+     },
+     {
+      "text": "silicon-carbon",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 66,
+      "hien_cut": 1
+     },
+     {
+      "text": "= số lớn mà máy vẫn mỏng",
+      "co": 50,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  }
+ ]
+}

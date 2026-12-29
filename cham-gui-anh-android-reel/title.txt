@@ -1,0 +1,7 @@
+Chạm hai điện thoại Android để gửi ảnh, tấm ảnh không đi qua cú chạm mà qua Wi-Fi #CongNghe #Android
+
+Cú chạm dùng NFC, vốn quá chậm để chở một tấm ảnh. Theo Google, Bluetooth tìm máy ở gần, ảnh chuyển thẳng qua Wi-Fi cục bộ, không cần chung mạng, không cần dữ liệu di động.
+
+Cần hai máy chạy Android 17 trở lên.
+
+#DienThoai
