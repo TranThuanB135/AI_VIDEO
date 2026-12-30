@@ -1,6 +1,6 @@
 # Bảng kế hoạch hình theo câu (máy ghi, airpods-pro-3-day-bo-nho-reel)
 
-Mã kế hoạch: 4e34f7cf84
+Mã kế hoạch: 0b82de2d8c
 
 Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG thứ câu đọc nói không; nhân vật chỉ khi câu nói về người dùng; điện thoại/máy tính đang dùng phải có nội dung màn hình hợp câu (chèn khi dựng); mỗi clip AI phải được dùng hết 10 giây (xem cuối bảng). Kết quả ghi vào doi-chieu-truoc.md.
 

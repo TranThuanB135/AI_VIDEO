@@ -17,6 +17,6 @@ Sửa vòng 1 (`duyet.md`): câu 7 thêm chủ thể "ứng dụng", nói "tin n
 | 7 | Kết (chot) | Ứng dụng phải đổi khóa ngay, vì tin nhắn bị chép hôm nay có thể bị mở mai sau. | chậm, chắc; nhấn "đổi khóa ngay" và "mai sau" |
 | 8 | Chào kết | Hẹn gặp lại các bạn nhé. | ấm, nhẹ; ngắt 0,3 giây trước câu |
 
-Đọc chữ: "WhatsApp", "Meta" là tên riêng tiếng Anh; `doc/phat_am.json` chưa có hai từ này (người viết không sửa tệp dùng chung, đã ghi đề xuất "WhatsApp" = "oát xáp", "Meta" = "mê ta" vào báo cáo). Nghe ở lần thu đầu. Lời đọc không có chữ số, không có năm.
+Đọc chữ: "WhatsApp", "Meta" là tên riêng tiếng Anh; `doc/phat_am.json` đã có hai từ này ("WhatsApp" = "oát xáp", "Meta" = "mê ta", thêm 30/12/2026, chưa nghe thử). Nghe ở lần thu đầu. Lời đọc không có chữ số, không có năm.
 Nhân vật: không có (chỉ bàn tay); giọng đọc 11max là giọng duy nhất.
 Chưa duyệt: người viết không tự duyệt.

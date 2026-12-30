@@ -1,15 +1,15 @@
 # Bảng kế hoạch hình theo câu (máy ghi, whatsapp-hau-luong-tu-reel)
 
-Mã kế hoạch: 813465bcdd
+Mã kế hoạch: 3429ad0f83
 
 Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG thứ câu đọc nói không; nhân vật chỉ khi câu nói về người dùng; điện thoại/máy tính đang dùng phải có nội dung màn hình hợp câu (chèn khi dựng); mỗi clip AI phải được dùng hết 10 giây (xem cuối bảng). Kết quả ghi vào doi-chieu-truoc.md.
 
 | Câu (lời đọc) | Hình | Cảnh dự định | Nhân vật | Màn hình / chữ trên hình |
 |---|---|---|---|---|
-| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | a_go | cận từ trên, khung lấy nửa trên màn hình sáng và hai ngón cái: ngón cái gõ ở mép | không | nội dung màn hình: xem prompt |
-| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | s_khoa | màn chat chung vẽ bằng code (không chép WhatsApp: nền xám nhạt trơn, bong bóng t | không | không có thiết bị đang dùng |
-| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | a_gui | góc thấp bên cạnh ngang mặt bàn (khác hẳn góc cận từ trên của a_go): ngón cái bấ | không | nội dung màn hình: xem prompt |
-| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | cm_tulanh | hình tủ lạnh pha loãng có bộ xử lý lượng tử (dây ruy băng, khung tầng mạ vàng),  | không | không có thiết bị đang dùng |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: h | a_go | cận từ trên: hai ngón cái thấy rõ ở giữa khung ngay dưới bong bóng, đang gõ; bàn | không | nội dung màn hình: xem prompt |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: h | s_khoa | màn chat chung vẽ bằng code (không chép WhatsApp: nền xám nhạt trơn, bong bóng t | không | không có thiết bị đang dùng |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: h | a_gui | góc thấp bên cạnh ngang mặt bàn (khác hẳn góc cận từ trên của a_go): ngón cái bấ | không | nội dung màn hình: xem prompt |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: h | cm_tulanh | hình tủ lạnh pha loãng có bộ xử lý lượng tử (dây ruy băng, khung tầng mạ vàng),  | không | không có thiết bị đang dùng |
 | Câu 2: tin nhắn mã hóa giống lá thư khóa kín (cận: đưa thư vào hộp thép; cận mặt trước: bấ | b_thu | cận: tay đưa lá thư giấy kem gấp sẵn vào hộp thép nhỏ trơn đang mở (khe ước 1,2  | không | nội dung màn hình: xem prompt |
 | Câu 2: tin nhắn mã hóa giống lá thư khóa kín (cận: đưa thư vào hộp thép; cận mặt trước: bấ | b_khoa | cận thẳng mặt trước hộp: đóng nắp, bấm ổ khóa đồng qua móc thứ nhất, tay buông r | không | nội dung màn hình: xem prompt |
 | Câu 3 (bất ngờ, bắt đầu khoảng giây 8,5): theo Meta, công ty của WhatsApp, thư khóa kín vẫ | a_ban | đẩy máy chậm từ trên xuống điện thoại nằm trên bàn cạnh laptop, màn hình sáng bo | không | nội dung màn hình: xem prompt |

@@ -15,7 +15,7 @@ Không nhân vật (chỉ bàn tay).
 from docfilm import conf, shot, outro
 
 conf(kind='short',
-     title='WhatsApp gắn thêm khóa chống máy tính lượng tử cho tin nhắn riêng giữa hai người',
+     title='WhatsApp bắt đầu gắn thêm khóa chống máy tính lượng tử cho tin nhắn riêng giữa hai người',
      slug='whatsapp-hau-luong-tu',
      era=(2026, 2026),
      marks=[],
@@ -34,7 +34,7 @@ conf(kind='short',
      hook_q='Tin nhắn đã mã hóa rồi, sao còn phải mã hóa chống máy tính lượng tử?',
      ket='chot',
      mo_dau='dang-xay-ra',
-     mo_dau_canh='giây 0: clip AI hai ngón cái đang gõ tin trên điện thoại trơn, khung lấy nửa trên màn hình sáng nền xám nhạt (không thấy bàn phím), '
+     mo_dau_canh='giây 0: clip AI cận từ trên, hai ngón cái thấy rõ ở giữa khung ngay dưới bong bóng, đang gõ tin trên điện thoại trơn, màn hình sáng nền xám nhạt (bàn phím nhòe hẳn bên dưới, không thấy phím, không chữ), '
                  'bong bóng trắng và xám trung tính; giây 1,5: màn chat chung vẽ bằng code, ổ khóa vẽ bằng code bật lên trên bong bóng; '
                  'giây 3: góc thấp bên cạnh, ngón cái bấm gửi, bong bóng mới trượt lên; chữ to "Đã [[mã hóa]] rồi?" do engine đè từ khung 0 suốt 3 giây đầu.',
      payoff_2s='giây 0-2: chính tin nhắn đang gõ trên điện thoại là thứ câu 1 hỏi, ổ khóa hiện ngay trên bong bóng ở giây 1,8; câu 3 trả lời: '

@@ -28,13 +28,15 @@ In prompt: `python tai_nguyen.py ../whatsapp-hau-luong-tu-reel --gemini` (mỗi 
 
 | Tệp cần tạo (10 giây, dọc 9:16) | Nội dung | Đặt vào |
 |---|---|---|
-| g_dien_thoai.mp4 | 0 đến 1,8 tay gõ tin (khung nửa trên màn hình, không thấy bàn phím); 1,8 đến 3,9 góc thấp bên cạnh bấm gửi; 3,9 đến 5,7 góc qua vai cuộc chat hai người; 5,7 đến 7,8 điện thoại đặt cạnh laptop mở cửa sổ chat trơn; 7,8 đến 10 máy nằm trên bàn (câu 3) | `whatsapp-hau-luong-tu-reel/assets/gemini/g_dien_thoai.mp4` |
+| g_dien_thoai.mp4 | 0 đến 1,8 tay gõ tin (hai ngón cái thấy rõ ở giữa khung ngay dưới bong bóng, bàn phím nhòe hẳn bên dưới); 1,8 đến 3,9 góc thấp bên cạnh bấm gửi; 3,9 đến 5,7 góc qua vai cuộc chat hai người; 5,7 đến 7,8 điện thoại đặt cạnh laptop mở cửa sổ chat trơn; 7,8 đến 10 máy nằm trên bàn (câu 3) | `whatsapp-hau-luong-tu-reel/assets/gemini/g_dien_thoai.mp4` |
 | g_hop.mp4 | 0 đến 1,2 cận đưa thư vào hộp; 1,2 đến 3,3 cận mặt trước bấm ổ khóa đồng; 3,3 đến 6,8 cảnh trung góc bên gắn và bấm ổ khóa thứ hai; 6,8 đến 10 từ trên xuống hộp nằm yên | `whatsapp-hau-luong-tu-reel/assets/gemini/g_hop.mp4` |
 | g_kho.mp4 | 0 đến 2,4 cảnh trung đặt hộp khóa lên kệ; 2,4 đến 4,5 góc thấp cả kệ cao, vệt nắng trượt, bụi bay, không cận ổ khóa; 4,5 đến 10 toàn kệ gần đứng yên (nền thẻ kết v_chot) | `whatsapp-hau-luong-tu-reel/assets/gemini/g_kho.mp4` |
 | g_may_tinh.mp4 | 0 đến 1,5 máy tính bàn thường ban ngày, màn hình ổ khóa và thanh tiến độ gần trống; 1,5 đến 2,4 cận thanh nhích chậm; 2,4 đến 4,4 chạng vạng nhìn từ bên cửa sổ; 4,4 đến 10 màn hình sáng yên (nền thẻ v_giai, v_muon) | `whatsapp-hau-luong-tu-reel/assets/gemini/g_may_tinh.mp4` |
 
+Cả 4 prompt có câu FRAMING: tay, ngón cái, màn hình và mọi vật quan trọng nằm trong 80% trên của khung, xa hai mép bên (15% đáy và hai mép bị cắt khi bỏ logo ngôi sao).
+
 Sau khi tải: xem từng giây so với SEGMENTS trong prompt, kiểm theo điều kiện của `de-tai.md`:
-- **g_dien_thoai giây 0 đến 4 (3 giây đầu của reel, điều kiện 7, 8):** giây 0 đến 1,8 không được thấy bàn phím có chữ (khung cắt bỏ hoặc nhòe hẳn); có chữ cái méo thì báo, không dùng; màn hình sáng, bong bóng chỉ màu trắng và xám, nền trơn; **không** bong bóng xanh lá, **không** nền hoa văn, **không** thanh trên có tên và ảnh đại diện, **không** logo. AI tự vẽ ổ khóa lên màn hình thì vẫn dùng được nếu không giống biểu tượng của app nào (ổ khóa chính thức chèn bằng code ở s_khoa); có chữ đọc được thì báo.
+- **g_dien_thoai giây 0 đến 4 (3 giây đầu của reel, điều kiện 7, 8):** giây 0 đến 1,8 hai ngón cái phải thấy rõ ở giữa khung ngay dưới bong bóng (sau khi cắt 14% đáy và hai mép để bỏ logo Gemini vẫn còn trọn hai ngón cái), bàn phím nhòe hẳn, không thấy phím có chữ; ngón cái nằm sát đáy hay bị cắt mất, hoặc có chữ cái méo thì báo, không dùng; màn hình sáng, bong bóng chỉ màu trắng và xám, nền trơn; **không** bong bóng xanh lá, **không** nền hoa văn, **không** thanh trên có tên và ảnh đại diện, **không** logo. AI tự vẽ ổ khóa lên màn hình thì vẫn dùng được nếu không giống biểu tượng của app nào (ổ khóa chính thức chèn bằng code ở s_khoa); có chữ đọc được thì báo.
 - **Mọi clip (điều kiện 5, 9, 10):** không người trùm mũ, mặt nạ, đầu lâu, mã xanh chạy, đèn báo động đỏ; không hình máy tính lượng tử nào do AI vẽ.
 - Không logo, không chữ đọc được trên hộp, ổ khóa, màn hình; tay đủ ngón; màn hình đang dùng phải sáng.
 Ghi kết quả vào `gemini-tai-ve.md` (giống `pin-silicon-carbon-reel/gemini-tai-ve.md`). Không đính ảnh tham chiếu (reel này không có nhân vật Nhi, Khoa).
@@ -60,7 +62,7 @@ python run.py ../whatsapp-hau-luong-tu-reel --only deliver
 Khi đăng bật nhãn "Thông tin về AI" của Facebook (có hình AI giống thật).
 
 ## Lưu ý riêng reel này
-- **Phát âm (đề xuất, người viết không sửa `doc/phat_am.json` dùng chung):** lời đọc có "WhatsApp" (3 lần) và "Meta" (1 lần), từ điển chưa có. Đề xuất thêm `"WhatsApp": "oát xáp"`, `"Meta": "mê ta"` trước khi thu giọng, hoặc nghe bản thu đầu rồi quyết.
+- **Phát âm:** lời đọc có "WhatsApp" (3 lần) và "Meta" (1 lần); `doc/phat_am.json` đã có `"WhatsApp": "oát xáp"`, `"Meta": "mê ta"` (thêm 30/12/2026, chưa nghe thử): nghe bản thu đầu.
 - Đoạn giây mỗi khóa tính theo khe ước thật (số tiếng × 0,296 giây cộng ngắt, khoảng lặng đầu 0,4, giữa mục 0,6, cuối phim 1,2; hình cuối chuỗi khai thêm 0,3 giây đuôi cho chồng mờ). Sau khi thu giọng, chạy `kiem_chuyen_dong.py`: lệch thì để `xep_lien` sửa tu/den, không tạo lại clip.
 - Câu 8 (chào) dùng `b_chao` 3,2 giây (g_hop 6,8 đến 10): khe ước 3,0 giây gồm 1,2 giây lặng cuối phim.
 - `g_kho.mp4` giây 4,5 đến 10 và `g_may_tinh.mp4` giây 4,4 đến 10 làm nền thẻ chữ (tối, nhòe): nếu AI vẽ thêm người hay chữ ở đoạn này thì báo lại.

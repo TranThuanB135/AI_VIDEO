@@ -8,7 +8,7 @@ mức D mạnh cho chuyện lịch sử nên lời đọc nói kèm "giới nhi�
 Sửa vòng 1 (30/12/2026, theo duyet.md và doi-chieu-truoc.md): câu 3 nói rõ máy ảnh Sony RX100; câu 4 "ống thu hình bằng thủy tinh";
 câu 6 bỏ phân số 1/1,1, khép vòng "cách gọi theo ống thu hình"; câu 7 đổi việc làm thành "so ảnh chụp mẫu"; bỏ chữ to bốn beat.
 Điều kiện duyệt đề tài (de-tai.md): số dẫn Sony, "chưa tới hai phần ba"; ống thủy tinh không năm, không hãng; khổ HPU chỉ theo báo;
-không gọi tên máy cụ thể là máy 1 inch; không nói lừa đảo; thước không chữ số; sơ đồ code đúng tỉ lệ; ảnh Commons ống vidicon; ảnh Samsung chính thức.
+không gọi tên máy cụ thể là máy 1 inch; không nói lừa đảo; thước không chữ số; sơ đồ code đúng tỉ lệ; ống thu hình là clip AI (ảnh Commons ống vidicon đã bỏ vì CC BY-SA 3.0, sửa vòng 2 kế hoạch hình); ảnh Samsung chính thức.
 Không nhân vật (chỉ bàn tay). Cảnh vẽ bằng code nằm ở canh-cam-bien-1-inch.py (đề xuất chép vào doc/canh/).
 """
 from docfilm import conf, shot, outro
@@ -73,9 +73,9 @@ shot(SAY, show=SHOW,
          dict(k='sony',
               cuts=[c('c_mat'), c('v_sony0', at='Sony RX100'), c('v_sony1', at='chỉ rộng')]),
          dict(k='ong', head='Từ [[ống thu hình]]',
-              cuts=[c('d_may'), c('d_kinh', at='có từ thời'), dict(img='cm_vidicon', at='thu hình bằng')]),
+              cuts=[c('d_may'), c('d_kinh', at='có từ thời'), c('d_ong', at='dùng ống')]),
          dict(k='duong_kinh',
-              cuts=[c('d_mat'), c('s_ong', at='phần thu hình')]),
+              cuts=[c('d_mat'), c('s_ong', at='cả cái ống')]),
          dict(k='samsung',
               cuts=[c('c_hpu'), c('v_hpu0', at='báo công nghệ'), c('v_hpu1', at='gần 1 inch'), c('v_hpu2', at='cũng là')]),
      ])
