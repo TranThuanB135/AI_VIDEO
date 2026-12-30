@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Từ điển phát âm cho 11max (21/12/2026, chủ: 11max đọc 'AI' thành 'ai' chứ không phải 'ây ai'). Chỉ đổi LỜI ĐỌC gửi 11max; phụ đề và chữ trên hình giữ nguyên chữ gốc. Khóa là chữ viết hoa đúng như trong say (phân biệt hoa thường, đủ từ); giá trị là cách đọc viết theo âm tiếng Việt. TẤT CẢ giá trị CHƯA NGHE THỬ bằng 11max thật (thử tốn credit): nghe lại khi có reel đầu tiên dùng, sửa giá trị ở đây, không sửa script.py. | 23/12/2026 (chủ đồng ý): thêm VAI -> 'vi ây ai', NVIDIA -> 'en vi đi a' cho reel viettel-vai-1-3; CHƯA nghe thử, nghe ở lần thu đầu. | 24/12/2026: thêm Auracast -> \"ô ra cát\" cho reel auracast-android-17; CHƯA nghe thử, nghe ở lần thu đầu. | 25/12/2026: thêm Gigabyte, Notebookcheck, RTX, Aero, Aion, Spark, CES cho reel gigabyte-aero-aion và AMD, Radeon, GDDR, ChannelGate, NoobFeed, Gamer cho reel amd-hoan-tang-gia; CHƯA nghe thử, nghe ở lần thu đầu. | 29/12/2026: thêm MB, mAh, Forum (reel cham-gui-anh-android, pin-silicon-carbon), chưa nghe thử.",
+  "_ghi_chu": "Từ điển phát âm cho 11max (21/12/2026, chủ: 11max đọc 'AI' thành 'ai' chứ không phải 'ây ai'). Chỉ đổi LỜI ĐỌC gửi 11max; phụ đề và chữ trên hình giữ nguyên chữ gốc. Khóa là chữ viết hoa đúng như trong say (phân biệt hoa thường, đủ từ); giá trị là cách đọc viết theo âm tiếng Việt. TẤT CẢ giá trị CHƯA NGHE THỬ bằng 11max thật (thử tốn credit): nghe lại khi có reel đầu tiên dùng, sửa giá trị ở đây, không sửa script.py. | 23/12/2026 (chủ đồng ý): thêm VAI -> 'vi ây ai', NVIDIA -> 'en vi đi a' cho reel viettel-vai-1-3; CHƯA nghe thử, nghe ở lần thu đầu. | 24/12/2026: thêm Auracast -> \"ô ra cát\" cho reel auracast-android-17; CHƯA nghe thử, nghe ở lần thu đầu. | 25/12/2026: thêm Gigabyte, Notebookcheck, RTX, Aero, Aion, Spark, CES cho reel gigabyte-aero-aion và AMD, Radeon, GDDR, ChannelGate, NoobFeed, Gamer cho reel amd-hoan-tang-gia; CHƯA nghe thử, nghe ở lần thu đầu. | 29/12/2026: thêm MB, mAh, Forum (reel cham-gui-anh-android, pin-silicon-carbon), chưa nghe thử. | 30/12/2026: thêm GB, WhatsApp, Meta, ISOCELL, HPU (reel airpods-pro-3-day-bo-nho, whatsapp-hau-luong-tu, cam-bien-1-inch), chưa nghe thử.",
   "tu": {
     "AI": "ây ai",
     "IDC": "ai đi xi",
@@ -63,7 +63,12 @@
     "MWC": "em đắp liu xi",
     "MB": "mê ga bai",
     "mAh": "mi li am pe giờ",
-    "Forum": "pho rầm"
+    "Forum": "pho rầm",
+    "GB": "gi ga bai",
+    "WhatsApp": "oát xáp",
+    "Meta": "mê ta",
+    "ISOCELL": "ai xô xeo",
+    "HPU": "hát pê u"
   },
   "so_G": {
     "_ghi_chu": "Thế hệ mạng (chủ chốt 21/12/2026: 5G đọc thành 'năm Gờ'): 'năm G' -> 'năm Gờ', 'sáu G' -> 'sáu Gờ', 'bốn G' -> 'bốn Gờ'. Chưa nghe thử.",

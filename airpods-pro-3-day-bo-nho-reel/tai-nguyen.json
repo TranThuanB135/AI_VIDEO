@@ -1,0 +1,476 @@
+{
+ "ghi_chu": "Kế hoạch hình reel airpods-pro-3-day-bo-nho (30/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 3 video Gemini Pro 10 giây (g_may, g_dev, g_kho), mỗi video dùng đủ 10 giây (gồm phần làm nền thẻ chữ), 0 credit Flow dự kiến. Khe tu/den là tạm theo thời lượng ước (lời đọc khoảng 38 đến 42 giây). Ảnh chính thức Apple Newsroom 10/9/2025 (o_hero, o_tap) dựng bằng dung_anh.py của reel, giữ nguyên ảnh; câu duy nhất gọi tên AirPods Pro 3 là câu 1 và hình lúc đọc tên là o_hero (điều kiện 8). Cảnh AI có tai nghe (a_mo, a_deo, a_chao) là tai nghe chung chung trơn; a_mo đặt ở giây 0 theo điều kiện 7 (hộp tai nghe mở nắp cạnh điện thoại), lời đọc gọi tên hãng ở khoảng giây 1,3 thì đã sang ảnh chính thức. Nhân vật: chỉ Nhi ở cảnh người dùng (g_may), ít lộ mặt, bộ đồ reel này: áo len cổ lọ màu xanh rêu đậm; không Khoa; người ở g_dev là bóng lưng không mặt (nhà phát triển không xác định). Không logo quả táo, không chữ tên hãng trên máy, hộp, tai nghe, máy tính (điều kiện 7). Chữ 'Dữ liệu hệ thống' và '137 GB' ở 3 giây đầu do engine chèn (label của beat 1), AI không vẽ chữ số. Một hình so sánh duy nhất xuyên bài: chồng thùng giấy trong kho (a_hop0 câu 4, a_hop1 câu 5, a_hop2 câu 7; điều kiện 10). Vẽ bằng code 4 cảnh (vượt gợi ý 1-2 của QUY-TRINH vì de-tai.md bắt buộc: số 16 chữ số nhấp nháy, điều kiện 4: s_so; vòng tải lặp, điều kiện 10: s_vong; các bước Cài đặt bằng mockup.py, điều kiện 9: s_duong, s_bt). Hai cảnh ap_* nằm ở canh-airpods-bo-nho.py trong thư mục reel: chép thành doc/canh/airpods_bo_nho.py trên máy trước khi dựng. Không nhãn minh họa. Khi đăng bật nhãn Thông tin về AI. Cắt logo ngôi sao Gemini.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): dùng AirPods Pro 3 mà iPhone đầy bộ nhớ (giây 0: tay cầm điện thoại sáng, thanh dung lượng đỏ gần đầy, hộp tai nghe trắng trơn mở nắp bên cạnh; đọc tên hãng thì ảnh chính thức Apple; cận thanh đỏ dâng)",
+   "hinh": [
+    "a_mo",
+    "o_hero",
+    "a_day"
+   ]
+  },
+  {
+   "y": "Câu 2: theo một nhà phát triển phân tích trên diễn đàn Apple, lỗi ở danh mục cập nhật; Apple chưa lên tiếng (bóng lưng người phân tích nhật ký; dòng đỏ; thẻ chữ nguồn và trạng thái)",
+   "hinh": [
+    "a_dev",
+    "a_log",
+    "v_nguon0",
+    "v_nguon1"
+   ]
+  },
+  {
+   "y": "Câu 3 (bất ngờ, khoảng giây 10-14): số phiên bản tai nghe bị ghi sai thành mười sáu chữ số, nên iPhone tưởng luôn có bản mới (hình code: 9.1.47.0 và số 16 chữ số nhấp nháy; vòng tải chạy lại)",
+   "hinh": [
+    "s_so",
+    "a_tai"
+   ]
+  },
+  {
+   "y": "Câu 4: mỗi lần kết nối, iPhone tạo bảy, tám bản khoảng 18 MB; tai nghe từ chối, máy không xóa (đeo tai nghe; vòng tải lặp vẽ code; thêm một thùng giấy)",
+   "hinh": [
+    "a_deo",
+    "s_vong",
+    "a_hop0"
+   ]
+  },
+  {
+   "y": "Câu 5: máy nhà phát triển đó lên khoảng 137 GB sau bốn tuần (chồng thùng cao gần trần; thẻ chữ số trên nền bàn của người đó)",
+   "hinh": [
+    "a_hop1",
+    "v_gb0",
+    "v_gb1"
+   ]
+  },
+  {
+   "y": "Câu 6: không phải máy nào cũng bị; xem Cài đặt, Cài đặt chung, Dung lượng iPhone, Dữ liệu hệ thống (ảnh chính thức người đeo khi tập; các bước vẽ mockup)",
+   "hinh": [
+    "o_tap",
+    "s_duong"
+   ]
+  },
+  {
+   "y": "Câu 7 (kết viec): nếu tăng nhanh, tạm vào Bluetooth, chọn Quên thiết bị này; kết nối lại là lặp lại (các bước vẽ mockup; lại thêm một thùng giấy)",
+   "hinh": [
+    "s_bt",
+    "a_hop2"
+   ]
+  },
+  {
+   "y": "Câu 8: Hẹn gặp lại các bạn nhé (Nhi đeo tai nghe nghe nhạc, thư thái)",
+   "hinh": [
+    "a_chao"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "a_mo",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand holds a lit phone whose storage bar is almost full in red, next to an open plain white earbud case; the screen then shows a looping download ring; the woman puts an earbud in and relaxes by the window. PURPOSE: câu 1 (giây 0: người xem dùng tai nghe mà điện thoại tự đầy bộ nhớ; lúc lời đọc gọi tên hãng (khoảng giây 1,3) hình đã chuyển sang ảnh chính thức của hãng, nên tai nghe trong clip này là tai nghe chung chung, không giả làm sản phẩm của hãng nào: điều kiện 8), câu 3 (iPhone tưởng luôn có bản mới: vòng tải chạy lại), câu 4 (mỗi lần kết nối: đeo tai nghe), câu 8 (lời chào kết). SCENE: a clean light-grey stone table beside a large window in a modern Vietnamese apartment, late morning, a green plant blurred in the background. SUBJECT AND ACTION: Nhi: a young pretty Vietnamese woman, about 24 years old, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the face and nape, small plain gold hoop earrings, no watch, no other jewelry, light natural makeup; she wears a dark moss-green ribbed knit turtleneck sweater (this reel's outfit). Her face is mostly NOT shown: only hands, ear, side of the head, bun, shoulder, or a three-quarter back view; when any part of the face shows, the expression is calm with a soft closed-mouth smile; she never speaks. The phone: a plain generic modern smartphone with thin flat edges. THE EARBUDS: a small plain glossy white rounded charging case with its lid open, holding two plain white in-ear earbuds with short stems; generic, NO logo, NO apple logo, NO text, NO status light pattern resembling a brand. SCREEN CONTENT (condition 7 of the topic review): in segments 1 and 2 the phone screen is LIT and shows ONLY one wide horizontal storage bar across the middle of the screen on a deep navy-blue background: almost the whole bar is filled bright RED, only a small light-grey remainder at the right end; NO letters, NO digits, NO labels, NO app interface (the words 'Dữ liệu hệ thống' and the GB number are added in the edit). In segment 3 the screen shows ONLY a large circular progress ring in light blue with a simple downward arrow in its centre, on a deep navy-blue background, NO text, NO digits. SEGMENTS (one continuous take, no cut, no fade): 0-1.7 s medium close-up at table height: Nhi's right hand (only hand, wrist and green knit sleeve in frame) holds the LIT phone upright toward the camera, the screen clearly shows the nearly full red storage bar; RIGHT BESIDE the phone on the table the plain white earbud case sits with its lid OPEN, both earbuds visible, case and phone both sharp and clearly in frame from the very first frame; 1.7-3.7 s the camera moves to a slightly lower side angle and pushes in slowly toward the phone screen until the storage bar fills most of the frame; the red part of the bar creeps a little further to the right until the bar is nearly full; 3.7-6.3 s the phone now lies flat on the table, overhead extreme close-up of the screen only (the case is out of frame): the light-blue circular progress ring with the downward arrow fills smoothly almost to full, then snaps back to empty and starts filling again; 6.3-7.9 s side close-up of Nhi's left ear, bun and turtleneck collar, face turned away from camera: her fingers lift one plain white earbud and insert it into her ear; 7.9-10 s three-quarter back view: Nhi leans back in a chair by the window with both white earbuds in, eyes closed, relaxed, head moving very slightly to music, the phone resting in her lap, calm and almost still. CAMERA: one continuous vertical 9:16 take, close-ups and medium shots, slow smooth slider moves and gentle handheld drift. LIGHT AND COLOR: soft bright window daylight from the left, neutral clean tones, the red storage bar is the strongest color in segments 1 and 2. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. DEVICES: the phone looks like a real modern smartphone (rounded corners, thin flat edges, real proportions), nothing bending or melting between frames. BRANDS (condition 7 of the topic review): NO apple logo or any apple-shaped mark, NO logo, NO brand name, NO brand mark anywhere on the phone, the earbud case, the earbuds, the laptop or any other object (front, back, sides, inside the case lid). MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No readable words or numbers on any screen (all words and numbers are added in the edit). Any phone or laptop screen that is in use is LIT and shows the content described (colors, simple shapes, blurred lines, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "giây 0: tay Nhi cầm điện thoại đang sáng, thanh dung lượng gần đầy màu đỏ, hộp tai nghe trắng trơn mở nắp ngay bên cạnh (điều kiện 7)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_may.mp4",
+    "tu": 0.0,
+    "den": 1.7
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_day",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand holds a lit phone whose storage bar is almost full in red, next to an open plain white earbud case; the screen then shows a looping download ring; the woman puts an earbud in and relaxes by the window. PURPOSE: câu 1 (giây 0: người xem dùng tai nghe mà điện thoại tự đầy bộ nhớ; lúc lời đọc gọi tên hãng (khoảng giây 1,3) hình đã chuyển sang ảnh chính thức của hãng, nên tai nghe trong clip này là tai nghe chung chung, không giả làm sản phẩm của hãng nào: điều kiện 8), câu 3 (iPhone tưởng luôn có bản mới: vòng tải chạy lại), câu 4 (mỗi lần kết nối: đeo tai nghe), câu 8 (lời chào kết). SCENE: a clean light-grey stone table beside a large window in a modern Vietnamese apartment, late morning, a green plant blurred in the background. SUBJECT AND ACTION: Nhi: a young pretty Vietnamese woman, about 24 years old, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the face and nape, small plain gold hoop earrings, no watch, no other jewelry, light natural makeup; she wears a dark moss-green ribbed knit turtleneck sweater (this reel's outfit). Her face is mostly NOT shown: only hands, ear, side of the head, bun, shoulder, or a three-quarter back view; when any part of the face shows, the expression is calm with a soft closed-mouth smile; she never speaks. The phone: a plain generic modern smartphone with thin flat edges. THE EARBUDS: a small plain glossy white rounded charging case with its lid open, holding two plain white in-ear earbuds with short stems; generic, NO logo, NO apple logo, NO text, NO status light pattern resembling a brand. SCREEN CONTENT (condition 7 of the topic review): in segments 1 and 2 the phone screen is LIT and shows ONLY one wide horizontal storage bar across the middle of the screen on a deep navy-blue background: almost the whole bar is filled bright RED, only a small light-grey remainder at the right end; NO letters, NO digits, NO labels, NO app interface (the words 'Dữ liệu hệ thống' and the GB number are added in the edit). In segment 3 the screen shows ONLY a large circular progress ring in light blue with a simple downward arrow in its centre, on a deep navy-blue background, NO text, NO digits. SEGMENTS (one continuous take, no cut, no fade): 0-1.7 s medium close-up at table height: Nhi's right hand (only hand, wrist and green knit sleeve in frame) holds the LIT phone upright toward the camera, the screen clearly shows the nearly full red storage bar; RIGHT BESIDE the phone on the table the plain white earbud case sits with its lid OPEN, both earbuds visible, case and phone both sharp and clearly in frame from the very first frame; 1.7-3.7 s the camera moves to a slightly lower side angle and pushes in slowly toward the phone screen until the storage bar fills most of the frame; the red part of the bar creeps a little further to the right until the bar is nearly full; 3.7-6.3 s the phone now lies flat on the table, overhead extreme close-up of the screen only (the case is out of frame): the light-blue circular progress ring with the downward arrow fills smoothly almost to full, then snaps back to empty and starts filling again; 6.3-7.9 s side close-up of Nhi's left ear, bun and turtleneck collar, face turned away from camera: her fingers lift one plain white earbud and insert it into her ear; 7.9-10 s three-quarter back view: Nhi leans back in a chair by the window with both white earbuds in, eyes closed, relaxed, head moving very slightly to music, the phone resting in her lap, calm and almost still. CAMERA: one continuous vertical 9:16 take, close-ups and medium shots, slow smooth slider moves and gentle handheld drift. LIGHT AND COLOR: soft bright window daylight from the left, neutral clean tones, the red storage bar is the strongest color in segments 1 and 2. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. DEVICES: the phone looks like a real modern smartphone (rounded corners, thin flat edges, real proportions), nothing bending or melting between frames. BRANDS (condition 7 of the topic review): NO apple logo or any apple-shaped mark, NO logo, NO brand name, NO brand mark anywhere on the phone, the earbud case, the earbuds, the laptop or any other object (front, back, sides, inside the case lid). MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No readable words or numbers on any screen (all words and numbers are added in the edit). Any phone or laptop screen that is in use is LIT and shows the content described (colors, simple shapes, blurred lines, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận màn hình từ góc thấp bên cạnh: phần đỏ của thanh dung lượng dâng gần kín",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_may.mp4",
+    "tu": 1.7,
+    "den": 3.7
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_tai",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand holds a lit phone whose storage bar is almost full in red, next to an open plain white earbud case; the screen then shows a looping download ring; the woman puts an earbud in and relaxes by the window. PURPOSE: câu 1 (giây 0: người xem dùng tai nghe mà điện thoại tự đầy bộ nhớ; lúc lời đọc gọi tên hãng (khoảng giây 1,3) hình đã chuyển sang ảnh chính thức của hãng, nên tai nghe trong clip này là tai nghe chung chung, không giả làm sản phẩm của hãng nào: điều kiện 8), câu 3 (iPhone tưởng luôn có bản mới: vòng tải chạy lại), câu 4 (mỗi lần kết nối: đeo tai nghe), câu 8 (lời chào kết). SCENE: a clean light-grey stone table beside a large window in a modern Vietnamese apartment, late morning, a green plant blurred in the background. SUBJECT AND ACTION: Nhi: a young pretty Vietnamese woman, about 24 years old, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the face and nape, small plain gold hoop earrings, no watch, no other jewelry, light natural makeup; she wears a dark moss-green ribbed knit turtleneck sweater (this reel's outfit). Her face is mostly NOT shown: only hands, ear, side of the head, bun, shoulder, or a three-quarter back view; when any part of the face shows, the expression is calm with a soft closed-mouth smile; she never speaks. The phone: a plain generic modern smartphone with thin flat edges. THE EARBUDS: a small plain glossy white rounded charging case with its lid open, holding two plain white in-ear earbuds with short stems; generic, NO logo, NO apple logo, NO text, NO status light pattern resembling a brand. SCREEN CONTENT (condition 7 of the topic review): in segments 1 and 2 the phone screen is LIT and shows ONLY one wide horizontal storage bar across the middle of the screen on a deep navy-blue background: almost the whole bar is filled bright RED, only a small light-grey remainder at the right end; NO letters, NO digits, NO labels, NO app interface (the words 'Dữ liệu hệ thống' and the GB number are added in the edit). In segment 3 the screen shows ONLY a large circular progress ring in light blue with a simple downward arrow in its centre, on a deep navy-blue background, NO text, NO digits. SEGMENTS (one continuous take, no cut, no fade): 0-1.7 s medium close-up at table height: Nhi's right hand (only hand, wrist and green knit sleeve in frame) holds the LIT phone upright toward the camera, the screen clearly shows the nearly full red storage bar; RIGHT BESIDE the phone on the table the plain white earbud case sits with its lid OPEN, both earbuds visible, case and phone both sharp and clearly in frame from the very first frame; 1.7-3.7 s the camera moves to a slightly lower side angle and pushes in slowly toward the phone screen until the storage bar fills most of the frame; the red part of the bar creeps a little further to the right until the bar is nearly full; 3.7-6.3 s the phone now lies flat on the table, overhead extreme close-up of the screen only (the case is out of frame): the light-blue circular progress ring with the downward arrow fills smoothly almost to full, then snaps back to empty and starts filling again; 6.3-7.9 s side close-up of Nhi's left ear, bun and turtleneck collar, face turned away from camera: her fingers lift one plain white earbud and insert it into her ear; 7.9-10 s three-quarter back view: Nhi leans back in a chair by the window with both white earbuds in, eyes closed, relaxed, head moving very slightly to music, the phone resting in her lap, calm and almost still. CAMERA: one continuous vertical 9:16 take, close-ups and medium shots, slow smooth slider moves and gentle handheld drift. LIGHT AND COLOR: soft bright window daylight from the left, neutral clean tones, the red storage bar is the strongest color in segments 1 and 2. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. DEVICES: the phone looks like a real modern smartphone (rounded corners, thin flat edges, real proportions), nothing bending or melting between frames. BRANDS (condition 7 of the topic review): NO apple logo or any apple-shaped mark, NO logo, NO brand name, NO brand mark anywhere on the phone, the earbud case, the earbuds, the laptop or any other object (front, back, sides, inside the case lid). MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No readable words or numbers on any screen (all words and numbers are added in the edit). Any phone or laptop screen that is in use is LIT and shows the content described (colors, simple shapes, blurred lines, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận màn hình điện thoại nằm trên bàn: vòng tải xanh có mũi tên xuống đầy rồi chạy lại từ đầu",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_may.mp4",
+    "tu": 3.7,
+    "den": 6.3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_deo",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand holds a lit phone whose storage bar is almost full in red, next to an open plain white earbud case; the screen then shows a looping download ring; the woman puts an earbud in and relaxes by the window. PURPOSE: câu 1 (giây 0: người xem dùng tai nghe mà điện thoại tự đầy bộ nhớ; lúc lời đọc gọi tên hãng (khoảng giây 1,3) hình đã chuyển sang ảnh chính thức của hãng, nên tai nghe trong clip này là tai nghe chung chung, không giả làm sản phẩm của hãng nào: điều kiện 8), câu 3 (iPhone tưởng luôn có bản mới: vòng tải chạy lại), câu 4 (mỗi lần kết nối: đeo tai nghe), câu 8 (lời chào kết). SCENE: a clean light-grey stone table beside a large window in a modern Vietnamese apartment, late morning, a green plant blurred in the background. SUBJECT AND ACTION: Nhi: a young pretty Vietnamese woman, about 24 years old, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the face and nape, small plain gold hoop earrings, no watch, no other jewelry, light natural makeup; she wears a dark moss-green ribbed knit turtleneck sweater (this reel's outfit). Her face is mostly NOT shown: only hands, ear, side of the head, bun, shoulder, or a three-quarter back view; when any part of the face shows, the expression is calm with a soft closed-mouth smile; she never speaks. The phone: a plain generic modern smartphone with thin flat edges. THE EARBUDS: a small plain glossy white rounded charging case with its lid open, holding two plain white in-ear earbuds with short stems; generic, NO logo, NO apple logo, NO text, NO status light pattern resembling a brand. SCREEN CONTENT (condition 7 of the topic review): in segments 1 and 2 the phone screen is LIT and shows ONLY one wide horizontal storage bar across the middle of the screen on a deep navy-blue background: almost the whole bar is filled bright RED, only a small light-grey remainder at the right end; NO letters, NO digits, NO labels, NO app interface (the words 'Dữ liệu hệ thống' and the GB number are added in the edit). In segment 3 the screen shows ONLY a large circular progress ring in light blue with a simple downward arrow in its centre, on a deep navy-blue background, NO text, NO digits. SEGMENTS (one continuous take, no cut, no fade): 0-1.7 s medium close-up at table height: Nhi's right hand (only hand, wrist and green knit sleeve in frame) holds the LIT phone upright toward the camera, the screen clearly shows the nearly full red storage bar; RIGHT BESIDE the phone on the table the plain white earbud case sits with its lid OPEN, both earbuds visible, case and phone both sharp and clearly in frame from the very first frame; 1.7-3.7 s the camera moves to a slightly lower side angle and pushes in slowly toward the phone screen until the storage bar fills most of the frame; the red part of the bar creeps a little further to the right until the bar is nearly full; 3.7-6.3 s the phone now lies flat on the table, overhead extreme close-up of the screen only (the case is out of frame): the light-blue circular progress ring with the downward arrow fills smoothly almost to full, then snaps back to empty and starts filling again; 6.3-7.9 s side close-up of Nhi's left ear, bun and turtleneck collar, face turned away from camera: her fingers lift one plain white earbud and insert it into her ear; 7.9-10 s three-quarter back view: Nhi leans back in a chair by the window with both white earbuds in, eyes closed, relaxed, head moving very slightly to music, the phone resting in her lap, calm and almost still. CAMERA: one continuous vertical 9:16 take, close-ups and medium shots, slow smooth slider moves and gentle handheld drift. LIGHT AND COLOR: soft bright window daylight from the left, neutral clean tones, the red storage bar is the strongest color in segments 1 and 2. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. DEVICES: the phone looks like a real modern smartphone (rounded corners, thin flat edges, real proportions), nothing bending or melting between frames. BRANDS (condition 7 of the topic review): NO apple logo or any apple-shaped mark, NO logo, NO brand name, NO brand mark anywhere on the phone, the earbud case, the earbuds, the laptop or any other object (front, back, sides, inside the case lid). MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No readable words or numbers on any screen (all words and numbers are added in the edit). Any phone or laptop screen that is in use is LIT and shows the content described (colors, simple shapes, blurred lines, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận tai Nhi: ngón tay đeo một tai nghe trắng trơn vào tai (lúc kết nối)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_may.mp4",
+    "tu": 6.3,
+    "den": 7.9
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_chao",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand holds a lit phone whose storage bar is almost full in red, next to an open plain white earbud case; the screen then shows a looping download ring; the woman puts an earbud in and relaxes by the window. PURPOSE: câu 1 (giây 0: người xem dùng tai nghe mà điện thoại tự đầy bộ nhớ; lúc lời đọc gọi tên hãng (khoảng giây 1,3) hình đã chuyển sang ảnh chính thức của hãng, nên tai nghe trong clip này là tai nghe chung chung, không giả làm sản phẩm của hãng nào: điều kiện 8), câu 3 (iPhone tưởng luôn có bản mới: vòng tải chạy lại), câu 4 (mỗi lần kết nối: đeo tai nghe), câu 8 (lời chào kết). SCENE: a clean light-grey stone table beside a large window in a modern Vietnamese apartment, late morning, a green plant blurred in the background. SUBJECT AND ACTION: Nhi: a young pretty Vietnamese woman, about 24 years old, dark-brown almost black hair pulled into a high messy bun on top of her head with a few loose wispy strands at the face and nape, small plain gold hoop earrings, no watch, no other jewelry, light natural makeup; she wears a dark moss-green ribbed knit turtleneck sweater (this reel's outfit). Her face is mostly NOT shown: only hands, ear, side of the head, bun, shoulder, or a three-quarter back view; when any part of the face shows, the expression is calm with a soft closed-mouth smile; she never speaks. The phone: a plain generic modern smartphone with thin flat edges. THE EARBUDS: a small plain glossy white rounded charging case with its lid open, holding two plain white in-ear earbuds with short stems; generic, NO logo, NO apple logo, NO text, NO status light pattern resembling a brand. SCREEN CONTENT (condition 7 of the topic review): in segments 1 and 2 the phone screen is LIT and shows ONLY one wide horizontal storage bar across the middle of the screen on a deep navy-blue background: almost the whole bar is filled bright RED, only a small light-grey remainder at the right end; NO letters, NO digits, NO labels, NO app interface (the words 'Dữ liệu hệ thống' and the GB number are added in the edit). In segment 3 the screen shows ONLY a large circular progress ring in light blue with a simple downward arrow in its centre, on a deep navy-blue background, NO text, NO digits. SEGMENTS (one continuous take, no cut, no fade): 0-1.7 s medium close-up at table height: Nhi's right hand (only hand, wrist and green knit sleeve in frame) holds the LIT phone upright toward the camera, the screen clearly shows the nearly full red storage bar; RIGHT BESIDE the phone on the table the plain white earbud case sits with its lid OPEN, both earbuds visible, case and phone both sharp and clearly in frame from the very first frame; 1.7-3.7 s the camera moves to a slightly lower side angle and pushes in slowly toward the phone screen until the storage bar fills most of the frame; the red part of the bar creeps a little further to the right until the bar is nearly full; 3.7-6.3 s the phone now lies flat on the table, overhead extreme close-up of the screen only (the case is out of frame): the light-blue circular progress ring with the downward arrow fills smoothly almost to full, then snaps back to empty and starts filling again; 6.3-7.9 s side close-up of Nhi's left ear, bun and turtleneck collar, face turned away from camera: her fingers lift one plain white earbud and insert it into her ear; 7.9-10 s three-quarter back view: Nhi leans back in a chair by the window with both white earbuds in, eyes closed, relaxed, head moving very slightly to music, the phone resting in her lap, calm and almost still. CAMERA: one continuous vertical 9:16 take, close-ups and medium shots, slow smooth slider moves and gentle handheld drift. LIGHT AND COLOR: soft bright window daylight from the left, neutral clean tones, the red storage bar is the strongest color in segments 1 and 2. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. DEVICES: the phone looks like a real modern smartphone (rounded corners, thin flat edges, real proportions), nothing bending or melting between frames. BRANDS (condition 7 of the topic review): NO apple logo or any apple-shaped mark, NO logo, NO brand name, NO brand mark anywhere on the phone, the earbud case, the earbuds, the laptop or any other object (front, back, sides, inside the case lid). MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No readable words or numbers on any screen (all words and numbers are added in the edit). Any phone or laptop screen that is in use is LIT and shows the content described (colors, simple shapes, blurred lines, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "Nhi tựa ghế cạnh cửa sổ, đeo tai nghe nghe nhạc, thư thái (lời chào kết)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_may.mp4",
+    "tu": 7.9,
+    "den": 10.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_dev",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: At night a person seen only from behind analyses log lines on a laptop; one line is highlighted red; the camera drifts across the desk to a phone whose storage bar is almost full. PURPOSE: câu 2 (theo một nhà phát triển phân tích trên diễn đàn của hãng, lỗi ở danh mục cập nhật), nền thẻ chữ câu 2 (hãng chưa lên tiếng) và nền thẻ chữ câu 5 (máy của nhà phát triển đó lên khoảng 137 GB sau bốn tuần). Người trong cảnh là một nhà phát triển KHÔNG XÁC ĐỊNH: không mặt, không tên, không phải Nhi hay Khoa. SCENE: a home office desk at night in a dark room, lit only by a laptop screen and a small warm desk lamp; on the desk: an open plain laptop, a plain smartphone lying face up, a small plain white earbud charging case with its lid closed, a ceramic mug. SUBJECT AND ACTION: one person seen ONLY from behind or over the shoulder (dark grey hoodie, short black hair), the face is NEVER visible at any moment. The laptop screen is LIT and shows a deep navy-blue background with many rows of small grey monospaced lines like a log file (blurred, NOT readable, no real words, no digits readable), one row highlighted with a red band. The phone screen (segment 3) is LIT and shows ONLY one wide horizontal storage bar almost completely filled RED with a tiny grey remainder, on a deep navy-blue background, NO text, NO digits. The earbud case: plain white, NO logo, NO apple logo, NO text. SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s over-the-shoulder medium shot: the person sits at the desk and slowly scrolls the log lines on the laptop with two fingers on the trackpad; the closed white earbud case and the phone are visible on the desk beside the laptop; 2.6-5.2 s macro close-up of the laptop screen: the grey rows scroll upward, slow down and stop; one row is highlighted with a red band and stays in the centre of the frame, the person's fingertip enters the frame and points at the red row; 5.2-8.6 s slow lateral dolly across the desk at low height: laptop glow, the mug, the desk lamp, calm and almost still (this part becomes the blurred, darkened background of a text card); 8.6-10 s the dolly ends on the phone lying face up: its LIT screen shows the nearly full red storage bar, the closed white earbud case next to it, very slow push-in, almost still (background of a second text card). CAMERA: one continuous vertical 9:16 take, medium and macro, slow dolly and gentle handheld drift. LIGHT AND COLOR: dark room, cool blue laptop glow mixed with warm lamp light, deep shadows, the red highlighted row and the red bar are the strongest colors. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. DEVICES: the phone looks like a real modern smartphone (rounded corners, thin flat edges, real proportions), nothing bending or melting between frames. BRANDS (condition 7 of the topic review): NO apple logo or any apple-shaped mark, NO logo, NO brand name, NO brand mark anywhere on the phone, the earbud case, the earbuds, the laptop or any other object (front, back, sides, inside the case lid). MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No readable words or numbers on any screen (all words and numbers are added in the edit). Any phone or laptop screen that is in use is LIT and shows the content described (colors, simple shapes, blurred lines, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "qua vai một người không lộ mặt ngồi trước máy tính xách tay ban đêm, cuộn các dòng nhật ký",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_dev.mp4",
+    "tu": 0.0,
+    "den": 2.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_log",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: At night a person seen only from behind analyses log lines on a laptop; one line is highlighted red; the camera drifts across the desk to a phone whose storage bar is almost full. PURPOSE: câu 2 (theo một nhà phát triển phân tích trên diễn đàn của hãng, lỗi ở danh mục cập nhật), nền thẻ chữ câu 2 (hãng chưa lên tiếng) và nền thẻ chữ câu 5 (máy của nhà phát triển đó lên khoảng 137 GB sau bốn tuần). Người trong cảnh là một nhà phát triển KHÔNG XÁC ĐỊNH: không mặt, không tên, không phải Nhi hay Khoa. SCENE: a home office desk at night in a dark room, lit only by a laptop screen and a small warm desk lamp; on the desk: an open plain laptop, a plain smartphone lying face up, a small plain white earbud charging case with its lid closed, a ceramic mug. SUBJECT AND ACTION: one person seen ONLY from behind or over the shoulder (dark grey hoodie, short black hair), the face is NEVER visible at any moment. The laptop screen is LIT and shows a deep navy-blue background with many rows of small grey monospaced lines like a log file (blurred, NOT readable, no real words, no digits readable), one row highlighted with a red band. The phone screen (segment 3) is LIT and shows ONLY one wide horizontal storage bar almost completely filled RED with a tiny grey remainder, on a deep navy-blue background, NO text, NO digits. The earbud case: plain white, NO logo, NO apple logo, NO text. SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s over-the-shoulder medium shot: the person sits at the desk and slowly scrolls the log lines on the laptop with two fingers on the trackpad; the closed white earbud case and the phone are visible on the desk beside the laptop; 2.6-5.2 s macro close-up of the laptop screen: the grey rows scroll upward, slow down and stop; one row is highlighted with a red band and stays in the centre of the frame, the person's fingertip enters the frame and points at the red row; 5.2-8.6 s slow lateral dolly across the desk at low height: laptop glow, the mug, the desk lamp, calm and almost still (this part becomes the blurred, darkened background of a text card); 8.6-10 s the dolly ends on the phone lying face up: its LIT screen shows the nearly full red storage bar, the closed white earbud case next to it, very slow push-in, almost still (background of a second text card). CAMERA: one continuous vertical 9:16 take, medium and macro, slow dolly and gentle handheld drift. LIGHT AND COLOR: dark room, cool blue laptop glow mixed with warm lamp light, deep shadows, the red highlighted row and the red bar are the strongest colors. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. DEVICES: the phone looks like a real modern smartphone (rounded corners, thin flat edges, real proportions), nothing bending or melting between frames. BRANDS (condition 7 of the topic review): NO apple logo or any apple-shaped mark, NO logo, NO brand name, NO brand mark anywhere on the phone, the earbud case, the earbuds, the laptop or any other object (front, back, sides, inside the case lid). MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No readable words or numbers on any screen (all words and numbers are added in the edit). Any phone or laptop screen that is in use is LIT and shows the content described (colors, simple shapes, blurred lines, no readable text) and stays lit the whole time it is used. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận màn hình máy tính: các dòng xám dừng lại, một dòng tô đỏ ở giữa, đầu ngón tay chỉ vào",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_dev.mp4",
+    "tu": 2.6,
+    "den": 5.2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_hop0",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a plain warehouse gloved hands keep adding identical plain cardboard boxes; a column of boxes reaches almost to the ceiling; another box lands on top of a stack. PURPOSE: hình so sánh DUY NHẤT xuyên bài (điều kiện 10 của de-tai.md: chồng hộp giấy cao dần trong kho, không ẩn dụ thứ hai): câu 4 (máy không xóa bản sao: thêm một thùng), câu 5 (lên khoảng 137 GB: chồng thùng rất cao), câu 7 (kết nối lại là lặp lại: lại thêm một thùng). SCENE: a large clean warehouse with a smooth grey concrete floor and tall bare metal shelving in the background, cool daylight from high windows, calm and empty. SUBJECT AND ACTION: only a worker's hands and forearms in tan work gloves and a dark-blue work jacket sleeve (no face, no full body). The boxes: identical plain brown corrugated cardboard boxes, closed, with NO printed text, NO labels, NO stickers, NO barcodes, NO logos, NO tape marks with writing. SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s close-up at waist height: the gloved hands place one plain cardboard box on top of a short stack of three identical boxes on the floor and pat it once; 2.6-5.6 s the camera slowly pulls back and tilts up along a second, very tall column of identical plain boxes stacked straight from the floor almost to the ceiling, the top boxes small in the frame, calm; 5.6-10 s top-down shot looking straight down onto the top of a box stack (a different angle from segment 1): the gloved hands lower one more identical plain box onto the top, it lands with a small soft bounce, the hands withdraw out of frame and the camera slowly rises, calm. CAMERA: one continuous vertical 9:16 take, waist-height close-up, then tilt-up, then top-down, slow smooth movement. LIGHT AND COLOR: soft cool daylight, neutral grey and warm brown cardboard tones, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. Boxes keep exactly the same size and shape, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No screens and no devices appear in this clip. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay đeo găng đặt thêm một thùng giấy trơn lên chồng thùng (bản sao không bị xóa, chất thêm)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_kho.mp4",
+    "tu": 0.0,
+    "den": 2.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_hop1",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a plain warehouse gloved hands keep adding identical plain cardboard boxes; a column of boxes reaches almost to the ceiling; another box lands on top of a stack. PURPOSE: hình so sánh DUY NHẤT xuyên bài (điều kiện 10 của de-tai.md: chồng hộp giấy cao dần trong kho, không ẩn dụ thứ hai): câu 4 (máy không xóa bản sao: thêm một thùng), câu 5 (lên khoảng 137 GB: chồng thùng rất cao), câu 7 (kết nối lại là lặp lại: lại thêm một thùng). SCENE: a large clean warehouse with a smooth grey concrete floor and tall bare metal shelving in the background, cool daylight from high windows, calm and empty. SUBJECT AND ACTION: only a worker's hands and forearms in tan work gloves and a dark-blue work jacket sleeve (no face, no full body). The boxes: identical plain brown corrugated cardboard boxes, closed, with NO printed text, NO labels, NO stickers, NO barcodes, NO logos, NO tape marks with writing. SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s close-up at waist height: the gloved hands place one plain cardboard box on top of a short stack of three identical boxes on the floor and pat it once; 2.6-5.6 s the camera slowly pulls back and tilts up along a second, very tall column of identical plain boxes stacked straight from the floor almost to the ceiling, the top boxes small in the frame, calm; 5.6-10 s top-down shot looking straight down onto the top of a box stack (a different angle from segment 1): the gloved hands lower one more identical plain box onto the top, it lands with a small soft bounce, the hands withdraw out of frame and the camera slowly rises, calm. CAMERA: one continuous vertical 9:16 take, waist-height close-up, then tilt-up, then top-down, slow smooth movement. LIGHT AND COLOR: soft cool daylight, neutral grey and warm brown cardboard tones, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. Boxes keep exactly the same size and shape, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No screens and no devices appear in this clip. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "máy quay ngước dọc một chồng thùng giấy trơn cao gần tới trần kho",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_kho.mp4",
+    "tu": 2.6,
+    "den": 5.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_hop2",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay và Pexels nên CHƯA mở trực tiếp hai kho; cảnh cần đúng từng bước theo lời đọc (thanh dung lượng đỏ trên màn hình, hộp tai nghe trắng trơn không logo, vòng tải, chồng thùng giấy không chữ) khó có sẵn. Ảnh chính thức của Apple chỉ dùng cho câu gọi tên AirPods Pro 3 (o_hero) và một ảnh người dùng (o_tap). Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a plain warehouse gloved hands keep adding identical plain cardboard boxes; a column of boxes reaches almost to the ceiling; another box lands on top of a stack. PURPOSE: hình so sánh DUY NHẤT xuyên bài (điều kiện 10 của de-tai.md: chồng hộp giấy cao dần trong kho, không ẩn dụ thứ hai): câu 4 (máy không xóa bản sao: thêm một thùng), câu 5 (lên khoảng 137 GB: chồng thùng rất cao), câu 7 (kết nối lại là lặp lại: lại thêm một thùng). SCENE: a large clean warehouse with a smooth grey concrete floor and tall bare metal shelving in the background, cool daylight from high windows, calm and empty. SUBJECT AND ACTION: only a worker's hands and forearms in tan work gloves and a dark-blue work jacket sleeve (no face, no full body). The boxes: identical plain brown corrugated cardboard boxes, closed, with NO printed text, NO labels, NO stickers, NO barcodes, NO logos, NO tape marks with writing. SEGMENTS (one continuous take, no cut, no fade): 0-2.6 s close-up at waist height: the gloved hands place one plain cardboard box on top of a short stack of three identical boxes on the floor and pat it once; 2.6-5.6 s the camera slowly pulls back and tilts up along a second, very tall column of identical plain boxes stacked straight from the floor almost to the ceiling, the top boxes small in the frame, calm; 5.6-10 s top-down shot looking straight down onto the top of a box stack (a different angle from segment 1): the gloved hands lower one more identical plain box onto the top, it lands with a small soft bounce, the hands withdraw out of frame and the camera slowly rises, calm. CAMERA: one continuous vertical 9:16 take, waist-height close-up, then tilt-up, then top-down, slow smooth movement. LIGHT AND COLOR: soft cool daylight, neutral grey and warm brown cardboard tones, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). FABRIC: real knit or cotton texture with natural folds. Boxes keep exactly the same size and shape, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks (especially no apple logo), garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects, extra people. No screens and no devices appear in this clip. DURATION: the whole take lasts exactly 10 seconds, one continuous shot with no cut and no fade; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "nhìn thẳng từ trên xuống: lại thêm một thùng giấy hạ xuống đỉnh chồng thùng (kết nối lại là lặp lại)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "g_kho.mp4",
+    "tu": 5.6,
+    "den": 10.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "o_hero",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/vn/newsroom/2025/09/airpods-pro-3-introduce-the-ultimate-audio-experience/",
+   "anh": "Apple-AirPods-Pro-3-hero-250909",
+   "co_chu": false,
+   "can": "ảnh chính thức AirPods Pro 3 (hộp sạc và hai tai) đúng lúc lời đọc gọi tên (điều kiện 8)",
+   "minh_hoa": "ảnh báo chí chính thức của Apple, giữ nguyên cả ảnh trên nền tự vẽ (dung_anh.py), phóng vào nhẹ"
+  },
+  {
+   "key": "o_tap",
+   "loai": "clip",
+   "nguon": "chup",
+   "url": "https://www.apple.com/vn/newsroom/2025/09/airpods-pro-3-introduce-the-ultimate-audio-experience/",
+   "anh": "Apple-AirPods-Pro-3-lifestyle-01-250909",
+   "co_chu": false,
+   "can": "ảnh chính thức: người đeo AirPods Pro 3 khi tập luyện (không phải máy nào cũng bị: nhiều người vẫn dùng bình thường)",
+   "minh_hoa": "ảnh báo chí chính thức của Apple, giữ nguyên cả ảnh trên nền tự vẽ (dung_anh.py), lùi ra nhẹ"
+  },
+  {
+   "key": "s_so",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "ap_so_dai",
+   "ve": "chu-chay",
+   "giay": 5.6,
+   "minh_hoa": "vẽ bằng code: \"tai nghe đang chạy 9.1.47.0\", rồi \"danh mục cập nhật ghi\" số 3431000029700000 nhấp nháy, nhãn \"16 chữ số\" (điều kiện 4)"
+  },
+  {
+   "key": "s_vong",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "ap_vong_tai",
+   "ve": "so-do",
+   "giay": 4.4,
+   "minh_hoa": "vẽ bằng code: mũi tên tải từ mây xuống điện thoại, mũi tên sang tai nghe bị bật lại dấu X đỏ \"từ chối\", mỗi vòng thêm một khối \"18 MB\" chồng lên, đếm \"bản sao thứ 1\" tới 8 (điều kiện 10)"
+  },
+  {
+   "key": "s_duong",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "so_do_buoc",
+   "ve": "so-do",
+   "giay": 4.8,
+   "tham_so": {
+    "buoc": [
+     "Cài đặt",
+     "Cài đặt chung",
+     "Dung lượng iPhone",
+     "Dữ liệu hệ thống"
+    ],
+    "tieu_de": "Kiểm tra ngay"
+   },
+   "minh_hoa": "mockup.py, cảnh dùng chung so_do_buoc: nền trơn sáng, chữ đường dẫn tiếng Việt lớn sáng lần lượt Cài đặt → Cài đặt chung → Dung lượng iPhone → Dữ liệu hệ thống; không chép bố cục, biểu tượng, phông của iOS (điều kiện 9)"
+  },
+  {
+   "key": "s_bt",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "so_do_buoc",
+   "ve": "so-do",
+   "giay": 4.0,
+   "tham_so": {
+    "buoc": [
+     "Cài đặt",
+     "Bluetooth",
+     "Quên thiết bị này"
+    ],
+    "tieu_de": "Nếu tăng nhanh"
+   },
+   "minh_hoa": "mockup.py, cảnh dùng chung so_do_buoc: Cài đặt → Bluetooth → Quên thiết bị này sáng lần lượt; nền trơn, không chép giao diện iOS (điều kiện 9)"
+  },
+  {
+   "key": "v_nguon0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: theo một nhà phát triển, trên diễn đàn của Apple, lỗi ở danh mục cập nhật (nền: g_dev.mp4 từ 5.2 giây)",
+   "minh_hoa": "Thẻ chữ: theo một nhà phát triển, trên diễn đàn của Apple, lỗi ở danh mục cập nhật",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_nguon.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nguon.mp4",
+    "tu": 0.0,
+    "den": 1.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_nguon1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng Apple: chưa lên tiếng (nền: g_dev.mp4 từ 5.2 giây)",
+   "minh_hoa": "Thẻ chữ: thêm dòng Apple: chưa lên tiếng",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_nguon.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_nguon.mp4",
+    "tu": 1.8,
+    "den": 3.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_gb0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: máy của nhà phát triển đó, lên khoảng 137 GB (nền: g_dev.mp4 từ 8.6 giây, chậm 1,6 lần)",
+   "minh_hoa": "Thẻ chữ: máy của nhà phát triển đó, lên khoảng 137 GB",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_gb.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_gb.mp4",
+    "tu": 0.0,
+    "den": 1.3
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_gb1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Không cần: đồ họa tự làm; clip nền là video AI trong cùng kế hoạch.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng Dữ liệu hệ thống, sau 4 tuần (nền: g_dev.mp4 từ 8.6 giây, chậm 1,6 lần)",
+   "minh_hoa": "Thẻ chữ: thêm dòng Dữ liệu hệ thống, sau 4 tuần",
+   "hinh_lay_tu": "phu_hinh.py: đồ họa vẽ bằng code chồng lên clip AI (assets/phu/v_gb.mp4); không tốn credit.",
+   "du_phong": "Không tạo mới; sửa tham số trong \"phu\" của tai-nguyen.json rồi chạy phu_hinh.py.",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_gb.mp4",
+    "tu": 1.3,
+    "den": 2.3
+   },
+   "trang_thai": "chua_tao"
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_nguon.mp4",
+   "nen": {
+    "tep": "g_dev.mp4",
+    "nguon": "gemini",
+    "tu": 5.2
+   },
+   "canh": "chu",
+   "cat": [
+    "v_nguon0",
+    "v_nguon1"
+   ],
+   "tham_so": {
+    "tieu_de": "Theo một nhà phát triển",
+    "dong": [
+     {
+      "text": "trên diễn đàn của Apple",
+      "co": 50,
+      "hien_cut": 0
+     },
+     {
+      "text": "lỗi ở danh mục cập nhật",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 64,
+      "hien_cut": 0
+     },
+     {
+      "text": "Apple: chưa lên tiếng",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 60,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_gb.mp4",
+   "nen": {
+    "tep": "g_dev.mp4",
+    "nguon": "gemini",
+    "tu": 8.6
+   },
+   "canh": "chu",
+   "cat": [
+    "v_gb0",
+    "v_gb1"
+   ],
+   "cham": 1.6,
+   "tham_so": {
+    "tieu_de": "Máy của nhà phát triển đó",
+    "dong": [
+     {
+      "text": "lên khoảng",
+      "co": 52,
+      "hien_cut": 0
+     },
+     {
+      "text": "137 GB",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 96,
+      "hien_cut": 0
+     },
+     {
+      "text": "Dữ liệu hệ thống, sau 4 tuần",
+      "co": 48,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  }
+ ]
+}

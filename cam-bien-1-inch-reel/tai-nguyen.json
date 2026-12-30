@@ -1,0 +1,550 @@
+{
+ "ghi_chu": "Kế hoạch hình reel cam-bien-1-inch (30/12/2026). CHƯA tạo clip, CHƯA tốn lượt Gemini hay credit Flow. 4 video Gemini Pro 10 giây (k_thuoc, k_chip, k_ong, k_dem), mỗi video dùng đủ 10 giây (gồm phần làm nền thẻ chữ), 0 credit Flow dự kiến. Khe tu/den là tạm theo thời lượng ước. Không nhân vật Nhi, Khoa (chỉ bàn tay, không câu nào nói về một người dùng cụ thể). Điều kiện hình de-tai.md: số 6 trong prompt k_thuoc (thước chỉ vạch mm, không chữ số; máy, cụm camera không logo, không chữ); số 7 là s_khung vẽ code đúng tỉ lệ; số 8 là cm_vidicon (Commons, kiểm giấy phép) + k_ong (ống thủy tinh trên bàn gỗ, không chữ, không nhãn) + s_ong (khoanh phần thu hình); số 9 là c_hpu (ảnh chính thức Samsung), nền thẻ v_hpu là ống thủy tinh, không chip; số 10 trong prompt k_chip (chip trơn); số 2: không chữ năm, hãng, tiêu chuẩn trên hình ống. Hai cảnh vẽ bằng code (s_khung, s_ong) nằm ở canh-cam-bien-1-inch.py trong thư mục reel, đề xuất chép vào doc/canh/cam_bien_1inch.py. Số và chữ (16 mm, 13,2 x 8,8 mm, 1/1,1 inch, 25,4 mm, 2/3) vẽ bằng code. Kiểm lặp theo nội dung: 4 cảnh k_thuoc khác góc và khác việc (đặt thước nhìn chéo từ trên; macro dọc vạch; cầm máy xoay; góc ngang phía đối diện rút thước); 3 cảnh chip khác việc; 3 cảnh ống khác góc (lướt dọc, nâng xoay, nhìn thẳng đầu ống); ảnh Commons là ảnh tĩnh khác bối cảnh với clip AI; hai cảnh đêm khác (hai máy trên bàn; giơ máy chụp phố). Không nhãn minh họa. Khi đăng bật nhãn Thông tin về AI. Cắt logo ngôi sao Gemini.",
+ "cau": [
+  {
+   "y": "Câu 1 (mở): cảm biến 1 inch trên điện thoại có to đúng 1 inch không (giây 0: tay đặt thước vạch mm cạnh cụm camera lớn; lướt dọc vạch mm; nhíp gắp chip cảm biến trơn)",
+   "hinh": [
+    "a_thuoc",
+    "a_vach",
+    "c_nhac"
+   ]
+  },
+  {
+   "y": "Câu 2 (bất ngờ, khoảng giây 5-10): đường chéo chỉ khoảng 16 mm, chưa tới hai phần ba inch (chip giơ lên xoay; sơ đồ đúng tỉ lệ ô vuông 1 inch và khổ 13,2 x 8,8 mm)",
+   "hinh": [
+    "c_soi",
+    "s_khung"
+   ]
+  },
+  {
+   "y": "Câu 3: thông số Sony ghi khổ 1 inch chỉ 13,2 x 8,8 mm (đặt chip xuống tấm lót; thẻ chữ thông số Sony)",
+   "hinh": [
+    "c_mat",
+    "v_sony0",
+    "v_sony1"
+   ]
+  },
+  {
+   "y": "Câu 4: giới nhiếp ảnh giải thích, cái tên có từ thời máy quay dùng ống thủy tinh (ống thủy tinh dài trên bàn gỗ; tay nâng ống; ảnh thật ống vidicon Commons)",
+   "hinh": [
+    "d_ban",
+    "d_cam",
+    "cm_vidicon"
+   ]
+  },
+  {
+   "y": "Câu 5: 1 inch là đường kính ngoài cả cái ống, phần thu hình chỉ khoảng hai phần ba (cận đầu ống, lùi ra thấy cả vành; sơ đồ đầu ống khoanh phần thu hình)",
+   "hinh": [
+    "d_mat",
+    "s_ong"
+   ]
+  },
+  {
+   "y": "Câu 6: cảm biến ISOCELL HPU Samsung vừa ra cũng ghi khổ 1/1,1 inch, theo báo công nghệ (ảnh chính thức Samsung; thẻ chữ trên nền ống thủy tinh)",
+   "hinh": [
+    "c_hpu",
+    "v_hpu0",
+    "v_hpu1"
+   ]
+  },
+  {
+   "y": "Câu 7 (kết chot): chữ inch chỉ là tên gọi chung, không phải thước đo; so số milimét hoặc ảnh chụp mẫu (cầm máy xoay cụm camera; rút thước đi; thẻ chữ; hai máy hiện hai ảnh phố đêm)",
+   "hinh": [
+    "a_cum",
+    "a_nhac",
+    "v_mm",
+    "e_so"
+   ]
+  },
+  {
+   "y": "Câu 8: Hẹn gặp lại các bạn nhé (tay giơ máy chụp phố đêm)",
+   "hinh": [
+    "e_chup"
+   ]
+  }
+ ],
+ "muc": [
+  {
+   "key": "a_thuoc",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand lays a plain steel ruler with only millimeter tick marks beside the large camera bump of a plain phone, the camera glides along the ticks, the phone is turned in the light, then the ruler is slid away. PURPOSE: câu 1 (giây 0: tay đặt thước kẻ cạnh cụm camera lớn; lướt dọc vạch mm), câu 7 (chữ inch chỉ là tên gọi chung, không phải thước đo: cầm máy xoay cụm camera; rút thước đi). ĐIỀU KIỆN de-tai.md số 6 (chép nguyên ý): tay người đặt một thước kẻ thẳng cạnh cụm camera lớn ở lưng điện thoại; thước có vạch mm rõ, đều; KHÔNG có chữ số trên thước (số chèn bằng code); không logo, không chữ tên hãng trên máy, không chữ trên cụm camera. SCENE: a light oak wooden desk beside a window in a modern Vietnamese apartment, late morning, nothing else on the desk. SUBJECT AND ACTION: only a person's hands and wrists (no face), sleeves of a plain navy-blue cotton shirt. The phone is a plain generic modern smartphone lying FACE DOWN, its back is matte dark grey with ONE large round camera bump (a big circular module with one very large lens and two smaller lenses), NO logo, NO brand name, NO printed text or numbers anywhere on the back or around the lenses. The ruler is a thin straight stainless-steel ruler, about 20 cm long, engraved with ONLY evenly spaced millimeter tick marks (short lines every 1 mm, slightly longer lines every 5 mm and every 10 mm), perfectly straight and regular, with NO digits, NO numbers, NO letters, NO logo printed or engraved anywhere on it. SEGMENTS (one continuous take, no cut, no fade): 0-2.2 s slightly high three-quarter angle: the right hand lowers the steel ruler and lays it flat on the desk right next to the big camera bump, touching the edge of the bump, the tick marks clearly visible; 2.2-4.6 s low macro shot at table level: the camera glides slowly along the ruler edge, the even millimeter ticks razor sharp in the foreground and the very large lens of the camera bump right beside them; 4.6-7.6 s the left hand picks the phone up and slowly turns it so the large round camera bump catches the window light, glass reflections moving across the lenses, the ruler stays on the desk softly out of focus; 7.6-10 s side view at table level from the opposite side: the phone is laid back down face down and the right hand slides the ruler away along the desk and out of frame, leaving the phone alone. CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft daylight from a window on the left, warm wood tones, neutral grey phone, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. The ruler shows ONLY tick marks: absolutely no digits or numbers on the ruler; no text on the camera bump. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay đặt thước thép chỉ có vạch mm (không chữ số) sát cụm camera lớn của điện thoại trơn úp lưng (giây 0)",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_thuoc.mp4",
+    "tu": 0.0,
+    "den": 2.2
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_vach",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand lays a plain steel ruler with only millimeter tick marks beside the large camera bump of a plain phone, the camera glides along the ticks, the phone is turned in the light, then the ruler is slid away. PURPOSE: câu 1 (giây 0: tay đặt thước kẻ cạnh cụm camera lớn; lướt dọc vạch mm), câu 7 (chữ inch chỉ là tên gọi chung, không phải thước đo: cầm máy xoay cụm camera; rút thước đi). ĐIỀU KIỆN de-tai.md số 6 (chép nguyên ý): tay người đặt một thước kẻ thẳng cạnh cụm camera lớn ở lưng điện thoại; thước có vạch mm rõ, đều; KHÔNG có chữ số trên thước (số chèn bằng code); không logo, không chữ tên hãng trên máy, không chữ trên cụm camera. SCENE: a light oak wooden desk beside a window in a modern Vietnamese apartment, late morning, nothing else on the desk. SUBJECT AND ACTION: only a person's hands and wrists (no face), sleeves of a plain navy-blue cotton shirt. The phone is a plain generic modern smartphone lying FACE DOWN, its back is matte dark grey with ONE large round camera bump (a big circular module with one very large lens and two smaller lenses), NO logo, NO brand name, NO printed text or numbers anywhere on the back or around the lenses. The ruler is a thin straight stainless-steel ruler, about 20 cm long, engraved with ONLY evenly spaced millimeter tick marks (short lines every 1 mm, slightly longer lines every 5 mm and every 10 mm), perfectly straight and regular, with NO digits, NO numbers, NO letters, NO logo printed or engraved anywhere on it. SEGMENTS (one continuous take, no cut, no fade): 0-2.2 s slightly high three-quarter angle: the right hand lowers the steel ruler and lays it flat on the desk right next to the big camera bump, touching the edge of the bump, the tick marks clearly visible; 2.2-4.6 s low macro shot at table level: the camera glides slowly along the ruler edge, the even millimeter ticks razor sharp in the foreground and the very large lens of the camera bump right beside them; 4.6-7.6 s the left hand picks the phone up and slowly turns it so the large round camera bump catches the window light, glass reflections moving across the lenses, the ruler stays on the desk softly out of focus; 7.6-10 s side view at table level from the opposite side: the phone is laid back down face down and the right hand slides the ruler away along the desk and out of frame, leaving the phone alone. CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft daylight from a window on the left, warm wood tones, neutral grey phone, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. The ruler shows ONLY tick marks: absolutely no digits or numbers on the ruler; no text on the camera bump. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "máy quay lướt thấp dọc mép thước, vạch mm sắc nét ngay cạnh ống kính lớn",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_thuoc.mp4",
+    "tu": 2.2,
+    "den": 4.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_cum",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand lays a plain steel ruler with only millimeter tick marks beside the large camera bump of a plain phone, the camera glides along the ticks, the phone is turned in the light, then the ruler is slid away. PURPOSE: câu 1 (giây 0: tay đặt thước kẻ cạnh cụm camera lớn; lướt dọc vạch mm), câu 7 (chữ inch chỉ là tên gọi chung, không phải thước đo: cầm máy xoay cụm camera; rút thước đi). ĐIỀU KIỆN de-tai.md số 6 (chép nguyên ý): tay người đặt một thước kẻ thẳng cạnh cụm camera lớn ở lưng điện thoại; thước có vạch mm rõ, đều; KHÔNG có chữ số trên thước (số chèn bằng code); không logo, không chữ tên hãng trên máy, không chữ trên cụm camera. SCENE: a light oak wooden desk beside a window in a modern Vietnamese apartment, late morning, nothing else on the desk. SUBJECT AND ACTION: only a person's hands and wrists (no face), sleeves of a plain navy-blue cotton shirt. The phone is a plain generic modern smartphone lying FACE DOWN, its back is matte dark grey with ONE large round camera bump (a big circular module with one very large lens and two smaller lenses), NO logo, NO brand name, NO printed text or numbers anywhere on the back or around the lenses. The ruler is a thin straight stainless-steel ruler, about 20 cm long, engraved with ONLY evenly spaced millimeter tick marks (short lines every 1 mm, slightly longer lines every 5 mm and every 10 mm), perfectly straight and regular, with NO digits, NO numbers, NO letters, NO logo printed or engraved anywhere on it. SEGMENTS (one continuous take, no cut, no fade): 0-2.2 s slightly high three-quarter angle: the right hand lowers the steel ruler and lays it flat on the desk right next to the big camera bump, touching the edge of the bump, the tick marks clearly visible; 2.2-4.6 s low macro shot at table level: the camera glides slowly along the ruler edge, the even millimeter ticks razor sharp in the foreground and the very large lens of the camera bump right beside them; 4.6-7.6 s the left hand picks the phone up and slowly turns it so the large round camera bump catches the window light, glass reflections moving across the lenses, the ruler stays on the desk softly out of focus; 7.6-10 s side view at table level from the opposite side: the phone is laid back down face down and the right hand slides the ruler away along the desk and out of frame, leaving the phone alone. CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft daylight from a window on the left, warm wood tones, neutral grey phone, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. The ruler shows ONLY tick marks: absolutely no digits or numbers on the ruler; no text on the camera bump. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay cầm máy xoay cụm camera tròn lớn bắt ánh cửa sổ, thước mờ phía sau",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_thuoc.mp4",
+    "tu": 4.6,
+    "den": 7.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "a_nhac",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: A hand lays a plain steel ruler with only millimeter tick marks beside the large camera bump of a plain phone, the camera glides along the ticks, the phone is turned in the light, then the ruler is slid away. PURPOSE: câu 1 (giây 0: tay đặt thước kẻ cạnh cụm camera lớn; lướt dọc vạch mm), câu 7 (chữ inch chỉ là tên gọi chung, không phải thước đo: cầm máy xoay cụm camera; rút thước đi). ĐIỀU KIỆN de-tai.md số 6 (chép nguyên ý): tay người đặt một thước kẻ thẳng cạnh cụm camera lớn ở lưng điện thoại; thước có vạch mm rõ, đều; KHÔNG có chữ số trên thước (số chèn bằng code); không logo, không chữ tên hãng trên máy, không chữ trên cụm camera. SCENE: a light oak wooden desk beside a window in a modern Vietnamese apartment, late morning, nothing else on the desk. SUBJECT AND ACTION: only a person's hands and wrists (no face), sleeves of a plain navy-blue cotton shirt. The phone is a plain generic modern smartphone lying FACE DOWN, its back is matte dark grey with ONE large round camera bump (a big circular module with one very large lens and two smaller lenses), NO logo, NO brand name, NO printed text or numbers anywhere on the back or around the lenses. The ruler is a thin straight stainless-steel ruler, about 20 cm long, engraved with ONLY evenly spaced millimeter tick marks (short lines every 1 mm, slightly longer lines every 5 mm and every 10 mm), perfectly straight and regular, with NO digits, NO numbers, NO letters, NO logo printed or engraved anywhere on it. SEGMENTS (one continuous take, no cut, no fade): 0-2.2 s slightly high three-quarter angle: the right hand lowers the steel ruler and lays it flat on the desk right next to the big camera bump, touching the edge of the bump, the tick marks clearly visible; 2.2-4.6 s low macro shot at table level: the camera glides slowly along the ruler edge, the even millimeter ticks razor sharp in the foreground and the very large lens of the camera bump right beside them; 4.6-7.6 s the left hand picks the phone up and slowly turns it so the large round camera bump catches the window light, glass reflections moving across the lenses, the ruler stays on the desk softly out of focus; 7.6-10 s side view at table level from the opposite side: the phone is laid back down face down and the right hand slides the ruler away along the desk and out of frame, leaving the phone alone. CAMERA: one continuous vertical 9:16 take, close-up and table-level macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: soft daylight from a window on the left, warm wood tones, neutral grey phone, gentle contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. The ruler shows ONLY tick marks: absolutely no digits or numbers on the ruler; no text on the camera bump. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "góc ngang mặt bàn phía đối diện: đặt máy xuống, tay rút thước đi khỏi khung",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_thuoc.mp4",
+    "tu": 7.6,
+    "den": 10.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "c_nhac",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a clean electronics lab, tweezers lift a small plain image sensor chip from a tray, tilt it so its mirror-like sensor surface shows rainbow reflections, and set it down beside an empty camera module housing. PURPOSE: câu 1 (\"có to đúng 1 inch không\": nhíp gắp con chip cảm biến), câu 2 (\"Không, đường chéo\": chip giơ lên xoay), câu 3 (đặt chip xuống; nền mờ cho thẻ chữ thông số Sony). ĐIỀU KIỆN de-tai.md số 10 (chép nguyên ý): cảnh cảm biến chung (chip trên khay, tay đeo găng) là chip trơn, KHÔNG chữ, KHÔNG logo. ĐIỀU KIỆN de-tai.md số 9: chip này là cảnh chung, KHÔNG được dùng ở câu nói về Samsung ISOCELL HPU và không được gọi là cảm biến của hãng nào. SCENE: a clean bright electronics laboratory bench, white anti-static work surface, a grey plastic component tray with small square pockets, soft background equipment out of focus, NO signs, NO labels, NO screens with text. SUBJECT AND ACTION: only gloved hands of a technician (light-blue nitrile gloves, white lab coat sleeve, no face) holding fine stainless-steel tweezers. The chip is a small plain image sensor: a square dark-green ceramic package about the size of a fingernail with a rectangular mirror-like sensor area in the middle that shows iridescent rainbow reflections, thin gold bond wires at its edges, NO printed text, NO numbers, NO logo, NO brand marks anywhere on it. The camera module housing is a plain small black plastic and metal ring holder, empty, no text. SEGMENTS (one continuous take, no cut, no fade): 0-3.0 s close-up from slightly above: the tweezers pick the plain sensor chip out of a pocket of the grey tray and lift it slowly; 3.0-5.0 s macro: the tweezers hold the chip close to the camera and tilt it slowly, the rectangular sensor surface flashes rainbow iridescence; 5.0-6.6 s top-down macro: the tweezers set the chip down on a black anti-static mat right beside the empty camera module housing; 6.6-10 s calm slow push-in on the chip lying still on the black mat, gentle light sweep across its surface, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: bright clean cool-white laboratory light, soft shadows, slight blue tint, colorful iridescent glints on the sensor. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. NO label, NO sticker, NO printed text or numbers on the chip, tray, mat or housing. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "nhíp gắp con chip cảm biến trơn khỏi khay xám",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_chip.mp4",
+    "tu": 0.0,
+    "den": 3.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "c_soi",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a clean electronics lab, tweezers lift a small plain image sensor chip from a tray, tilt it so its mirror-like sensor surface shows rainbow reflections, and set it down beside an empty camera module housing. PURPOSE: câu 1 (\"có to đúng 1 inch không\": nhíp gắp con chip cảm biến), câu 2 (\"Không, đường chéo\": chip giơ lên xoay), câu 3 (đặt chip xuống; nền mờ cho thẻ chữ thông số Sony). ĐIỀU KIỆN de-tai.md số 10 (chép nguyên ý): cảnh cảm biến chung (chip trên khay, tay đeo găng) là chip trơn, KHÔNG chữ, KHÔNG logo. ĐIỀU KIỆN de-tai.md số 9: chip này là cảnh chung, KHÔNG được dùng ở câu nói về Samsung ISOCELL HPU và không được gọi là cảm biến của hãng nào. SCENE: a clean bright electronics laboratory bench, white anti-static work surface, a grey plastic component tray with small square pockets, soft background equipment out of focus, NO signs, NO labels, NO screens with text. SUBJECT AND ACTION: only gloved hands of a technician (light-blue nitrile gloves, white lab coat sleeve, no face) holding fine stainless-steel tweezers. The chip is a small plain image sensor: a square dark-green ceramic package about the size of a fingernail with a rectangular mirror-like sensor area in the middle that shows iridescent rainbow reflections, thin gold bond wires at its edges, NO printed text, NO numbers, NO logo, NO brand marks anywhere on it. The camera module housing is a plain small black plastic and metal ring holder, empty, no text. SEGMENTS (one continuous take, no cut, no fade): 0-3.0 s close-up from slightly above: the tweezers pick the plain sensor chip out of a pocket of the grey tray and lift it slowly; 3.0-5.0 s macro: the tweezers hold the chip close to the camera and tilt it slowly, the rectangular sensor surface flashes rainbow iridescence; 5.0-6.6 s top-down macro: the tweezers set the chip down on a black anti-static mat right beside the empty camera module housing; 6.6-10 s calm slow push-in on the chip lying still on the black mat, gentle light sweep across its surface, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: bright clean cool-white laboratory light, soft shadows, slight blue tint, colorful iridescent glints on the sensor. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. NO label, NO sticker, NO printed text or numbers on the chip, tray, mat or housing. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "nhíp giơ chip sát máy quay, nghiêng chậm, mặt cảm biến ánh cầu vồng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_chip.mp4",
+    "tu": 3.0,
+    "den": 5.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "c_mat",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: In a clean electronics lab, tweezers lift a small plain image sensor chip from a tray, tilt it so its mirror-like sensor surface shows rainbow reflections, and set it down beside an empty camera module housing. PURPOSE: câu 1 (\"có to đúng 1 inch không\": nhíp gắp con chip cảm biến), câu 2 (\"Không, đường chéo\": chip giơ lên xoay), câu 3 (đặt chip xuống; nền mờ cho thẻ chữ thông số Sony). ĐIỀU KIỆN de-tai.md số 10 (chép nguyên ý): cảnh cảm biến chung (chip trên khay, tay đeo găng) là chip trơn, KHÔNG chữ, KHÔNG logo. ĐIỀU KIỆN de-tai.md số 9: chip này là cảnh chung, KHÔNG được dùng ở câu nói về Samsung ISOCELL HPU và không được gọi là cảm biến của hãng nào. SCENE: a clean bright electronics laboratory bench, white anti-static work surface, a grey plastic component tray with small square pockets, soft background equipment out of focus, NO signs, NO labels, NO screens with text. SUBJECT AND ACTION: only gloved hands of a technician (light-blue nitrile gloves, white lab coat sleeve, no face) holding fine stainless-steel tweezers. The chip is a small plain image sensor: a square dark-green ceramic package about the size of a fingernail with a rectangular mirror-like sensor area in the middle that shows iridescent rainbow reflections, thin gold bond wires at its edges, NO printed text, NO numbers, NO logo, NO brand marks anywhere on it. The camera module housing is a plain small black plastic and metal ring holder, empty, no text. SEGMENTS (one continuous take, no cut, no fade): 0-3.0 s close-up from slightly above: the tweezers pick the plain sensor chip out of a pocket of the grey tray and lift it slowly; 3.0-5.0 s macro: the tweezers hold the chip close to the camera and tilt it slowly, the rectangular sensor surface flashes rainbow iridescence; 5.0-6.6 s top-down macro: the tweezers set the chip down on a black anti-static mat right beside the empty camera module housing; 6.6-10 s calm slow push-in on the chip lying still on the black mat, gentle light sweep across its surface, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and macro, slow smooth slider and gentle handheld drift. LIGHT AND COLOR: bright clean cool-white laboratory light, soft shadows, slight blue tint, colorful iridescent glints on the sensor. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. NO label, NO sticker, NO printed text or numbers on the chip, tray, mat or housing. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "nhìn từ trên: đặt chip xuống tấm lót đen cạnh khung camera rỗng",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_chip.mp4",
+    "tu": 5.0,
+    "den": 6.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "d_ban",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: An antique long glass television camera tube lies on a dark wooden table like a museum object; white-gloved hands lift it, turn its flat round glass end toward the camera, and place it in a glass display case. PURPOSE: câu 4 (tên này có từ thời máy quay dùng ống thủy tinh: ống thủy tinh dài trên bàn gỗ, tay nâng ống), câu 5 (1 inch là đường kính ngoài cả cái ống: cận đầu ống tròn, lùi ra thấy cả vành), nền mờ cho thẻ chữ câu 6. ĐIỀU KIỆN de-tai.md số 8 (chép nguyên ý): ống thủy tinh dài trên bàn gỗ, kiểu ảnh chụp đồ cổ; KHÔNG chữ, KHÔNG nhãn hãng trên ống. ĐIỀU KIỆN số 2: không chữ năm, không tên hãng, không tiêu chuẩn nào hiện trên hình. SCENE: a quiet museum conservation room, a dark polished walnut wooden table, warm lamp light, a glass display case with a wooden base at the side, soft dark background. SUBJECT AND ACTION: only hands in thin white cotton museum gloves and the cuffs of a dark grey wool jacket (no face). The tube is an antique vacuum camera tube about 16 cm long and about 2.5 cm thick: a clear glass cylinder with a flat round glass window at the front end, inside it a small dark rectangular target plate behind the window, thin metal electrodes and grids inside the glass, and a row of short metal pins at the back end; clean, slightly aged glass, NO printed text, NO numbers, NO labels, NO stickers, NO brand marks anywhere on it. SEGMENTS (one continuous take, no cut, no fade): 0-2.8 s slow low dolly along the whole length of the glass tube lying on the wooden table, light glinting along the glass; 2.8-4.8 s the gloved hands lift the tube from the table and rotate it slowly in the air; 4.8-7.6 s the hands hold the tube end-on toward the camera: close-up of the flat round glass end, the small dark rectangular target plate visible inside behind the glass, then the camera pulls back slowly until the whole round outer rim of the tube is visible; 7.6-10 s the hands lay the tube on the wooden base inside the open glass display case, calm slow push-in, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and macro, slow smooth dolly, gentle handheld drift. LIGHT AND COLOR: warm tungsten lamp light from the right, deep wood browns, clear glass highlights, like a careful photograph of an antique in a museum. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. NO printed text, NO labels, NO numbers on the tube, table, gloves or display case; no year or date anywhere. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "máy quay lướt thấp dọc ống thu hình thủy tinh dài nằm trên bàn gỗ",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_ong.mp4",
+    "tu": 0.0,
+    "den": 2.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "d_cam",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: An antique long glass television camera tube lies on a dark wooden table like a museum object; white-gloved hands lift it, turn its flat round glass end toward the camera, and place it in a glass display case. PURPOSE: câu 4 (tên này có từ thời máy quay dùng ống thủy tinh: ống thủy tinh dài trên bàn gỗ, tay nâng ống), câu 5 (1 inch là đường kính ngoài cả cái ống: cận đầu ống tròn, lùi ra thấy cả vành), nền mờ cho thẻ chữ câu 6. ĐIỀU KIỆN de-tai.md số 8 (chép nguyên ý): ống thủy tinh dài trên bàn gỗ, kiểu ảnh chụp đồ cổ; KHÔNG chữ, KHÔNG nhãn hãng trên ống. ĐIỀU KIỆN số 2: không chữ năm, không tên hãng, không tiêu chuẩn nào hiện trên hình. SCENE: a quiet museum conservation room, a dark polished walnut wooden table, warm lamp light, a glass display case with a wooden base at the side, soft dark background. SUBJECT AND ACTION: only hands in thin white cotton museum gloves and the cuffs of a dark grey wool jacket (no face). The tube is an antique vacuum camera tube about 16 cm long and about 2.5 cm thick: a clear glass cylinder with a flat round glass window at the front end, inside it a small dark rectangular target plate behind the window, thin metal electrodes and grids inside the glass, and a row of short metal pins at the back end; clean, slightly aged glass, NO printed text, NO numbers, NO labels, NO stickers, NO brand marks anywhere on it. SEGMENTS (one continuous take, no cut, no fade): 0-2.8 s slow low dolly along the whole length of the glass tube lying on the wooden table, light glinting along the glass; 2.8-4.8 s the gloved hands lift the tube from the table and rotate it slowly in the air; 4.8-7.6 s the hands hold the tube end-on toward the camera: close-up of the flat round glass end, the small dark rectangular target plate visible inside behind the glass, then the camera pulls back slowly until the whole round outer rim of the tube is visible; 7.6-10 s the hands lay the tube on the wooden base inside the open glass display case, calm slow push-in, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and macro, slow smooth dolly, gentle handheld drift. LIGHT AND COLOR: warm tungsten lamp light from the right, deep wood browns, clear glass highlights, like a careful photograph of an antique in a museum. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. NO printed text, NO labels, NO numbers on the tube, table, gloves or display case; no year or date anywhere. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay đeo găng vải trắng nâng ống lên xoay chậm",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_ong.mp4",
+    "tu": 2.8,
+    "den": 4.8
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "d_mat",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: An antique long glass television camera tube lies on a dark wooden table like a museum object; white-gloved hands lift it, turn its flat round glass end toward the camera, and place it in a glass display case. PURPOSE: câu 4 (tên này có từ thời máy quay dùng ống thủy tinh: ống thủy tinh dài trên bàn gỗ, tay nâng ống), câu 5 (1 inch là đường kính ngoài cả cái ống: cận đầu ống tròn, lùi ra thấy cả vành), nền mờ cho thẻ chữ câu 6. ĐIỀU KIỆN de-tai.md số 8 (chép nguyên ý): ống thủy tinh dài trên bàn gỗ, kiểu ảnh chụp đồ cổ; KHÔNG chữ, KHÔNG nhãn hãng trên ống. ĐIỀU KIỆN số 2: không chữ năm, không tên hãng, không tiêu chuẩn nào hiện trên hình. SCENE: a quiet museum conservation room, a dark polished walnut wooden table, warm lamp light, a glass display case with a wooden base at the side, soft dark background. SUBJECT AND ACTION: only hands in thin white cotton museum gloves and the cuffs of a dark grey wool jacket (no face). The tube is an antique vacuum camera tube about 16 cm long and about 2.5 cm thick: a clear glass cylinder with a flat round glass window at the front end, inside it a small dark rectangular target plate behind the window, thin metal electrodes and grids inside the glass, and a row of short metal pins at the back end; clean, slightly aged glass, NO printed text, NO numbers, NO labels, NO stickers, NO brand marks anywhere on it. SEGMENTS (one continuous take, no cut, no fade): 0-2.8 s slow low dolly along the whole length of the glass tube lying on the wooden table, light glinting along the glass; 2.8-4.8 s the gloved hands lift the tube from the table and rotate it slowly in the air; 4.8-7.6 s the hands hold the tube end-on toward the camera: close-up of the flat round glass end, the small dark rectangular target plate visible inside behind the glass, then the camera pulls back slowly until the whole round outer rim of the tube is visible; 7.6-10 s the hands lay the tube on the wooden base inside the open glass display case, calm slow push-in, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and macro, slow smooth dolly, gentle handheld drift. LIGHT AND COLOR: warm tungsten lamp light from the right, deep wood browns, clear glass highlights, like a careful photograph of an antique in a museum. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. NO printed text, NO labels, NO numbers on the tube, table, gloves or display case; no year or date anywhere. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "cận đầu ống phẳng tròn, thấy tấm thu hình nhỏ bên trong, lùi ra thấy cả vành ống",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_ong.mp4",
+    "tu": 4.8,
+    "den": 7.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "e_so",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: At night at a Vietnamese street-side café table, two plain phones lie side by side showing two night-street photos; a hand raises one phone and photographs the street; city lights blur. PURPOSE: câu 7 (so số milimét hoặc ảnh chụp mẫu: hai điện thoại cạnh nhau, hai màn hình hiện hai ảnh phố đêm; nền mờ cho thẻ chữ), câu 8 (lời chào kết: tay giơ máy chụp phố đêm). SCENE: evening on a lively street in Hanoi old quarter, a small low wooden café table on the sidewalk, warm shop lights, motorbikes passing softly out of focus in the background, no readable signs. SUBJECT AND ACTION: only a person's hands and wrists (no face), sleeves of a plain beige linen shirt. Two plain generic modern smartphones with NO logo and NO brand name. Both screens are LIT the whole time and each shows a full-screen night photo of the same lit street (warm lights, a passing motorbike, a shop front without readable signs); the photo on the left phone is a little darker and grainier, the right one brighter and cleaner; NO interface, NO text, NO numbers on the screens. SEGMENTS (one continuous take, no cut, no fade): 0-3.0 s close-up from above at a slight angle: the two phones lie side by side on the wooden table, both screens lit with the two night photos, a finger points from one screen to the other; 3.0-7.0 s the right hand picks up one phone and raises it toward the street to take a photo, its screen lit showing the live camera view of the night street with warm lights (no text, no icons), the camera looks over the hand toward the street; 7.0-10 s the phone is lowered out of frame and the camera rests on the street lights turning into soft round bokeh, calm, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and over-the-hand shot, slow smooth movement, gentle handheld drift. LIGHT AND COLOR: warm orange street and shop lights, deep blue night sky, bright phone screens, natural night contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. No readable signs, shop names or license plates; no text or icons on the phone screens. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "hai điện thoại trơn cạnh nhau trên bàn quán đêm, hai màn hình sáng hiện hai ảnh phố đêm, ngón tay chỉ qua lại",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_dem.mp4",
+    "tu": 0.0,
+    "den": 3.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "e_chup",
+   "loai": "clip",
+   "nguon": "gemini",
+   "tim_co_san": "ĐÃ TÌM MỘT LƯỢT (30/12/2026, phiên viết, máy mây): công cụ của phiên này không vào được trang tìm của Pixabay, Pexels và Wikimedia Commons (proxy chặn) nên CHƯA mở trực tiếp các kho; cảnh cần đúng từng bước theo lời đọc (thước chỉ có vạch mm không chữ số, chip trơn, ống thủy tinh không nhãn) khó có sẵn. Người có truy cập nên tìm trên pixabay.com/videos và pexels.com/search/videos trước khi tạo.",
+   "prompt": "Gemini Pro (video, 10 seconds, vertical 9:16), tiêu đề: At night at a Vietnamese street-side café table, two plain phones lie side by side showing two night-street photos; a hand raises one phone and photographs the street; city lights blur. PURPOSE: câu 7 (so số milimét hoặc ảnh chụp mẫu: hai điện thoại cạnh nhau, hai màn hình hiện hai ảnh phố đêm; nền mờ cho thẻ chữ), câu 8 (lời chào kết: tay giơ máy chụp phố đêm). SCENE: evening on a lively street in Hanoi old quarter, a small low wooden café table on the sidewalk, warm shop lights, motorbikes passing softly out of focus in the background, no readable signs. SUBJECT AND ACTION: only a person's hands and wrists (no face), sleeves of a plain beige linen shirt. Two plain generic modern smartphones with NO logo and NO brand name. Both screens are LIT the whole time and each shows a full-screen night photo of the same lit street (warm lights, a passing motorbike, a shop front without readable signs); the photo on the left phone is a little darker and grainier, the right one brighter and cleaner; NO interface, NO text, NO numbers on the screens. SEGMENTS (one continuous take, no cut, no fade): 0-3.0 s close-up from above at a slight angle: the two phones lie side by side on the wooden table, both screens lit with the two night photos, a finger points from one screen to the other; 3.0-7.0 s the right hand picks up one phone and raises it toward the street to take a photo, its screen lit showing the live camera view of the night street with warm lights (no text, no icons), the camera looks over the hand toward the street; 7.0-10 s the phone is lowered out of frame and the camera rests on the street lights turning into soft round bokeh, calm, almost still (this part becomes the blurred backdrop for a text card). CAMERA: one continuous vertical 9:16 take, close-up and over-the-hand shot, slow smooth movement, gentle handheld drift. LIGHT AND COLOR: warm orange street and shop lights, deep blue night sky, bright phone screens, natural night contrast. STYLE (always): photorealistic live-action footage, real people and real materials, shot on a full-frame cinema camera with a 35mm lens at f/2.8, 24 fps, natural motion blur, realistic shallow depth of field with soft round bokeh, very fine film grain. NOT 3D, NOT CGI, NOT animation, NOT cartoon, NOT illustration, NOT painting, NOT a render, NOT a video-game look. REALISM DETAILS: HANDS exactly five fingers on each hand, natural finger lengths, visible fingernails, fine skin creases at the knuckles, relaxed natural grip, slow deliberate movements. SKIN AND HAIR: visible pores, natural skin-tone variation, individual hair strands, matte skin (never plastic or waxy). DEVICES: phones look like real modern smartphones (rounded corners, thin flat edges, real proportions, a real multi-lens camera bump is fine), with NO logo, NO brand name, NO brand mark anywhere on the front, back, sides or camera module, nothing bending or melting between frames. MUST NOT APPEAR: any real brand logos or brand marks, garbled or fake text, readable letters or digits, Chinese characters, watermarks, subtitles, extra or missing or fused fingers, twisted wrists, floating or duplicated objects. Any phone screen that is in use is LIT and shows the content described (colors, simple shapes, photos, no readable text) and stays lit the whole time it is used. No readable signs, shop names or license plates; no text or icons on the phone screens. DURATION: the whole take lasts exactly 10 seconds; every segment listed above is used in the edit, so the action must follow the segment timing.",
+   "minh_hoa": "tay giơ một máy chụp phố đêm, màn hình sáng hiện khung ngắm phố",
+   "hinh_lay_tu": "Gemini Pro (app Gemini, tạo video, tài khoản của chủ): dán prompt, tạo MỘT video 10 giây, xem đạt theo năm câu hỏi mục 3.3 quy định, tải về đặt đúng tên tệp vào assets/gemini/, rồi `tai_nguyen.py --tat-ca` cắt logo ngôi sao (x 0,07 đến 0,93, y 0 đến 0,86) và cắt từng khóa theo tu/den.",
+   "du_phong": "Gemini Pro không đạt sau 2 lần tạo hoặc hết lượt: dừng, báo chủ; Google Flow chỉ khi chủ cho phép (tối đa 90 credit một ngày).",
+   "credit_flow": 0,
+   "video": {
+    "tep": "k_dem.mp4",
+    "tu": 3.0,
+    "den": 7.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "s_khung",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "cb_khung",
+   "ve": "so-do",
+   "giay": 3.8,
+   "minh_hoa": "ĐIỀU KIỆN de-tai.md số 7: ô vuông cạnh 25,4 mm (1 inch) và hình chữ nhật 13,2 x 8,8 mm vẽ đúng tỉ lệ (600 px một inch), chồng chung góc; đường chéo tô vàng, ghi \"chéo khoảng 16 mm\"; thanh so đường chéo 15,9 mm với một inch, có vạch 2/3 inch; nhãn số chèn bằng code (canh-cam-bien-1-inch.py, đề xuất chép vào doc/canh/)"
+  },
+  {
+   "key": "s_ong",
+   "loai": "clip",
+   "nguon": "code",
+   "canh": "cb_ong",
+   "ve": "so-do",
+   "giay": 3.4,
+   "minh_hoa": "ĐIỀU KIỆN de-tai.md số 8 (đồ họa code): đầu ống nhìn thẳng, vòng ngoài ghi đường kính ngoài = 1 inch, khung chữ nhật nhỏ bên trong (chéo khoảng 16 mm) là phần thu hình được khoanh vàng, ghi \"phần thu hình: khoảng 2/3\""
+  },
+  {
+   "key": "cm_vidicon",
+   "loai": "anh",
+   "nguon": "commons",
+   "file": "File:Vidicon tube.jpg",
+   "minh_hoa": "câu 4: ảnh thật một ống thu hình vidicon (ĐIỀU KIỆN de-tai.md số 8: ảnh Commons đúng tệp làm hình chính; ghi tên tệp, tác giả, giấy phép vào credits.json khi tải). CHƯA mở được trang tệp từ máy mây (proxy chặn Commons): máy chủ mở https://commons.wikimedia.org/wiki/File:Vidicon_tube.jpg, chỉ dùng nếu phạm vi công cộng hoặc CC0; CC BY hay CC BY-SA thì KHÔNG dùng (luật: không ảnh CC BY/BY-SA), báo lại để đổi sang du_phong.",
+   "du_phong": "Không dùng được ảnh Commons: bỏ cut cm_vidicon, kéo d_cam tới hết câu 4 (đoạn nguồn k_ong 2.8-4.8 chỉ 2,0 giây, cần thêm 1,2 giây: lấy từ đầu đoạn d_mat và dời d_mat sang 5.6-7.6) rồi duyệt kế hoạch lại."
+  },
+  {
+   "key": "c_hpu",
+   "loai": "clip",
+   "nguon": "chup",
+   "minh_hoa": "ảnh chính thức ISOCELL HPU trên trang Samsung Semiconductor (key visual), zoom chậm, khung cắt chỉ có con chip, không chữ",
+   "url": "https://semiconductor.samsung.com/image-sensor/mobile-image-sensor/isocell-hpu/",
+   "anh": "hpu_kv",
+   "co_chu": false,
+   "giay": 3.0,
+   "khung": [
+    0,
+    0,
+    1080
+   ],
+   "khung_den": [
+    120,
+    0,
+    840
+   ],
+   "can": "câu 6: ảnh chính thức ISOCELL HPU của Samsung Semiconductor (key visual). ĐIỀU KIỆN de-tai.md số 9: dùng ảnh chính thức (ghi nguồn), không chip AI. Máy chủ tải tệp https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor/products/image-sensor/mobile-image-sensor/isocell-hpu/imagesensor-isocellhpu-kv-pc.png về assets/chup/hpu_kv.png (trang không ghi điều khoản dùng ảnh: \"Copyright© Samsung. All rights reserved.\"), MỞ XEM, rồi chỉnh khung/khung_den để khung cắt chỉ chứa con chip, KHÔNG có chữ (co_chu: false). Nếu ảnh không có con chip rõ hay chữ chiếm khung thì báo lại."
+  },
+  {
+   "key": "v_sony0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Thẻ chữ vẽ bằng code (phu_hinh.py) trên phần cuối một clip Gemini đã có trong kế hoạch; không cần hình có sẵn, không tạo thêm clip.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Thông số của Sony, khổ 1 inch (nền: k_chip.mp4 từ 6,6 giây, chip nằm yên trên tấm lót). Chữ và số vẽ bằng code, lấy đúng từ research.md. STYLE nền: photorealistic live-action footage, not 3D, not CGI, not animation, not illustration (nền là clip Gemini thật, tối và nhòe nhẹ).",
+   "minh_hoa": "Thẻ chữ: Thông số của Sony, khổ 1 inch",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_sony.mp4",
+    "tu": 0.0,
+    "den": 1.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_sony1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Thẻ chữ vẽ bằng code (phu_hinh.py) trên phần cuối một clip Gemini đã có trong kế hoạch; không cần hình có sẵn, không tạo thêm clip.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng 13,2 x 8,8 mm (rộng x cao) (nền: k_chip.mp4 từ 6,6 giây). Chữ và số vẽ bằng code, lấy đúng từ research.md. STYLE nền: photorealistic live-action footage, not 3D, not CGI, not animation, not illustration (nền là clip Gemini thật, tối và nhòe nhẹ).",
+   "minh_hoa": "Thẻ chữ: thêm dòng 13,2 x 8,8 mm (rộng x cao)",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_sony.mp4",
+    "tu": 1.6,
+    "den": 5.0
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_hpu0",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Thẻ chữ vẽ bằng code (phu_hinh.py) trên phần cuối một clip Gemini đã có trong kế hoạch; không cần hình có sẵn, không tạo thêm clip.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: Báo công nghệ ghi, ISOCELL HPU của Samsung (ĐIỀU KIỆN de-tai.md số 3: ghi rõ là theo báo) (nền: k_ong.mp4 từ 7,6 giây, ống thủy tinh trong tủ kính, KHÔNG phải chip (ĐIỀU KIỆN số 9)). Chữ và số vẽ bằng code, lấy đúng từ research.md. STYLE nền: photorealistic live-action footage, not 3D, not CGI, not animation, not illustration (nền là clip Gemini thật, tối và nhòe nhẹ).",
+   "minh_hoa": "Thẻ chữ: Báo công nghệ ghi, ISOCELL HPU của Samsung (ĐIỀU KIỆN de-tai.md số 3: ghi rõ là theo báo)",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_hpu.mp4",
+    "tu": 0.0,
+    "den": 2.4
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_hpu1",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Thẻ chữ vẽ bằng code (phu_hinh.py) trên phần cuối một clip Gemini đã có trong kế hoạch; không cần hình có sẵn, không tạo thêm clip.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: thêm dòng khổ 1/1,1 inch (nền: k_ong.mp4 từ 7,6 giây). Chữ và số vẽ bằng code, lấy đúng từ research.md. STYLE nền: photorealistic live-action footage, not 3D, not CGI, not animation, not illustration (nền là clip Gemini thật, tối và nhòe nhẹ).",
+   "minh_hoa": "Thẻ chữ: thêm dòng khổ 1/1,1 inch",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_hpu.mp4",
+    "tu": 2.4,
+    "den": 4.6
+   },
+   "trang_thai": "chua_tao"
+  },
+  {
+   "key": "v_mm",
+   "loai": "clip",
+   "nguon": [
+    "gemini",
+    "phu"
+   ],
+   "tim_co_san": "Thẻ chữ vẽ bằng code (phu_hinh.py) trên phần cuối một clip Gemini đã có trong kế hoạch; không cần hình có sẵn, không tạo thêm clip.",
+   "prompt": "Đồ họa tự làm chồng lên clip AI (phu_hinh.py): Thẻ chữ: So máy, số milimét, hoặc ảnh chụp mẫu (vế \"so số milimét\") (nền: k_dem.mp4 từ 7,0 giây, đèn phố đêm nhòe). Chữ và số vẽ bằng code, lấy đúng từ research.md. STYLE nền: photorealistic live-action footage, not 3D, not CGI, not animation, not illustration (nền là clip Gemini thật, tối và nhòe nhẹ).",
+   "minh_hoa": "Thẻ chữ: So máy, số milimét, hoặc ảnh chụp mẫu (vế \"so số milimét\")",
+   "credit_flow": 0,
+   "video": {
+    "tep": "v_mm.mp4",
+    "tu": 0.0,
+    "den": 2.6
+   },
+   "trang_thai": "chua_tao"
+  }
+ ],
+ "phu": [
+  {
+   "tep": "v_sony.mp4",
+   "nen": {
+    "tep": "k_chip.mp4",
+    "nguon": "gemini",
+    "tu": 6.6
+   },
+   "canh": "chu",
+   "cat": [
+    "v_sony0",
+    "v_sony1"
+   ],
+   "cham": 1.65,
+   "tham_so": {
+    "tieu_de": "Thông số của Sony",
+    "dong": [
+     {
+      "text": "khổ 1 inch",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 70,
+      "hien_cut": 0
+     },
+     {
+      "text": "rộng 13,2 mm",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 74,
+      "hien_cut": 1
+     },
+     {
+      "text": "cao 8,8 mm",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 74,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_hpu.mp4",
+   "nen": {
+    "tep": "k_ong.mp4",
+    "nguon": "gemini",
+    "tu": 7.6
+   },
+   "canh": "chu",
+   "cat": [
+    "v_hpu0",
+    "v_hpu1"
+   ],
+   "cham": 2.3,
+   "tham_so": {
+    "tieu_de": "Báo công nghệ ghi",
+    "dong": [
+     {
+      "text": "ISOCELL HPU",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 66,
+      "hien_cut": 0
+     },
+     {
+      "text": "của Samsung",
+      "co": 54,
+      "hien_cut": 0
+     },
+     {
+      "text": "khổ 1/1,1 inch",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 80,
+      "hien_cut": 1
+     }
+    ]
+   },
+   "sang": 0.06
+  },
+  {
+   "tep": "v_mm.mp4",
+   "nen": {
+    "tep": "k_dem.mp4",
+    "nguon": "gemini",
+    "tu": 7.0
+   },
+   "canh": "chu",
+   "cat": [
+    "v_mm"
+   ],
+   "cham": 1.0,
+   "tham_so": {
+    "tieu_de": "So máy",
+    "dong": [
+     {
+      "text": "số milimét",
+      "mau": [
+       251,
+       191,
+       36
+      ],
+      "co": 78,
+      "hien_cut": 0
+     },
+     {
+      "text": "hoặc",
+      "co": 50,
+      "hien_cut": 0
+     },
+     {
+      "text": "ảnh chụp mẫu",
+      "mau": [
+       56,
+       189,
+       248
+      ],
+      "co": 74,
+      "hien_cut": 0
+     }
+    ]
+   },
+   "sang": 0.06
+  }
+ ]
+}
