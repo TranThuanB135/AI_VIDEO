@@ -1,6 +1,6 @@
 # Bảng kế hoạch hình theo câu (máy ghi, cam-bien-1-inch-reel)
 
-Mã kế hoạch: 6bc491e4e8
+Mã kế hoạch: 0d75bffca1
 
 Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG thứ câu đọc nói không; nhân vật chỉ khi câu nói về người dùng; điện thoại/máy tính đang dùng phải có nội dung màn hình hợp câu (chèn khi dựng); mỗi clip AI phải được dùng hết 10 giây (xem cuối bảng). Kết quả ghi vào doi-chieu-truoc.md.
 
@@ -14,10 +14,10 @@ Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG th�
 | Câu 3: thông số máy ảnh Sony RX100 ghi khổ 1 inch chỉ rộng 13,2, cao 8,8 mm (đặt chip xuốn | c_mat | nhìn từ trên: đặt chip xuống tấm lót đen cạnh khung camera rỗng | không | nội dung màn hình: xem prompt |
 | Câu 3: thông số máy ảnh Sony RX100 ghi khổ 1 inch chỉ rộng 13,2, cao 8,8 mm (đặt chip xuốn | v_sony0 | Thẻ chữ: Thông số máy ảnh Sony RX100, khổ 1 inch (hiện từ vế "Sony RX100 ghi khổ | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
 | Câu 3: thông số máy ảnh Sony RX100 ghi khổ 1 inch chỉ rộng 13,2, cao 8,8 mm (đặt chip xuốn | v_sony1 | Thẻ chữ: thêm hai dòng rộng 13,2 mm, cao 8,8 mm (vế "chỉ rộng 13,2, cao 8,8 mm") | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
-| Câu 4: giới nhiếp ảnh giải thích, tên này có từ thời máy quay dùng ống thu hình bằng thủy  | d_may | máy quay lướt dọc một máy quay truyền hình cổ (thân kim loại xám, không nhãn, kh | không | nội dung màn hình: xem prompt |
-| Câu 4: giới nhiếp ảnh giải thích, tên này có từ thời máy quay dùng ống thu hình bằng thủy  | d_kinh | cận ống kính tròn lớn của máy quay truyền hình cổ, ánh phản chiếu trôi trên kính | không | nội dung màn hình: xem prompt |
-| Câu 4: giới nhiếp ảnh giải thích, tên này có từ thời máy quay dùng ống thu hình bằng thủy  | d_ong | nghiêng từ ống kính xuống bàn tới đầu ống thủy tinh nằm trước máy, rồi nhìn thẳn | không | nội dung màn hình: xem prompt |
-| Câu 5: 1 inch là đường kính ngoài cả cái ống, phần thu hình chỉ khoảng hai phần ba (nhìn t | d_mat | nhìn thẳng đầu ống thủy tinh tròn trên bàn, thấy trọn vành ngoài và tấm thu hình | không | nội dung màn hình: xem prompt |
+| Câu 4: giới nhiếp ảnh giải thích, tên này có từ thời máy quay dùng ống thu hình bằng thủy  | d_may | máy quay lướt dọc một máy quay truyền hình cổ (thân kim loại xám, không nhãn, kh | không | không có thiết bị đang dùng |
+| Câu 4: giới nhiếp ảnh giải thích, tên này có từ thời máy quay dùng ống thu hình bằng thủy  | d_kinh | cận ống kính tròn lớn của máy quay truyền hình cổ, ánh phản chiếu trôi trên kính | không | không có thiết bị đang dùng |
+| Câu 4: giới nhiếp ảnh giải thích, tên này có từ thời máy quay dùng ống thu hình bằng thủy  | d_ong | nghiêng nhanh từ ống kính xuống bàn, rồi góc thấp ba phần tư thấy trọn chiều dài | không | không có thiết bị đang dùng |
+| Câu 5: 1 inch là đường kính ngoài cả cái ống, phần thu hình chỉ khoảng hai phần ba (nhìn t | d_mat | nhìn thẳng đầu ống thủy tinh tròn trên bàn, thấy trọn vành ngoài và tấm thu hình | không | không có thiết bị đang dùng |
 | Câu 5: 1 inch là đường kính ngoài cả cái ống, phần thu hình chỉ khoảng hai phần ba (nhìn t | s_ong | ĐIỀU KIỆN de-tai.md số 8 (đồ họa code): đầu ống nhìn thẳng, vòng ngoài ghi đường | không | không có thiết bị đang dùng |
 | Câu 6: cảm biến Samsung vừa công bố, báo công nghệ gọi là gần 1 inch, cũng là cách gọi the | c_hpu | ảnh key visual chính thức trên trang Samsung Semiconductor ISOCELL HPU (trang tự | không | không có thiết bị đang dùng |
 | Câu 6: cảm biến Samsung vừa công bố, báo công nghệ gọi là gần 1 inch, cũng là cách gọi the | v_hpu0 | Thẻ chữ: Báo công nghệ gọi, ISOCELL HPU (ĐIỀU KIỆN de-tai.md số 3: ghi rõ là báo | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
@@ -34,8 +34,8 @@ Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG th�
 |---|---|---|---|---|
 | k_chip.mp4 | 9.9 | 10.0 | 0.1 | 0.0–2.4, 2.4–3.9, 3.9–5.5, 5.5–9.9 |
 | k_dem.mp4 | 10.0 | 10.0 | 0.0 | 0.0–4.1, 4.1–7.4, 7.4–10.0 |
-| k_ong.mp4 | 10.0 | 10.0 | 0.0 | 0.0–3.0, 3.0–5.2, 5.2–7.6, 7.6–10.0 |
-| k_thuoc.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.2, 2.2–4.2, 4.2–7.2, 7.2–10.0 |
+| k_ong.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.2, 2.2–3.7, 3.7–6.0, 6.0–10.0 |
+| k_thuoc.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.2, 2.2–4.2, 4.2–6.8, 6.8–10.0 |
 
 ## Điều kiện hình trong de-tai.md (phải viết thành chữ trong từng prompt liên quan)
 
