@@ -6,10 +6,10 @@
 
 ## Phương án A
 
-**Tiêu đề:** WhatsApp bắt đầu gắn thêm khóa chống máy tính lượng tử cho tin nhắn chat riêng
+**Tiêu đề:** WhatsApp bắt đầu gắn thêm khóa chống máy tính lượng tử cho tin nhắn riêng giữa hai người
 **Kiểu:** sự việc
 **Căn cứ:** “We've also begun rolling out hybrid post-quantum protection in WhatsApp's end-to-end encryption”; “starting with one-to-one messages on mobile and web”; “combines classical and post-quantum algorithms”
-**Vì sao:** chủ thể (WhatsApp) và việc chính (gắn thêm khóa chống lượng tử) nằm trong 60 ký tự đầu; khớp câu 1 và câu 6; "gắn thêm khóa" là đúng hình ảnh so sánh của video và đúng nghĩa "lai" (giữ thuật toán cũ, thêm thuật toán hậu lượng tử); đúng phạm vi (chat riêng), không nói "chỉ iPhone".
+**Vì sao:** chủ thể (WhatsApp) và việc chính (gắn thêm khóa chống lượng tử) nằm trong 60 ký tự đầu; khớp câu 1 và câu 6; "gắn thêm khóa" là đúng hình ảnh so sánh của video và đúng nghĩa "lai" (giữ thuật toán cũ, thêm thuật toán hậu lượng tử); đúng phạm vi ("tin nhắn riêng giữa hai người" = “one-to-one messages”; sửa 30/12/2026 theo gợi ý 4 của `duyet.md` vòng 1, bỏ chữ lặp nghĩa "tin nhắn chat riêng"), không nói "chỉ iPhone".
 
 ## Phương án B
 

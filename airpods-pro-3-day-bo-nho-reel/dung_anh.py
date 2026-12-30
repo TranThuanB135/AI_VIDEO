@@ -27,6 +27,7 @@ DIEU_KHOAN = ('Ảnh báo chí © Apple (Apple Newsroom, thông cáo AirPods Pro
 ANH = {
     'o_hero': ('Apple-AirPods-Pro-3-hero-250909', P_VN, 'vao'),
     'o_tap':  ('Apple-AirPods-Pro-3-lifestyle-01-250909', P_VN, 'ra'),
+    'o_tau':  ('Apple-AirPods-Pro-3-lifestyle-02-250909', P_VN, 'vao'),   # thêm 30/12/2026 (sửa vòng 1): câu 6, người đeo trên tàu
 }
 
 

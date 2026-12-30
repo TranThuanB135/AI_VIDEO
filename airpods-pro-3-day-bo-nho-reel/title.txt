@@ -1,7 +1,7 @@
-Một số iPhone đi cùng AirPods Pro 3 bị đầy bộ nhớ vì chép mãi bản cập nhật tai nghe #CongNghe #AirPods
+Một số iPhone dùng với AirPods Pro 3 bị đầy bộ nhớ vì chép mãi bản cập nhật tai nghe #CongNghe #AirPods
 
-Theo phân tích của một nhà phát triển, số phiên bản tai nghe bị ghi sai nên iPhone tưởng luôn có bản mới, mỗi lần kết nối lại chép thêm bản sao. Apple chưa lên tiếng.
+Theo phân tích của một nhà phát triển, số phiên bản tai nghe bị ghi sai nên iPhone tưởng luôn có bản mới, mỗi lần kết nối lại chép thêm bản sao mà xóa rất chậm. Apple chưa lên tiếng.
 
-Mục Dữ liệu hệ thống tăng nhanh thì tạm Quên thiết bị này trong Bluetooth.
+Dữ liệu hệ thống tăng nhanh thì tạm Quên thiết bị này trong Bluetooth.
 
 #iPhone

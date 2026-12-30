@@ -1,44 +1,43 @@
 # Bảng kế hoạch hình theo câu (máy ghi, whatsapp-hau-luong-tu-reel)
 
-Mã kế hoạch: af0b433814
+Mã kế hoạch: 813465bcdd
 
 Người duyệt so từng dòng: cảnh dự định có cho thấy ĐÚNG thứ câu đọc nói không; nhân vật chỉ khi câu nói về người dùng; điện thoại/máy tính đang dùng phải có nội dung màn hình hợp câu (chèn khi dựng); mỗi clip AI phải được dùng hết 10 giây (xem cuối bảng). Kết quả ghi vào doi-chieu-truoc.md.
 
 | Câu (lời đọc) | Hình | Cảnh dự định | Nhân vật | Màn hình / chữ trên hình |
 |---|---|---|---|---|
-| Câu 1 (mở): tin nhắn đã mã hóa rồi, sao WhatsApp còn phải chống máy tính lượng tử (giây 0: | a_go | hai ngón cái gõ tin trên điện thoại trơn, màn hình sáng nền xám nhạt, bong bóng  | không | nội dung màn hình: xem prompt |
-| Câu 1 (mở): tin nhắn đã mã hóa rồi, sao WhatsApp còn phải chống máy tính lượng tử (giây 0: | s_khoa | màn chat chung vẽ bằng code (không chép WhatsApp: nền xám nhạt trơn, bong bóng t | không | không có thiết bị đang dùng |
-| Câu 1 (mở): tin nhắn đã mã hóa rồi, sao WhatsApp còn phải chống máy tính lượng tử (giây 0: | a_gui | ngón cái bấm gửi, bong bóng xám mới trượt lên | không | nội dung màn hình: xem prompt |
-| Câu 1 (mở): tin nhắn đã mã hóa rồi, sao WhatsApp còn phải chống máy tính lượng tử (giây 0: | cm_tulanh | ảnh thật tủ lạnh pha loãng có bộ xử lý lượng tử (dây ruy băng, khung tầng mạ vàn | không | không có thiết bị đang dùng |
-| Câu 2: tin nhắn mã hóa giống lá thư khóa kín (gấp thư vào hộp thép; bấm ổ khóa) | b_thu | tay gấp lá thư giấy kem cho vào hộp thép nhỏ trơn | không | nội dung màn hình: xem prompt |
-| Câu 2: tin nhắn mã hóa giống lá thư khóa kín (gấp thư vào hộp thép; bấm ổ khóa) | b_khoa | đóng nắp, bấm ổ khóa đồng: lá thư khóa kín | không | nội dung màn hình: xem prompt |
-| Câu 3 (bất ngờ, bắt đầu khoảng giây 8,5): Meta viết thư khóa kín vẫn có thể bị chép hôm na | s_tu | sơ đồ: lá thư có ổ khóa, một bản chép tách ra bay theo đường chấm vào ngăn tủ lư | không | không có thiết bị đang dùng |
-| Câu 3 (bất ngờ, bắt đầu khoảng giây 8,5): Meta viết thư khóa kín vẫn có thể bị chép hôm na | c_ke | phòng lưu trữ: tay đặt hộp thép khóa lên kệ (cất đi) | không | nội dung màn hình: xem prompt |
-| Câu 3 (bất ngờ, bắt đầu khoảng giây 8,5): Meta viết thư khóa kín vẫn có thể bị chép hôm na | c_day | máy quay lướt dọc hàng hộp thép khóa giống nhau trên kệ (chờ ngày mở) | không | nội dung màn hình: xem prompt |
-| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy lượng tử đủ mạnh, một ngày nào | d_may | máy tính bàn thường ở văn phòng, màn hình sáng hiện ổ khóa lớn và thanh tiến độ  | không | nội dung màn hình: xem prompt |
-| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy lượng tử đủ mạnh, một ngày nào | d_cham | cận màn hình: thanh tiến độ nhích rất chậm, vòng chờ quay (máy tính thường bó ta | không | nội dung màn hình: xem prompt |
-| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy lượng tử đủ mạnh, một ngày nào | cm_ibm | ảnh thật máy tính lượng tử IBM Quantum System One; lời đọc không nói máy của ai; | không | không có thiết bị đang dùng |
-| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy lượng tử đủ mạnh, một ngày nào | d_dem | góc bên cạnh cửa sổ khi đêm xuống, máy vẫn chạy, thanh vẫn gần trống (một ngày n | không | nội dung màn hình: xem prompt |
-| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy lượng tử đủ mạnh, một ngày nào | v_giai | Thẻ chữ: một ngày nào đó, máy tính lượng tử đủ mạnh có thể giải | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
-| Câu 5: thư đã bị chép thì nâng cấp sau không gỡ lại được, nên phải đổi khóa ngay (bụi trên | c_bui | cận bụi mỏng trên nắp hộp và ổ khóa, ánh sáng đổi chậm như thời gian trôi | không | nội dung màn hình: xem prompt |
-| Câu 5: thư đã bị chép thì nâng cấp sau không gỡ lại được, nên phải đổi khóa ngay (bụi trên | v_muon0 | Thẻ chữ: Meta viết, đã bị ghi lại thì nâng cấp sau không gỡ lại được | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
-| Câu 5: thư đã bị chép thì nâng cấp sau không gỡ lại được, nên phải đổi khóa ngay (bụi trên | v_muon1 | Thẻ chữ: thêm dòng đổi khóa ngay | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
-| Câu 6: WhatsApp giữ khóa cũ, gắn thêm khóa chống lượng tử, trước hết cho chat riêng trên đ | b_them | tay mang ổ khóa thép thứ hai tới, móc cạnh ổ khóa đồng cũ | không | nội dung màn hình: xem prompt |
-| Câu 6: WhatsApp giữ khóa cũ, gắn thêm khóa chống lượng tử, trước hết cho chat riêng trên đ | b_kep | cận: ổ khóa thứ hai bấm lại, hai ổ khóa cùng treo | không | nội dung màn hình: xem prompt |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | a_go | cận từ trên, khung lấy nửa trên màn hình sáng và hai ngón cái: ngón cái gõ ở mép | không | nội dung màn hình: xem prompt |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | s_khoa | màn chat chung vẽ bằng code (không chép WhatsApp: nền xám nhạt trơn, bong bóng t | không | không có thiết bị đang dùng |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | a_gui | góc thấp bên cạnh ngang mặt bàn (khác hẳn góc cận từ trên của a_go): ngón cái bấ | không | nội dung màn hình: xem prompt |
+| Câu 1 (mở): tin nhắn đã mã hóa, sao WhatsApp còn mã hóa chống máy tính lượng tử (giây 0: t | cm_tulanh | hình tủ lạnh pha loãng có bộ xử lý lượng tử (dây ruy băng, khung tầng mạ vàng),  | không | không có thiết bị đang dùng |
+| Câu 2: tin nhắn mã hóa giống lá thư khóa kín (cận: đưa thư vào hộp thép; cận mặt trước: bấ | b_thu | cận: tay đưa lá thư giấy kem gấp sẵn vào hộp thép nhỏ trơn đang mở (khe ước 1,2  | không | nội dung màn hình: xem prompt |
+| Câu 2: tin nhắn mã hóa giống lá thư khóa kín (cận: đưa thư vào hộp thép; cận mặt trước: bấ | b_khoa | cận thẳng mặt trước hộp: đóng nắp, bấm ổ khóa đồng qua móc thứ nhất, tay buông r | không | nội dung màn hình: xem prompt |
+| Câu 3 (bất ngờ, bắt đầu khoảng giây 8,5): theo Meta, công ty của WhatsApp, thư khóa kín vẫ | a_ban | đẩy máy chậm từ trên xuống điện thoại nằm trên bàn cạnh laptop, màn hình sáng bo | không | nội dung màn hình: xem prompt |
+| Câu 3 (bất ngờ, bắt đầu khoảng giây 8,5): theo Meta, công ty của WhatsApp, thư khóa kín vẫ | s_tu | sơ đồ: lá thư có ổ khóa đứng yên bên trái; một bản chép tách ra bay theo đường c | không | không có thiết bị đang dùng |
+| Câu 3 (bất ngờ, bắt đầu khoảng giây 8,5): theo Meta, công ty của WhatsApp, thư khóa kín vẫ | c_ke | phòng lưu trữ, cảnh trung: tay đặt hộp thép khóa lên chỗ trống trên kệ giữa các  | không | nội dung màn hình: xem prompt |
+| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy tính lượng tử đủ mạnh, một ngà | d_may | máy tính bàn thường ở văn phòng, ban ngày, màn hình sáng hiện ổ khóa lớn và than | không | nội dung màn hình: xem prompt |
+| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy tính lượng tử đủ mạnh, một ngà | d_cham | cận màn hình: thanh tiến độ nhích rất chậm, vòng chờ quay ("máy tính thường"; kh | không | nội dung màn hình: xem prompt |
+| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy tính lượng tử đủ mạnh, một ngà | d_dem | góc bên cạnh cửa sổ lúc chạng vạng, cùng máy tính thường vẫn chạy, thanh vẫn gần | không | nội dung màn hình: xem prompt |
+| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy tính lượng tử đủ mạnh, một ngà | cm_ibm | ảnh chụp máy tính lượng tử IBM Quantum System One (Commons ghi "Photo of an IBM  | không | không có thiết bị đang dùng |
+| Câu 4: ổ khóa là bài toán máy tính thường bó tay, nhưng máy tính lượng tử đủ mạnh, một ngà | v_giai | Thẻ chữ: một ngày nào đó, máy tính lượng tử đủ mạnh có thể giải (không tiêu đề t | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
+| Câu 5: tin nhắn đã bị chép thì nâng cấp sau không gỡ lại được (góc thấp cả kệ hộp khóa, vệ | c_bui | góc thấp từ sàn lối đi nhìn lên cả một kệ cao đầy hộp khóa (hộp nhỏ trong khung, | không | nội dung màn hình: xem prompt |
+| Câu 5: tin nhắn đã bị chép thì nâng cấp sau không gỡ lại được (góc thấp cả kệ hộp khóa, vệ | v_muon0 | Thẻ chữ: tin nhắn đã bị chép, nâng cấp sau (không tiêu đề thẻ: chữ to "Nâng cấp  | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
+| Câu 5: tin nhắn đã bị chép thì nâng cấp sau không gỡ lại được (góc thấp cả kệ hộp khóa, vệ | v_muon1 | Thẻ chữ: thêm dòng không gỡ lại được | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
+| Câu 6: WhatsApp giữ khóa cũ, gắn thêm khóa chống lượng tử, trước hết cho chat riêng trên đ | b_them | cảnh trung, góc thấp bên cạnh ngang mặt bàn, thấy cả hộp (khác cỡ cảnh với b_kho | không | nội dung màn hình: xem prompt |
 | Câu 6: WhatsApp giữ khóa cũ, gắn thêm khóa chống lượng tử, trước hết cho chat riêng trên đ | a_rieng | góc qua vai từ phía sau: màn hình cuộc chat riêng hai người, bong bóng trái phải | không | nội dung màn hình: xem prompt |
-| Câu 6: WhatsApp giữ khóa cũ, gắn thêm khóa chống lượng tử, trước hết cho chat riêng trên đ | a_web | điện thoại đặt cạnh laptop, laptop mở cửa sổ chat trơn cùng bong bóng trung tính | không | nội dung màn hình: xem prompt |
-| Câu 7 (kết chot): đổi khóa hôm nay để thư hôm nay không bị mở mai sau (thẻ chữ hai trạng t | v_chot0 | Thẻ chữ: nên nhớ, đổi khóa hôm nay | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
-| Câu 7 (kết chot): đổi khóa hôm nay để thư hôm nay không bị mở mai sau (thẻ chữ hai trạng t | v_chot1 | Thẻ chữ: thêm để thư hôm nay không bị mở mai sau | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
-| Câu 8: Hẹn gặp lại các bạn nhé (hộp thép hai ổ khóa nằm yên trên bàn) | b_chao | máy quay nâng lên nhìn thẳng từ trên xuống cả mặt bàn, hộp thép hai ổ khóa nằm y | không | nội dung màn hình: xem prompt |
+| Câu 6: WhatsApp giữ khóa cũ, gắn thêm khóa chống lượng tử, trước hết cho chat riêng trên đ | a_web | đặt điện thoại xuống cạnh laptop, laptop mở cửa sổ chat trơn cùng bong bóng trun | không | nội dung màn hình: xem prompt |
+| Câu 7 (kết chot): ứng dụng phải đổi khóa ngay, vì tin nhắn bị chép hôm nay có thể bị mở ma | v_chot0 | Thẻ chữ: nên nhớ, ứng dụng phải đổi khóa ngay | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
+| Câu 7 (kết chot): ứng dụng phải đổi khóa ngay, vì tin nhắn bị chép hôm nay có thể bị mở ma | v_chot1 | Thẻ chữ: thêm tin nhắn bị chép hôm nay, có thể bị mở mai sau | không | đồ họa vẽ khi dựng (số, chữ, sơ đồ) chồng lên clip nền |
+| Câu 8: Hẹn gặp lại các bạn nhé (nhìn từ trên xuống, hộp thép hai ổ khóa nằm yên trên bàn) | b_chao | máy quay nâng lên nhìn thẳng từ trên xuống cả mặt bàn, hộp thép hai ổ khóa nằm y | không | nội dung màn hình: xem prompt |
 
 ## Mỗi clip AI gốc dự định dùng bao nhiêu giây (phải đủ 10)
 
 | Clip gốc | Dùng (giây) | Tổng | Bỏ phí | Đoạn dùng |
 |---|---|---|---|---|
-| g_dien_thoai.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.0, 2.0–4.0, 4.0–6.0, 6.0–8.0, 8.0–10.0 |
-| g_hop.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.2, 2.2–4.4, 4.4–6.6, 6.6–8.2, 8.2–10.0 |
-| g_kho.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.5, 2.5–5.0, 5.0–7.5, 7.5–10.0 |
-| g_may_tinh.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.2, 2.2–5.2, 5.2–7.4, 7.4–10.0 |
+| g_dien_thoai.mp4 | 10.0 | 10.0 | 0.0 | 0.0–1.8, 1.8–3.9, 3.9–5.7, 5.7–7.8, 7.8–10.0 |
+| g_hop.mp4 | 10.0 | 10.0 | 0.0 | 0.0–1.2, 1.2–3.3, 3.3–6.8, 6.8–10.0 |
+| g_kho.mp4 | 10.0 | 10.0 | 0.0 | 0.0–2.4, 2.4–4.5, 4.5–10.0 |
+| g_may_tinh.mp4 | 10.0 | 10.0 | 0.0 | 0.0–1.5, 1.5–2.4, 2.4–4.4, 4.4–7.2, 7.2–10.0 |
 
 ## Điều kiện hình trong de-tai.md (phải viết thành chữ trong từng prompt liên quan)
 

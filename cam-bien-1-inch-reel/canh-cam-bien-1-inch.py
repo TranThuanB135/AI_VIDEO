@@ -7,9 +7,11 @@ TỆP NÀY ĐANG NẰM TRONG THƯ MỤC REEL (người viết không được s�
 
   cb_khung  điều kiện 7 của de-tai.md: ô vuông cạnh 25,4 mm (1 inch) và hình chữ nhật 13,2 x 8,8 mm (thông số Sony) vẽ ĐÚNG TỈ LỆ,
             chồng chung góc trên trái; đường chéo hình chữ nhật tô màu, ghi "khoảng 16 mm"; thanh dưới so đường chéo với một inch,
-            có vạch hai phần ba để thấy "chưa tới hai phần ba".
+            có vạch hai phần ba và nhãn "1 inch" ở đầu thanh xám để thấy "chưa tới hai phần ba".
   cb_ong    điều kiện 8: đầu ống thu hình nhìn thẳng. Vòng ngoài là đường kính ngoài của ống (1 inch), khung chữ nhật nhỏ bên trong
-            là phần thu hình (đường chéo khoảng 16 mm, khoảng hai phần ba) được khoanh sáng.
+            là phần thu hình (đường chéo khoảng 16 mm, khoảng hai phần ba) được khoanh sáng, nhãn "phần thu hình: chéo khoảng 2/3".
+Sửa vòng 1 (30/12/2026): thêm nhãn "1 inch" cuối thanh so (cb_khung); nhãn cb_ong nói rõ là đường chéo. Chữ to (head) của beat cheo,
+duong_kinh đã bỏ trong script.py nên dòng tiêu đề y 440 của hai sơ đồ không còn bị đè.
 
 Số lấy từ: Sony DSC-RX100 “1.0" type (13.2 x 8.8mm)”; DPReview “the outer diameter of the long glass envelope of the tube”,
 “approximately two thirds of the designated size”; tài liệu Oxford “16 mm diagonal”, “outside diameter of 1" (25.4 mm)”.
@@ -78,6 +80,7 @@ def cb_khung(t, dur):
         xm = x0 + s * 2 / 3
         d.line((xm, by - 16, xm, by + 42), fill=(255, 255, 255, int(255 * g)), width=5)
         text(d, '2/3 inch', xm, by - 40, 34, (255, 255, 255, int(255 * g)), 'SemiBold')
+        text(d, '1 inch', x0 + s, by - 40, 34, (203, 213, 225, int(255 * g)), 'SemiBold')   # đầu mút thanh xám: thanh vàng ngắn hơn cái gì
     return img
 
 
@@ -110,5 +113,5 @@ def cb_ong(t, dur):
     c = ease((t - 1.4) / 0.5)
     if c > 0:
         d.rounded_rectangle((540 - 380, 1178, 540 + 380, 1248), 35, fill=_CB_AMBER + (int(255 * c),))
-        text(d, 'phần thu hình: khoảng 2/3', 540, 1213, 44, (24, 18, 6, int(255 * c)), 'ExtraBold')
+        text(d, 'phần thu hình: chéo khoảng 2/3', 540, 1213, 44, (24, 18, 6, int(255 * c)), 'ExtraBold')
     return img
